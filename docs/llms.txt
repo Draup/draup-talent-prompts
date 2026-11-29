@@ -1,0 +1,39 @@
+# Draup Talent Prompt Library
+
+> Ready-to-use prompts for Claude, ChatGPT and Microsoft Copilot that turn Draup's talent intelligence into pool sizes, pay benchmarks, hiring-difficulty briefs, location shortlists and workforce plans.
+
+Use these prompts with the Draup for Talent connector (Claude) or plugin (ChatGPT). Pick the prompt that matches the user's job, fill its inputs, and follow its steps, output format and rules exactly.
+
+## Start here
+
+- [Prompt index](https://raw.githubusercontent.com/Draup/draup-talent-prompts/main/skill/draup-talent-prompts/references/index.md): start here; pick a prompt by job, then open its job file below
+- [How to use the prompts](https://raw.githubusercontent.com/Draup/draup-talent-prompts/main/skill/draup-talent-prompts/SKILL.md): instructions and common requests
+- [Data rules](https://raw.githubusercontent.com/Draup/draup-talent-prompts/main/skill/draup-talent-prompts/references/data-rules.md)
+- [Connect Draup](https://github.com/Draup/draup-talent-prompts/blob/main/guides/connect.md)
+
+## Prompts by job
+
+- [Start here](https://raw.githubusercontent.com/Draup/draup-talent-prompts/main/skill/draup-talent-prompts/references/start-here.md): Tell your AI your hiring context once, match your roles and cities to Draup's names, and set up a Claude Project.
+- [Talent supply](https://raw.githubusercontent.com/Draup/draup-talent-prompts/main/skill/draup-talent-prompts/references/talent-supply.md): How many people do a role, where they sit, how fast the pool is growing and how experienced it is.
+- [Hiring difficulty](https://raw.githubusercontent.com/Draup/draup-talent-prompts/main/skill/draup-talent-prompts/references/hiring-difficulty.md): How hard a role is to hire, why, and easier roles, cities or experience bars to try instead.
+- [Pay benchmarks](https://raw.githubusercontent.com/Draup/draup-talent-prompts/main/skill/draup-talent-prompts/references/pay-benchmarks.md): Base-pay ranges by city and experience, geo differentials, employer pay, benefits and offer ranges.
+- [Location and GCC strategy](https://raw.githubusercontent.com/Draup/draup-talent-prompts/main/skill/draup-talent-prompts/references/location-strategy.md): City shortlists and profiles, country risk, competitors' footprints and centre openings.
+- [Talent competitors](https://raw.githubusercontent.com/Draup/draup-talent-prompts/main/skill/draup-talent-prompts/references/talent-competitors.md): Who you lose people to and hire from, rival hiring and attrition, and where rivals are growing.
+- [Hiring demand](https://raw.githubusercontent.com/Draup/draup-talent-prompts/main/skill/draup-talent-prompts/references/hiring-demand.md): Who is hiring what, whether demand is rising, and the skills, tools and certifications postings ask for.
+- [Recruiting and sourcing](https://raw.githubusercontent.com/Draup/draup-talent-prompts/main/skill/draup-talent-prompts/references/recruiting-and-sourcing.md): Target and feeder companies, schools, search strings, intake briefs and candidate pitch angles.
+- [Skills and job architecture](https://raw.githubusercontent.com/Draup/draup-talent-prompts/main/skill/draup-talent-prompts/references/skills-and-roles.md): Role definitions, rising and fading skills, job architecture, reskilling paths and job descriptions.
+- [Workforce planning](https://raw.githubusercontent.com/Draup/draup-talent-prompts/main/skill/draup-talent-prompts/references/workforce-planning.md): Build, buy or borrow; whether a hiring plan is feasible; scenarios, peer benchmarks and critical-role risk.
+- [Employer brand](https://raw.githubusercontent.com/Draup/draup-talent-prompts/main/skill/draup-talent-prompts/references/employer-brand.md): Employer-brand scorecards, head-to-heads with rivals, and messages that play to your strengths.
+- [Diverse talent pipelines](https://raw.githubusercontent.com/Draup/draup-talent-prompts/main/skill/draup-talent-prompts/references/diverse-talent.md): Gender mix of talent pools and cities, realistic slate goals and where to find diverse talent (aggregate data only).
+- [Campus and early careers](https://raw.githubusercontent.com/Draup/draup-talent-prompts/main/skill/draup-talent-prompts/references/campus-and-early-careers.md): Universities, graduate output, entry-level demand and pay, and campus program plans.
+- [Company workforce](https://raw.githubusercontent.com/Draup/draup-talent-prompts/main/skill/draup-talent-prompts/references/company-workforce.md): The talent profile of any company: hiring, sites, function headcount, HR priorities and HR tech.
+- [Industry talent outlook](https://raw.githubusercontent.com/Draup/draup-talent-prompts/main/skill/draup-talent-prompts/references/industry-outlook.md): Top employers, growing and shrinking companies, startups and the skills an industry's tech implies.
+- [Talent signals](https://raw.githubusercontent.com/Draup/draup-talent-prompts/main/skill/draup-talent-prompts/references/talent-signals.md): Layoffs, centre openings, leadership moves and M&A, with a weekly sweep and signal-to-action plans.
+- [Contingent workforce and vendors](https://raw.githubusercontent.com/Draup/draup-talent-prompts/main/skill/draup-talent-prompts/references/contingent-and-vendors.md): Staffing, RPO and IT-services vendors, outsourced work, contract mix and vendor due diligence.
+- [Executive briefings](https://raw.githubusercontent.com/Draup/draup-talent-prompts/main/skill/draup-talent-prompts/references/executive-briefings.md): Board packs, quarterly talent reports, decision memos and slide versions of any answer.
+
+## Optional
+
+- [Playbooks](https://raw.githubusercontent.com/Draup/draup-talent-prompts/main/skill/draup-talent-prompts/references/playbooks.md)
+- [All prompts in one file](https://raw.githubusercontent.com/Draup/draup-talent-prompts/main/dist/draup-talent-prompts-all.md): large (about 1 MB); for uploading to ChatGPT Projects or a knowledge store, not for browsing
+- [Interactive library](https://draup.github.io/draup-talent-prompts/)

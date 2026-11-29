@@ -1,0 +1,366 @@
+{
+ "title": "Draup Talent Prompt Library",
+ "tagline": "Ready-to-use prompts for Claude, ChatGPT and Microsoft Copilot that turn Draup's talent intelligence into pool sizes, pay benchmarks, hiring-difficulty briefs, location shortlists and workforce plans.",
+ "version": "1.0.0",
+ "updated": "2026-11-30",
+ "repo": "https://github.com/Draup/draup-talent-prompts",
+ "pages": "https://draup.github.io/draup-talent-prompts/",
+ "categories": [
+  {
+   "id": "setup",
+   "folder": "00-start-here",
+   "name": "Start here",
+   "short": "Start here",
+   "desc": "Tell your AI your hiring context once, match your roles and cities to Draup's names, and set up a Claude Project."
+  },
+  {
+   "id": "supply",
+   "folder": "01-talent-supply",
+   "name": "Talent supply",
+   "short": "Supply",
+   "desc": "How many people do a role, where they sit, how fast the pool is growing and how experienced it is."
+  },
+  {
+   "id": "difficulty",
+   "folder": "02-hiring-difficulty",
+   "name": "Hiring difficulty",
+   "short": "Difficulty",
+   "desc": "How hard a role is to hire, why, and easier roles, cities or experience bars to try instead."
+  },
+  {
+   "id": "pay",
+   "folder": "03-pay-benchmarks",
+   "name": "Pay benchmarks",
+   "short": "Pay",
+   "desc": "Base-pay ranges by city and experience, geo differentials, employer pay, benefits and offer ranges."
+  },
+  {
+   "id": "location",
+   "folder": "04-location-strategy",
+   "name": "Location and GCC strategy",
+   "short": "Location",
+   "desc": "City shortlists and profiles, country risk, competitors' footprints and centre openings."
+  },
+  {
+   "id": "rivals",
+   "folder": "05-talent-competitors",
+   "name": "Talent competitors",
+   "short": "Rivals",
+   "desc": "Who you lose people to and hire from, rival hiring and attrition, and where rivals are growing."
+  },
+  {
+   "id": "demand",
+   "folder": "06-hiring-demand",
+   "name": "Hiring demand",
+   "short": "Demand",
+   "desc": "Who is hiring what, whether demand is rising, and the skills, tools and certifications postings ask for."
+  },
+  {
+   "id": "sourcing",
+   "folder": "07-recruiting-and-sourcing",
+   "name": "Recruiting and sourcing",
+   "short": "Sourcing",
+   "desc": "Target and feeder companies, schools, search strings, intake briefs and candidate pitch angles."
+  },
+  {
+   "id": "skills",
+   "folder": "08-skills-and-roles",
+   "name": "Skills and job architecture",
+   "short": "Skills",
+   "desc": "Role definitions, rising and fading skills, job architecture, reskilling paths and job descriptions."
+  },
+  {
+   "id": "planning",
+   "folder": "09-workforce-planning",
+   "name": "Workforce planning",
+   "short": "Planning",
+   "desc": "Build, buy or borrow; whether a hiring plan is feasible; scenarios, peer benchmarks and critical-role risk."
+  },
+  {
+   "id": "brand",
+   "folder": "10-employer-brand",
+   "name": "Employer brand",
+   "short": "Brand",
+   "desc": "Employer-brand scorecards, head-to-heads with rivals, and messages that play to your strengths."
+  },
+  {
+   "id": "diversity",
+   "folder": "11-diverse-talent",
+   "name": "Diverse talent pipelines",
+   "short": "Diversity",
+   "desc": "Gender mix of talent pools and cities, realistic slate goals and where to find diverse talent (aggregate data only)."
+  },
+  {
+   "id": "campus",
+   "folder": "12-campus-and-early-careers",
+   "name": "Campus and early careers",
+   "short": "Campus",
+   "desc": "Universities, graduate output, entry-level demand and pay, and campus program plans."
+  },
+  {
+   "id": "company",
+   "folder": "13-company-workforce",
+   "name": "Company workforce",
+   "short": "Company",
+   "desc": "The talent profile of any company: hiring, sites, function headcount, HR priorities and HR tech."
+  },
+  {
+   "id": "industry",
+   "folder": "14-industry-outlook",
+   "name": "Industry talent outlook",
+   "short": "Industry",
+   "desc": "Top employers, growing and shrinking companies, startups and the skills an industry's tech implies."
+  },
+  {
+   "id": "signals",
+   "folder": "15-talent-signals",
+   "name": "Talent signals",
+   "short": "Signals",
+   "desc": "Layoffs, centre openings, leadership moves and M&A, with a weekly sweep and signal-to-action plans."
+  },
+  {
+   "id": "vendors",
+   "folder": "16-contingent-and-vendors",
+   "name": "Contingent workforce and vendors",
+   "short": "Vendors",
+   "desc": "Staffing, RPO and IT-services vendors, outsourced work, contract mix and vendor due diligence."
+  },
+  {
+   "id": "exec",
+   "folder": "17-executive-briefings",
+   "name": "Executive briefings",
+   "short": "Exec",
+   "desc": "Board packs, quarterly talent reports, decision memos and slide versions of any answer."
+  }
+ ],
+ "roles": {
+  "TA": {
+   "name": "Talent Acquisition Leader",
+   "slug": "talent-acquisition-leader",
+   "desc": "Plan hiring, unblock hard-to-fill roles and beat talent competitors."
+  },
+  "REC": {
+   "name": "Recruiter & Sourcer",
+   "slug": "recruiter-sourcer",
+   "desc": "Know where the people are, who to target, what to pay and how to pitch."
+  },
+  "HRBP": {
+   "name": "HR Business Partner",
+   "slug": "hr-business-partner",
+   "desc": "Advise a business unit on workforce moves, attrition risk and role design."
+  },
+  "WFP": {
+   "name": "Workforce Planner & People Analytics",
+   "slug": "workforce-planner",
+   "desc": "Size supply and demand, test hiring plans and make build-buy-borrow calls."
+  },
+  "TR": {
+   "name": "Total Rewards & Compensation",
+   "slug": "total-rewards",
+   "desc": "Benchmark base pay, set ranges and geo differentials, and build savings cases."
+  },
+  "LOC": {
+   "name": "Location Strategy & GCC",
+   "slug": "location-strategy-gcc",
+   "desc": "Pick and justify cities and centres, and track competitors' footprints."
+  },
+  "LND": {
+   "name": "L&D & Skills",
+   "slug": "learning-and-skills",
+   "desc": "Track rising skills, design job architecture and plan reskilling."
+  },
+  "DEI": {
+   "name": "DEI & Early Careers",
+   "slug": "dei-early-careers",
+   "desc": "Set realistic slate goals and build campus and early-career pipelines."
+  },
+  "CHRO": {
+   "name": "CHRO & HR Leadership",
+   "slug": "chro-hr-leadership",
+   "desc": "Board-ready talent briefs, industry outlook and strategic workforce calls."
+  },
+  "AGENCY": {
+   "name": "Staffing & RPO Firms",
+   "slug": "staffing-rpo-firms",
+   "desc": "Find clients with hard-to-fill demand, price placements and win RPO deals."
+  }
+ },
+ "data": {
+  "pay": {
+   "name": "Pay & rewards",
+   "desc": "Annual base pay by role and city (median, 10th–90th percentile, confidence, salaries behind it), by experience band and by employer; benefits in postings."
+  },
+  "supply": {
+   "name": "Talent supply",
+   "desc": "Draup's modelled talent-pool size with a 95% range, projected supply growth (yearly average over the next 3 years), experience mix, gender mix and industry mix."
+  },
+  "hdi": {
+   "name": "Hiring difficulty",
+   "desc": "Draup's relative 0–10 hiring-difficulty score per role and place, with its drivers."
+  },
+  "demand": {
+   "name": "Hiring demand",
+   "desc": "Job postings over the last 12 months: who is hiring, titles, skills, tools, certifications, industries, work type and monthly trend; real job descriptions."
+  },
+  "skills": {
+   "name": "Roles & skills",
+   "desc": "Role definitions, responsibilities, occupation codes, automation labels, peer roles, skill lists and company job architecture."
+  },
+  "flow": {
+   "name": "Talent flow",
+   "desc": "Moves into and out of a company: hires, exits and net change by company, metro and job family, over the 12 months ending about 3 months ago."
+  },
+  "co": {
+   "name": "Company workforce",
+   "desc": "Company profile, hiring volume and trend, hiring mix, sites and function headcount, executive changes (counts)."
+  },
+  "evp": {
+   "name": "Employer brand",
+   "desc": "Draup's 0–10 employer-brand index from employee reviews, with pillar and theme scores, by company, country or city."
+  },
+  "people": {
+   "name": "Talent pool profiles",
+   "desc": "Aggregate views of matching professionals: current and past employers, schools, degrees, certifications, tenure and inferred gender."
+  },
+  "loc": {
+   "name": "Location ecosystem",
+   "desc": "Cost of living, tax, inflation, unemployment, governance and stability by city or country; top employers per place."
+  },
+  "acad": {
+   "name": "Universities & graduates",
+   "desc": "Universities with research and gender-diversity indices, and graduate completions by field, major and city."
+  },
+  "sig": {
+   "name": "News signals",
+   "desc": "Layoffs, centre setups and expansions, leadership changes, M&A and funding, up to the last 365 days."
+  },
+  "eco": {
+   "name": "Industry ecosystem",
+   "desc": "Biggest employers, growing and shrinking companies, startups, priorities and fast-growing technologies by industry."
+  },
+  "uni": {
+   "name": "Company directory",
+   "desc": "Company lists by industry, headquarters, size, centres and who is hiring for a title in a city."
+  },
+  "biz": {
+   "name": "Business context",
+   "desc": "Financials, strategic priorities (including HR priorities), acquisitions and tech stack (including HR tech)."
+  },
+  "out": {
+   "name": "Vendors & contingent",
+   "desc": "Draup-derived records of a company's work with outsourcing, staffing and RPO vendors, and providers' client lists."
+  }
+ },
+ "featured": [
+  "supply-pool-size",
+  "difficulty-compare-places",
+  "pay-range-one-city",
+  "pay-role-across-cities",
+  "location-hub-shortlist",
+  "rivals-lose-to-hire-from",
+  "demand-top-hirers",
+  "sourcing-intake-brief",
+  "skills-role-profile",
+  "planning-build-buy-borrow",
+  "brand-head-to-head",
+  "exec-board-market-brief"
+ ],
+ "links": {
+  "claude": "https://claude.ai/directory/draup-for-talent",
+  "chatgpt": "https://chatgpt.com/plugins/plugin_asdk_app_6ad0b72ec66c8191a18824950ffe0a60",
+  "mcp_docs": "https://draup.com/talent/data/model-context-protocol",
+  "mcp_url": "https://mcp.draup.com/mcp/talent",
+  "mcp_url_token": "https://mcp.draup.com/mcp?product-id=4",
+  "support": "support@draup.com",
+  "draup": "https://draup.com",
+  "teams": "https://marketplace.microsoft.com/en-us/product/wa200012890",
+  "skill_zip": "https://github.com/Draup/draup-talent-prompts/raw/main/dist/draup-talent-prompts-skill.zip",
+  "all_md": "https://github.com/Draup/draup-talent-prompts/raw/main/dist/draup-talent-prompts-all.md",
+  "llms": "https://draup.github.io/draup-talent-prompts/llms.txt"
+ },
+ "role_start": {
+  "TA": [
+   "difficulty-rank-open-roles",
+   "sourcing-intake-brief",
+   "demand-top-hirers",
+   "rivals-lose-to-hire-from",
+   "signals-weekly-sweep"
+  ],
+  "REC": [
+   "sourcing-intake-brief",
+   "sourcing-target-companies",
+   "sourcing-boolean-string",
+   "pay-offer-range",
+   "sourcing-pitch-angles"
+  ],
+  "HRBP": [
+   "company-talent-profile",
+   "rivals-lose-to-hire-from",
+   "planning-critical-role-risk",
+   "skills-role-profile",
+   "rivals-team-attrition-pressure"
+  ],
+  "WFP": [
+   "planning-build-buy-borrow",
+   "planning-hire-feasibility",
+   "supply-pool-size",
+   "planning-cities-absorb",
+   "planning-critical-role-risk"
+  ],
+  "TR": [
+   "pay-range-one-city",
+   "pay-role-across-cities",
+   "pay-experience-ladder",
+   "pay-offer-range",
+   "pay-range-audit"
+  ],
+  "LOC": [
+   "location-hub-shortlist",
+   "location-city-profile",
+   "location-country-risk",
+   "location-rival-footprints",
+   "location-head-to-head"
+  ],
+  "LND": [
+   "skills-role-profile",
+   "skills-rising-fading",
+   "skills-reskilling-path",
+   "skills-certifications-to-fund",
+   "skills-learning-priorities"
+  ],
+  "DEI": [
+   "diversity-gender-mix",
+   "diversity-slate-check",
+   "diversity-goal-setting",
+   "campus-top-universities",
+   "campus-entry-level-demand"
+  ],
+  "CHRO": [
+   "exec-board-market-brief",
+   "exec-quarterly-rival-report",
+   "industry-snapshot",
+   "exec-talent-risk-register",
+   "brand-head-to-head"
+  ],
+  "AGENCY": [
+   "vendors-agency-prospects",
+   "difficulty-client-hard-roles",
+   "company-client-brief",
+   "pay-contract-rates",
+   "signals-agency-triggers"
+  ]
+ },
+ "trust_notes": [
+  "Pay is annual base pay in local currency from Draup's salary data: not bonus, equity or total compensation. Check the salaries behind each figure; under 30 is indicative only.",
+  "Talent size is Draup's modelled estimate with a 95% range; growth is projected (yearly average over the next 3 years), not past growth.",
+  "Hiring difficulty is a relative 0–10 score (higher is harder). Scores within 0.3 points are a tie.",
+  "Talent flow counts job moves, not people, and lags about 3 months. Check coverage before comparing companies.",
+  "People data is aggregate only. Gender is inferred from profiles and includes an unknown share; the library never infers ethnicity or other protected traits.",
+  "Job postings cover about the last 12 months; job boards and staffing firms are removed or flagged before ranking employers."
+ ],
+ "teams": {
+  "both": "Everyone",
+  "employer": "In-house HR & TA",
+  "agency": "Staffing & RPO firms"
+ }
+}

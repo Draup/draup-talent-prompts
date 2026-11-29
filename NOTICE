@@ -1,0 +1,48 @@
+Draup Talent Prompt Library
+Copyright (c) 2026 Draup, Inc.
+
+Prompts, guides and documentation in this repository are licensed under the
+Creative Commons Attribution 4.0 International License (see LICENSE).
+Code (the /scripts and /templates folders, and the website code in /docs) is
+licensed under the MIT License (see LICENSE-CODE).
+
+"Draup", "Draup for Talent" and related names and logos are trademarks of
+Draup, Inc. These licenses do not grant any right to use them except as needed to
+describe the origin of this work. Using these prompts requires your own access
+to Claude and to Draup; the data they return is governed by your Draup
+subscription terms, not by this repository's licenses.
+
+"Claude" is a trademark of Anthropic and "ChatGPT" is a trademark of OpenAI.
+This project is not affiliated with or endorsed by Anthropic or OpenAI.
+
+Company names that appear as examples are used for illustration only. Names
+used for "your" firm, customers and partners (such as Northwind, Contoso and
+Fabrikam) are fictional.
+
+Logos
+-----
+The Draup logo is a trademark of Draup, Inc. The Claude, ChatGPT/OpenAI and
+GitHub icons (from Simple Icons, CC0) are trademarks of Anthropic, OpenAI and
+GitHub respectively, and are used only to show where the library works.
+
+How to credit this work
+-----------------------
+If you share or adapt these prompts, keep this credit (CC BY 4.0 requires it):
+
+  "Based on the Draup Talent Prompt Library by Draup, Inc.
+   (https://github.com/Draup/draup-talent-prompts), licensed CC BY 4.0."
+
+Say whether you changed anything. Don't imply that Draup endorses your version.
+
+Draup data
+----------
+These licenses cover the prompt text, guides and code only. Data returned by
+Draup for Talent (talent, pay, job-posting, company and other records) belongs to Draup
+and its licensors, is governed by your Draup agreement, and is not licensed
+for redistribution by this repository.
+
+No warranty
+-----------
+The prompts, guides and code are provided "as is", without warranty of any
+kind, as set out in LICENSE and LICENSE-CODE. Check AI-generated answers before
+relying on them.
