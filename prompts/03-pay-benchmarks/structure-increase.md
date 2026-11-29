@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Structure increase by country
 
@@ -14,20 +14,20 @@
 
 | Placeholder | Example |
 |---|---|
-| `[Countries]` | United States of America, United Kingdom, India, Mexico |
+| `[Countries]` | United Kingdom, India |
 | `[Roles and midpoints]` | Data Analyst: UK GBP 43,000, India INR 1,250,000; Supply Chain Analyst: UK GBP 38,000, India INR 1,100,000 |
-| `[Target position (optional)]` | 100% of Draup's median (default) |
-| `[Context (optional)]` | Contoso Retail budget round; finance wants one figure per country by mid-January |
+| `[Target position]` | Optional: 100% of Draup's median (default) |
+| `[Context]` | Optional: Contoso Retail budget round; finance wants one figure per country by mid-January |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my global reward analyst preparing the structure-increase budget. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Countries: [2–4 per run, in full, e.g. United States of America, United Kingdom, India, Mexico; for more, run in batches of 4 and ask me to merge the tables]
+- Countries: [2–4 per run, in full, e.g. United Kingdom, India; for more, run in batches of 4 and ask me to merge the tables]
 - Roles and midpoints: [up to 4 roles, your current midpoint in each country, e.g. "Data Analyst: UK GBP 43,000, India INR 1,250,000"]
 - Target position (optional): [default 100% of Draup's median]
 - Context (optional): [e.g. "finance wants one figure per country by mid-January"]
@@ -76,7 +76,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-For [Countries], suggest an indicative structure increase per country from Draup's latest inflation figure and my midpoints for [Roles] against Draup's medians, with the method shown. Country figures only. Base pay only.
+For [Countries], suggest an indicative structure increase per country from Draup's latest inflation figure and my [Roles and midpoints] against Draup's medians, with the method shown. Country figures only. Base pay only.
 ```
 
 </details>
@@ -94,7 +94,7 @@ Run "Market pay movement since our last review" for these roles so I can set mov
 ```
 
 ```text
-Add [Mexico] and run it the same way.
+Add [Mexico] with our midpoints there and run it the same way.
 ```
 
 ```text
@@ -114,15 +114,8 @@ Turn this into a one-page note for finance with the method stated in two lines.
 - [Country risk screen](../../prompts/04-location-strategy/country-risk.md): A red/amber/green risk table for 2–4 countries across governance, political stability, labour-market flexibility, civil liberties, fragility and inflation, plus a recent-news check on centre openings and layoffs and an overall rating per country.
 - [Pay brief for the remuneration committee](../../prompts/17-executive-briefings/remco-pay-brief.md): A committee-ready brief on base pay for up to 5 critical roles in 1–2 locations: where your pay or range midpoints sit against Draup's market median and 10th–90th percentile, which hard-to-hire roles lag, the annual cost to close those gaps and the decision to ask for.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_base_pay_compare_roles_v3`, `get_location_ecosystem_analyze_locations_v3`
-
-Status: **tested live**. Prompt id: `pay-structure-increase`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Pay benchmarks](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Pay benchmarks](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

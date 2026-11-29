@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Fast-growing tech and the skills it needs
 
@@ -15,13 +15,13 @@
 | Placeholder | Example |
 |---|---|
 | `[Industry]` | Insurance |
-| `[Technology focus (optional)]` | data and AI platforms |
-| `[Country for postings (optional)]` | United Kingdom |
-| `[Context (optional)]` | our claims teams move to a new cloud data platform next year |
+| `[Technology focus]` | Optional: data and AI platforms |
+| `[Country for postings]` | Optional: United Kingdom |
+| `[Context]` | Optional: our claims teams move to a new cloud data platform next year |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my skills strategist. Use Draup for Talent for every fact.
@@ -105,15 +105,8 @@ Which of our industry's biggest employers post most for the Hire theme's product
 - [Rising and fading skills for a role](../../prompts/08-skills-and-roles/rising-fading.md): A ranked list of the skills gaining and losing ground in job postings for one role, last 12 months vs the 12 before, corrected for changes in posting volume, with the foundation skills that aren't moving.
 - [AI hiring in my industry or company](../../prompts/06-hiring-demand/ai-hiring.md): How much of an industry's or a company's hiring asks for AI skills: AI-mentioning postings, their share of all postings, growth on last year, the departments and job titles behind them, and the top employers.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`extract_entities`, `ecosystem_get_vertical_techstack_growing`, `search_talent_entities_v3`, `talent_demand_visualize_verticals_v3`
-
-Status: **tested live**. Prompt id: `industry-tech-skills`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Industry talent outlook](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Industry talent outlook](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Split one team across two cities
 
@@ -17,13 +17,13 @@
 | `[Roles and hires]` | Embedded Software Engineer 60, Mechanical Engineer 40, Electrical Engineer 30 |
 | `[City A]` | Kraków |
 | `[City B]` | Bucharest |
-| `[Ramp (optional)]` | 18 months |
-| `[Lead city (optional)]` | Kraków |
-| `[Context (optional)]` | each site needs at least 15 people to be viable |
+| `[Ramp]` | Optional: 18 months |
+| `[Lead city]` | Optional: Kraków |
+| `[Context]` | Optional: each site needs at least 15 people to be viable |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my location-strategy analyst. Use Draup for Talent for every fact.
@@ -117,15 +117,8 @@ Turn this into a one-slide two-site plan for the steering committee. Check your 
 - [Which cities can absorb our hiring?](../../prompts/09-workforce-planning/cities-absorb.md): A ranked shortlist of up to 5 cities in a country that could absorb your planned hires for one role, scored on talent pool, supply growth, hiring difficulty and median base pay, with your plan as a share of each pool and a suggested split.
 - [Team cost across three locations](../../prompts/09-workforce-planning/team-cost-scenario.md): A side-by-side scenario for one mixed team (up to 6 roles) in three candidate locations: annual base payroll in local currency and USD, each role's share of the local talent pool and hiring difficulty, and the recommended location or split.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`extract_entities`, `search_talent_entities_v3`, `get_talent_size_compare_roles_v3`, `talent_dashboard_talent_hdi_analyze_roles`, `get_base_pay_compare_roles_v3`
-
-Status: **tested live**. Prompt id: `location-team-split`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Location and GCC strategy](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Location and GCC strategy](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

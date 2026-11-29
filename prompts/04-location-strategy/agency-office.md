@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Where to open our next recruiting office
 
@@ -8,7 +8,7 @@
 |---|---|---|---|---|
 | Your staffing, RPO or search firm is planning a new office or a remote desk and has candidate cities. Use "How much hiring runs through agencies" for one market's agency share in depth, and "Find clients for my staffing desk" once the city is chosen. | Talent Acquisition Leader, Recruiter & Sourcer, Staffing & RPO Firms | Staffing & RPO firms | 6–10 min | Hiring demand, Pay & rewards, Hiring difficulty |
 
-**Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
+**Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Set up your staffing or RPO desk](../../prompts/00-start-here/agency-desk.md) once in the chat so your desks, the roles you place, your clients and your markets fill in automatically.
 
 ## 1. Fill in
 
@@ -16,12 +16,12 @@
 |---|---|
 | `[Role we place]` | Data Engineer |
 | `[Candidate cities]` | Dallas, Atlanta, Charlotte, Phoenix, Denver |
-| `[Our fee (optional)]` | 20% of first-year base |
-| `[Context (optional)]` | budget for one office next year |
+| `[Our fee]` | Optional: 20% of first-year base |
+| `[Context]` | Optional: budget for one office next year |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my staffing-market analyst. Use Draup for Talent for every fact.
@@ -103,19 +103,12 @@ Draft a one-page office business case for our partners from this. Check your Dra
 ## Related prompts
 
 - [Who I'd compete with in a city](../../prompts/04-location-strategy/local-competition.md): The employers you'd compete with for talent in one city: the biggest local employers (optionally in your industry), the companies posting most for your roles, and the overlap that marks your direct rivals, with whether their local sites are hiring hard.
-- [Shortlist cities for a new hub](../../prompts/04-location-strategy/hub-shortlist.md): A ranked shortlist of up to 4 candidate cities (3 when you give 3 roles) for a team of up to 3 roles, scored on talent supply, base pay, hiring difficulty and cost of living with weights you can change, and the one city to visit first.
+- [Shortlist cities for a new hub](../../prompts/04-location-strategy/hub-shortlist.md): A ranked shortlist of up to 4 candidate cities (3 per pass if you give 3 roles) for a team of up to 3 roles, scored on talent supply, base pay, hiring difficulty and cost of living with weights you can change, and the one city to visit first.
 - [Demand for one role, city by city](../../prompts/06-hiring-demand/by-city.md): A side-by-side of up to 5 cities for one role: 12-month postings, growth vs the previous 12, 6-month momentum, a Heating / Cooling / Turning / Flat status per city, the biggest employers in each and the employers that drove the change in the two biggest movers.
 - [How much hiring runs through agencies](../../prompts/06-hiring-demand/agency-share.md): The share of postings placed by staffing and recruitment firms for up to 4 roles in one market (or one role in up to 4 markets), this year vs last, with the agencies behind it, untagged posters that look like agencies and, optionally, each rival agency's trend and key clients.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`extract_entities`, `search_talent_entities_v3`, `get_talent_demand_across_locations`, `get_base_pay_by_role_locations`, `talent_dashboard_talent_hdi_analyze_roles`, `talent_demand_top_companies_v3`, `talent_demand_visualize_job_post_ym`
-
-Status: **tested live**. Prompt id: `location-agency-office`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Location and GCC strategy](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Location and GCC strategy](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

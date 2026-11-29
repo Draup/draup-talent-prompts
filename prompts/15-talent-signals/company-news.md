@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Talent news on one company
 
@@ -15,13 +15,13 @@
 | Placeholder | Example |
 |---|---|
 | `[Company]` | infosys.com |
-| `[Window (optional)]` | last 90 days |
-| `[Focus (optional)]` | engineering talent in Hyderabad |
-| `[Context (optional)]` | we are recruiting senior delivery managers from IT services firms |
+| `[Window]` | Optional: last 90 days |
+| `[Focus]` | Optional: engineering talent in Hyderabad |
+| `[Context]` | Optional: we are recruiting senior delivery managers from IT services firms |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my talent-intelligence researcher. Use Draup for Talent for every fact.
@@ -107,15 +107,8 @@ Which job titles is this company posting most in the Focus city over the last 90
 - [Recruit from one target company](../../prompts/07-recruiting-and-sourcing/company-deep-dive.md): A sourcing read on one company: how many people in your role it has in your city, how long they've stayed, where its people leave to, its employer-brand weak spots and any recent cuts, ending in a Go, Maybe or Skip call; or, in profile-only mode, where those people sit, their inferred gender mix and where they came from.
 - [News that could hurt our employer brand](../../prompts/10-employer-brand/news.md): A 90-day read of layoffs, restructuring, centre openings, hiring plans and HR leadership news about you and up to two talent rivals, with the stories candidates are most likely to raise and an honest recruiter answer for each.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `get_top_signals`, `get_signal_news_v3`, `accounts_hiring_timeline_v3`
-
-Status: **tested live**. Prompt id: `signals-company-news`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Talent signals](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Talent signals](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

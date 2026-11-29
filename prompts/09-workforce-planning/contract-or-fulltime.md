@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Contract or full-time for this role?
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| When a hiring manager asks for contractors (or permanent staff) and you want to test that against the market before approving. Use "Build, buy or borrow a capability" instead when you're still deciding whether to develop, hire or outsource the capability as a whole. | Workforce Planner & People Analytics, Talent Acquisition Leader, HR Business Partner | Everyone | 2–4 min | Hiring demand, Vendors & contingent, Pay & rewards |
+| A hiring manager asks for contractors (or permanent staff) and you want to test that against the market before approving. Use "Build, buy or borrow a capability" instead when you're still deciding whether to develop, hire or outsource the capability as a whole. | Workforce Planner & People Analytics, Talent Acquisition Leader, HR Business Partner | Everyone | 2–4 min | Hiring demand, Vendors & contingent, Pay & rewards |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -22,7 +22,7 @@
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my contingent-workforce advisor. Use Draup for Talent for every fact.
@@ -35,7 +35,7 @@ INPUTS (edit these)
 - Our company website: [e.g. northwindhealth.com — skip if you ran the start-here prompt]
 
 STEPS
-1. Resolve the role and location to Draup's exact names and find our company by website; check the name returned is our company (a different organisation, subsidiary or fuzzy match: retry once by name, show both and ask me; not in Draup: say so and skip step 4). Map the role to Draup's nearest workload (e.g. Software Testing for QA, Application Development & Maintenance for developers); say which.
+1. Resolve the role and location to Draup's exact names and find our company by website; check the name returned is our company (a different organisation, subsidiary or loose name match: retry once by name, show both and ask me; not in Draup: say so and skip step 4). Map the role to Draup's nearest workload (e.g. Software Testing for QA, Application Development & Maintenance for developers); say which.
 2. Pull the work-type mix of job postings for the role in the location over about the last 12 months: Full-Time, Contract, Temporary, Freelancer, Part-Time, Intern and unstated. Calculate the contract share (Contract + Temporary + Freelancer) of postings that state a work type, and the unstated share of all postings.
 3. Pull the top 15 employers posting contract or temporary roles for this role in the location. Leave out job boards and aggregators, flag likely staffing firms, consultancies and IT-services firms by name, and keep the top 8.
 4. Pull our company's vendors with active engagements in that workload: vendor, engagements, delivery locations, relationship type. Pull up to 2 pages; sort by engagements yourself.
@@ -94,7 +94,7 @@ Draft the business case for converting the ongoing contractors to permanent hire
 ```
 
 ```text
-Write a client-ready note recommending the contract/permanent mix for this role. Check your Draup licence before publishing Draup data externally.
+Write a short note for the hiring manager (or your client) recommending the contract/permanent mix for this role. Check your Draup licence before publishing Draup data externally.
 ```
 
 ## Tips for better results
@@ -110,15 +110,8 @@ Write a client-ready note recommending the contract/permanent mix for this role.
 - [How much contract labour a company uses](../../prompts/16-contingent-and-vendors/contract-footprint.md): Evidence of one company's contingent-labour use: its postings split by work type, contract-tagged and temp-titled roles, active vendor engagements and top contingent providers, recruiting vendors, and a verdict, optionally against a peer.
 - [Contract, part-time and remote mix](../../prompts/06-hiring-demand/work-mix.md): How employers hire for one role in up to 3 markets: the full-time, contract, temporary, part-time and intern split, how the contract share moved in a year, the explicitly remote share, and who posts the contract roles.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_account_id`, `talent_demand_visualize_work_type`, `talent_demand_top_companies_v3`, `get_outsourcing_engagement_details`, `get_base_pay_compare_roles_v3`
-
-Status: **tested live**. Prompt id: `planning-contract-or-fulltime`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Workforce planning](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Workforce planning](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Workforce reduction brief for the board
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| When the board or ExCo must approve a planned reduction or site closure and wants the external picture first. Use "Where can our affected staff find work?" for the detailed outplacement map with adjacent roles, "Redeployment memo for roles at risk" to make the case for moving people internally first, and "Layoff tracker for an industry or region" for layoffs across a market. | CHRO & HR Leadership, HR Business Partner, Workforce Planner & People Analytics | In-house HR & TA | 6–10 min | News signals, Hiring demand, Pay & rewards, Employer brand |
+| The board or ExCo must approve a planned reduction or site closure and wants the external picture first. Use "Where can our affected staff find work?" for the detailed outplacement map with adjacent roles, "Redeployment memo for roles at risk" to make the case for moving people internally first, and "Layoff tracker for an industry or region" for layoffs across a market. | CHRO & HR Leadership, HR Business Partner, Workforce Planner & People Analytics | In-house HR & TA | 6–10 min | News signals, Hiring demand, Pay & rewards, Employer brand |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -14,22 +14,22 @@
 
 | Placeholder | Example |
 |---|---|
-| `[Our company]` | contosoretail.com |
+| `[Our company]` | woodgrovebank.com |
 | `[Affected roles and places]` | 120 Customer Service Representatives in Manchester, 40 Accountants in Leeds |
 | `[Industry and country]` | Banking & Financial Services, United Kingdom |
-| `[Peers for precedent (optional)]` | Barclays, Lloyds Banking Group, NatWest Group |
-| `[News window (optional)]` | 180 days |
-| `[Context (optional)]` | voluntary scheme first; consultation starts in February |
+| `[Peers for precedent]` | Optional: Barclays, Lloyds Banking Group, NatWest Group |
+| `[News window]` | Optional: 180 days |
+| `[Context]` | Optional: voluntary scheme first; consultation starts in February |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my HR strategy lead writing a board brief on a planned workforce reduction. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Our company: [website, e.g. contosoretail.com — skip if you ran the start-here prompt]
+- Our company: [website, e.g. woodgrovebank.com — skip if you ran the start-here prompt]
 - Affected roles and places: [up to 3 pairs with numbers, e.g. 120 Customer Service Representatives in Manchester, 40 Accountants in Leeds]
 - Industry and country: [e.g. Banking & Financial Services, United Kingdom]
 - Peers for precedent (optional): [up to 3, e.g. Barclays, Lloyds Banking Group, NatWest Group]
@@ -116,15 +116,8 @@ Turn the brief into one slide with the board's conditions as the ask.
 - [Where can our affected staff find work?](../../prompts/09-workforce-planning/outplacement-map.md): An outplacement map for up to 4 roles being cut in up to 2 cities: how many openings exist for each role now and whether demand is rising or falling, the in-house employers hiring it, adjacent roles worth pointing people to, and the local base-pay range, with a Tight/Workable/Absorbable outlook per role and city.
 - [Layoff tracker for an industry or region](../../prompts/15-talent-signals/layoff-tracker.md): A deduplicated ledger of layoffs in an industry, a country or both over the last 90 days, with jobs cut as reported, functions, sites and timing, whether the biggest cutters are still hiring, and the themes that matter for your workforce plan.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `search_talent_entities_v3`, `extract_entities`, `build_news_filters_v3`, `get_signal_news_v3`, `talent_demand_visualize_verticals_v3`, `talent_demand_top_companies_v3`, `get_base_pay_compare_roles_v3`, `Account_Candidate_Attraction`
-
-Status: **tested live**. Prompt id: `exec-reduction-board-brief`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Executive briefings](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Executive briefings](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

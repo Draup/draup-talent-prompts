@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Are peers shifting work mix faster?
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| When leadership asks whether competitors are moving from old work to new work faster than you (hardware to software, branch to digital, field to remote service), or before setting a mix target in a strategic workforce plan. Use "How fast are peers growing this function?" to benchmark one job family's growth, "How a company's job mix is shifting" for every family at one company, and "Map our shift to future roles" to plan your own reskill-or-hire moves. | HR Business Partner, Workforce Planner & People Analytics, CHRO & HR Leadership, L&D & Skills | In-house HR & TA | 4–6 min | Talent flow, Company workforce |
+| Leadership asks whether competitors are moving from old work to new work faster than you (hardware to software, branch to digital, field to remote service), or before setting a mix target in a strategic workforce plan. Use "How fast are peers growing this function?" to benchmark one job family's growth, "How a company's job mix is shifting" for every family at one company, and "Map our shift to future roles" to plan your own reskill-or-hire moves. | HR Business Partner, Workforce Planner & People Analytics, CHRO & HR Leadership, L&D & Skills | In-house HR & TA | 4–6 min | Talent flow, Company workforce |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -17,11 +17,11 @@
 | `[Companies]` | fabrikam.com, aptiv.com, borgwarner.com |
 | `[Growing group]` | software and embedded engineering |
 | `[Legacy group]` | mechanical design, automobile and manufacturing engineering |
-| `[Country (optional)]` | United States of America |
+| `[Country]` | Optional: United States of America |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my workforce-strategy analyst. Use Draup for Talent for every fact.
@@ -34,7 +34,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "our plan moves 15% of engineering to software by 2028"]
 
 STEPS (first pass: 3 companies, about 12 lookups; then offer a fourth)
-1. Find each company by website; if the match is another organisation, a subsidiary or fuzzy, retry by name, show both and ask me. Use the parent. If ours isn't in Draup, compare the peers only.
+1. Find each company by website; if the match is another organisation, a subsidiary or a loose name match, retry by name, show both and ask me. Use the parent. If ours isn't in Draup, compare the peers only.
 2. Map each group to 1–4 of Draup's exact job-family names: list the job families Draup tracks at the first peer and search Draup's job-family names for the words in each group. Use the same names for every company and say which you used; a family in both groups is not allowed.
 3. For each company, pull the monthly count of people Draup tracks in the growing group over the 24 months ending about 3 months ago (one lookup), then the same for the legacy group (one lookup), with my country if given.
 4. Structural breaks: if either series moves 10% or more in a single month, treat it as a likely spin-off, divestiture or acquisition. Pull that company's top 5 destinations or sources by moves over the window to name it, and measure that company from the month after the break, saying so.
@@ -72,7 +72,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-For [our company] and up to 2 [peers]: people Draup tracks in [growing job families] vs [legacy job families] over 24 months, growing share start→end, spin-offs removed, label per company, our gap to the peer median.
+For [Companies] (ours first, then up to 2 peers): people Draup tracks in [Growing group] vs [Legacy group] over 24 months, growing share start→end, spin-offs removed, label per company, our gap to the peer median.
 ```
 
 </details>
@@ -114,15 +114,8 @@ Run "Map our shift to future roles" for the families where we lag the peers.
 - [Map our shift to future roles](../../prompts/09-workforce-planning/role-transition-map.md): A reskill-or-hire call for every pairing of today's roles with the future roles you need in one location: shared skills, pay gap and the future role's talent pool and hiring difficulty, plus how many to reskill and how many to hire for each future role.
 - [Benchmark peers' hiring for a skill set](../../prompts/08-skills-and-roles/peer-skill-benchmark.md): For 2–3 peer companies, the share of their job postings asking for a skill set you choose (e.g. data and AI skills), this year against last, so you can see who is building that capability fastest and how far ahead or behind your own build is.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `get_talent_flow_job_family_suggestions`, `accounts_talent_flow_workforce_trends_v3`, `accounts_talent_flow_insights_companies_v3`
-
-Status: **tested live**. Prompt id: `planning-peer-work-mix-shift`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Workforce planning](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Workforce planning](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Industry peers hiring my role, by hub
 
@@ -17,13 +17,13 @@
 | `[Role]` | Data Engineer |
 | `[Hubs]` | London, Berlin, Lisbon |
 | `[My industry]` | fintech and banking |
-| `[Adjacent industry (optional)]` | insurance |
-| `[My company (optional)]` | northwindhealth.com |
-| `[Context (optional)]` | we avoid recruiting from consultancies |
+| `[Adjacent industry]` | Optional: insurance |
+| `[My company]` | Optional: northwindhealth.com |
+| `[Context]` | Optional: we avoid recruiting from consultancies |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my recruiting market analyst. Use Draup for Talent for every fact.
@@ -112,15 +112,8 @@ Compare the last 6 months of in-industry postings with the 6 months before, per 
 - [Talent with our industry experience](../../prompts/01-talent-supply/industry-experience.md): For one role across up to 5 places: how many people already work in your industry (and adjacent ones), what share of each pool that is, where your industry ranks, and how much wider the pool gets if industry experience becomes a nice-to-have.
 - [Target companies to source from](../../prompts/07-recruiting-and-sourcing/target-companies.md): The 15 employers where people in your role and city work today, split into in-house employers and IT-services or consulting firms, each flagged if it is also advertising the same role, plus five companies to search first.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_account_id`, `talent_demand_visualize_verticals_v3`, `talent_demand_top_companies_v3`, `get_talent_vertical_distribution_roles_v3`
-
-Status: **tested live**. Prompt id: `demand-industry-peers`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Hiring demand](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Hiring demand](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

@@ -1,4 +1,4 @@
-[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Glossary](../guides/glossary.md)
+[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Getting started](../guides/getting-started.md) · [Glossary](../guides/glossary.md)
 
 # Unblock stalled reqs this week
 
@@ -6,18 +6,18 @@
 
 **For:** Talent Acquisition Leader, Recruiter & Sourcer · **Time:** About 15–25 min · **Steps:** 5
 
-**Step 0.** [Connect Draup for Talent](../guides/connect.md) and run [Tell your AI your hiring context](../prompts/00-start-here/about-me.md) so your assistant knows your hiring context. Then run the steps below in the same chat.
+**Step 0.** [Connect Draup for Talent](../guides/connect.md) and run [Tell your AI your hiring context](../prompts/00-start-here/about-me.md) so your assistant knows your hiring context. Then run the steps below in the same chat. If the work spans days or weeks, keep it in one Claude Project, or paste the answers you carry forward into the new chat.
 
 ## Step 1. Triage my stalled reqs
 
-Classes up to four stalled reqs as pay-blocked, spec-blocked, market-hard or likely process, ranked by how fast one change would unblock each. Carry forward the class and owner for each req, and the years of experience each req asks for: if you then run "Recommend an offer range for a req" on a pay-blocked req, give it the same years so both use the same experience-band figure.
+Classes up to four stalled reqs as pay-blocked, spec-blocked, market-hard or likely process, ranked by how fast one change would unblock each. Carry forward the class and owner for each req, and the years of experience each req asks for: if you then run [Recommend an offer range for a req](../prompts/03-pay-benchmarks/offer-range.md) on a pay-blocked req, give it the same years so both use the same experience-band figure.
 
 Open the full prompt: [Triage my stalled reqs](../prompts/02-hiring-difficulty/triage-stalled-reqs.md)
 
 Quick version:
 
 ```text
-Triage my stalled reqs: [Role, place, years asked, budget, days open for each, up to 4]. Class each as pay-blocked, spec-blocked, market-hard or likely process, and rank by which one change unblocks fastest.
+Triage my stalled reqs: [Stalled reqs] (role, place, years asked, budget, days open; up to 4). Class each as pay-blocked, spec-blocked, market-hard or likely process, and rank by which one change unblocks fastest.
 ```
 
 ## Step 2. Market problem or our process?
@@ -74,4 +74,4 @@ Each stalled req classed with an owner, process fixes where the funnel is the pr
 
 ---
 
-[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Glossary](../guides/glossary.md)
+[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Getting started](../guides/getting-started.md) · [Glossary](../guides/glossary.md)

@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Newly funded companies near my hubs
 
@@ -16,13 +16,13 @@
 |---|---|
 | `[Our hubs]` | Austin, Seattle |
 | `[Function]` | ER&D |
-| `[Window (optional)]` | last 90 days |
-| `[Our company (optional)]` | Northwind Health |
-| `[Context (optional)]` | we run a 600-person engineering hub in Austin |
+| `[Window]` | Optional: last 90 days |
+| `[Our company]` | Optional: Northwind Health |
+| `[Context]` | Optional: we run a 600-person engineering hub in Austin |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my local talent-market watch analyst. Use Draup for Talent for every fact.
@@ -107,15 +107,8 @@ Write a short retention note for our Austin site leaders. Check your Draup licen
 - [A rival is opening near our site](../../prompts/05-talent-competitors/rival-opening-near-us.md): A High / Elevated / Low exposure call for one of your sites when a rival opens or grows nearby: the announcement checked, the rival's local hiring trend, your site's attrition, your job moves with that rival and a stay-plan trigger.
 - [Map a company's sites and new locations](../../prompts/13-company-workforce/site-map.md): The site footprint of one to three companies, inferred from people's moves, postings, site tags and news: each metro rated core hub, growing, new or emerging, shrinking or stable, the openings and expansions announced in the last 12 months, and an optional overlap with your own cities.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`extract_entities`, `get_signal_news_v3`, `get_account_id`, `accounts_hiring_timeline_v3`
-
-Status: **tested live**. Prompt id: `signals-funded-near-hubs`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Talent signals](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Talent signals](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # What a peer's restructuring really cuts
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| When a peer or rival announces job cuts or a restructuring and a leader asks what it really means for your people and hiring. Use "Spot a hiring freeze or spike" to test whether a company has paused or ramped hiring without a known announcement, "Workforce moves at two peer companies" to set two peers side by side, and "Is a deal's integration under way?" when the cuts follow an acquisition. | HR Business Partner, CHRO & HR Leadership, Workforce Planner & People Analytics, Talent Acquisition Leader | Everyone | 4–6 min | News signals, Company workforce, Hiring demand, Talent flow |
+| A peer or rival announces job cuts or a restructuring and a leader asks what it really means for your people and hiring. Use "Spot a hiring freeze or spike" to test whether a company has paused or ramped hiring without a known announcement, "Workforce moves at two peer companies" to set two peers side by side, and "Is a deal's integration under way?" when the cuts follow an acquisition. | HR Business Partner, CHRO & HR Leadership, Workforce Planner & People Analytics, Talent Acquisition Leader | Everyone | 4–6 min | News signals, Company workforce, Hiring demand, Talent flow |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -15,21 +15,21 @@
 | Placeholder | Example |
 |---|---|
 | `[Company]` | bayer.com |
-| `[Announced cut (optional)]` | management layers cut, announced Jan 2026 |
-| `[Our roles (optional)]` | sales managers, regulatory affairs specialists |
-| `[News window (optional)]` | 12 months |
-| `[Context (optional)]` | leaders ask if their people will come to market |
+| `[Announced cut]` | Optional: management layers cut (illustrative) |
+| `[Our roles]` | Optional: sales managers, regulatory affairs specialists |
+| `[News window]` | Optional: 12 months |
+| `[Context]` | Optional: leaders ask if their people will come to market |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my restructuring analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
 - Company: [website, e.g. bayer.com]
-- Announced cut (optional): [with the month, e.g. "management layers cut, announced Jan 2026"; default: latest in the news]
+- Announced cut (optional): [with the month, e.g. "management layers cut (illustrative)"; default: latest in the news]
 - Our roles (optional): [e.g. sales managers, regulatory affairs specialists]
 - News window (optional): [default 12 months]
 - Context (optional): [e.g. "leaders ask if their people will come to market"]
@@ -115,15 +115,8 @@ Write a 120-word note for our business leaders on what this restructuring means 
 - [Recruit from one target company](../../prompts/07-recruiting-and-sourcing/company-deep-dive.md): A sourcing read on one company: how many people in your role it has in your city, how long they've stayed, where its people leave to, its employer-brand weak spots and any recent cuts, ending in a Go, Maybe or Skip call; or, in profile-only mode, where those people sit, their inferred gender mix and where they came from.
 - [Is a rival growing or shrinking?](../../prompts/05-talent-competitors/workforce-trend.md): A 24-month view of one rival's hires, exits and tracked workforce, with spike and freeze months flagged, matched against layoff and restructuring news, and what it means for recruiting from them.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `build_news_filters_v3`, `get_signal_news_v3`, `accounts_hiring_demand_category_v3`, `accounts_talent_flow_workforce_trends_v3`, `get_talent_flow_job_family_suggestions`, `accounts_talent_flow_insights_locations_v3`, `accounts_talent_flow_insights_companies_v3`
-
-Status: **tested live**. Prompt id: `company-restructuring-decode`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Company workforce](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Company workforce](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

@@ -66,8 +66,9 @@ def validate():
         for d in p.get("data", []):
             if d not in LAYERS:
                 errs.append(f"{pid}: unknown data layer {d}")
-        for field in ("title", "outcome", "quick", "prompt"):
-            m = TECH_WORDS.search(p.get(field, ""))
+        for field in ("title", "outcome", "when", "quick", "prompt", "followups", "tips"):
+            v = p.get(field, "")
+            m = TECH_WORDS.search(" ".join(v) if isinstance(v, list) else v)
             if m:
                 errs.append(f"{pid}: technical word '{m.group(0)}' in {field}")
         if "```" in p.get("prompt", "") + p.get("quick", ""):
@@ -90,7 +91,12 @@ def validate():
     for i in META.get("featured", []):
         if i not in BY_ID:
             errs.append(f"featured: '{i}' not found")
+    for code, i in META.get("role_setup", {}).items():
+        if i not in BY_ID:
+            errs.append(f"role_setup {code}: '{i}' not found")
     for pb in PLAYBOOKS:
+        if pb.get("setup") and pb["setup"] not in BY_ID:
+            errs.append(f"playbook {pb.get('id')}: setup '{pb['setup']}' not found")
         for s in pb.get("steps", []):
             if s.get("prompt_id") not in BY_ID:
                 errs.append(f"playbook {pb.get('id')}: prompt_id '{s.get('prompt_id')}' not found")
@@ -144,6 +150,23 @@ def featured():
 
 
 START = next((p for p in PROMPTS if p["id"] == "setup-about-me"), None)
+AGENCY_START = BY_ID.get("setup-agency-desk") or START
+BY_TITLE = {p["title"]: p for p in PROMPTS}
+
+
+def for_role(p, code):
+    return code in p["roles"] and (code == "AGENCY" or p.get("team", "both") != "agency")
+
+
+def role_start_prompt(code):
+    return BY_ID.get(META.get("role_setup", {}).get(code), START)
+
+
+def link_titles(text, frm):
+    def sub(m):
+        p = BY_TITLE.get(m.group(1))
+        return link(p, frm) if p else m.group(0)
+    return re.sub(r'"([^"]+)"', sub, text)
 TALENT_NOTE = "> **Preview.** This prompt uses the separate **Draup for Talent** connector (pay, talent supply, hiring difficulty). It follows the documented data and was not live-tested for this release, so check results carefully."
 
 
@@ -155,7 +178,7 @@ def nav(rel):
     up = "../" * rel.count("/")
     items = [("Home", f"{up}README.md"), ("Connect Draup", f"{up}guides/connect.md"), ("Use as a skill", f"{up}guides/use-as-a-skill.md"),
              ("All prompts", f"{up}README.md#find-prompts-by-job"), ("Playbooks", f"{up}playbooks/README.md"),
-             ("Glossary", f"{up}guides/glossary.md")]
+             ("Getting started", f"{up}guides/getting-started.md"), ("Glossary", f"{up}guides/glossary.md")]
     return " · ".join(f"[{t}]({u})" for t, u in items)
 
 
@@ -168,15 +191,25 @@ def prompt_page(p):
     if p["status"] == "schema-only":
         lines += [TALENT_NOTE, ""]
     if p["category"] != "setup" and START:
-        lines += [f"**Before you start:** [connect Draup for Talent]({up}guides/connect.md) in Claude, ChatGPT or Copilot, and run [{START['title']}]({up}{ppath(START)}) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.", ""]
+        if p.get("team") == "agency" and AGENCY_START:
+            lines += [f"**Before you start:** [connect Draup for Talent]({up}guides/connect.md) in Claude, ChatGPT or Copilot, and run [{AGENCY_START['title']}]({up}{ppath(AGENCY_START)}) once in the chat so your desks, the roles you place, your clients and your markets fill in automatically.", ""]
+        else:
+            lines += [f"**Before you start:** [connect Draup for Talent]({up}guides/connect.md) in Claude, ChatGPT or Copilot, and run [{START['title']}]({up}{ppath(START)}) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.", ""]
+    elif p["category"] == "setup":
+        lines += [f"**Before you start:** [connect Draup for Talent]({up}guides/connect.md) in Claude, ChatGPT or Copilot.", ""]
     if p["inputs"]:
         lines += ["## 1. Fill in", "", "| Placeholder | Example |", "|---|---|"]
-        lines += [f"| `[{esc_cell(i['name'])}]` | {esc_cell(i['example'])} |" for i in p["inputs"]]
+        for i in p["inputs"]:
+            nm = i["name"]
+            opt = nm.endswith(" (optional)")
+            if opt:
+                nm = nm[: -len(" (optional)")]
+            lines.append(f"| `[{esc_cell(nm)}]` | {'Optional: ' if opt else ''}{esc_cell(i['example'])} |")
         lines += [""]
     if p["id"] == "setup-claude-project":
         how = "Copy this into your Claude Project's instructions (or a ChatGPT Project's instructions) and fill in the `[bracketed]` parts once."
     else:
-        how = "Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on."
+        how = "Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on."
     lines += ["## 2. Copy the detailed prompt", "", how, "", "```text", p["prompt"], "```", ""]
     lines += ["<details>", "<summary><b>In a hurry? Quick version</b></summary>", "", "```text", p["quick"], "```", "", "</details>", ""]
     if p["followups"]:
@@ -188,9 +221,7 @@ def prompt_page(p):
     rel_links = [BY_ID[r] for r in p.get("related", []) if r in BY_ID]
     if rel_links:
         lines += ["## Related prompts", ""] + [f"- {link(r, rel)}: {r['outcome']}" for r in rel_links] + [""]
-    lines += ["<details>", "<summary>Under the hood: Draup tools this prompt typically uses</summary>", "",
-              ", ".join(f"`{t}`" for t in p["tools"]), "",
-              f"Status: **{'tested live' if p['status']=='tested' else 'documented, not live-tested'}**. Prompt id: `{p['id']}`.", "", "</details>", "",
+    lines += [f"*{'Tested live with Draup for Talent.' if p['status'] == 'tested' else 'Documented, not yet live-tested.'}*", "",
               "---", "", f"[Back to {CATS[p['category']]['name']}](README.md) · {nav(rel)}"]
     write(rel, "\n".join(lines))
 
@@ -202,17 +233,22 @@ def category_page(c):
              "| Prompt | What you get | Best for | Time |", "|---|---|---|---|"]
     for p in ps:
         tag = " *(Preview: Talent connector)*" if p["status"] == "schema-only" else ""
+        if p.get("team") == "agency":
+            tag += " *(Staffing & RPO)*"
         lines.append(f"| [**{p['title']}**]({slug(p)}.md){tag} | {esc_cell(p['outcome'])} | {roles_txt(p)} | {p['time']} |")
     lines += ["", "---", "", nav(rel)]
     write(rel, "\n".join(lines))
 
 
 def role_page(code, r):
-    ps = [p for p in PROMPTS if code in p["roles"]]
+    ps = [p for p in PROMPTS if for_role(p, code)]
     rel = f"roles/{r['slug']}.md"
     lines = [nav(rel), "", f"# Prompts for {r['name']}", "", r["desc"], "", f"{len(ps)} prompts, grouped by job.", ""]
-    if START:
-        lines += [f"**First:** [connect Draup for Talent](../guides/connect.md), then run {link(START, rel)} once per chat so every answer is tailored to your hiring context.", ""]
+    if code in ("TA", "REC"):
+        lines += ["Work at a staffing or RPO firm? See [Prompts for Staffing & RPO Firms](staffing-rpo-firms.md).", ""]
+    s0 = role_start_prompt(code)
+    if s0:
+        lines += [f"**First:** [connect Draup for Talent](../guides/connect.md), then run {link(s0, rel)} once per chat so every answer is tailored to your hiring context.", ""]
     starters = [BY_ID[i] for i in META.get("role_start", {}).get(code, []) if i in BY_ID]
     if starters:
         lines += ["## Start with these 5", "", "| # | Prompt | What you get | Time |", "|---|---|---|---|"]
@@ -226,7 +262,7 @@ def role_page(code, r):
             continue
         lines += [f"### {c['name']}", "", "| Prompt | What you get | Time |", "|---|---|---|"]
         lines += [f"| {link(p, rel)}{' *(Preview: Talent connector)*' if p['status'] == 'schema-only' else ''} | {esc_cell(p['outcome'])} | {p['time']} |" for p in cps] + [""]
-    pbs = [pb for pb in PLAYBOOKS if code in (pb.get("for") or pb.get("who") or [])]
+    pbs = [pb for pb in PLAYBOOKS if code in (pb.get("for") or pb.get("who") or []) and (code == "AGENCY" or pb.get("team") != "agency")]
     if pbs:
         lines += ["## Playbooks for you", ""] + [f"- [**{pb['title']}**](../playbooks/{pb['id']}.md): {pb['goal']}" for pb in pbs] + [""]
     if (ROOT / "pdf" / "roles" / f"{r['slug']}.pdf").exists():
@@ -245,11 +281,12 @@ def playbook_pages():
         rel = f"playbooks/{pb['id']}.md"
         lines = [nav(rel), "", f"# {pb['title']}", "", f"> **Goal:** {pb['goal']}", "",
                  f"**For:** {', '.join(ROLES[r]['name'] for r in (pb.get('for') or pb.get('who') or []) if r in ROLES)} · **Time:** {pb.get('time','')} · **Steps:** {len(pb['steps'])}", ""]
-        if START:
-            lines += [f"**Step 0.** [Connect Draup for Talent](../guides/connect.md) and run {link(START, rel)} so your assistant knows your hiring context. Then run the steps below in the same chat.", ""]
+        s0 = BY_ID.get(pb.get("setup"), START)
+        if s0:
+            lines += [f"**Step 0.** [Connect Draup for Talent](../guides/connect.md) and run {link(s0, rel)} so your assistant knows your hiring context. Then run the steps below in the same chat. If the work spans days or weeks, keep it in one Claude Project, or paste the answers you carry forward into the new chat.", ""]
         for n, s in enumerate(pb["steps"], 1):
             p = BY_ID[s["prompt_id"]]
-            lines += [f"## Step {n}. {p['title']}", "", s.get("why", ""), "", *([f"**Look for:** {s['what_to_look_for']}", ""] if s.get('what_to_look_for') else []),
+            lines += [f"## Step {n}. {p['title']}", "", link_titles(s.get("why", ""), rel), "", *([f"**Look for:** {s['what_to_look_for']}", ""] if s.get('what_to_look_for') else []),
                       f"Open the full prompt: {link(p, rel)}", "", "Quick version:", "", "```text", p["quick"], "```", ""]
         lines += ["## What you finish with", "", (pb.get("finish") or pb.get("outcome", "")), "", "---", "", nav(rel)]
         write(rel, "\n".join(lines))
@@ -284,7 +321,7 @@ def readme():
     L += [f'<p align="center"><b>{META["tagline"]}</b></p>', "", f'<p align="center"><a href="{META["pages"]}"><b>Open the interactive library &rarr;</b></a></p>', ""]
     L += ['<p align="center">' + " · ".join([
         f'<a href="{LK.get("claude")}"><b>Add to Claude</b></a>', f'<a href="{LK.get("chatgpt")}"><b>Add to ChatGPT</b></a>', f'<a href="{LK.get("teams")}"><b>Add to Teams &amp; Copilot</b></a>', '<a href="guides/use-as-a-skill.md">Use as a skill</a>',
-        '<a href="guides/connect.md#option-3-any-mcp-client-custom-connector">Other MCP clients</a>',
+        '<a href="guides/connect.md#option-4-any-mcp-client-custom-connector">Other MCP clients</a>',
         f'<a href="{META["pages"]}">Interactive library</a>', '<a href="#download-the-guides">PDF guides</a>']) + "</p>", ""]
     L += ["## Start in 3 steps", "",
           "**1. Connect Draup to your AI.** About two minutes. You need a Draup account with Draup for Talent access.", "",
@@ -292,14 +329,15 @@ def readme():
           f"| **Claude** | [Add Draup for Talent from Claude's directory]({LK.get('claude')}), click **Connect** and sign in with your Draup account. |",
           f"| **ChatGPT** | [Add the Draup for Talent plugin]({LK.get('chatgpt')}) and sign in with your Draup account. |",
           f"| **Microsoft 365 Copilot or Teams** | [Get the Draup for Talent agent]({LK.get('teams')}) from the Microsoft Marketplace (your admin may need to approve it). |",
-          "| **Claude Code, Cursor, VS Code or your own agent** | Add Draup as a custom MCP connector: [step-by-step setup](guides/connect.md#option-3-any-mcp-client-custom-connector). |", "",
+          "| **Claude Code, Cursor, VS Code or your own agent** | Add Draup as a custom MCP connector: [step-by-step setup](guides/connect.md#option-4-any-mcp-client-custom-connector). |", "",
           "> **Want your AI to pick the prompt for you?** Add the whole library as a skill. [See below](#use-the-whole-library-as-a-skill).", ""]
     if START:
-        L += [f"**2. Tell your assistant about you, once.** Paste [{START['title']}]({ppath(START)}) at the top of a new chat with your organisation, critical roles, locations, talent competitors and pay policy. In Claude you can save it in a Project so it's always on.", ""]
+        L += [f"**2. Tell your assistant about you, once.** Paste [{START['title']}]({ppath(START)}) at the top of a new chat with your organisation, critical roles, locations, talent competitors and pay policy. In Claude you can save it in a Project so it's always on: [Set up a Claude Project once](prompts/00-start-here/claude-project.md).", ""]
     L += ["**3. Pick a prompt, fill the `[brackets]`, paste.** Every prompt has a detailed version for the best results, a quick version, and follow-ups to keep going.", "",
+          "Full walkthrough with tips and troubleshooting: [Getting started](guides/getting-started.md).", "",
           "> Every answer opens with a two-line **bottom line** and closes with a **recommended next step** (what to do, who does it, by when) and the **gaps** to check in your own HR data.", ""]
     L += ["<details>", "<summary><b>How it works</b></summary>", "", "```mermaid", "flowchart LR",
-          '    A["1. You paste a prompt<br/>and fill in the role, place or company"] --> B["2. Claude or ChatGPT<br/>plans the research"]',
+          '    A["1. You paste a prompt<br/>and fill in the role, place or company"] --> B["2. Claude, ChatGPT or Copilot<br/>plans the research"]',
           '    B --> C["3. Draup for Talent<br/>returns live Draup data"]',
           '    C --> D["4. You get a decision-ready answer:<br/>bottom line, tables,<br/>next step, gaps"]', "```", "", "</details>", ""]
     L += ["## What you can do with it", "",
@@ -310,14 +348,14 @@ def readme():
           "| **Choose where to hire or build a centre** | City shortlists, city profiles, country risk and where your competitors are building. |",
           "| **Beat talent competitors** | Who you lose people to and hire from, rival hiring surges, and employer-brand head-to-heads. |",
           "| **Plan the workforce** | Build-buy-borrow calls, hiring-plan feasibility, skills to build, and board-ready briefs. |", ""]
-    L += ["## Start here: pick your role", "", "Each role page opens with the 5 prompts that role uses most, in order.", "",
+    L += ["## Start here: pick your role", "", "Each role page opens with the 5 prompts we recommend for that role, in order.", "",
           "| Your role | Start with | Then try |", "|---|---|---|"]
     for code, r in ROLES.items():
         st = [BY_ID[i] for i in META.get("role_start", {}).get(code, []) if i in BY_ID]
         first = link(st[0]) if st else ""
         then = ", ".join(link(x) for x in st[1:3])
         L.append(f"| [**{r['name']}**](roles/{r['slug']}.md) | {first} | {then} |")
-    L += ["", "<details>", "<summary><b>The 12 most popular prompts</b></summary>", "", "| Prompt | What you get | Time |", "|---|---|---|"]
+    L += ["", "<details>", "<summary><b>12 great prompts to start with</b></summary>", "", "| Prompt | What you get | Time |", "|---|---|---|"]
     L += [f"| {link(p)} | {esc_cell(p['outcome'])} | {p['time']} |" for p in featured()] + ["", "</details>", ""]
     L += ["## Find prompts by job", "", "| Job | What it covers | Prompts |", "|---|---|---|"]
     L += [f"| [**{c['name']}**](prompts/{c['folder']}/README.md) | {c['desc']} | {len(in_cat(c['id']))} |" for c in META["categories"] if in_cat(c["id"])] + [""]
@@ -328,7 +366,7 @@ def readme():
     L += ["## Use the whole library as a skill", "",
           "Give your AI all the prompts at once. Then ask in plain words (\"how hard is it to hire data engineers in Pune?\") and it picks the right prompt, fills it in and follows it.", "",
           "| You use | Do this |", "|---|---|",
-          "| **Claude** | Download the [skill zip](dist/draup-talent-prompts-skill.zip), then in Claude go to *Customize → Skills → + → Upload a skill*. |",
+          "| **Claude** | Download the [skill zip](dist/draup-talent-prompts-skill.zip), then in Claude go to *Customize → Skills → + → Create skill → Upload a skill*. |",
           "| **Claude Code** | `/plugin marketplace add Draup/draup-talent-prompts` then `/plugin install draup-talent@draup-talent-prompts` (also connects Draup). |",
           "| **ChatGPT** | Create a Project or custom GPT, upload [the one-file library](dist/draup-talent-prompts-all.md), and paste the [ready-made instructions](guides/use-as-a-skill.md#chatgpt-project-or-custom-gpt). |",
           f"| **Any AI that can browse** | Paste: *\"Use the Draup Talent Prompt Library at {LK.get('llms')} for my request.\"* |", "",
@@ -339,7 +377,7 @@ def readme():
           "| [**Full prompt catalogue**](pdf/draup-talent-prompts-catalogue.pdf) | Every prompt in full, with inputs, follow-ups and tips. |",
           "| [**Playbooks**](pdf/draup-talent-prompts-playbooks.pdf) | Step-by-step workflows for common talent jobs. |",
           "| [**Brief for your IT team**](pdf/draup-for-talent-connector-it-brief.pdf) | One page to share when IT blocks external connectors: what the connector can reach, the reviews it has passed and the controls admins keep. |",
-          "| **Role cheat sheets** | Each role's top 5, then all its quick prompts: " + " · ".join(f"[{r['name']}](pdf/roles/{r['slug']}.pdf)" for r in ROLES.values()) + " |",
+          "| **Role cheat sheets** | Each role's top 5 with ready-to-paste quick prompts, then a table of more prompts for that role: " + " · ".join(f"[{r['name']}](pdf/roles/{r['slug']}.pdf)" for r in ROLES.values()) + " |",
           "| [**Skill for Claude (zip)**](dist/draup-talent-prompts-skill.zip) · [**One-file library**](dist/draup-talent-prompts-all.md) | Use the whole library as a skill in Claude, ChatGPT or any AI. |", ""]
     L += ["## How every prompt is built", "",
           "Each prompt is written to get a decision-ready answer, not a data dump:", "",
@@ -351,7 +389,7 @@ def readme():
           f"{tested} of {n} prompts were tested end to end on live Draup data at least five times, by testers working as recruiters, HR business partners, workforce planners, total-rewards and location-strategy leads, CHROs and staffing firms, and refined after every round.", ""]
     L += ["## The data behind the prompts", "", "<details>", "<summary>What Draup data the prompts use</summary>", "", "| Draup data | What's in it |", "|---|---|"]
     L += [f"| **{v['name']}** | {v['desc']} |" for v in LAYERS.values()] + ["", "</details>", "",
-          "How to read each data type: [Data guide](guides/data-guide.md) · Terms explained: [Glossary](guides/glossary.md) · Connection details: [Draup's MCP documentation](" + LK.get("mcp_docs", "") + ")", ""]
+          "How to read each data type: [Data guide](guides/data-guide.md) · Terms explained: [Glossary](guides/glossary.md) · Connection details: [Draup's connection guide](" + LK.get("mcp_docs", "") + ")", ""]
     L += ["## Good to know", "",
           "- **Your access applies.** Draup for Talent is read-only and shows what your Draup subscription covers.",
           "- **Before you trust a number:**"] + [f"  - {t}" for t in META.get("trust_notes", [])] + [
@@ -360,7 +398,7 @@ def readme():
     L += ["## Help and contributing", "",
           f"- **Connection or access questions:** see [Connect Draup to your AI](guides/connect.md#troubleshooting) or email {LK.get('support', '')}.",
           "- **A prompt that could be better, or a new idea:** open an issue, or see [CONTRIBUTING.md](CONTRIBUTING.md) to submit a change.", ""]
-    L += ["## License", "", "Prompts and guides: [Creative Commons Attribution 4.0](LICENSE). Code: [MIT](LICENSE-CODE). \"Draup\" is a trademark of Draup, Inc.; \"Claude\" is a trademark of Anthropic and \"ChatGPT\" of OpenAI. These licenses grant no trademark rights.", "",
+    L += ["## License", "", "Prompts and guides: [Creative Commons Attribution 4.0](LICENSE). Code: [MIT](LICENSE-CODE). \"Draup\" is a trademark of Draup, Inc.; \"Claude\" is a trademark of Anthropic, \"ChatGPT\" of OpenAI, and \"Microsoft 365\", \"Copilot\" and \"Teams\" of Microsoft. These licenses grant no trademark rights.", "",
           "Free to use, share and adapt, including at work, as long as you credit *\"Draup Talent Prompt Library by Draup, Inc.\"* and link back here. Data returned by Draup for Talent stays governed by your Draup agreement. Details: [NOTICE](NOTICE).", "",
           f"*Version {META['version']} · updated {META['updated']}*"]
     write("README.md", "\n".join(L))
@@ -370,8 +408,12 @@ def data_guide():
     L = ["# Data guide", "", "What each kind of Draup data contains, and how to read it so your answers are accurate.", ""]
     for k, v in LAYERS.items():
         ps = [p for p in PROMPTS if k in p["data"]]
-        L += [f"## {v['name']}", "", v["desc"], "", f"Used by {len(ps)} prompts, for example: " + ", ".join(link(p, 'guides/x') for p in ps[:4]) + ".", ""]
+        order = [c["id"] for c in META["categories"]]
+        feat = META.get("featured", [])
+        ex = sorted(ps, key=lambda p: (p["category"] == "setup", p["id"] not in feat, order.index(p["category"])))[:4]
+        L += [f"## {v['name']}", "", v["desc"], "", f"Used by {len(ps)} prompts, for example: " + ", ".join(link(p, 'guides/x') for p in ex) + ".", ""]
     L += [(ROOT / "templates" / "data-guide-reading.md").read_text(encoding="utf-8") if (ROOT / "templates" / "data-guide-reading.md").exists() else ""]
+    L += ["", "[Back to the library](../README.md)"]
     write("guides/data-guide.md", "\n".join(L))
 
 
@@ -397,7 +439,7 @@ def site():
             svg = svg.replace("<svg ", '<svg aria-hidden="true" focusable="false" ', 1).replace('role="img" ', "")
         tpl = tpl.replace("{{" + key + "}}", svg)
     tpl = tpl.replace('<span class="ico"></span>', "")
-    payload = {"meta": META, "prompts": PROMPTS, "playbooks": PLAYBOOKS}
+    payload = {"meta": META, "prompts": [{k: v for k, v in p.items() if k != "tools"} for p in PROMPTS], "playbooks": PLAYBOOKS}
     js = json.dumps(payload, ensure_ascii=False).replace("</", "<\\/")
     write("docs/index.html", tpl.replace("/*__DATA__*/null", js))
     write("docs/.nojekyll", "")
@@ -417,6 +459,7 @@ def pre(s):
     return f"<pre>{t}</pre>"
 
 
+SHEET_CAP = 8
 ROLE_PRIMARY = {"TA": ["difficulty", "demand", "rivals", "sourcing", "signals"], "REC": ["sourcing", "pay", "difficulty", "demand"],
                 "HRBP": ["company", "rivals", "planning", "skills"], "WFP": ["planning", "supply", "difficulty", "industry"],
                 "TR": ["pay", "brand", "location"], "LOC": ["location", "supply", "pay", "signals"],
@@ -436,7 +479,7 @@ def print_doc(title, body, sub=""):
 
 def print_prompt(p, full=True):
     b = [f"<article class='prompt' id='p-{p['id']}'><h3>{h(p['title'])}</h3><p class='outcome'>{h(p['outcome'])}</p>",
-         f"<p class='meta'><b>Use it when:</b> {h(p['when'])} <b>Best for:</b> {h(roles_txt(p))} <b>Time:</b> {h(p['time'])} <b>Online:</b> <a href='{online(p)}'>open and copy</a></p>"]
+         f"<p class='meta'><b>Use it when:</b> {h(p['when'])} <b>Best for:</b> {h(roles_txt(p))} <b>Time:</b> <span class='nowrap'>{h(p['time'])}</span> <b>Online:</b> <a href='{online(p)}'>open and copy</a></p>"]
     if p["status"] == "schema-only":
         b.append("<p class='note'>Preview: needs the Draup for Talent connector. Documented, not live-tested.</p>")
     if full:
@@ -453,8 +496,8 @@ def print_prompt(p, full=True):
 
 
 SETUP_BOX = """<div class='box accent'><h3>Set up once (5 minutes)</h3><ol class='tight'>
-<li><b>Connect Draup:</b> Claude: claude.ai/directory/draup-for-talent · ChatGPT: Plugins, search "Draup for Talent" · Microsoft 365 Copilot &amp; Teams: get the Draup for Talent agent from Microsoft Marketplace.</li>
-<li><b>Tell your AI about your hiring context:</b> paste the start-here prompt from the library once per chat, or save it in a Claude Project.</li>
+<li><b>Connect Draup:</b> Claude: <a href='{claude}'>claude.ai/directory/draup-for-talent</a> · ChatGPT: <a href='{chatgpt}'>the Draup for Talent plugin</a> · Microsoft 365 Copilot &amp; Teams: get the Draup for Talent agent from <a href='{teams}'>Microsoft Marketplace</a>.</li>
+<li><b>Tell your AI about your hiring context:</b> paste {start} (page 3 of the Quick-start guide, or the interactive library) once per chat, or save it in a Claude or ChatGPT Project.</li>
 <li><b>Run a prompt:</b> copy the detailed version from <a href='{pages}'>the interactive library</a> (link on each prompt below), fill the [brackets], send.</li></ol></div>"""
 
 
@@ -477,36 +520,39 @@ def print_html():
     # playbooks
     if PLAYBOOKS:
         idx = "<section class='toc'><h2>Playbooks in this guide</h2><table><tr><th>Playbook</th><th>For</th><th>Time</th></tr>" + "".join(
-            f"<tr><td><a href='#pb-{pb['id']}'>{h(pb['title'])}</a></td><td>{h(', '.join(ROLES[r]['name'] for r in (pb.get('for') or pb.get('who') or []) if r in ROLES))}</td><td>{h(pb.get('time',''))}</td></tr>" for pb in PLAYBOOKS) + "</table>"
+            f"<tr><td><a href='#pb-{pb['id']}'>{h(pb['title'])}</a></td><td>{h(', '.join(ROLES[r]['name'] for r in (pb.get('for') or pb.get('who') or []) if r in ROLES))}</td><td class='nowrap'>{h(pb.get('time',''))}</td></tr>" for pb in PLAYBOOKS) + "</table>"
         idx += "<p class='desc'>Run the steps in one chat so each answer builds on the last. Quick versions are printed here; open each step's detailed version online for the full output.</p></section>"
         pb_body = [idx]
         for pb in PLAYBOOKS:
             steps = "".join(
                 f"<li><b>{h(BY_ID[s['prompt_id']]['title'])}</b> · <a href='{online(BY_ID[s['prompt_id']])}'>detailed version</a><br>{h(s.get('why',''))}{('<br><i>Look for:</i> ' + h(s['what_to_look_for'])) if s.get('what_to_look_for') else ''}{pre(BY_ID[s['prompt_id']]['quick'])}</li>"
                 for s in pb["steps"])
-            pb_body.append(f"<section class='pb' id='pb-{pb['id']}'><h2>{h(pb['title'])}</h2><p class='desc'>{h(pb['goal'])}</p><p class='meta'><b>For:</b> {h(', '.join(ROLES[r]['name'] for r in (pb.get('for') or pb.get('who') or []) if r in ROLES))} <b>Time:</b> {h(pb.get('time',''))}</p><ol class='steps'>{steps}</ol><p><b>You finish with:</b> {h(pb.get('finish') or pb.get('outcome',''))}</p></section>")
+            pb_body.append(f"<section class='pb' id='pb-{pb['id']}'><div class='pb-head'><h2>{h(pb['title'])}</h2><p class='desc'>{h(pb['goal'])}</p><p class='meta'><b>For:</b> {h(', '.join(ROLES[r]['name'] for r in (pb.get('for') or pb.get('who') or []) if r in ROLES))} <span class='nowrap'><b>Time:</b> {h(pb.get('time',''))}</span></p></div><ol class='steps'>{steps}</ol><p><b>You finish with:</b> {h(pb.get('finish') or pb.get('outcome',''))}</p></section>")
         (out / "playbooks.html").write_text(encoding="utf-8", data=print_doc("Playbooks", "".join(pb_body), "Step-by-step talent workflows that chain several prompts."))
     # role sheets: compact
     (out / "roles").mkdir(exist_ok=True)
     for code, r in ROLES.items():
-        ps = [p for p in PROMPTS if code in p["roles"] and p["category"] != "setup"]
+        ps = [p for p in PROMPTS if for_role(p, code) and p["category"] != "setup"]
         starters = [BY_ID[i] for i in META.get("role_start", {}).get(code, []) if i in BY_ID]
         sid = {p["id"] for p in starters}
-        parts = [SETUP_BOX.format(pages=META["pages"]), "<section><h2>Start with these 5</h2>"]
+        s0 = role_start_prompt(code)
+        start_txt = f"the “{h(s0['title'])}” prompt" if s0 else "the start-here prompt"
+        parts = [SETUP_BOX.format(pages=META["pages"], claude=LK.get("claude", ""), chatgpt=LK.get("chatgpt", ""), teams=LK.get("teams", ""), start=start_txt), "<section><h2>Start with these 5</h2>"]
         parts += [f"<div class='q big'><h3>{n}. {h(p['title'])} <span class='t'>{h(p['time'])}</span> · <a href='{online(p)}'>open online</a></h3><p class='outcome'>{h(p['outcome'])}</p>{pre(p['quick'])}</div>" for n, p in enumerate(starters, 1)]
         parts.append("</section>")
         prim = ROLE_PRIMARY.get(code, [])
         order = [CATS[cid] for cid in prim if cid in CATS and in_cat(cid)]
         rest = len([p for p in ps if p["category"] not in prim and p["id"] not in sid])
+        rest += sum(max(0, len([p for p in ps if p["category"] == c["id"] and p["id"] not in sid]) - SHEET_CAP) for c in order)
         parts.append("<section class='grp'><h2>More prompts for your role</h2><p class='desc'>Open any prompt online to copy its detailed version.</p>")
         for c in order:
-            cps = [p for p in ps if p["category"] == c["id"] and p["id"] not in sid]
+            cps = [p for p in ps if p["category"] == c["id"] and p["id"] not in sid][:SHEET_CAP]
             if not cps:
                 continue
             rows = "".join(f"<tr><td><a href='{online(p)}'>{h(p['title'])}</a>{' <span class=\"tag\">Preview</span>' if p['status'] == 'schema-only' else ''}</td><td>{h(p['outcome'])}</td><td class='nowrap'>{h(p['time'])}</td></tr>" for p in cps)
-            parts.append(f"<h3 class='grp-h'>{h(c['name'])}</h3><table class='compact'>{rows}</table>")
+            parts.append(f"<div class='grp-block'><h3 class='grp-h'>{h(c['name'])}</h3><table class='compact'>{rows}</table></div>")
         if rest:
-            parts.append(f"<p class='desc'>Plus {rest} more prompts tagged for your role in other jobs: see the <a href='{META['pages']}#role-{r['slug']}'>interactive library filtered to your role</a> or the full catalogue PDF.</p>")
+            parts.append(f"<p class='desc'>Plus {rest} more prompts tagged for your role: see the <a href='{META['pages']}#role-{r['slug']}'>interactive library filtered to your role</a> or the full catalogue PDF.</p>")
         parts.append("</section>")
         if META.get("trust_notes"):
             parts.append("<div class='box'><h3>Before you trust a number</h3><ul>" + "".join(f"<li>{h(t)}</li>" for t in META["trust_notes"]) + "</ul></div>")
@@ -520,7 +566,9 @@ def print_html():
         trust = "<ul>" + "".join(f"<li>{h(t)}</li>" for t in META.get("trust_notes", [])) + "</ul>"
         qs = (qs.replace("{{START_PROMPT}}", pre(START["prompt"]) if START else "").replace("{{TOP_PROMPTS}}", top)
                 .replace("{{ROLE_START}}", role_tbl).replace("{{TRUST}}", trust).replace("{{PAGES}}", META["pages"])
-                .replace("{{SKILL_ZIP}}", META.get("links", {}).get("skill_zip", "")).replace("{{TEAMS}}", META.get("links", {}).get("teams", "")))
+                .replace("{{SKILL_ZIP}}", LK.get("skill_zip", "")).replace("{{TEAMS}}", LK.get("teams", ""))
+                .replace("{{CLAUDE}}", LK.get("claude", "")).replace("{{CHATGPT}}", LK.get("chatgpt", "")).replace("{{ALL_MD}}", LK.get("all_md", ""))
+                .replace("{{MCP_URL}}", LK.get("mcp_url", "")))
         (out / "quick-start.html").write_text(encoding="utf-8", data=print_doc("Quick-start guide", qs, "Useful answers from Draup in Claude, ChatGPT or Microsoft 365 Copilot, in five minutes."))
 
 

@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Desks a rival agency is growing
 
@@ -8,7 +8,7 @@
 |---|---|---|---|---|
 | Quarterly desk reviews, budget season, or when a rival seems to be moving into your market. Use "Clients of a rival staffing firm" for the rival's client base, "How much hiring runs through agencies" to rank every agency in one job market, and "Which roles should our desk specialise in?" to choose your own niche. | Talent Acquisition Leader, Recruiter & Sourcer, Staffing & RPO Firms | Staffing & RPO firms | 4–6 min | Hiring demand, Company workforce |
 
-**Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
+**Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Set up your staffing or RPO desk](../../prompts/00-start-here/agency-desk.md) once in the chat so your desks, the roles you place, your clients and your markets fill in automatically.
 
 ## 1. Fill in
 
@@ -17,12 +17,13 @@
 | `[Rival firm]` | roberthalf.com |
 | `[Country]` | Canada |
 | `[Metros to check]` | Toronto, Calgary, Vancouver |
-| `[Our desks (optional)]` | finance and accounting, IT contract, nursing |
-| `[Our firm (optional)]` | Tailspin Talent Partners |
+| `[Our desks]` | Optional: finance and accounting, IT contract, nursing |
+| `[Our firm]` | Optional: Tailspin Talent Partners |
+| `[Context]` | Optional: budget planning |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my competitive-intelligence analyst at a staffing firm. Use Draup for Talent for every fact.
@@ -72,7 +73,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-For rival agency [website] in [Country], compare postings (last 6 months vs a year earlier) by desk and in [3 metros], flag its own recruiter hiring, and mark Head-on or Opening against our [desks].
+For rival agency [Rival firm] in [Country], compare postings (last 6 months vs a year earlier) by desk and in [Metros to check], flag its own recruiter hiring, and mark Head-on or Opening against our [Our desks].
 ```
 
 </details>
@@ -107,19 +108,12 @@ Turn this into three talking points for our desk leads' next meeting.
 ## Related prompts
 
 - [Clients of a rival staffing firm](../../prompts/16-contingent-and-vendors/rival-clients.md): A displacement list built from one rival staffing or RPO firm: its client base and engagements, the companies in your industry that use it, how deep it sits at the top 4 (engagements, workloads, tier) and the opening at each.
-- [Find clients for my staffing desk](../../prompts/16-contingent-and-vendors/agency-prospects.md): A ranked prospect list for a staffing or search desk: employers posting most for the roles you place in your territory, their demand growth, how hard the roles are to fill, and which rival agencies already supply them.
+- [Find clients for my staffing desk](../../prompts/16-contingent-and-vendors/agency-prospects.md): A ranked prospect list for a staffing or search desk: employers posting most for the roles you place in your market, their demand growth, how hard the roles are to fill, and which rival agencies already supply them.
 - [How much hiring runs through agencies](../../prompts/06-hiring-demand/agency-share.md): The share of postings placed by staffing and recruitment firms for up to 4 roles in one market (or one role in up to 4 markets), this year vs last, with the agencies behind it, untagged posters that look like agencies and, optionally, each rival agency's trend and key clients.
-- [Which roles should our desk specialise in?](../../prompts/06-hiring-demand/desk-niche.md): An Enter / Defend / Avoid call for up to 4 candidate roles in one territory, scored on posting volume and growth, how much of the market already runs through agencies, hiring difficulty (fee potential) and median base pay (fee size), with the rival agencies already working each Enter role.
+- [Which roles should our desk specialise in?](../../prompts/06-hiring-demand/desk-niche.md): An Enter / Defend / Avoid call for up to 4 candidate roles in one market, scored on posting volume and growth, how much of the market already runs through agencies, hiring difficulty (fee potential) and median base pay (fee size), with the rival agencies already working each Enter role.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `extract_entities`, `talent_demand_visualize_verticals_v3`, `talent_demand_visualize_job_title_v3`
-
-Status: **tested live**. Prompt id: `vendors-rival-agency-desks`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Contingent workforce and vendors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Contingent workforce and vendors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

@@ -1,4 +1,4 @@
-[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Glossary](../guides/glossary.md)
+[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Getting started](../guides/getting-started.md) · [Glossary](../guides/glossary.md)
 
 # Reskill roles exposed to AI
 
@@ -6,7 +6,7 @@
 
 **For:** L&D & Skills, HR Business Partner, Workforce Planner & People Analytics, CHRO & HR Leadership · **Time:** About 35–45 min · **Steps:** 8
 
-**Step 0.** [Connect Draup for Talent](../guides/connect.md) and run [Tell your AI your hiring context](../prompts/00-start-here/about-me.md) so your assistant knows your hiring context. Then run the steps below in the same chat.
+**Step 0.** [Connect Draup for Talent](../guides/connect.md) and run [Tell your AI your hiring context](../prompts/00-start-here/about-me.md) so your assistant knows your hiring context. Then run the steps below in the same chat. If the work spans days or weeks, keep it in one Claude Project, or paste the answers you carry forward into the new chat.
 
 ## Step 1. Automation exposure for a role mix
 
@@ -34,7 +34,7 @@ For [Exposed role] in [Location], find up to 3 destination roles with a less exp
 
 ## Step 3. Which of our roles reskill best
 
-Treats the destination as the target and ranks 2–4 of your current teams (the exposed role plus others) by how much of its skill set they cover. Carry forward the best feeder; it may not be the exposed role.
+Treats the destination as the target and ranks 2–4 of your current teams (the exposed role plus others) by how much of its skill set they cover. Keep the exposed role as the first feeder if it covers enough of the skill set. If another team covers far more, add that team as a second feeder rather than replacing the exposed role.
 
 Open the full prompt: [Which of our roles reskill best](../prompts/08-skills-and-roles/best-feeder-roles.md)
 
@@ -70,14 +70,14 @@ Compare the behavioural skills in job postings for [From role] and [To role] in 
 
 ## Step 6. Reskilling cost case for one role
 
-Compares first-year cost per filled seat for reskilling against hiring, from your training cost and time to proficiency plus Draup's pay, difficulty and pool. Use the months from step 4 and your real training quote.
+Compares first-year cost per filled seat for reskilling against hiring, from your training cost and time to proficiency plus Draup's pay, difficulty and pool. Use the months from step 4 (plus step 5's learning time if you ran it) and your real training quote.
 
 Open the full prompt: [Reskilling cost case for one role](../prompts/08-skills-and-roles/reskill-cost-case.md)
 
 Quick version:
 
 ```text
-For [Seats to fill] [Target role] seats in [Location], compare first-year cost per seat of reskilling [Feeder role] (training [Training cost], [Months to proficiency] months) with hiring, using Draup's pay, hiring difficulty, pool size and posting trend.
+For [Seats to fill] [Target role] seats in [Location], compare first-year cost per seat of reskilling [Feeder role] (training [Training cost per person], [Months to proficiency] months) with hiring, using Draup's pay, hiring difficulty, pool size and posting trend.
 ```
 
 ## Step 7. Redeployment memo for roles at risk
@@ -94,7 +94,7 @@ Redeploy-first memo for [Headcount affected] [Role at risk] in [Country]: automa
 
 ## Step 8. Quarterly check on our reskilling pathways
 
-The standing step after launch: rerun it each quarter for the pathways you funded. It gives Keep investing, Hold steady or Rethink per pathway from the pay step-up, destination difficulty and demand against the whole market. Paste last quarter's table; for any pathway with a retention flag, run "Keep the people we reskill" before the cohort graduates.
+The standing step after launch: rerun it each quarter for the pathways you funded. It gives Keep investing, Hold steady or Rethink per pathway from the pay step-up, destination difficulty and demand against the whole market. Paste last quarter's table; for any pathway with a retention flag, run [Keep the people we reskill](../prompts/08-skills-and-roles/reskilled-retention.md) before the cohort graduates.
 
 Open the full prompt: [Quarterly check on our reskilling pathways](../prompts/08-skills-and-roles/pathway-check.md)
 
@@ -110,4 +110,4 @@ A ranked list of exposed roles, the destination and feeder roles for the first p
 
 ---
 
-[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Glossary](../guides/glossary.md)
+[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Getting started](../guides/getting-started.md) · [Glossary](../guides/glossary.md)

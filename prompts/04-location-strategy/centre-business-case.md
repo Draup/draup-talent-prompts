@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # One-city centre business case
 
@@ -17,13 +17,13 @@
 | `[City]` | Manila |
 | `[Role mix]` | Claims Adjuster 120, Data Analyst 40, Software Development Engineer 60 |
 | `[Industry]` | Insurance |
-| `[Cost loading (optional)]` | 1.25× base for benefits and employer taxes |
-| `[Ramp (optional)]` | 12 months |
-| `[Context (optional)]` | Northwind Health's first Asia centre; board paper in March |
+| `[Cost loading]` | Optional: 1.25× base for benefits and employer taxes |
+| `[Ramp]` | Optional: 12 months |
+| `[Context]` | Optional: Northwind Health's first Asia centre; board paper in March |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my centre business-case analyst. Use Draup for Talent for every fact.
@@ -115,15 +115,8 @@ Turn this into a one-page board paper with a decision request. Check your Draup 
 - [Location decision memo](../../prompts/17-executive-briefings/location-decision-memo.md): A one-page decision memo choosing between 2–3 candidate cities for a planned team: the recommendation, options compared on talent pool, hiring difficulty, annual base-pay cost of the team, local competition and country basics, the risks, and the decision you're asking for.
 - [Team cost across three locations](../../prompts/09-workforce-planning/team-cost-scenario.md): A side-by-side scenario for one mixed team (up to 6 roles) in three candidate locations: annual base payroll in local currency and USD, each role's share of the local talent pool and hiring difficulty, and the recommended location or split.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`extract_entities`, `search_talent_entities_v3`, `role_description_v3`, `get_base_pay_compare_roles_v3`, `get_talent_size_compare_roles_v3`, `talent_dashboard_talent_hdi_analyze_roles`, `get_ecosystem_employers_data`, `get_location_demographics_data`
-
-Status: **tested live**. Prompt id: `location-centre-business-case`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Location and GCC strategy](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Location and GCC strategy](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

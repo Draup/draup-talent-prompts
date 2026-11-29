@@ -1,34 +1,35 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Strike and contract talks to watch
 
-> **A dated watch-list of strike votes, strike notices, lockouts and new contracts at employers in your territory for a unionised role you place, each with its status, the employer's recent postings and an opening, plus any new contract that limits agency or travel staff and so puts your volume at risk.**
+> **A dated watch-list of strike votes, strike notices, lockouts and new contracts at employers in your market for a unionised role you place, each with its status, the employer's recent postings and an opening, plus any new contract that limits agency or travel staff and so puts your volume at risk.**
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
 | Weekly or monthly on a nursing, allied-health or other unionised desk, and before a client review at a unionised employer. Use "Trigger events that create staffing demand" for growth triggers such as funding and new sites, and "Which of my clients are slowing?" for a postings-based health check of your book. | Recruiter & Sourcer, Talent Acquisition Leader, Staffing & RPO Firms | Staffing & RPO firms | 4–6 min | News signals, Hiring demand |
 
-**Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
+**Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Set up your staffing or RPO desk](../../prompts/00-start-here/agency-desk.md) once in the chat so your desks, the roles you place, your clients and your markets fill in automatically.
 
 ## 1. Fill in
 
 | Placeholder | Example |
 |---|---|
-| `[Territory]` | California, Massachusetts, Ontario |
+| `[Market (states, provinces or country)]` | California, Massachusetts, Ontario |
 | `[Role]` | Registered Nurse |
 | `[Industry]` | hospitals and health systems |
-| `[News window (optional)]` | 90 days (up to 365) |
-| `[Our clients (optional)]` | northwindhealth.com |
+| `[News window]` | Optional: 90 days (up to 365) |
+| `[Our clients]` | Optional: northwindhealth.com |
+| `[Context]` | Optional: we supply travel and per-diem nurses |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my business-development analyst at a staffing firm. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Territory: [states, provinces or a country, e.g. California, Massachusetts, Ontario]
+- Market (states, provinces or country): [states, provinces or a country, e.g. California, Massachusetts, Ontario]
 - Role: [the unionised role we place, e.g. Registered Nurse]
 - Industry: [e.g. hospitals and health systems]
 - News window (optional): [default 90 days; up to 365, as bargaining often runs for a year]
@@ -36,12 +37,12 @@ INPUTS (edit these)
 - Context (optional): [e.g. "we supply travel and per-diem nurses"]
 
 STEPS (about 12 lookups)
-1. Resolve Role to Draup's exact role name and say which was used. For news, use each state, province or country in Territory as its plain full name (e.g. "New York", "Oregon", "British Columbia", "United States of America"). Don't swap a state for its largest metro or widen it to the whole country. For postings, use the employer's metro area or country. Say which place names were used.
-2. News, two searches over the window, each up to 20 items, limited to the Territory places from step 1: (a) strike votes, strike notices, walkouts and lockouts at Industry employers involving Role; (b) tentative agreements and ratified contracts at the same employers, including limits on temporary, agency or travel staff. If both together return fewer than 3 relevant items, run search (a) once more across the whole country and keep only the Territory items.
-3. Read each item. Keep it only if a named employer in Territory is a party. Judge the place from the headline and text, not the location tags, which can be wrong; drop other countries. News categories are unreliable here (a strike can be tagged as a deal or a layoff): classify from the text. Merge items about one employer, or its hospitals, into one timeline.
+1. Resolve Role to Draup's exact role name and say which was used. For news, use each state, province or country in Market as its plain full name (e.g. "New York", "Oregon", "British Columbia", "United States of America"). Don't swap a state for its largest metro or widen it to the whole country. For postings, use the employer's metro area or country. Say which place names were used.
+2. News, two searches over the window, each up to 20 items, limited to the Market places from step 1: (a) strike votes, strike notices, walkouts and lockouts at Industry employers involving Role; (b) tentative agreements and ratified contracts at the same employers, including limits on temporary, agency or travel staff. If both together return fewer than 3 relevant items, run search (a) once more across the whole country and keep only the Market items.
+3. Read each item. Keep it only if a named employer in Market is a party. Judge the place from the headline and text, not the location tags, which can be wrong; drop other countries. News categories are unreliable here (a strike can be tagged as a deal or a layoff): classify from the text. Merge items about one employer, or its hospitals, into one timeline.
 4. Status per employer from its latest dated item, first match wins: Live = strike or lockout under way, or notice served with a start date still ahead; Notice passed = notice served, start date passed, outcome not reported; Building = strike vote, authorisation, pickets, stalled talks without notice, or a strike that has ended with no agreement reported; Settled = tentative or ratified agreement in the window; Background = anything else (commentary, staffing-law disputes, union drives).
 5. Agency-limit flag: any Settled item that mentions limits on temporary, agency or travel staff, or targets to reduce them = "Agency-limit clause".
-6. For up to 3 employers (Our clients first), from Live, Notice passed or Building, or Settled with an Agency-limit clause if it is one of Our clients: find each by website or name. If the name returned is a different organisation, a sister hospital or a fuzzy match, retry once the other way. If it is still not the employer meant, show both names, ask me which to use, and meanwhile write "Not in Draup" for its postings; never use a sister hospital's postings or the parent's postings across all sites. If only the parent system matches, use the parent's postings for Role limited to the employer's metro area and say so. Count postings for Role in the last 90 days and the 90 before.
+6. For up to 3 employers (Our clients first), from Live, Notice passed or Building, or Settled with an Agency-limit clause if it is one of Our clients: find each by website or name. If the name returned is a different organisation, a sister hospital or a loose name match, retry once the other way. If it is still not the employer meant, show both names, ask me which to use, and meanwhile write "Not in Draup" for its postings; never use a sister hospital's postings or the parent's postings across all sites. If only the parent system matches, use the parent's postings for Role limited to the employer's metro area and say so. Count postings for Role in the last 90 days and the 90 before.
 7. Opening per employer, first match wins: Agency-limit clause and one of Our clients = "Protect volume"; Live or Notice passed = "Contingency talk, existing clients only, after a legal check"; Building = "Offer a contingency plan"; Agency-limit clause, not one of Our clients = "Watch: less agency demand here; target nearby employers"; Settled without a clause = "Watch: wage rises can lift local pay"; Background = "No action".
 
 OUTPUT
@@ -72,7 +73,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-In [Territory], list strike votes, notices, lockouts and new contracts for [Role] at [Industry] employers in the last [90] days: status, recent postings, an opening for each, and any contract that limits agency staff.
+In [Market (states, provinces or country)], list strike votes, notices, lockouts and new contracts for [Role] at [Industry] employers in the last [90] days: status, recent postings, an opening for each, and any contract that limits agency staff.
 ```
 
 </details>
@@ -111,15 +112,8 @@ Run "Contract rates for a role" for this role in the Live employer's metro so a 
 - [Talent news on one company](../../prompts/15-talent-signals/company-news.md): A cleaned 90-day digest of one company's talent news (hiring plans, new sites, cuts, leadership changes, deals), set against its current hiring pace, with three talking points for a candidate conversation or a leadership update.
 - [Contract rates for a role](../../prompts/03-pay-benchmarks/contract-rates.md): Where the hourly or daily rates in contract job postings sit for one role and place, set against the employee base-pay equivalent from Draup's benchmark, and where your own contract rate falls.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`build_news_filters_v3`, `get_signal_news_v3`, `extract_entities`, `search_talent_entities_v3`, `get_account_id`, `talent_demand_visualize_verticals_v3`
-
-Status: **tested live**. Prompt id: `signals-labour-watch`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Talent signals](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Talent signals](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

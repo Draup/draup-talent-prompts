@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Is my saved setup still current?
 
@@ -8,17 +8,19 @@
 |---|---|---|---|---|
 | Once a quarter, after a library update, or when answers start saying a name wasn't recognised. Use "recheck my setup" in "Set up a Claude Project once" to rebuild names from ABOUT ME, and "Match your watch-list to Draup's names" to map new titles. | Talent Acquisition Leader, Workforce Planner & People Analytics, Recruiter & Sourcer, Total Rewards & Compensation | Everyone | 2–4 min | Pay & rewards, Talent supply |
 
+**Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot.
+
 ## 1. Fill in
 
 | Placeholder | Example |
 |---|---|
 | `[Saved block]` | Roles: Registered Nurse (= RN); Healthcare Assistant (= CNA). Places: Toronto Area, Canada; Hamilton Area, Canada. Companies: sinaihealth.ca → Sinai Health |
-| `[Date saved (optional)]` | August 2026 |
-| `[Main place (optional)]` | Toronto |
+| `[Date saved]` | Optional: August 2026 |
+| `[Main place]` | Optional: Toronto |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my talent-data librarian. Use Draup for Talent for every fact.
@@ -34,7 +36,7 @@ STEPS
 3. Pay stamp: pull base pay for the saved roles in the main place in one lookup; note each role's pay update date, confidence and salary count. A role with talent size but no pay: "no pay in this place".
 4. Skills: search each saved skill name alone; an exact match is Same.
 5. Places: resolve the saved names together. Any that comes back different (a country, wider region or another place): check it alone in Draup's place list before marking it Changed.
-6. Companies: look up each by its saved website. Same needs the identical name from an exact website match, not a fuzzy or AI-suggested one; a fuzzy or AI-suggested hit, even with the same name, is "Changed: confirm". A different name, or none: retry by name, show both, mark it Changed.
+6. Companies: look up each by its saved website. Same needs the identical name from an exact website match, not a loose or suggested near match; a loose or suggested near-match hit, even with the same name, is "Changed: confirm". A different name, or none: retry by name, show both, mark it Changed.
 7. Level bands and stand-ins: keep the text; recheck only the roles inside them, as in step 2.
 
 OUTPUT
@@ -103,15 +105,8 @@ Run "Check Draup's coverage of your markets" for the roles whose pay was flagged
 - [Track our critical pools quarter on quarter](../../prompts/01-talent-supply/quarterly-tracker.md): A quarter-on-quarter read of 4–6 critical role and place pools: each pool's movement with a "real change or noise" call against last quarter's 95% range, growth-forecast revisions, Draup's refresh dates, and ready-to-paste lines for next quarter.
 - [Job titles employers use for a role](../../prompts/06-hiring-demand/job-titles.md): The posted titles behind one role in one market, merged and grouped into core titles, seniority levels and specialisms, with each title's share of postings and the titles that probably belong to a different role.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_talent_size_compare_roles_v3`, `get_base_pay_compare_roles_v3`, `search_talent_entities_v3`, `extract_entities`, `get_talent_dashboard_locations`, `get_account_id`
-
-Status: **tested live**. Prompt id: `setup-saved-check`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Start here](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Start here](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

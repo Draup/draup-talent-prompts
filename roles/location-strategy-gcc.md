@@ -1,4 +1,4 @@
-[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Glossary](../guides/glossary.md)
+[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Getting started](../guides/getting-started.md) · [Glossary](../guides/glossary.md)
 
 # Prompts for Location Strategy & GCC
 
@@ -12,7 +12,7 @@ Pick and justify cities and centres, and track competitors' footprints.
 
 | # | Prompt | What you get | Time |
 |---|---|---|---|
-| 1 | [Shortlist cities for a new hub](../prompts/04-location-strategy/hub-shortlist.md) | A ranked shortlist of up to 4 candidate cities (3 when you give 3 roles) for a team of up to 3 roles, scored on talent supply, base pay, hiring difficulty and cost of living with weights you can change, and the one city to visit first. | 4–6 min |
+| 1 | [Shortlist cities for a new hub](../prompts/04-location-strategy/hub-shortlist.md) | A ranked shortlist of up to 4 candidate cities (3 per pass if you give 3 roles) for a team of up to 3 roles, scored on talent supply, base pay, hiring difficulty and cost of living with weights you can change, and the one city to visit first. | 4–6 min |
 | 2 | [One-page city talent profile](../prompts/04-location-strategy/city-profile.md) | A one-page profile of one city: cost of living, safety and commute, country-level governance, tax and inflation, the 10 biggest employers after cleaning, and (optional) talent pool, base pay and hiring difficulty for up to 3 of your roles. | 2–4 min |
 | 3 | [Country risk screen](../prompts/04-location-strategy/country-risk.md) | A red/amber/green risk table for 2–4 countries across governance, political stability, labour-market flexibility, civil liberties, fragility and inflation, plus a recent-news check on centre openings and layoffs and an overall rating per country. | 4–6 min |
 | 4 | [Where rivals are building sites](../prompts/04-location-strategy/rival-footprints.md) | For 2–3 named competitors: where their sites and capability centres are, which cities they're gaining people in, what they've announced in the last 12 months, and a Building / Scaling / Stable / Shrinking status per city set against your own cities. | 4–6 min |
@@ -66,7 +66,7 @@ Pick and justify cities and centres, and track competitors' footprints.
 
 | Prompt | What you get | Time |
 |---|---|---|
-| [Shortlist cities for a new hub](../prompts/04-location-strategy/hub-shortlist.md) | A ranked shortlist of up to 4 candidate cities (3 when you give 3 roles) for a team of up to 3 roles, scored on talent supply, base pay, hiring difficulty and cost of living with weights you can change, and the one city to visit first. | 4–6 min |
+| [Shortlist cities for a new hub](../prompts/04-location-strategy/hub-shortlist.md) | A ranked shortlist of up to 4 candidate cities (3 per pass if you give 3 roles) for a team of up to 3 roles, scored on talent supply, base pay, hiring difficulty and cost of living with weights you can change, and the one city to visit first. | 4–6 min |
 | [One-page city talent profile](../prompts/04-location-strategy/city-profile.md) | A one-page profile of one city: cost of living, safety and commute, country-level governance, tax and inflation, the 10 biggest employers after cleaning, and (optional) talent pool, base pay and hiring difficulty for up to 3 of your roles. | 2–4 min |
 | [Site-visit briefing for one city](../prompts/04-location-strategy/site-visit.md) | A one-page brief to take on a site visit: the talent picture for your roles, the employers and hirers you'd meet or compete with, the last 90 days' openings and layoffs, place facts, and questions to ask agencies, universities, peer employers and the city's investment agency. | 4–6 min |
 | [Can this city staff our new centre?](../prompts/04-location-strategy/centre-staffing.md) | A role-by-role staffing check for a planned centre in one city: planned hires against the local talent pool and competing postings, hiring difficulty, a Staffable / Stretch / Place elsewhere verdict per role, the bottleneck role, a hiring-wave plan and fallback metros. | 4–6 min |
@@ -199,6 +199,8 @@ Pick and justify cities and centres, and track competitors' footprints.
 - [**Set up in a new country**](../playbooks/playbook-enter-new-country.md): Decide whether and how you can staff a country you don't operate in yet, before any city is chosen.
 - [**Annual review of our sites**](../playbooks/playbook-annual-site-review.md): Decide where next year's headcount goes across the sites you already run, find sites under supply or attrition pressure and set up a standing quarterly report.
 
+Prefer paper? [Download the Location Strategy & GCC cheat sheet (PDF)](../pdf/roles/location-strategy-gcc.pdf).
+
 ---
 
-[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Glossary](../guides/glossary.md)
+[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Getting started](../guides/getting-started.md) · [Glossary](../guides/glossary.md)

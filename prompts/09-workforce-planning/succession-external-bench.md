@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # External bench for a succession plan
 
@@ -15,16 +15,16 @@
 | Placeholder | Example |
 |---|---|
 | `[Key positions]` | Embedded Software Manager, Powertrain Engineering Manager |
-| `[Title words on profiles (optional)]` | embedded software manager, director embedded software, head of embedded software |
-| `[Feeder role (optional)]` | Embedded Software Engineer |
+| `[Title words on profiles]` | Optional: embedded software manager, director embedded software, head of embedded software |
+| `[Feeder role]` | Optional: Embedded Software Engineer |
 | `[Place]` | Detroit |
-| `[Minimum experience (optional)]` | 12 years |
-| `[Internal bench (optional)]` | Embedded Software Manager: 0 now, 2 in 1–2 years |
-| `[Context (optional)]` | incumbent retires in 2028 |
+| `[Minimum experience]` | Optional: 12 years |
+| `[Internal bench]` | Optional: Embedded Software Manager: 0 now, 2 in 1–2 years |
+| `[Context]` | Optional: incumbent retires in 2028 |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my succession-planning analyst. Use Draup for Talent for every fact.
@@ -84,7 +84,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-For [up to 3 key positions] in [Place], size the experienced outside pool ([12]+ years), difficulty, leader pay, tenure and who is recruiting that layer, then set it against my [internal bench] for a succession-cover verdict.
+For [Key positions] (up to 3) in [Place], size the experienced outside pool ([Minimum experience], default 12+ years), difficulty, leader pay, tenure and who is recruiting that layer, then set it against my [Internal bench] for a succession-cover verdict.
 ```
 
 </details>
@@ -123,15 +123,8 @@ Turn the succession cover table into one slide for the talent review.
 - [Market map for a leadership search](../../prompts/07-recruiting-and-sourcing/leadership-market-map.md): A counts-only market map for a senior search: how many people hold the leadership title in a country or metro, which employers and metros hold most of them, how settled they are, which employers are recruiting that layer now, and the senior pay band, with no names.
 - [Skills by level for one role](../../prompts/08-skills-and-roles/by-level.md): For one role and place, what employers ask for at four experience levels (0–2, 3–5, 6–9 and 10+ years' minimum experience): the skills that grow or fade with seniority and the titles used at each level, so junior, mid, senior and staff descriptions differ for real.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_talent_size_compare_roles_v3`, `talent_dashboard_talent_hdi_analyze_roles`, `get_base_pay_compare_roles_v3`, `visualize_current_org_experience`, `talent_demand_top_companies_v3`
-
-Status: **tested live**. Prompt id: `planning-succession-external-bench`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Workforce planning](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Workforce planning](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

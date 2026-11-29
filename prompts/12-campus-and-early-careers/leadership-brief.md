@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Early-careers brief for leadership
 
@@ -16,12 +16,12 @@
 |---|---|
 | `[Role]` | Data Analyst |
 | `[Place]` | United States of America |
-| `[Our programme (optional)]` | 30 graduates a year from 6 campuses |
-| `[Decision needed (optional)]` | keep, grow or cut next year's intake |
+| `[Our programme]` | Optional: 30 graduates a year from 6 campuses |
+| `[Decision needed]` | Optional: keep, grow or cut next year's intake |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my early-careers strategy lead preparing a leadership paper. Use Draup for Talent for every fact.
@@ -51,7 +51,7 @@ OUTPUT
 
 RULES
 - Entry-level share counts only postings stating 0–2 years: call it "at least X%".
-- Junior pay is "indicative" if confidence is Low or under 30 salaries are reported; within 2% of the all-experience 10th percentile (editable default), say it sits at the floor.
+- Junior pay is "indicative" if confidence is Low or under 30 salaries are reported; within 5% of the all-experience 10th percentile (editable default), say it sits at the floor.
 - Never recommend growth on a "Too thin to call" verdict.
 
 STANDARD RULES (leave as is)
@@ -108,15 +108,8 @@ Rerun the brief for the metro area where most of our graduates join, with the to
 - [Board brief on a talent market](../../prompts/17-executive-briefings/board-market-brief.md): A one-page board brief on 2–4 roles across up to 3 markets: three headline messages, one exhibit (talent pool, projected growth, hiring difficulty, base pay, demand trend), the risks, and the decision you want the board to take.
 - [Talent brief for entering a new country](../../prompts/17-executive-briefings/country-entry-brief.md): A one-page brief on whether you can staff up to 4 roles in a new country: pool, hiring difficulty and base pay per role with a rating, where in the country the people are, who you would compete with, labour-market basics, 90 days of layoff and centre news, and an overall verdict.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `role_description_v3`, `talent_demand_visualize_verticals_v3`, `talent_demand_top_companies_v3`, `get_base_pay_compare_roles_v3`, `get_academia_visualize_top_majors`, `get_academia_visualize_top_universities`
-
-Status: **tested live**. Prompt id: `campus-leadership-brief`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Campus and early careers](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Campus and early careers](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Benefits norms across countries for a role
 
@@ -16,12 +16,12 @@
 |---|---|
 | `[Role]` | Supply Chain Analyst |
 | `[Countries]` | United Kingdom, India, Mexico |
-| `[Our benefits by country (optional)]` | UK: pension, private health, 25 days leave; India: health insurance, gratuity, flexible hours |
-| `[Statutory items (optional)]` | UK: pension auto-enrolment; India: gratuity, provident fund |
+| `[Our benefits by country]` | Optional: UK: pension, private health, 25 days leave; India: health insurance, gratuity, flexible hours |
+| `[Statutory items]` | Optional: UK: pension auto-enrolment; India: gratuity, provident fund |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my global benefits analyst. Use Draup for Talent for every fact.
@@ -82,7 +82,7 @@ For [Role] in [Countries], which benefits do job postings (last 12 months) name 
 Paste these into the same chat after the first answer.
 
 ```text
-Add [Mexico] and re-run the comparison.
+Add [Poland] and re-run the comparison.
 ```
 
 ```text
@@ -110,15 +110,8 @@ Draft a one-page benefits harmonisation proposal from this. Check your Draup lic
 - [Benefits offered to juniors](../../prompts/12-campus-and-early-careers/junior-benefits.md): The benefits named most often in entry-level postings for a role and place, set against postings at all levels, so you can shape the graduate offer beyond base pay.
 - [Which benefits should we lead with?](../../prompts/10-employer-brand/benefits.md): A lead, match or don't-lead call on each benefit area for one role, from what your rivals advertise in their postings (standard block vs targeted offers) and how employees rate your benefits, flexibility, pay and learning against theirs.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `talent_demand_top_benefits`
-
-Status: **tested live**. Prompt id: `pay-benefits-by-country`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Pay benchmarks](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Pay benchmarks](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

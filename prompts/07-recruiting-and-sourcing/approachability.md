@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # How movable is this talent pool
 
@@ -16,12 +16,13 @@
 |---|---|
 | `[Role]` | Site Reliability Engineer |
 | `[City]` | Bengaluru |
-| `[Target employers (optional)]` | microsoft.com, oracle.com, sap.com |
-| `[Experience band (optional)]` | 4–10 years |
+| `[Target employers]` | Optional: microsoft.com, oracle.com, sap.com |
+| `[Experience band]` | Optional: 4–10 years |
+| `[Context]` | Optional: must start within 60 days |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my sourcing strategist. Use Draup for Talent for every fact.
@@ -34,7 +35,7 @@ INPUTS (edit these)
 - Context (optional): [anything else, e.g. "must start within 60 days"]
 
 STEPS
-1. Resolve Role, City and each target employer (by website); say which names were used. If a website returns a different organisation, a subsidiary or a fuzzy match, retry once by name, show both and ask me.
+1. Resolve Role, City and each target employer (by website); say which names were used. If a website returns a different organisation, a subsidiary or a loose name match, retry once by name, show both and ask me.
 2. Pool tenure: for people holding [Role] in [City] (Draup profiles, experience band if given), pull years at current employer. Report the median and the shares under 1, 1–2, 3–5, 6–10 and over 10 years, all from this one distribution (lowest bucket = under 1 year; top bucket = 20+).
 3. Time in title: years in current title for the same group: the median, and the share with 3+ years (editable default for "due a step up").
 4. Experience: median total experience and median tenure at current company from Draup's seniority breakdown for [Role] in [City], with its profile count.
@@ -108,15 +109,8 @@ Write two outreach openers: one for people under 3 years at their employer, one 
 - [Junior, mid and senior availability](../../prompts/01-talent-supply/seniority-mix.md): How a role's pool splits into Draup's junior, mid and senior experience bands (people and share in each), plus your own target level, with tenure and a clear call on which level is scarce.
 - [Is a balanced shortlist realistic here?](../../prompts/11-diverse-talent/slate-check.md): A feasibility check for a gender-balanced shortlist on one requisition: women's share of the qualified pool (inferred), the odds a typical slate meets your target, the longlist you would need, and which lever (experience band, titles, geography) helps most.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_account_id`, `visualize_current_org_experience`, `visualize_current_title_experience`, `get_talent_size_breakup_seniority_roles_v3`, `visualize_account`
-
-Status: **tested live**. Prompt id: `sourcing-approachability`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Recruiting and sourcing](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Recruiting and sourcing](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

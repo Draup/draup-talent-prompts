@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Triage my stalled reqs
 
@@ -15,11 +15,11 @@
 | Placeholder | Example |
 |---|---|
 | `[Stalled reqs]` | Data Engineer, Toronto, 10 yrs, CAD 125,000, 80 days; Product Manager, Toronto, 6 yrs, CAD 140,000, 65 days; Cyber Security Engineer, London, 5 yrs, GBP 70,000, 95 days |
-| `[Context (optional)]` | budget approvals take 2 weeks here |
+| `[Context]` | Optional: budget approvals take 2 weeks here |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my recruiting-operations lead. Use Draup for Talent for every fact.
@@ -71,7 +71,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-Triage my stalled reqs: [Role, place, years asked, budget, days open for each, up to 4]. Class each as pay-blocked, spec-blocked, market-hard or likely process, and rank by which one change unblocks fastest.
+Triage my stalled reqs: [Stalled reqs] (role, place, years asked, budget, days open; up to 4). Class each as pay-blocked, spec-blocked, market-hard or likely process, and rank by which one change unblocks fastest.
 ```
 
 </details>
@@ -110,15 +110,8 @@ For the likely-process reqs, check my funnel: [Funnel numbers].
 - [Recommend an offer range for a req](../../prompts/03-pay-benchmarks/offer-range.md): Floor, target and stretch base pay for one req or up to 5 at once, built from Draup's pay benchmark, the experience-band median and hiring difficulty, with a flag per req showing which offer needs approval first, and the risk at each point plus manager talking points when there is one req.
 - [Agency or direct for this role?](../../prompts/16-contingent-and-vendors/agency-or-direct.md): A Direct, Agency or Retained call for up to 3 open reqs in one place, each backed by Draup's 0–10 difficulty score, talent pool, the share of postings placed by staffing firms and market base pay, with the fee cost at your own fee rate.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `talent_dashboard_talent_hdi_analyze_roles`, `get_talent_size_compare_roles_v3`, `get_base_pay_compare_roles_v3`, `get_talent_size_breakup_seniority_roles_v3`
-
-Status: **tested live**. Prompt id: `difficulty-triage-stalled-reqs`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Hiring difficulty](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Hiring difficulty](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

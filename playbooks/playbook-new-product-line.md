@@ -1,16 +1,16 @@
-[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Glossary](../guides/glossary.md)
+[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Getting started](../guides/getting-started.md) · [Glossary](../guides/glossary.md)
 
 # Workforce plan for a new product line
 
 > **Goal:** Tell the business what team a new product line needs, where to put it, what it will cost and how to source each role, before budgets are set.
 
-**For:** Workforce Planner & People Analytics, CHRO & HR Leadership, HR Business Partner, L&D & Skills · **Time:** About 25–35 min · **Steps:** 6
+**For:** Workforce Planner & People Analytics, CHRO & HR Leadership, HR Business Partner · **Time:** About 25–35 min · **Steps:** 6
 
-**Step 0.** [Connect Draup for Talent](../guides/connect.md) and run [Tell your AI your hiring context](../prompts/00-start-here/about-me.md) so your assistant knows your hiring context. Then run the steps below in the same chat.
+**Step 0.** [Connect Draup for Talent](../guides/connect.md) and run [Tell your AI your hiring context](../prompts/00-start-here/about-me.md) so your assistant knows your hiring context. Then run the steps below in the same chat. If the work spans days or weeks, keep it in one Claude Project, or paste the answers you carry forward into the new chat.
 
 ## Step 1. Skills matrix for a cross-functional team
 
-For up to 4 roles in the planned team, shows the top skills employers ask for, what the roles share and what only one role carries. Use it to confirm the role mix with the business. Carry forward Draup's exact role names; for a role the business can't yet name, first run "Define a role from market data".
+For up to 4 roles in the planned team, shows the top skills employers ask for, what the roles share and what only one role carries. Use it to confirm the role mix with the business. Carry forward Draup's exact role names; for a role the business can't yet name, first run [Define a role from market data](../prompts/08-skills-and-roles/role-profile.md).
 
 Open the full prompt: [Skills matrix for a cross-functional team](../prompts/08-skills-and-roles/team-matrix.md)
 
@@ -65,7 +65,7 @@ Open the full prompt: [Build, buy or borrow a capability](../prompts/09-workforc
 Quick version:
 
 ```text
-Build, buy or borrow [Headcount needed] [Capability] in [Location]? Score buying (pool, growth, difficulty, pay), building (our bench or 2–3 adjacent roles: skill overlap, pay gap) and borrowing (our vendors for this work); recommend a mix.
+Build, buy or borrow [Headcount needed] [Capability (role)] in [Location]? Score buying (pool, growth, difficulty, pay), building (our bench or 2–3 adjacent roles: skill overlap, pay gap) and borrowing (our vendors for this work); recommend a mix.
 ```
 
 ## Step 6. Workforce plan memo for a new capability
@@ -86,4 +86,4 @@ A leadership-ready workforce memo for the new product line: confirmed role mix, 
 
 ---
 
-[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Glossary](../guides/glossary.md)
+[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Getting started](../guides/getting-started.md) · [Glossary](../guides/glossary.md)

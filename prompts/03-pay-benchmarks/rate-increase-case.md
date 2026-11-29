@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Build the case for higher rates
 
@@ -6,9 +6,9 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| Before a client or MSP rate renewal, or when a client asks you to freeze or cut rates. Use "Contract rates for a role" for a one-off quote with no history, "Contract rates across several cities" to compare markets, and "Contract rate card for a bid" to price many roles at once. | Total Rewards & Compensation, Recruiter & Sourcer, Talent Acquisition Leader, Staffing & RPO Firms | Staffing & RPO firms | 4–6 min | Pay & rewards, Hiring demand, Hiring difficulty |
+| Before a client or managed service provider (MSP) rate renewal, or when a client asks you to freeze or cut rates. Use "Contract rates for a role" for a one-off quote with no history, "Contract rates across several cities" to compare markets, and "Contract rate card for a bid" to price many roles at once. | Recruiter & Sourcer, Staffing & RPO Firms, Talent Acquisition Leader | Staffing & RPO firms | 4–6 min | Pay & rewards, Hiring demand, Hiring difficulty |
 
-**Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
+**Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Set up your staffing or RPO desk](../../prompts/00-start-here/agency-desk.md) once in the chat so your desks, the roles you place, your clients and your markets fill in automatically.
 
 ## 1. Fill in
 
@@ -18,12 +18,13 @@
 | `[Place]` | Houston |
 | `[Current rate]` | contractor pay USD 50 an hour |
 | `[Rate period]` | hourly (weekly for travel packages) |
-| `[Paid hours a year (optional)]` | 1,872 for 36-hour nursing weeks |
-| `[Client (optional)]` | northwindhealth.com |
+| `[Paid hours a year]` | Optional: 1,872 for 36-hour nursing weeks |
+| `[Client]` | Optional: northwindhealth.com |
+| `[Context]` | Optional: client wants rates frozen |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my staffing-firm pricing analyst for a client rate review. Use Draup for Talent for every fact.
@@ -75,7 +76,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-For [Role] in [Place], compare posted contract rates (last 6 months vs a year earlier) with our [Current rate]: how strong is the case for an increase, and does +3% or +6% hold our position?
+For [Role] in [Place], compare posted contract rates (last 6 months vs a year earlier) with our [Current rate] per [Rate period]: how strong is the case for an increase, and does +3% or +6% hold our position?
 ```
 
 </details>
@@ -114,15 +115,8 @@ Run "Contract rates across several cities" for this role to see whether the clie
 - [Contract rate card for a bid](../../prompts/16-contingent-and-vendors/rate-card.md): A bid-ready contract rate card for up to 10 roles in one place: Draup's market base pay turned into a pay basis per hour or day, floor, target and ceiling bill rates at your multipliers, optional rates by experience level, and a flag on every role whose pay data is too thin to price.
 - [Bill rate versus market pay](../../prompts/16-contingent-and-vendors/bill-rate-check.md): A check of up to 4 contractor bill rates against Draup's market base pay for the same roles in one location: the bill-to-pay ratio for each, a Lean, Mid or High band, and which rates to challenge or raise.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_account_id`, `suggestions_pay_rate`, `get_base_pay_compare_roles_v3`, `talent_demand_visualize_job_post_ym`, `talent_dashboard_talent_hdi_analyze_roles`, `talent_demand_visualize_verticals_v3`
-
-Status: **tested live**. Prompt id: `pay-rate-increase-case`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Pay benchmarks](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Pay benchmarks](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

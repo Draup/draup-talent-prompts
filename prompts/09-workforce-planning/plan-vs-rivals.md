@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Our hiring plan against rivals' hiring
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| When a hiring plan is close to final and leaders ask "will we stand out or get lost, and is anyone scaling faster than us?". Use "Who is hiring this role most" for a sourcing view of competing employers without your plan, and "Which rivals are growing in our city" for rivals' overall workforce growth from talent flow. | Workforce Planner & People Analytics, Talent Acquisition Leader, CHRO & HR Leadership | In-house HR & TA | 2–4 min | Hiring demand |
+| A hiring plan is close to final and leaders ask "will we stand out or get lost, and is anyone scaling faster than us?". Use "Who is hiring this role most" for a sourcing view of competing employers without your plan, and "Which rivals are growing in our city" for rivals' overall workforce growth from talent flow. | Workforce Planner & People Analytics, Talent Acquisition Leader, CHRO & HR Leadership | In-house HR & TA | 2–4 min | Hiring demand |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -16,11 +16,11 @@
 |---|---|
 | `[Hiring plan]` | Warehouse Associate \| Columbus, Ohio \| 300; Data Engineer \| Dallas \| 30 |
 | `[Rivals]` | lowes.com, bestbuy.com, walmart.com |
-| `[Context (optional)]` | we are Contoso Retail; the Columbus hires are for a new distribution centre |
+| `[Context]` | Optional: we are Contoso Retail; the Columbus hires are for a new distribution centre |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my competitive workforce analyst. Use Draup for Talent for every fact.
@@ -31,7 +31,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "we are Contoso Retail; the Columbus hires are for a new distribution centre"]
 
 STEPS
-1. Resolve every role and location. Find each rival by website; if the name returned is another organisation, a subsidiary or a fuzzy match, retry once by name, show both and ask me. First pass: 2 lines.
+1. Resolve every role and location. Find each rival by website; if the name returned is another organisation, a subsidiary or a loose name match, retry once by name, show both and ask me. First pass: 2 lines.
 2. Windows: window 2 = the 12 most recent complete months, window 1 = the 12 before.
 3. Per line, the top 15 employers posting for the role in the location in window 2, no job boards. Merge duplicates, flag likely staffing and IT-services or consulting firms by name (some carry no industry tag); the largest in-house poster is the market leader.
 4. Per line, the rivals' postings in one lookup per window, so rivals outside the top 15 still appear. A rival with no row has no matching postings: write 0 and say so.
@@ -68,7 +68,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-Compare my [Hiring plan: role | location | hires] with the top employers posting for each role and city, show how [Rivals]' postings changed over two 12-month windows, and flag where we'd be the most visible hirer.
+Compare my [Hiring plan] (role | location | hires) with the top employers posting for each role and city, show how [Rivals]' postings changed over two 12-month windows, and flag where we'd be the most visible hirer.
 ```
 
 </details>
@@ -106,15 +106,8 @@ Turn the comparison into a short note for the CHRO on where our plan will be mos
 - [Which rivals are growing in our city](../../prompts/05-talent-competitors/city-race.md): For one metro, a ranking of up to 5 companies (rivals plus you) by net talent gain over the latest tracked year, with local hires, exits, growth and attrition rates, so you know who is building up and who is losing people you could hire.
 - [Who is hiring this role most](../../prompts/06-hiring-demand/top-hirers.md): A ranked list of the employers posting most for one role in one market, split into companies hiring for themselves, IT-services and consulting firms, and staffing firms, with each one's share of postings, change on the previous window and a New / Ramping / Steady / Slowing label.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_account_id`, `talent_demand_top_companies_v3`
-
-Status: **tested live**. Prompt id: `planning-plan-vs-rivals`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Workforce planning](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Workforce planning](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

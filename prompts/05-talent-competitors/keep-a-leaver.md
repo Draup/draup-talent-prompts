@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Keep an employee leaving for a rival
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| When an employee (or their manager) tells you they plan to leave for a named employer, and you have a day or two to decide what to do. Use "Counter a competing offer" for a candidate who has not joined yet, "Is a rival targeting our team?" if several people are leaving for the same company, and "Does brand explain losing people to rivals?" for the brand picture across all your leavers. | HR Business Partner, Total Rewards & Compensation | In-house HR & TA | 4–6 min | Pay & rewards, Talent flow, Employer brand, Company workforce |
+| An employee (or their manager) tells you they plan to leave for a named employer, and you have a day or two to decide what to do. Use "Counter a competing offer" for a candidate who has not joined yet, "Is a rival targeting our team?" if several people are leaving for the same company, and "Does brand explain losing people to rivals?" for the brand picture across all your leavers. | HR Business Partner, Total Rewards & Compensation | In-house HR & TA | 4–6 min | Pay & rewards, Talent flow, Employer brand, Company workforce |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -21,13 +21,13 @@
 | `[Years of experience]` | 6 |
 | `[Current base]` | INR 2,600,000 |
 | `[Destination employer]` | microsoft.com |
-| `[Their offer (optional)]` | INR 3,300,000 |
+| `[Their offer]` | Optional: INR 3,300,000 |
 | `[Criticality]` | High: leads the payments platform rewrite |
-| `[Our band maximum (optional)]` | INR 3,200,000 |
+| `[Our band maximum]` | Optional: INR 3,200,000 |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my retention adviser. Use Draup for Talent for every fact.
@@ -89,7 +89,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-[Employee code], a [Role] in [City] with [Years] years on [Current base], is leaving for [Destination]. From Draup pay, job moves and brand scores, should we counter, retain without a counter or let go? Give three talking points.
+[Employee code], a [Role] in [City] with [Years of experience] years on [Current base], is leaving for [Destination employer]. From Draup pay, job moves and brand scores, should we counter, retain without a counter or let go? Give three talking points.
 ```
 
 </details>
@@ -128,15 +128,8 @@ Draft a one-paragraph note to the business leader explaining the call, with no p
 - [Counter a competing offer](../../prompts/03-pay-benchmarks/counter-offer.md): A clear match, beat, escalate or hold recommendation when a candidate names a rival offer, placing the rival's figure against Draup's experience-band median, that employer's reported pay for the role (with salary count), hiring difficulty and your band.
 - [Does brand explain losing people to rivals?](../../prompts/10-employer-brand/attrition-rival.md): Whether employer brand plausibly explains the people you lose to your top destination employers: the moves in and out, the themes where each destination outscores you, and the retention fix those themes point to.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `extract_entities`, `search_talent_entities_v3`, `get_base_pay_compare_roles_v3`, `get_talent_base_pay_by_companies_roles`, `accounts_talent_flow_insights_companies_v3`, `accounts_talent_flow_top_metrics_v3`, `Account_Candidate_Attraction`
-
-Status: **tested live**. Prompt id: `rivals-keep-a-leaver`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Talent competitors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Talent competitors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

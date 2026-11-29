@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Is this layoff rumour real?
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| When a forum post, social claim or candidate rumour about cuts at a rival lands and someone asks whether to act. Use "Turn a news item into actions" instead once the news is confirmed, and "Talent news on one company" for the full 90-day picture of the company. | Talent Acquisition Leader, Recruiter & Sourcer, CHRO & HR Leadership | Everyone | 2–4 min | News signals, Company workforce |
+| A forum post, social claim or candidate rumour about cuts at a rival lands and someone asks whether to act. Use "Turn a news item into actions" instead once the news is confirmed, and "Talent news on one company" for the full 90-day picture of the company. | Talent Acquisition Leader, Recruiter & Sourcer, CHRO & HR Leadership | Everyone | 2–4 min | News signals, Company workforce |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -14,22 +14,22 @@
 
 | Placeholder | Example |
 |---|---|
-| `[Claim]` | Anonymous post claims deep cuts in a rival's platform engineering teams early next year |
+| `[Claim]` | Anonymous post claims cuts in a rival's platform engineering teams |
 | `[Company]` | microsoft.com |
-| `[Function or team (optional)]` | ER&D |
-| `[Place (optional)]` | Seattle |
-| `[Window (optional)]` | last 30 days |
-| `[Context (optional)]` | we hire platform engineers in Seattle |
+| `[Function or team]` | Optional: ER&D |
+| `[Place]` | Optional: Seattle |
+| `[Window]` | Optional: last 30 days |
+| `[Context]` | Optional: we hire platform engineers in Seattle |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my talent-intelligence fact-checker. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Claim: [paste it, e.g. "Anonymous post claims deep cuts in a rival's platform engineering teams early next year"]
+- Claim: [paste it, e.g. "Anonymous post claims cuts in a rival's platform engineering teams"]
 - Company: [website, e.g. microsoft.com]
 - Function or team (optional): [e.g. ER&D (engineering and research), Sales & Marketing; default all]
 - Place (optional): [a metro or country, e.g. Seattle; default all locations]
@@ -77,7 +77,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-Check this layoff claim with Draup: [Claim] at [Company]. Sort the evidence by source, check for a company statement and the hiring trend in [Function] in [Place], give a verdict and what would settle it.
+Check this layoff claim with Draup: [Claim] at [Company]. Sort the evidence by source, check for a company statement and the hiring trend in [Function or team] in [Place], give a verdict and what would settle it.
 ```
 
 </details>
@@ -115,15 +115,8 @@ Draft a two-line note for hiring managers on what we know and don't know. Check 
 - [Talent affected by recent layoffs](../../prompts/07-recruiting-and-sourcing/layoff-talent.md): Recent job cuts in your country, city or industry that touch your role, deduplicated, with jobs cut as reported, functions and sites, when the affected people are likely to be free (now, within weeks, after consultation or phased) with a recheck date, and how many people in your role work at each cutting company there, so you can time outreach without lists of individuals.
 - [Where a rival's leavers go](../../prompts/05-talent-competitors/leaver-destinations.md): The companies a rival's people moved to over the latest tracked year, how many came to you and your rank, who is out-recruiting you for them, and any layoff news that widens the pool.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `extract_entities`, `get_signal_news_v3`, `accounts_hiring_timeline_v3`
-
-Status: **tested live**. Prompt id: `signals-rumour-check`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Talent signals](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Talent signals](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

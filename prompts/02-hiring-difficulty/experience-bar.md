@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Will lowering the experience bar help?
 
@@ -16,13 +16,13 @@
 |---|---|
 | `[Role]` | Cyber Security Engineer |
 | `[Place]` | Washington DC |
-| `[Current minimum experience]` | 8 years |
-| `[Proposed minimum experience]` | 5 years |
-| `[Context (optional)]` | the manager wants someone who can lead incident response on day one |
+| `[Current minimum experience]` | 8 |
+| `[Proposed minimum experience]` | 5 |
+| `[Context]` | Optional: the manager wants someone who can lead incident response on day one |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my talent-market analyst. Use Draup for Talent for every fact.
@@ -75,7 +75,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-For [Role] in [Place], how much bigger is the talent pool at [Proposed minimum]+ years than at [Current minimum]+? What minimum do local postings ask for, and what's the modelled pay difference? Verdict: lower, consider or keep.
+For [Role] in [Place], how much bigger is the talent pool at [Proposed minimum experience]+ years than at [Current minimum experience]+? What minimum do local postings ask for, and what's the modelled pay difference? Verdict: lower, consider or keep.
 ```
 
 </details>
@@ -113,15 +113,8 @@ Which employers post the most for this role here, and what experience do they as
 - [Hire junior and train, or experienced?](../../prompts/09-workforce-planning/junior-or-experienced.md): An experience-mix recommendation for one role in one location: how the talent pool splits by years of experience, the pool size and modelled base pay for junior, mid and senior bands, what experience job postings ask for, and the annual base cost of the mix.
 - [How much experience postings ask for](../../prompts/06-hiring-demand/experience-bar.md): The experience bar for one role in up to 3 markets: median years required, the share of postings open to 0–2 years, the 3–5 and 6+ year shares, how many postings state a requirement, and how your hiring manager's ask compares.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `talent_dashboard_talent_hdi_analyze_roles`, `get_yoe_filter_options_v3`, `get_talent_size_compare_roles_v3`, `talent_demand_visualize_min_experience`, `get_base_pay_by_role_locations`
-
-Status: **tested live**. Prompt id: `difficulty-experience-bar`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Hiring difficulty](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Hiring difficulty](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

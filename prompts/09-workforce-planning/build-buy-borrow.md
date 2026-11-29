@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Build, buy or borrow a capability
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| When a business unit asks for a new capability (for example 40 site reliability engineers) and you must decide how to source it before headcount is approved. Use "Contract or full-time for this role?" when the sourcing route is settled and you only need the employment mix for a fixed headcount, and "Map our shift to future roles" when several of today's roles could feed several future roles. | Workforce Planner & People Analytics, HR Business Partner, CHRO & HR Leadership | In-house HR & TA | 4–6 min | Talent supply, Hiring difficulty, Pay & rewards, Roles & skills, Vendors & contingent |
+| A business unit asks for a new capability (for example 40 site reliability engineers) and you must decide how to source it before headcount is approved. Use "Contract or full-time for this role?" when the sourcing route is settled and you only need the employment mix for a fixed headcount, and "Map our shift to future roles" when several of today's roles could feed several future roles. | Workforce Planner & People Analytics, HR Business Partner, CHRO & HR Leadership | In-house HR & TA | 4–6 min | Talent supply, Hiring difficulty, Pay & rewards, Roles & skills, Vendors & contingent |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -18,12 +18,12 @@
 | `[Location]` | Hyderabad |
 | `[Headcount needed]` | 40 in 12 months |
 | `[Our company website]` | northwindhealth.com |
-| `[Adjacent roles (optional)]` | DevOps Engineer, Cloud Engineer |
-| `[Context (optional)]` | we have 25 DevOps engineers in Hyderabad today |
+| `[Adjacent roles]` | Optional: DevOps Engineer, Cloud Engineer |
+| `[Context]` | Optional: we have 25 DevOps engineers in Hyderabad today |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my strategic workforce planner. Use Draup for Talent for every fact.
@@ -37,7 +37,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "25 DevOps engineers in Hyderabad"]
 
 STEPS
-1. Resolve the role, location and adjacent roles. Find our company by website and check it is the company I meant; if it is another organisation, a subsidiary or a fuzzy match, retry by name, show both and ask me.
+1. Resolve the role, location and adjacent roles. Find our company by website and check it is the company I meant; if it is another organisation, a subsidiary or a loose name match, retry by name, show both and ask me.
 2. Buy: pull the role's talent size (95% range, growth per year), difficulty with drivers and base pay (median, 10th–90th percentile, confidence, salaries) in the location.
 3. Build: use the adjacent roles I named, else roles my Context says we employ, else the 2 closest of Draup's related roles (skip ERP and sales roles). Pull the same size, difficulty and pay, and compare each with the target's top 15 skills from Draup's skill list (not the role description): shared and missing.
 4. Borrow: resolve the nearest workload to Draup's exact workload name first (e.g. "Artificial Intelligence & Data Science", not "Artificial Intelligence"; a near-miss name returns no vendors rather than an error), then list our company's vendors active in it, sorted by engagements yourself: vendor, engagements, delivery locations, relationship type. If our company isn't in Draup, rate Borrow "not checked".
@@ -74,7 +74,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-Build, buy or borrow [Headcount needed] [Capability] in [Location]? Score buying (pool, growth, difficulty, pay), building (our bench or 2–3 adjacent roles: skill overlap, pay gap) and borrowing (our vendors for this work); recommend a mix.
+Build, buy or borrow [Headcount needed] [Capability (role)] in [Location]? Score buying (pool, growth, difficulty, pay), building (our bench or 2–3 adjacent roles: skill overlap, pay gap) and borrowing (our vendors for this work); recommend a mix.
 ```
 
 </details>
@@ -112,15 +112,8 @@ Turn the scorecard into a one-page decision memo for [Business leader] with the 
 - [Workforce plan memo for a new capability](../../prompts/17-executive-briefings/new-capability-memo.md): A leadership memo for standing up a new capability in one location: the role mix, how big and how contested each pool is, a build-buy-borrow route per role, the annual base-pay budget (median and a 90th-percentile case for contested roles), a quarter-by-quarter hiring plan and the headcount ask.
 - [Build or buy each skill](../../prompts/08-skills-and-roles/build-or-buy.md): A build, buy or borrow call for each of up to 4 skills in one role and place, based on how much of the role's talent pool already lists the skill, how often job postings ask for it and whether that demand is rising.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_account_id`, `get_talent_size_compare_roles_v3`, `talent_dashboard_talent_hdi_analyze_roles`, `get_base_pay_compare_roles_v3`, `role_description_v3`, `get_core_skill_filter_options_v3`, `get_outsourcing_engagement_details`
-
-Status: **tested live**. Prompt id: `planning-build-buy-borrow`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Workforce planning](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Workforce planning](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

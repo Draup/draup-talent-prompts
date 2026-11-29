@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Pay range for one role and city
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| You need one set of numbers to quote, file or sanity-check: a new req, a band review, a hiring manager who says the market is higher. Use "Recommend an offer range for a req" when you need offer points for a specific candidate, "Pay by years of experience" when seniority matters more than the overall range, and "Price a role we've never hired" when the title is new and Draup's own figure may be thin. | Total Rewards & Compensation, Recruiter & Sourcer, Talent Acquisition Leader | Everyone | 1–2 min | Pay & rewards |
+| You need one set of numbers to quote, file or sanity-check: a new req, a band review, a hiring manager who says the market is higher. Use "Recommend an offer range for a req" when you need offer points for a specific candidate, "Pay by years of experience" when seniority matters more than the overall range, and "Price a role we've never hired" when the title is new and Draup's own figure may be thin. | Total Rewards & Compensation, Recruiter & Sourcer, Talent Acquisition Leader, Staffing & RPO Firms | Everyone | 1–2 min | Pay & rewards |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -16,12 +16,12 @@
 |---|---|
 | `[Role]` | Data Scientist |
 | `[City]` | Dublin |
-| `[Peer roles (optional)]` | Data Analyst, Machine Learning Engineer |
-| `[Context (optional)]` | our band midpoint for this role is EUR 72,000 |
+| `[Peer roles]` | Optional: Data Analyst, Machine Learning Engineer |
+| `[Context]` | Optional: our band midpoint for this role is EUR 72,000 |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my compensation analyst. Use Draup for Talent for every fact.
@@ -108,15 +108,8 @@ Write a three-line pay note for the hiring manager with the median, the range an
 - [Junior pay benchmark](../../prompts/12-campus-and-early-careers/junior-pay.md): Draup's modelled base pay for 0–2 years' experience next to the all-experience median and range, for up to 4 roles in one place or one role in up to 5 places, with a clear flag where no junior estimate exists.
 - [Intake meeting brief for a new req](../../prompts/07-recruiting-and-sourcing/intake-brief.md): A one-page intake brief, for you or ready to forward to the hiring manager: what the role is, how big the local pool is (and how much of it fits the experience ask), how hard it is to hire, the pay band against your budget, who you'll compete with, how each of the manager's asks compares with the market, and three trade-offs to agree.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_base_pay_compare_roles_v3`, `get_base_pay`
-
-Status: **tested live**. Prompt id: `pay-range-one-city`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Pay benchmarks](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Pay benchmarks](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

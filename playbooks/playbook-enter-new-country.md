@@ -1,4 +1,4 @@
-[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Glossary](../guides/glossary.md)
+[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Getting started](../guides/getting-started.md) · [Glossary](../guides/glossary.md)
 
 # Set up in a new country
 
@@ -6,7 +6,7 @@
 
 **For:** Location Strategy & GCC, CHRO & HR Leadership, Workforce Planner & People Analytics, Total Rewards & Compensation · **Time:** About 25–35 min · **Steps:** 6
 
-**Step 0.** [Connect Draup for Talent](../guides/connect.md) and run [Tell your AI your hiring context](../prompts/00-start-here/about-me.md) so your assistant knows your hiring context. Then run the steps below in the same chat.
+**Step 0.** [Connect Draup for Talent](../guides/connect.md) and run [Tell your AI your hiring context](../prompts/00-start-here/about-me.md) so your assistant knows your hiring context. Then run the steps below in the same chat. If the work spans days or weeks, keep it in one Claude Project, or paste the answers you carry forward into the new chat.
 
 ## Step 1. Country risk screen
 
@@ -58,7 +58,7 @@ For [Role] in [Countries], which benefits do job postings (last 12 months) name 
 
 ## Step 5. Who could build our centre for us?
 
-Run it if a partner-led or build-operate-transfer start is on the table; skip it otherwise. It lists IT-services and outsourcing firms that could build the centre for you, with their local workforce and fit.
+Run it if a partner-led or build-operate-transfer start is on the table; skip it otherwise. Run it for the leading metro from step 2. It lists IT-services and outsourcing firms that could build the centre for you, with their local workforce and fit.
 
 Open the full prompt: [Who could build our centre for us?](../prompts/04-location-strategy/build-partners.md)
 
@@ -70,7 +70,7 @@ Which IT- or engineering-services firms could build a centre for us in [City]? C
 
 ## Step 6. Talent brief for entering a new country
 
-Pulls it together into a one-page verdict for up to 4 roles: pool, difficulty, pay, where people are, who you'd compete with, labour basics and recent news. Once leadership says go, use "Location decision memo" to choose between the metros from step 2.
+Pulls it together into a one-page verdict for up to 4 roles: pool, difficulty, pay, where people are, who you'd compete with, labour basics and recent news. Once leadership says go, run the "Choose a city for a new hub" playbook with the metros from step 2.
 
 Open the full prompt: [Talent brief for entering a new country](../prompts/17-executive-briefings/country-entry-brief.md)
 
@@ -86,4 +86,4 @@ A one-page country-entry verdict with role-by-role staffing ratings, the leading
 
 ---
 
-[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Glossary](../guides/glossary.md)
+[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Getting started](../guides/getting-started.md) · [Glossary](../guides/glossary.md)

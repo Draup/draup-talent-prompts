@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Which employers to market a candidate to
 
@@ -8,20 +8,20 @@
 |---|---|---|---|---|
 | You have a strong candidate or a consultant coming off assignment and want to market them to employers (a most-placeable-candidate or bench-placement push). Use "Find clients for my staffing desk" for desk-level business development across the roles you place, and "Client and candidate map for one role" to work clients and candidate sources for one role at once. | Recruiter & Sourcer, Talent Acquisition Leader, Staffing & RPO Firms | Staffing & RPO firms | 4–6 min | Hiring demand, Hiring difficulty, Roles & skills |
 
-**Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
+**Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Set up your staffing or RPO desk](../../prompts/00-start-here/agency-desk.md) once in the chat so your desks, the roles you place, your clients and your markets fill in automatically.
 
 ## 1. Fill in
 
 | Placeholder | Example |
 |---|---|
 | `[Candidate profiles]` | C1 \| Data Engineer \| Snowflake, Python, dbt \| Atlanta \| 7 years |
-| `[Do not approach (optional)]` | C1: Fabrikam Manufacturing (current employer) |
-| `[Our clients (optional)]` | Northwind Health, Contoso Retail |
-| `[Context (optional)]` | C1 open to hybrid, not to relocation |
+| `[Do not approach]` | Optional: C1: Fabrikam Manufacturing (current employer) |
+| `[Our clients]` | Optional: Northwind Health, Contoso Retail |
+| `[Context]` | Optional: C1 open to hybrid, not to relocation |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my candidate-marketing analyst at a staffing firm. Use Draup for Talent for every fact.
@@ -103,18 +103,11 @@ Run "Client hiring brief for a staffing pitch" for the top Ramping employer that
 
 - [Client and candidate map for one role](../../prompts/07-recruiting-and-sourcing/client-candidate-map.md): One page for a staffing or RPO firm: the employers posting most for a role in a city (client leads) next to the employers holding the most people (candidate sources), with overlaps, your own clients and staffing competitors flagged.
 - [Candidate pitch versus target employers](../../prompts/07-recruiting-and-sourcing/pitch-angles.md): Three pitch lines per target employer, built from where its employees rate it weakest and where your company scores better or has a real strength, plus a check of your pay range against the local market band.
-- [Find clients for my staffing desk](../../prompts/16-contingent-and-vendors/agency-prospects.md): A ranked prospect list for a staffing or search desk: employers posting most for the roles you place in your territory, their demand growth, how hard the roles are to fill, and which rival agencies already supply them.
+- [Find clients for my staffing desk](../../prompts/16-contingent-and-vendors/agency-prospects.md): A ranked prospect list for a staffing or search desk: employers posting most for the roles you place in your market, their demand growth, how hard the roles are to fill, and which rival agencies already supply them.
 - [Who is hiring this role most](../../prompts/06-hiring-demand/top-hirers.md): A ranked list of the employers posting most for one role in one market, split into companies hiring for themselves, IT-services and consulting firms, and staffing firms, with each one's share of postings, change on the previous window and a New / Ramping / Steady / Slowing label.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `talent_demand_top_companies_v3`, `talent_dashboard_talent_hdi_analyze_roles`
-
-Status: **tested live**. Prompt id: `sourcing-market-candidate`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Recruiting and sourcing](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Recruiting and sourcing](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

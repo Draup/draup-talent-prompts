@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Track our critical pools quarter on quarter
 
@@ -15,12 +15,12 @@
 | Placeholder | Example |
 |---|---|
 | `[Pools to track]` | Data Engineer in Lisbon; Data Scientist in Lisbon; Cyber Security Engineer in Pune; Data Engineer in Poland |
-| `[Last quarter's figures (optional)]` | Data Engineer, Lisbon: 2,400 (2,270–2,530), 9.1%/yr, 30 Aug |
-| `[Context (optional)]` | Northwind Health reviews its Lisbon and Pune hubs every quarter |
+| `[Last quarter's figures]` | Optional: Data Engineer, Lisbon: 2,400 (2,270–2,530), 9.1%/yr, 30 Aug |
+| `[Context]` | Optional: Northwind Health reviews its Lisbon and Pune hubs every quarter |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my workforce-planning analyst. Use Draup for Talent for every fact.
@@ -110,15 +110,8 @@ Turn this into a five-line note for our quarterly workforce review.
 - [Quarterly representation snapshot for key roles](../../prompts/11-diverse-talent/quarterly-snapshot.md): One table of women's share (inferred) for up to 4 key roles in 1–2 sites, with movement since last quarter and your own figures against the market, ready for a DEI council pack.
 - [Critical-role risk register](../../prompts/09-workforce-planning/critical-role-risk.md): A scored risk register for up to 6 critical roles in one location: hiring difficulty, pool depth, supply growth, pay and which employers post for them, combined with your own bench and attrition (if you paste them) into Red/Amber/Green with one mitigation per role.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_talent_size_compare_roles_v3`
-
-Status: **tested live**. Prompt id: `supply-quarterly-tracker`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Talent supply](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Talent supply](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

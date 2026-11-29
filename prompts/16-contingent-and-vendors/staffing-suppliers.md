@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Staffing suppliers a company uses
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| When you review your contingent-labour supplier base, benchmark a peer's, or (for agencies) see who already supplies a target. Use "Which vendors a company uses" for every vendor type including IT-services firms, "Vet a staffing, RPO or IT vendor" to check one firm in depth, "How much hiring runs through agencies" for agencies active in a job market rather than at one company, and "How much contract labour a company uses" for evidence of contract hiring in its postings. | Workforce Planner & People Analytics, Talent Acquisition Leader, CHRO & HR Leadership | Everyone | 4–6 min | Vendors & contingent, Company workforce |
+| You review your contingent-labour supplier base, benchmark a peer's, or (for agencies) see who already supplies a target. Use "Which vendors a company uses" for every vendor type including IT-services firms, "Vet a staffing, RPO or IT vendor" to check one firm in depth, "How much hiring runs through agencies" for agencies active in a job market rather than at one company, and "How much contract labour a company uses" for evidence of contract hiring in its postings. | Workforce Planner & People Analytics, Talent Acquisition Leader, CHRO & HR Leadership | Everyone | 4–6 min | Vendors & contingent, Company workforce |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -15,14 +15,14 @@
 | Placeholder | Example |
 |---|---|
 | `[Company]` | jpmorganchase.com |
-| `[Our supplier list (optional)]` | Randstad, Kforce, Insight Global |
-| `[Delivery city (optional)]` | Hyderabad |
+| `[Our supplier list]` | Optional: Randstad, Kforce, Insight Global |
+| `[Delivery city]` | Optional: Hyderabad |
 | `[Our firm (optional, agencies)]` | Tailspin Talent Partners |
-| `[Context (optional)]` | moving contractors to a managed-service provider next year |
+| `[Context]` | Optional: moving contractors to a managed-service provider next year |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my contingent-workforce analyst. Use Draup for Talent for every fact.
@@ -35,7 +35,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "moving contractors to a managed-service provider next year"]
 
 STEPS
-1. Find the company by website and check it is the company I meant (no match, a different organisation, a subsidiary or an AI-suggested look-alike: retry once by name, show both and ask me). Resolve the delivery city to Draup's location name.
+1. Find the company by website and check it is the company I meant (no match, a different organisation, a subsidiary or a similar-sounding company Draup suggests: retry once by name, show both and ask me). Resolve the delivery city to Draup's location name.
 2. Pull the company's total active vendor engagements from its directory profile.
 3. Recruiting vendors: pull its vendors in Talent Acquisition ranked by engagement count, largest first (up to 25; if rows come back alphabetical, sort them yourself), plus the total vendor count.
 4. Largest vendors overall: pull its whole vendor list ranked by engagements, top 25.
@@ -115,15 +115,8 @@ Which managed-service or vendor-management providers run contingent programmes a
 - [How much hiring runs through agencies](../../prompts/06-hiring-demand/agency-share.md): The share of postings placed by staffing and recruitment firms for up to 4 roles in one market (or one role in up to 4 markets), this year vs last, with the agencies behind it, untagged posters that look like agencies and, optionally, each rival agency's trend and key clients.
 - [Client hiring brief for a staffing pitch](../../prompts/13-company-workforce/client-brief.md): An account brief on a target client for a staffing, project RPO or full RPO pitch: hiring volume and the roles that match what you place, momentum and hiring metros, the recruiting vendors already there and how fragmented they are, contingent workforce, a dated why-now and a fit rating; for RPO, seasonal peaks, talent-acquisition leader changes and the pitch angle.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `extract_entities`, `get_universe_companies_v3`, `get_outsourcing_engagement_details`
-
-Status: **tested live**. Prompt id: `vendors-staffing-suppliers`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Contingent workforce and vendors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Contingent workforce and vendors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

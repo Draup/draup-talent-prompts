@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Career ladder for a job family
 
@@ -16,11 +16,11 @@
 |---|---|
 | `[Anchor role]` | Financial Analyst |
 | `[Location]` | London |
-| `[Roles to include (optional)]` | FP&A Analyst, Finance Business Partner, FP&A Manager, FP&A Director |
+| `[Roles to include]` | Optional: FP&A Analyst, Finance Business Partner, FP&A Manager, FP&A Director |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my job-architecture and career-pathing analyst. Use Draup for Talent for every fact.
@@ -107,15 +107,8 @@ Which skills from the top rung are rising in postings? Run "Rising and fading sk
 - [Draft pay ranges for a job family](../../prompts/03-pay-benchmarks/range-grid.md): A draft salary-range grid (minimum, midpoint, maximum) for up to 4 roles × 3 experience levels in up to 2 places, built from Draup's experience-level medians, with floored or flat levels flagged, policy steps labelled and the range spread stated.
 - [Which of these roles pays more](../../prompts/03-pay-benchmarks/compare-roles.md): Up to 10 roles ranked by median base pay in one city or country, with ranges, confidence, salaries behind each and the gap to a reference role, ready for levelling, internal moves or reskilling pay jumps.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `role_description_v3`, `get_base_pay_compare_roles_v3`, `talent_demand_visualize_min_experience`, `talent_demand_visualize_core_skills_v3`
-
-Status: **tested live**. Prompt id: `skills-career-ladder`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Skills and job architecture](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Skills and job architecture](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

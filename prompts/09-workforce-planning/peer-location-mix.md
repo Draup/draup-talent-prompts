@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Peer location mix for one function
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| When you set the location mix in a multi-year workforce plan (for example how much of technology should sit in India or Poland by 2029) and leadership asks what comparable companies do. Use "Where a company's people are, by country" for every function at one company, "Is a company moving work offshore?" to test one peer's offshoring with news and postings, and "How fast are peers growing this function?" for how fast a function grows rather than where it sits. | Workforce Planner & People Analytics, Location Strategy & GCC, CHRO & HR Leadership, HR Business Partner | In-house HR & TA | 4–6 min | Talent flow, Company workforce |
+| You set the location mix in a multi-year workforce plan (for example how much of technology should sit in India or Poland by 2029) and leadership asks what comparable companies do. Use "Where a company's people are, by country" for every function at one company, "Is a company moving work offshore?" to test one peer's offshoring with news and postings, and "How fast are peers growing this function?" for how fast a function grows rather than where it sits. | Workforce Planner & People Analytics, Location Strategy & GCC, CHRO & HR Leadership, HR Business Partner | In-house HR & TA | 4–6 min | Talent flow, Company workforce |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -18,12 +18,12 @@
 | `[Peers]` | hsbc.com, sc.com |
 | `[Function]` | technology (software development and technology management) |
 | `[Countries to test]` | India, Poland |
-| `[Our target (optional)]` | 60% of technology in India and Poland by 2029 |
-| `[Context (optional)]` | our HR system shows 38% of technology staff in India today |
+| `[Our target]` | Optional: 60% of technology in India and Poland by 2029 |
+| `[Context]` | Optional: our HR system shows 38% of technology staff in India today |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my workforce-location benchmarker. Use Draup for Talent for every fact.
@@ -37,7 +37,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "38% of our technology staff are in India"]
 
 STEPS (first pass: 3 companies × 1 country or 2 × 2, about 13 lookups; then offer the rest)
-1. Find each company by website; if the match is another organisation, a subsidiary or fuzzy, retry by name, show both and ask me. Use the parent; if ours isn't in Draup, compare the peers with my target.
+1. Find each company by website; if the match is another organisation, a subsidiary or a loose name match, retry by name, show both and ask me. Use the parent; if ours isn't in Draup, compare the peers with my target.
 2. Map the function to 1–3 exact job-family names: list the families Draup tracks at the first peer and search family names for the function's words (e.g. technology → Software Developers, Software & Technology Management). Use the same set everywhere; say which.
 3. Per company: people Draup tracks in the function worldwide, monthly, over the 24 months ending about 3 months ago (one lookup); then the same per tested country (one lookup each). Share = country ÷ worldwide, same month, at start and end; change in points.
 4. Per company: the function's hires by metro in the latest 12 months, all metros up to 100 (one lookup; if more exist, say so). Group metros by country (the last part of each name); hires share = the country's hires ÷ all hires returned.
@@ -71,7 +71,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-For [our company] and up to two peers [websites], show what share of the [function] workforce sits in [countries] now vs 24 months ago, where each hired it last year, and our gap to the peer median.
+For [Our company website] and [Peers], show what share of the [Function] workforce sits in [Countries to test] now vs 24 months ago, where each hired it last year, and our gap to the peer median.
 ```
 
 </details>
@@ -114,15 +114,8 @@ Run "Which cities can absorb our hiring?" for the country where our gap to peers
 - [Is a company moving work offshore?](../../prompts/13-company-workforce/offshore-shift.md): Whether a company's hiring is shifting from its home country to offshore countries: each country's share of hires and postings across two windows, changes in people tracked, dated centre-opening and job-cut news, and a verdict with what it means for you.
 - [Which cities can absorb our hiring?](../../prompts/09-workforce-planning/cities-absorb.md): A ranked shortlist of up to 5 cities in a country that could absorb your planned hires for one role, scored on talent pool, supply growth, hiring difficulty and median base pay, with your plan as a share of each pool and a suggested split.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `get_talent_flow_job_family_suggestions`, `accounts_talent_flow_workforce_trends_v3`, `accounts_talent_flow_insights_locations_v3`
-
-Status: **tested live**. Prompt id: `planning-peer-location-mix`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Workforce planning](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Workforce planning](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

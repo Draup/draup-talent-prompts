@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # How an industry's hiring mix is shifting
 
@@ -16,12 +16,12 @@
 |---|---|
 | `[Industry]` | Semiconductor |
 | `[Country]` | United States of America |
-| `[Our hiring mix (optional)]` | last year: 55% engineering, 15% manufacturing, 10% sales and marketing, 20% other |
-| `[Context (optional)]` | we are Fabrikam Manufacturing, adding a chip-packaging line next year |
+| `[Our hiring mix]` | Optional: last year: 55% engineering, 15% manufacturing, 10% sales and marketing, 20% other |
+| `[Context]` | Optional: we are Fabrikam Manufacturing, adding a chip-packaging line next year |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my workforce-planning analyst. Use Draup for Talent for every fact.
@@ -105,15 +105,8 @@ Write a short paragraph for our CFO explaining the industry's mix shift and our 
 - [How a company's job mix is shifting](../../prompts/13-company-workforce/job-mix.md): Which job families at a company gained or lost share of its workforce over 24 months, measured against the company's own growth, with a check against what its postings say now, so you can see (for example) operations shrinking while technology and data grow.
 - [Most in-demand roles in a market](../../prompts/06-hiring-demand/hot-roles.md): What a city, country or industry is hiring for: departments ranked by postings with change on last year, the top roles inside the biggest and fastest-growing departments, and the largest employers posting there.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`extract_entities`, `talent_demand_top_business_function_v3`, `talent_demand_visualize_workloads_v3`, `talent_demand_visualize_job_title_v3`
-
-Status: **tested live**. Prompt id: `industry-hiring-mix`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Industry talent outlook](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Industry talent outlook](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

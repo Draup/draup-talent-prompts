@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Most requested certifications for a role
 
@@ -16,12 +16,12 @@
 |---|---|
 | `[Role]` | Project Manager |
 | `[Market]` | Toronto |
-| `[Compare with (optional)]` | London |
-| `[Context (optional)]` | deciding whether to keep PMP as a must-have |
+| `[Compare with]` | Optional: London |
+| `[Context]` | Optional: deciding whether to keep PMP as a must-have |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my credentials analyst. Use Draup for Talent for every fact.
@@ -111,15 +111,8 @@ Suggest a certification-sponsorship shortlist for our team based on these result
 - [Which certifications to fund](../../prompts/08-skills-and-roles/certifications-to-fund.md): A shortlist of certifications to fund for a team, ranked by how often employers ask for them in postings and how rare they are among people already in the role, so budget goes where hiring is hardest.
 - [Credential stack for a role](../../prompts/07-recruiting-and-sourcing/credential-stack.md): The certifications employers ask for in postings next to the ones people in the role actually hold, merged and ranked, so you know which to filter on, which to make nice-to-have, and which shrink the pool.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `talent_demand_top_certifications`, `talent_demand_visualize_verticals_v3`
-
-Status: **tested live**. Prompt id: `demand-certifications`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Hiring demand](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Hiring demand](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # AI skills asked for in my roles
 
@@ -16,12 +16,12 @@
 |---|---|
 | `[Roles]` | Data Engineer, Software Development Engineer, DevOps Engineer |
 | `[Market]` | Toronto |
-| `[AI terms (optional)]` | Generative AI, GenAI, LLM, Large Language Model, Machine Learning, Artificial Intelligence, Agentic |
-| `[Context (optional)]` | we are rewriting our engineering job ads for 2027 |
+| `[AI terms]` | Optional: Generative AI, GenAI, LLM, Large Language Model, Machine Learning, Artificial Intelligence, Agentic |
+| `[Context]` | Optional: we are rewriting our engineering job ads for 2027 |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my skills-market analyst. Use Draup for Talent for every fact.
@@ -111,15 +111,8 @@ Run the same roles in a second market and tell me whether the AI shift is local 
 - [AI skills in non-tech job postings](../../prompts/08-skills-and-roles/ai-in-non-tech.md): How fast AI is appearing in job postings outside tech: the share of postings mentioning AI terms by business function, this year vs last, plus the titles and skills behind it in the function you choose.
 - [AI skills to add to each role](../../prompts/08-skills-and-roles/ai-skills-by-role.md): For two named roles, how much of each role's job postings now mention AI (this year vs last) and which AI tools and skills appear often enough to add to its role profile and learning path.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `talent_demand_visualize_job_post_ym`, `talent_demand_top_companies_v3`
-
-Status: **tested live**. Prompt id: `demand-ai-skills-roles`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Hiring demand](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Hiring demand](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Score a niche role Draup doesn't name
 
@@ -16,12 +16,12 @@
 |---|---|
 | `[Niche title]` | Fraud Data Scientist |
 | `[Place]` | London |
-| `[Niche keyword (optional)]` | fraud |
-| `[Context (optional)]` | the team builds real-time card-fraud models |
+| `[Niche keyword]` | Optional: fraud |
+| `[Context]` | Optional: the team builds real-time card-fraud models |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my sourcing strategist. Use Draup for Talent for every fact.
@@ -34,7 +34,7 @@ INPUTS (edit these)
 
 STEPS
 1. Search Draup for the title as written. If it is a Draup role, use it and suggest "Why is this role hard to hire?" instead. Otherwise pick the closest parent role and up to 2 other candidates; say how close each is.
-2. Pull the parent role's postings in the place (last 12 months; sum every industry bucket, unclassified included), then the same with the niche keyword. Give the niche's share.
+2. Pull the parent role's postings in the place (last 12 months; total across all industries, unclassified included), then the same with the niche keyword. Give the niche's share.
 3. Pull the top 15 skills in niche postings and the top 30 in parent postings. Distinguishing skills (1–3; editable defaults): in 15%+ of niche postings, outside the parent's top 30, at least twice the 30th skill's share; never general tools or languages.
 4. Pull Draup's hiring-difficulty score for the parent and candidates in one lookup (0–10), with band and top 2 drivers.
 5. Pull the parent's talent pool (size, 95% range, growth/yr, projected), then the parent with any distinguishing skill (one lookup) as the niche pool, and its share.
@@ -107,18 +107,11 @@ Rewrite the job ad so parent-role candidates with the distinguishing skills reco
 
 - [Are my must-have skills too narrow?](../../prompts/02-hiring-difficulty/must-have-skills.md): How far each must-have skill shrinks the talent pool for a role in one place, the pool if candidates need all of them, how often local postings ask for each, and the largest must-have set that still leaves a workable pool.
 - [Rank open roles by hiring difficulty](../../prompts/02-hiring-difficulty/rank-open-roles.md): Your open requisitions in one location ranked hardest to easiest on Draup's 0–10 score, with band, main driver and talent pool, the surprises worth a second look, and a suggested split of recruiter time.
-- [Stand-in roles for titles Draup doesn't name](../../prompts/00-start-here/stand-ins.md): For each specialty, contract or local title Draup doesn't list (an ICU nurse, a travel nurse, a unit secretary), the nearest Draup role, how much of the title's own postings it holds, a narrower from posting titles or a Draup skill with its real share, what the stand-in misses, and a paste-ready STAND-INS block for later chats.
+- [Stand-in roles for titles Draup doesn't name](../../prompts/00-start-here/stand-ins.md): For each specialty, contract or local title Draup doesn't list (an ICU nurse, a travel nurse, a unit secretary), the nearest Draup role, how much of the title's own postings it holds, a narrower cut from posting titles or a Draup skill with its real share, what the stand-in misses, and a paste-ready STAND-INS block for later chats.
 - [Size a niche skill combination](../../prompts/01-talent-supply/skill-combo.md): How many people in a role and place have your exact must-have skill combination, a step-by-step view of how each skill shrinks the pool, the bottleneck skill, and what relaxing it would open up.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `talent_demand_visualize_verticals_v3`, `talent_demand_visualize_core_skills_v3`, `talent_dashboard_talent_hdi_analyze_roles`, `get_talent_size_compare_roles_v3`
-
-Status: **tested live**. Prompt id: `difficulty-niche-title`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Hiring difficulty](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Hiring difficulty](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

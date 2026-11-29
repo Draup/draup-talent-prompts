@@ -155,7 +155,7 @@ Build a hiring-difficulty heatmap for [Roles] (up to 4) across [Places] (up to 4
 - **Use it when:** A role is hard in your current city and you're open to remote hiring, a second site or relocation, but don't yet have a city list. Use "Compare hiring difficulty across cities" when you already know the places, and "Easier roles to hire instead" to keep the city and change the role. Use "Cheaper second-tier cities in a country" when cost, not difficulty, drives the move, and "Which cities can absorb our hiring?" when hiring volume does.
 - **Best for:** Location Strategy & GCC, Talent Acquisition Leader, Workforce Planner & People Analytics
 - **Time:** 2–4 min
-- **Inputs:** Role (e.g. Embedded Software Engineer); Country (e.g. Germany); Current city (optional) (e.g. Munich); Cities to score (optional) (e.g. 6)
+- **Inputs:** Role (e.g. Embedded Software Engineer); Country (e.g. Germany); Current city (optional) (e.g. Munich); Number of metros to score (optional) (e.g. 6 (default))
 
 ### Detailed prompt
 
@@ -166,7 +166,7 @@ INPUTS (edit these)
 - Role: [one role, e.g. Embedded Software Engineer]
 - Country: [one country, e.g. Germany]
 - Current city (optional): [where the role is hard today, e.g. Munich]
-- Cities to score (optional): [default 6]
+- Number of metros to score (optional): [default 6]
 
 STEPS
 1. Resolve the role, country and current city to Draup's exact names.
@@ -276,7 +276,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-Rank my open roles in [Location] by Draup's 0–10 hiring-difficulty score: [Open roles with openings]. Show band, main driver and talent pool, flag surprises, then split [Recruiters] by openings × difficulty.
+Rank my open roles in [Location] by Draup's 0–10 hiring-difficulty score: [Open roles] (with openings). Show band, main driver and talent pool, flag surprises, then split [Recruiters] by openings × difficulty.
 ```
 
 ### Follow-ups
@@ -297,7 +297,7 @@ Rank my open roles in [Location] by Draup's 0–10 hiring-difficulty score: [Ope
 - **id:** `difficulty-why-hard`
 - **What you get:** A diagnosis for one role in one place: Draup's score and band, each driver explained with evidence (pool, growth, posting trend, competing employers, experience profile, pay versus national) and a lever for each.
 - **Use it when:** A requisition has stalled, offers are being declined, or a leader asks why candidates are thin. Use "Market problem or our process?" when you have your own funnel numbers and need to know whether the market or your process is the cause, "Intake meeting brief for a new req" for a one-page version to hand the manager, "Rescue a req that won't fill" to size every lever on a stalled req at once, "Easier roles to hire instead" once you suspect the role itself is the problem, and "Is this role getting harder to hire?" when the question is whether the market is getting worse over time.
-- **Best for:** Talent Acquisition Leader, Recruiter & Sourcer, HR Business Partner
+- **Best for:** Talent Acquisition Leader, Recruiter & Sourcer, HR Business Partner, Staffing & RPO Firms
 - **Time:** 4–6 min
 - **Inputs:** Role (e.g. Cloud Architect); Place (e.g. Chicago); Our situation (optional) (e.g. open 95 days, two offers declined on pay); Pay budget (optional) (e.g. USD 150,000 base)
 
@@ -526,7 +526,7 @@ STANDARD RULES (leave as is)
 - **Use it when:** A hiring manager insists on a high minimum years of experience and the role is slow to fill. Use "Are my must-have skills too narrow?" when skills rather than years narrow the pool, and "Easier roles to hire instead" when a different role could do the job. Use "Hire junior and train, or experienced?" to set a whole team's experience mix, and "Rescue a req that won't fill" to size experience alongside skills, pay, place and role.
 - **Best for:** Talent Acquisition Leader, Recruiter & Sourcer, Workforce Planner & People Analytics
 - **Time:** 2–4 min
-- **Inputs:** Role (e.g. Cyber Security Engineer); Place (e.g. Washington DC); Current minimum experience (e.g. 8 years); Proposed minimum experience (e.g. 5 years); Context (optional) (e.g. the manager wants someone who can lead incident response on day one)
+- **Inputs:** Role (e.g. Cyber Security Engineer); Place (e.g. Washington DC); Current minimum experience (e.g. 8); Proposed minimum experience (e.g. 5); Context (optional) (e.g. the manager wants someone who can lead incident response on day one)
 
 ### Detailed prompt
 
@@ -580,7 +580,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-For [Role] in [Place], how much bigger is the talent pool at [Proposed minimum]+ years than at [Current minimum]+? What minimum do local postings ask for, and what's the modelled pay difference? Verdict: lower, consider or keep.
+For [Role] in [Place], how much bigger is the talent pool at [Proposed minimum experience]+ years than at [Current minimum experience]+? What minimum do local postings ask for, and what's the modelled pay difference? Verdict: lower, consider or keep.
 ```
 
 ### Follow-ups
@@ -621,7 +621,7 @@ STEPS
 2. Pull Draup's hiring-difficulty score for the role in the place. Show it on the 0–10 scale (×10 if it comes back as 0–1) with its band. Skill filters don't change it; the pools below show what each skill costs.
 3. Pull the baseline talent pool: size, 95% range, projected supply growth per year.
 4. Pull the pool for each skill alone (one lookup each), then for all of them together, each as a share of the baseline.
-5. Pull the top 30 skills in postings for the role in the place (last 12 months) and total postings (sum every industry bucket, unclassified included). Give each must-have's share of postings; outside the top 30, write "under X%" from the 30th skill's count.
+5. Pull the top 30 skills in postings for the role in the place (last 12 months) and total postings (total across all industries, unclassified included). Give each must-have's share of postings; outside the top 30, write "under X%" from the 30th skill's count.
 6. Verdict (editable defaults): Keep if in 25%+ of postings and it keeps 40%+ of the pool; Nice-to-have if in under 15% of postings; otherwise Discuss.
 7. Suggest the must-have set: Keep skills, then Discuss skills (most-asked first) while the pool stays at 20%+ of the baseline (editable default); confirm with one more pool lookup.
 
@@ -691,7 +691,7 @@ INPUTS (edit these)
 
 STEPS
 1. Search Draup for the title as written. If it is a Draup role, use it and suggest "Why is this role hard to hire?" instead. Otherwise pick the closest parent role and up to 2 other candidates; say how close each is.
-2. Pull the parent role's postings in the place (last 12 months; sum every industry bucket, unclassified included), then the same with the niche keyword. Give the niche's share.
+2. Pull the parent role's postings in the place (last 12 months; total across all industries, unclassified included), then the same with the niche keyword. Give the niche's share.
 3. Pull the top 15 skills in niche postings and the top 30 in parent postings. Distinguishing skills (1–3; editable defaults): in 15%+ of niche postings, outside the parent's top 30, at least twice the 30th skill's share; never general tools or languages.
 4. Pull Draup's hiring-difficulty score for the parent and candidates in one lookup (0–10), with band and top 2 drivers.
 5. Pull the parent's talent pool (size, 95% range, growth/yr, projected), then the parent with any distinguishing skill (one lookup) as the niche pool, and its share.
@@ -747,11 +747,11 @@ STANDARD RULES (leave as is)
 ## A client's hardest roles to fill
 
 - **id:** `difficulty-client-hard-roles`
-- **What you get:** For one client or prospect: what it posted most in your territory over 12 months, those roles ranked by Draup's 0–10 hiring-difficulty score, and who else competes for the hardest ones, ready to use as a staffing pitch angle.
+- **What you get:** For one client or prospect: what it posted most in your market over 12 months, those roles ranked by Draup's 0–10 hiring-difficulty score, and who else competes for the hardest ones, ready to use as a staffing pitch angle.
 - **Use it when:** Before a pitch, account review or account plan with a company where you place talent. Use "Rank open roles by hiring difficulty" when you already have the client's requisition list, "Why is this role hard to hire?" to build the full case for one role, "Price a hard-to-fill search" once you know the role and need to set fee terms, and "Hardest roles across a company's sites" when the client hires in two or three markets.
 - **Best for:** Recruiter & Sourcer, Talent Acquisition Leader, Staffing & RPO Firms
 - **Time:** 4–6 min
-- **Inputs:** Company (e.g. medtronic.com); Territory (e.g. Minneapolis–St. Paul); Function focus (optional) (e.g. R&D and engineering)
+- **Inputs:** Company (e.g. medtronic.com); Market you serve (e.g. Minneapolis–St. Paul); Function focus (optional) (e.g. R&D and engineering)
 
 ### Detailed prompt
 
@@ -760,20 +760,20 @@ Act as my staffing-firm account strategist. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
 - Company: [target company website, e.g. medtronic.com]
-- Territory: [the city or country you serve, e.g. Minneapolis–St. Paul]
+- Market you serve: [the city or country you recruit in, e.g. Minneapolis–St. Paul]
 - Function focus (optional): [e.g. R&D and engineering]
 
 STEPS
-1. Find the company by website; with no match or only fuzzy suggestions, retry once by name and ask me if they differ. Confirm it's the parent, not a subsidiary. Resolve the territory.
-2. Pull the company's postings in the territory (last 12 months).
-3. Pull its top 15 posting titles in the territory (last 12 months), within the function focus if given (matched to one of its top business functions there). Drop junk titles, merge level and specialty variants ("senior", "II", "emergency department") into title groups with summed postings, keep the top 5 and say what share of territory postings they cover.
+1. Find the company by website; with no match or only loose name matches, retry once by name and ask me if they differ. Confirm it's the parent, not a subsidiary. Resolve the market.
+2. Pull the company's postings in the market (last 12 months).
+3. Pull its top 15 posting titles in the market (last 12 months), within the function focus if given (matched to one of its top business functions there). Drop junk titles, merge level and specialty variants ("senior", "II", "emergency department") into title groups with summed postings, keep the top 5 and say what share of market postings they cover.
 4. Map each group to the closest Draup role; flag approximate matches. A pool smaller than the group's own postings means a bad match: leave it unranked.
-5. Pull Draup's hiring-difficulty score for all mapped roles in the territory in one lookup. Show it on the 0–10 scale (×10 if it comes back as 0–1) with its band and top driver. Pull their talent pools in one lookup.
-6. For the 2 hardest roles, pull the top 8 employers posting in the territory (last 12 months). Keep staffing firms, flagged: they compete with us. Note the company's own rank (role-mapped counts, so higher than the title group).
+5. Pull Draup's hiring-difficulty score for all mapped roles in the market in one lookup. Show it on the 0–10 scale (×10 if it comes back as 0–1) with its band and top driver. Pull their talent pools in one lookup.
+6. For the 2 hardest roles, pull the top 8 employers posting in the market (last 12 months). Keep staffing firms, flagged: they compete with us. Note the company's own rank (role-mapped counts, so higher than the title group).
 7. Rank groups hardest first, each with a one-line pitch angle (difficulty, postings, rivals chasing the same pool).
 
 OUTPUT (phone-first: at most 2 tables before Gaps, 5 columns and 10 rows each)
-- Bottom line: 2 sentences: the company's hardest roles in the territory, and where we can help first.
+- Bottom line: 2 sentences: the company's hardest roles in the market, and where we can help first.
 - Recommended next step: one action (who, what, by when), and the figures behind it.
 - Table "Roles ranked by difficulty": Title group (postings) | Draup role | Score and band | Talent pool (95% range) | Pitch angle.
 - Table "Who else is hiring [hardest role]": Employer | Postings (last 12 months) | Type (in-house, staffing, consulting).
@@ -801,13 +801,13 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-For [Company] in [Territory]: its top posting titles in the last 12 months, merged and mapped to Draup roles, ranked by 0–10 hiring-difficulty score with pool size, plus who else hires the 2 hardest roles. Give pitch angles.
+For [Company] in [Market you serve]: its top posting titles in the last 12 months, merged and mapped to Draup roles, ranked by 0–10 hiring-difficulty score with pool size, plus who else hires the 2 hardest roles. Give pitch angles.
 ```
 
 ### Follow-ups
 
 - Write a 120-word outreach email to the company's hiring leader for [hardest role]. Check your Draup licence before publishing Draup data externally.
-- Compare base pay for the 3 hardest roles in [Territory] so we can price our offer.
+- Compare base pay for the 3 hardest roles in [Market you serve] so we can price our offer.
 - Run the same analysis for [Second company], a peer in the same industry.
 - Which adjacent roles could we present if the hardest role stays unfilled?
 
@@ -821,10 +821,10 @@ For [Company] in [Territory]: its top posting titles in the last 12 months, merg
 
 - **id:** `difficulty-multi-site`
 - **What you get:** For one company across 2–3 of its sites: its most-posted roles in the last 12 months, each scored on Draup's 0–10 hiring-difficulty scale site by site and sorted into hard everywhere, a local problem or manageable, with the action each pattern calls for.
-- **Use it when:** A multi-site employer, or a client with hospitals, plants or offices in several markets, asks where hiring is hardest and whether the problem is the role or the place. Use "A client's hardest roles to fill" for one territory with the rival employers chasing each role, "Difficulty heatmap: roles by places" when you already have your own role list, and "Find easier cities for a hard role" to look beyond the company's current sites.
+- **Use it when:** A multi-site employer, or a client with hospitals, plants or offices in several markets, asks where hiring is hardest and whether the problem is the role or the place. Use "A client's hardest roles to fill" for one market with the rival employers chasing each role, "Difficulty heatmap: roles by places" when you already have your own role list, and "Find easier cities for a hard role" to look beyond the company's current sites.
 - **Best for:** Talent Acquisition Leader, Recruiter & Sourcer, Workforce Planner & People Analytics
 - **Time:** 4–6 min
-- **Inputs:** Company (e.g. advocatehealth.org); Sites (e.g. Chicago, Milwaukee, Charlotte); Function focus (optional) (e.g. clinical roles); Context (optional) (e.g. one recruiting team covers all three markets)
+- **Inputs:** Company (e.g. advocatehealth.org); Sites (e.g. Chicago, Milwaukee, Charlotte); Function focus (optional) (e.g. clinical roles); Context (optional) (e.g. a health-system client asked us where hiring is hardest)
 
 ### Detailed prompt
 
@@ -835,10 +835,10 @@ INPUTS (edit these)
 - Company: [website, ours or a client's, e.g. advocatehealth.org]
 - Sites: [2–3 cities, or 2–3 countries, e.g. Chicago, Milwaukee, Charlotte]
 - Function focus (optional): [e.g. clinical roles]
-- Context (optional): [e.g. "one team covers all three markets"]
+- Context (optional): [e.g. "a health-system client asked us where hiring is hardest"]
 
 STEPS
-1. Find the company by website; with no match or only fuzzy suggestions, retry once by name and ask me if they differ. Confirm it's the parent, not a subsidiary. Resolve the sites (over 3: do 3, offer the rest).
+1. Find the company by website; with no match or only loose name matches, retry once by name and ask me if they differ. Confirm it's the parent, not a subsidiary. Resolve the sites (over 3: do 3, offer the rest).
 2. Match any function focus to one of its top business functions there.
 3. Pull its top 15 posting titles across all sites (last 12 months, within that function). Drop junk, intern and graduate titles; merge level and specialty variants (e.g. "senior", "emergency department") into groups with summed postings.
 4. Map the biggest groups (5+ postings, editable default) to the closest Draup roles (flag approximate matches) until you have 4.
@@ -920,7 +920,7 @@ STEPS
 2. Pull Draup's hiring-difficulty score on the 0–10 scale (×10 if given as 0–1) with its band and top 2 drivers.
 3. Pull the talent pool: size, 95% range, projected supply growth per year.
 4. Pull median annual base pay with its range, confidence and salary count. With a fee rate, compute the fee (rate × base) at the 10th percentile, median and 90th; with under 50 salaries, Low confidence or an implausible percentile, show only the median fee, labelled indicative.
-5. Pull total postings (last 12 months; sum every industry bucket, unclassified included) and postings per 100 people (indicative).
+5. Pull total postings (last 12 months; total across all industries, unclassified included) and postings per 100 people (indicative).
 6. Pull the minimum years those postings ask: median and spread (under 100 stating years: directional).
 7. Pull the top 15 posting employers (last 12 months); drop boards and non-employers. Mark recruitment and search firms (judged from the name) and their share.
 8. Recommend terms (editable defaults; first match wins; no score: judge on pool and postings):
@@ -958,7 +958,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-Should a search for [Role] in [Place] be retained, exclusive or contingent? Use Draup's 0–10 difficulty score, pool, postings per 100 people, rival recruiters posting and the base-pay range, and show our fee at [Fee rate].
+Should a search for [Role] in [Place] be retained, exclusive or contingent? Use Draup's 0–10 difficulty score, pool, postings per 100 people, rival recruiters posting and the base-pay range, and show our fee at [Our fee rate].
 ```
 
 ### Follow-ups
@@ -994,7 +994,7 @@ INPUTS (edit these)
 - Place: [one city, e.g. Toronto]
 - Experience asked: [minimum years, e.g. 7]
 - Lowest experience acceptable (optional): [e.g. 4; default 3 years less]
-- Must-haves: [2–4 skills, most important first, e.g. Python, PyTorch, NLP]
+- Must-have skills: [2–4 skills, most important first, e.g. Python, PyTorch, Natural Language Processing]
 - Budget (optional): [maximum annual base, e.g. CAD 130,000]
 - Days open: [e.g. 75]
 - Can hire elsewhere? (optional): [default yes]
@@ -1208,7 +1208,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-Triage my stalled reqs: [Role, place, years asked, budget, days open for each, up to 4]. Class each as pay-blocked, spec-blocked, market-hard or likely process, and rank by which one change unblocks fastest.
+Triage my stalled reqs: [Stalled reqs] (role, place, years asked, budget, days open; up to 4). Class each as pay-blocked, spec-blocked, market-hard or likely process, and rank by which one change unblocks fastest.
 ```
 
 ### Follow-ups
@@ -1229,7 +1229,7 @@ Triage my stalled reqs: [Role, place, years asked, budget, days open for each, u
 
 - **id:** `difficulty-skill-hard`
 - **What you get:** For one skill in one place (often a new AI skill), how many people in the roles that hold it list it, what share of those pools that is, how fast postings asking for it are growing, and a plain verdict with the best role to hire from or build on.
-- **Use it when:** When a hire is defined by a skill rather than a title (LLM fine-tuning, model evaluation, a new platform) and a role's difficulty score can't answer it, because Draup scores roles, not skills. Use "Size a niche skill combination" to test several must-have skills together, "Where a skill clusters in a country" to find the cities that hold it, and "Score a niche role Draup doesn't name" when the hire has a niche title.
+- **Use it when:** A hire is defined by a skill rather than a title (LLM fine-tuning, model evaluation, a new platform) and a role's difficulty score can't answer it, because Draup scores roles, not skills. Use "Size a niche skill combination" to test several must-have skills together, "Where a skill clusters in a country" to find the cities that hold it, and "Score a niche role Draup doesn't name" when the hire has a niche title.
 - **Best for:** Talent Acquisition Leader, Recruiter & Sourcer, Workforce Planner & People Analytics
 - **Time:** 4–6 min
 - **Inputs:** Skill (e.g. Large Language Models); Place (e.g. Bengaluru); Holder roles (optional) (e.g. Machine Learning Engineer, Data Scientist); Context (optional) (e.g. first hire with this skill)
@@ -1364,7 +1364,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-Rank my job orders [code | role | place | openings | perm or contract | terms] by fee at [fee rate] or margin at [spread], weighted by Draup's difficulty, pool and terms; flag what to renegotiate.
+Rank my job orders [Job orders] (code | role | place | openings | perm or contract | terms) by fee at [Perm fee rate] or margin at [Contract spread] over [Contract length], weighted by Draup's difficulty, pool and terms; flag what to renegotiate or park.
 ```
 
 ### Follow-ups
@@ -1410,7 +1410,7 @@ STEPS
 5. Tier per role (first match wins; editable defaults):
    - Tier 1 (specialist): Very High difficulty, pool pressure 5%+, or a pool under 100 or masked.
    - Tier 2 (hard): High difficulty or pool pressure 2–4.9%.
-   - Tier 3 (standard): Moderate or Low; or no score, a pool and pressure under 2% ("score unknown").
+   - Tier 3 (standard): Moderate or Low difficulty; or no score but a known pool with pressure under 2% ("score unknown").
    - Unknown: no score, no pool: keep the row, no market target.
 6. Tier baseline = median of OUR days across that tier's roles (under 2 roles: our median across all roles, say so). Roles under 5 hires a year (editable default) stay out of baselines. A harder tier's baseline must exceed the easier tier's; else use the easier one's +10% (editable default) and say so.
 7. Target = tier baseline; Heating (+10% or more) adds 10%, Cooling (−10% or less) takes off 10%; apply my policy; round to 5 days, never breaking my policy.

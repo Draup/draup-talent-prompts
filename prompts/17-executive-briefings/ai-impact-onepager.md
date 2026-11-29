@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # AI impact one-pager for leadership
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| When the board or CEO asks "what does AI mean for our workforce?" and wants one page. Use "Automation exposure for a role mix" for a role-by-role skills view, "AI hiring in my industry or company" for the hiring detail behind this page, and "Redeployment memo for roles at risk" once a role is earmarked for automation. | CHRO & HR Leadership, L&D & Skills, Workforce Planner & People Analytics | Everyone | 6–10 min | Hiring demand, Roles & skills |
+| The board or CEO asks "what does AI mean for our workforce?" and wants one page. Use "Automation exposure for a role mix" for a role-by-role skills view, "AI hiring in my industry or company" for the hiring detail behind this page, and "Redeployment memo for roles at risk" once a role is earmarked for automation. | CHRO & HR Leadership, L&D & Skills, Workforce Planner & People Analytics | Everyone | 6–10 min | Hiring demand, Roles & skills |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -16,13 +16,14 @@
 |---|---|
 | `[Industry]` | Insurance |
 | `[Key roles]` | Underwriter, Claims Adjuster, Actuarial Analyst, Customer Service Representative |
-| `[Our company (optional)]` | northwindhealth.com |
-| `[Peers (optional)]` | chubb.com, thehartford.com, travelers.com |
-| `[AI terms (optional)]` | default list in the prompt |
+| `[Our company]` | Optional: northwindhealth.com |
+| `[Peers]` | Optional: chubb.com, thehartford.com, travelers.com |
+| `[AI terms]` | Optional: default list in the prompt |
+| `[Context]` | Optional: we employ 2,000 claims staff |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my workforce-strategy adviser preparing a one-page AI briefing for leadership. Use Draup for Talent for every fact.
@@ -115,15 +116,8 @@ Turn this one-pager into a single slide for the board. Check your Draup licence 
 - [Automation exposure for a role mix](../../prompts/08-skills-and-roles/automation-labels.md): Your role mix grouped by Draup's automation label, with each role's two-year posting trend in your market, so you can see which exposed roles are already losing demand and where to start reskilling.
 - [AI hiring in my industry or company](../../prompts/06-hiring-demand/ai-hiring.md): How much of an industry's or a company's hiring asks for AI skills: AI-mentioning postings, their share of all postings, growth on last year, the departments and job titles behind them, and the top employers.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `extract_entities`, `search_talent_entities_v3`, `talent_demand_visualize_verticals_v3`, `talent_demand_top_business_function_v3`, `talent_demand_top_companies_v3`, `role_description_v3`
-
-Status: **tested live**. Prompt id: `exec-ai-impact-onepager`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Executive briefings](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Executive briefings](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

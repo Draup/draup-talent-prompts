@@ -1,4 +1,4 @@
-[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Glossary](../guides/glossary.md)
+[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Getting started](../guides/getting-started.md) · [Glossary](../guides/glossary.md)
 
 # Open a hard-to-fill req
 
@@ -6,7 +6,7 @@
 
 **For:** Talent Acquisition Leader, Recruiter & Sourcer, HR Business Partner · **Time:** About 25–35 min · **Steps:** 6
 
-**Step 0.** [Connect Draup for Talent](../guides/connect.md) and run [Tell your AI your hiring context](../prompts/00-start-here/about-me.md) so your assistant knows your hiring context. Then run the steps below in the same chat.
+**Step 0.** [Connect Draup for Talent](../guides/connect.md) and run [Tell your AI your hiring context](../prompts/00-start-here/about-me.md) so your assistant knows your hiring context. Then run the steps below in the same chat. If the work spans days or weeks, keep it in one Claude Project, or paste the answers you carry forward into the new chat.
 
 ## Step 1. Intake meeting brief for a new req
 
@@ -41,7 +41,7 @@ Open the full prompt: [Recommend an offer range for a req](../prompts/03-pay-ben
 Quick version:
 
 ```text
-Offer points for 1–5 reqs [role | place | years | ask, optional]: floor, target and stretch base pay from Draup's benchmark, experience median and hiring difficulty, a flag per req, talking points for one req. Base pay only.
+Offer points for 1–5 reqs [Reqs] (role | place | years | ask, optional): floor, target and stretch base pay from Draup's benchmark, experience median and hiring difficulty, a flag per req, talking points for one req. Base pay only.
 ```
 
 ## Step 4. Target companies to source from
@@ -70,7 +70,7 @@ Compare [My company] with [Target employers] on Draup employer-brand scores in [
 
 ## Step 6. Build a Boolean search string
 
-Turns real posting titles, profile titles and skills into narrow, balanced and broad strings with their measured reach. Start with the balanced string; if its reach is thin, rerun with the levers from step 2. Then use "Outreach volume for one req" to set a weekly contact target against your slate date.
+Turns real posting titles, profile titles and skills into narrow, balanced and broad strings with their measured reach. Start with the balanced string; if its reach is thin, rerun with the levers from step 2. Then use [Outreach volume for one req](../prompts/07-recruiting-and-sourcing/outreach-volume.md) to set a weekly contact target against your slate date.
 
 Open the full prompt: [Build a Boolean search string](../prompts/07-recruiting-and-sourcing/boolean-string.md)
 
@@ -86,4 +86,4 @@ An agreed spec with its trade-offs, an offer range with the approval flag, five 
 
 ---
 
-[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Glossary](../guides/glossary.md)
+[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Getting started](../guides/getting-started.md) · [Glossary](../guides/glossary.md)

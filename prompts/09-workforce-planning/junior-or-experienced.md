@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Hire junior and train, or experienced?
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| When you set the seniority mix of a hiring plan or a new team, or decide whether to fund an academy or graduate programme. Use "Build, buy or borrow a capability" instead when reskilling people from other roles is part of the answer. | Workforce Planner & People Analytics, Talent Acquisition Leader, L&D & Skills | In-house HR & TA | 2–4 min | Talent supply, Pay & rewards, Hiring demand |
+| You set the seniority mix of a hiring plan or a new team, or decide whether to fund an academy or graduate programme. Use "Build, buy or borrow a capability" instead when reskilling people from other roles is part of the answer. | Workforce Planner & People Analytics, Talent Acquisition Leader, L&D & Skills | In-house HR & TA | 2–4 min | Talent supply, Pay & rewards, Hiring demand |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -17,12 +17,12 @@
 | `[Role]` | UI/UX Designer |
 | `[Location]` | Toronto |
 | `[Planned hires]` | 15 |
-| `[Experience bands (optional)]` | Junior 0–2, Mid 3–7, Senior 8+ years |
-| `[Context (optional)]` | we can mentor up to 4 juniors per senior |
+| `[Experience bands]` | Optional: Junior 0–2, Mid 3–7, Senior 8+ years |
+| `[Context]` | Optional: we can mentor up to 4 juniors per senior |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my workforce-planning analyst. Use Draup for Talent for every fact.
@@ -112,15 +112,8 @@ What happens to the cost if we shift two senior hires to mid and add one more ju
 - [Will lowering the experience bar help?](../../prompts/02-hiring-difficulty/experience-bar.md): How much the talent pool grows if you lower the minimum experience for a role (e.g. 8+ to 5+ years), what local postings typically ask, the modelled pay difference, and a lower, consider or keep verdict.
 - [Junior pay benchmark](../../prompts/12-campus-and-early-careers/junior-pay.md): Draup's modelled base pay for 0–2 years' experience next to the all-experience median and range, for up to 4 roles in one place or one role in up to 5 places, with a clear flag where no junior estimate exists.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_yoe_filter_options_v3`, `get_talent_size_breakup_seniority_roles_v3`, `get_talent_size_compare_roles_v3`, `get_base_pay_compare_roles_v3`, `talent_demand_visualize_min_experience`
-
-Status: **tested live**. Prompt id: `planning-junior-or-experienced`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Workforce planning](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Workforce planning](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

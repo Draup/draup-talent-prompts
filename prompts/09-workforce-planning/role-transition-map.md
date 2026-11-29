@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Map our shift to future roles
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| When a strategy shift moves work from today's roles to new ones (for example mechanical design to embedded software and functional safety) and you need a portfolio view before a reskilling budget is set. Use "Reskilling path between two roles" for the learning plan of one pair, and "Build, buy or borrow a capability" when one future role also needs a vendor option. Use "Grow, hold or reshape our roles" first if you still need to decide which current roles shrink. | Workforce Planner & People Analytics, L&D & Skills, HR Business Partner, CHRO & HR Leadership | In-house HR & TA | 4–6 min | Roles & skills, Talent supply, Hiring difficulty, Pay & rewards, Hiring demand |
+| A strategy shift moves work from today's roles to new ones (for example mechanical design to embedded software and functional safety) and you need a portfolio view before a reskilling budget is set. Use "Reskilling path between two roles" for the learning plan of one pair, and "Build, buy or borrow a capability" when one future role also needs a vendor option. Use "Grow, hold or reshape our roles" first if you still need to decide which current roles shrink. | Workforce Planner & People Analytics, L&D & Skills, HR Business Partner, CHRO & HR Leadership | In-house HR & TA | 4–6 min | Roles & skills, Talent supply, Hiring difficulty, Pay & rewards, Hiring demand |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -17,12 +17,12 @@
 | `[Current roles]` | Mechanical/Machine Design Engineer, Embedded Software Engineer |
 | `[Future roles]` | ADAS Engineer, Functional Safety Engineer |
 | `[Location]` | Pune |
-| `[Future headcount (optional)]` | ADAS Engineer 25, Functional Safety Engineer 15 |
-| `[Context (optional)]` | we employ 300 mechanical design engineers and 80 embedded engineers in Pune |
+| `[Future headcount]` | Optional: ADAS Engineer 25, Functional Safety Engineer 15 |
+| `[Context]` | Optional: we employ 300 mechanical design engineers and 80 embedded engineers in Pune |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my workforce-transition planner. Use Draup for Talent for every fact.
@@ -105,19 +105,12 @@ Turn the transition map into a one-page note for the CHRO with the reskill and h
 ## Related prompts
 
 - [Build, buy or borrow a capability](../../prompts/09-workforce-planning/build-buy-borrow.md): A recommended build/buy/borrow mix for one capability in one location, scored on market supply, hiring difficulty and pay, the adjacent roles you could reskill (with their skill overlap), and the vendors you already use for that work.
-- [Grow, hold or reshape our roles](../../prompts/09-workforce-planning/grow-hold-reshape.md): A Grow, Hold, Watch or Reshape call for up to 4 of your current roles in one location, built from 24 months of job postings, projected talent supply, Draup's digitisation label and base pay, with what to do about each role's backfills next year.
+- [Grow, hold or reshape our roles](../../prompts/09-workforce-planning/grow-hold-reshape.md): A Grow, Hold, Watch or Reshape call for up to 4 of your current roles in one location, built from 24 months of job postings, projected talent supply, Draup's automation label and base pay, with what to do about each role's backfills next year.
 - [Reskilling path between two roles](../../prompts/08-skills-and-roles/reskilling-path.md): The skill gap from a current role to a target role, built from job postings: the shared foundation, the skills to learn in waves, possible stepping-stone roles, and pay and talent-pool context for build vs buy.
 - [Reskilling cost case for one role](../../prompts/08-skills-and-roles/reskill-cost-case.md): A first-year cost per filled seat for reskilling versus hiring into one role, built from your training cost and time to proficiency plus Draup's pay, hiring difficulty, talent pool and posting trend, ready to take to finance.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_core_skill_filter_options_v3`, `talent_demand_visualize_core_skills_v3`, `get_talent_size_compare_roles_v3`, `get_base_pay_compare_roles_v3`, `talent_dashboard_talent_hdi_analyze_roles`
-
-Status: **tested live**. Prompt id: `planning-role-transition-map`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Workforce planning](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Workforce planning](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

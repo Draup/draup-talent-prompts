@@ -1,6 +1,6 @@
 # Company workforce
 
-The talent profile of any company: hiring, sites, function headcount, HR priorities and HR tech.
+The talent profile of any company: hiring, sites, function headcount, HR priorities and HR tech, plus acquisitions and restructuring, and client briefs for staffing and RPO firms.
 
 ## One-page company talent profile
 
@@ -78,13 +78,13 @@ One-page Draup talent profile of [Company] (optionally in [Location]): reported 
 - Use the company website rather than its name; it is the surest way to land on the parent company rather than a brand or subsidiary.
 - Groups that run units as separate companies often show low coverage: the people usually sit in subsidiaries, so run the largest one before drawing conclusions.
 - Read hiring and talent flow together: postings show intent over the last 12 months, while flow shows moves that actually happened up to about 3 months ago.
-- Direction compares winter months with late summer; companies with a summer holiday dip or a spring hiring burst can read "falling" for seasonal reasons, so glance at the monthly counts before quoting it.
+- Direction compares the first and last 3 complete months of the 12-month window, so a holiday dip or a seasonal hiring burst at either end can make it read "rising" or "falling" for seasonal reasons; glance at the monthly counts before quoting it.
 
 ## Workforce moves at two peer companies
 
 - **id:** `company-peer-moves`
 - **What you get:** A side-by-side brief on two (optionally three) peer companies: net talent flow and data coverage, which functions' postings are rising or falling, the newest HR priority and reported cuts or openings, a verdict for each and what it means for you.
-- **Use it when:** When a leader asks what two peers are doing with their workforces, before a people-strategy review or a briefing on a sector's moves. Use "One-page company talent profile" for one company in more depth, "Quarterly talent report on rivals" for a recurring quarter-close report that includes moves between each rival and you, and "Hiring and attrition rates vs rivals" for a rates-only benchmark.
+- **Use it when:** A leader asks what two peers are doing with their workforces, before a people-strategy review or a briefing on a sector's moves. Use "One-page company talent profile" for one company in more depth, "Quarterly talent report on rivals" for a recurring quarter-close report that includes moves between each rival and you, and "Hiring and attrition rates vs rivals" for a rates-only benchmark.
 - **Best for:** HR Business Partner, CHRO & HR Leadership, Workforce Planner & People Analytics
 - **Time:** 6–10 min
 - **Inputs:** Companies (e.g. hsbc.com, barclays.com); Why I'm looking (e.g. briefing HR leadership on peers); News window (optional) (e.g. 90 days); Context (optional) (e.g. we compete with both in Pune)
@@ -143,7 +143,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-Compare workforce moves at [Companies]: hires, exits and net (latest flow window) with coverage, postings direction by top function (12 months), newest HR priority, cuts or openings in the news, a verdict each, one action.
+Compare workforce moves at [Companies]: hires, exits and net (latest flow window) with coverage, postings direction by top function (12 months), newest HR priority, cuts or openings in the news, a verdict each, one action, for [Why I'm looking].
 ```
 
 ### Follow-ups
@@ -164,7 +164,7 @@ Compare workforce moves at [Companies]: hires, exits and net (latest flow window
 
 - **id:** `company-hiring-now`
 - **What you get:** The roles a company is hiring for right now, cleaned and merged, with 12-month and last-3-month postings, a burst-or-steady pattern per role, the metros and sites behind them and the skills its ads ask for.
-- **Use it when:** When a company's job ads are suddenly everywhere, before targeting its people, or to understand a client's or rival's open roles. Use "Spot a hiring freeze or spike" to judge whether its hiring is speeding up or stopping, and "Decode a company's job ads" to read the ads for one role in depth.
+- **Use it when:** A company's job ads are suddenly everywhere, before targeting its people, or to understand a client's or rival's open roles. Use "Spot a hiring freeze or spike" to judge whether its hiring is speeding up or stopping, and "Decode a company's job ads" to read the ads for one role in depth.
 - **Best for:** Talent Acquisition Leader, Recruiter & Sourcer, HR Business Partner
 - **Time:** 2–4 min
 - **Inputs:** Company (e.g. target.com); Country (optional) (e.g. India); Function (optional) (e.g. IT); Context (optional) (e.g. they opened a tech hub near our office)
@@ -236,10 +236,10 @@ What is [Company] hiring for now (optional [Country], [Function])? Top 10 merged
 
 - **id:** `company-freeze-or-spike`
 - **What you get:** A verdict on whether a company is freezing, spiking, recovering or cutting while it hires, backed by monthly postings, year-on-year change, the functions moving, hires and exits against a year ago, and dated layoff news.
-- **Use it when:** When you hear a company has paused hiring or is on a hiring spree, or before planning a campaign around a rival's slowdown. Use "What a company is hiring for now" for the roles and places behind its hiring, "What's behind a rival's hiring surge" for one surge, "Is a rival growing or shrinking?" for a 24-month hires-and-exits view, and "What a peer's restructuring really cuts" when cuts have already been announced.
+- **Use it when:** You hear a company has paused hiring or is on a hiring spree, or before planning a campaign around a rival's slowdown. Use "What a company is hiring for now" for the roles and places behind its hiring, "What's behind a rival's hiring surge" for one surge, "Is a rival growing or shrinking?" for a 24-month hires-and-exits view, and "What a peer's restructuring really cuts" when cuts have already been announced.
 - **Best for:** Talent Acquisition Leader, Workforce Planner & People Analytics, HR Business Partner, CHRO & HR Leadership
 - **Time:** 2–4 min
-- **Inputs:** Company (e.g. intel.com); Function (optional) (e.g. ER&D); Country (optional) (e.g. United States of America); News window (optional) (e.g. 12 months); Context (optional) (e.g. candidates say their offers were put on hold)
+- **Inputs:** Company (e.g. intel.com); Function (optional) (e.g. ER&D (engineering and R&D)); Country (optional) (e.g. United States of America); News window (optional) (e.g. 12 months); Context (optional) (e.g. we want to know whether to keep sourcing from them this quarter)
 
 ### Detailed prompt
 
@@ -248,7 +248,7 @@ Act as my workforce-market analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
 - Company: [website, e.g. intel.com]
-- Function (optional): [e.g. ER&D; default: all]
+- Function (optional): [e.g. ER&D (engineering and R&D); default: all]
 - Country (optional): [e.g. United States of America; default: all]
 - News window (optional): [default 12 months]
 - Context (optional): [e.g. "offers put on hold"]
@@ -313,7 +313,7 @@ Is [Company] freezing or spiking its hiring (optional [Function], [Country])? Mo
 
 - **id:** `company-job-mix`
 - **What you get:** Which job families at a company gained or lost share of its workforce over 24 months, measured against the company's own growth, with a check against what its postings say now, so you can see (for example) operations shrinking while technology and data grow.
-- **Use it when:** When a leader asks how AI or a strategy shift is changing a company's workforce, or before planning your own shift in job mix. Use "How fast are peers growing this function?" to compare one job family across several companies, "What's on a company's HR agenda" for what the company says it is doing, and "Map our shift to future roles" to plan your own reskill-or-hire moves.
+- **Use it when:** A leader asks how AI or a strategy shift is changing a company's workforce, or before planning your own shift in job mix. Use "How fast are peers growing this function?" to compare one job family across several companies, "What's on a company's HR agenda" for what the company says it is doing, and "Map our shift to future roles" to plan your own reskill-or-hire moves.
 - **Best for:** Workforce Planner & People Analytics, HR Business Partner, CHRO & HR Leadership, L&D & Skills
 - **Time:** 4–6 min
 - **Inputs:** Company (e.g. barclays.com); Job families to include (optional) (e.g. AI and data, operations); Why I'm looking (e.g. leadership wants to know how AI is changing a peer's workforce); Context (optional) (e.g. we are planning our own operations-to-technology shift)
@@ -369,7 +369,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-How is [Company]'s job mix shifting? For 8 main job families: tracked people 24 months ago vs now, change vs company growth, a gaining or losing label, and whether postings by work area (12 months) confirm it.
+How is [Company]'s job mix shifting? For 8 main job families: tracked people 24 months ago vs now, change vs company growth, a gaining or losing label, and whether postings by work area (12 months) confirm it, for [Why I'm looking].
 ```
 
 ### Follow-ups
@@ -389,7 +389,7 @@ How is [Company]'s job mix shifting? For 8 main job families: tracked people 24 
 
 - **id:** `company-function-footprint`
 - **What you get:** How one function (finance, HR, IT, R&D and others) is spread across a company's sites: tracked headcount, top sites with ranges and tags, concentration, operating model, growing and quiet sites, what it is hiring for and which vendors do the work.
-- **Use it when:** When benchmarking how a peer organises one function across sites, or designing a shared-service or capability centre. Use "Map a company's sites and new locations" for all functions together, and "Compare HR teams across peers" to compare HR across several companies.
+- **Use it when:** Benchmarking how a peer organises one function across sites, or designing a shared-service or capability centre. Use "Map a company's sites and new locations" for all functions together, and "Compare HR teams across peers" to compare HR across several companies.
 - **Best for:** HR Business Partner, Workforce Planner & People Analytics, Location Strategy & GCC
 - **Time:** 2–4 min
 - **Inputs:** Company (e.g. astrazeneca.com); Function (e.g. Finance & Accounting); Context (optional) (e.g. we're designing a finance shared-service centre)
@@ -543,7 +543,7 @@ Map the sites of [Companies] (1–3; optional [Function], [Region]): top metros 
 
 - **id:** `company-offshore-shift`
 - **What you get:** Whether a company's hiring is shifting from its home country to offshore countries: each country's share of hires and postings across two windows, changes in people tracked, dated centre-opening and job-cut news, and a verdict with what it means for you.
-- **Use it when:** When a bank, insurer or other peer is rumoured to be moving roles to India, Poland or Mexico, or before a location or retention review. Use "Map a company's sites and new locations" for the metro-level footprint of up to 3 companies against your cities, "Where a company's people are, by country" if you don't yet know which countries to test, and "Nearshore options for a high-cost home team" to choose where your own team should go.
+- **Use it when:** A bank, insurer or other peer is rumoured to be moving roles to India, Poland or Mexico, or before a location or retention review. Use "Map a company's sites and new locations" for the metro-level footprint of up to 3 companies against your cities, "Where a company's people are, by country" if you don't yet know which countries to test, and "Nearshore options for a high-cost home team" to choose where your own team should go.
 - **Best for:** HR Business Partner, Location Strategy & GCC, Workforce Planner & People Analytics, CHRO & HR Leadership
 - **Time:** 4–6 min
 - **Inputs:** Company (e.g. barclays.com); Home country (e.g. United Kingdom); Offshore countries (e.g. India, Poland); News window (optional) (e.g. 12 months); Context (optional) (e.g. our operations analysts keep getting offers from their India centres)
@@ -769,7 +769,7 @@ What's on [Company]'s HR agenda (optional [Lens])? Up to 8 HR priorities with th
 
 - **id:** `company-hr-team-benchmark`
 - **What you get:** A side-by-side view of 2-4 companies' HR functions: tracked HR headcount and sites, largest HR sites and where they sit, HR share of postings, recruiting vendors, and an operating-model label for each.
-- **Use it when:** When redesigning your HR operating model, building a case for HR shared services or a capability centre, or benchmarking recruiting outsourcing. Use "Where a company's function team sits" to look at one company's HR footprint in more depth.
+- **Use it when:** Redesigning your HR operating model, building a case for HR shared services or a capability centre, or benchmarking recruiting outsourcing. Use "Where a company's function team sits" to look at one company's HR footprint in more depth.
 - **Best for:** CHRO & HR Leadership, HR Business Partner, Workforce Planner & People Analytics
 - **Time:** 4–6 min
 - **Inputs:** Companies (e.g. jpmorganchase.com, citigroup.com, hsbc.com); Focus (optional) (e.g. where HR shared services sit); Context (optional) (e.g. we're moving HR operations to a capability centre)
@@ -841,11 +841,11 @@ Compare HR teams at [Companies]: tracked HR headcount, HR sites, top 5 HR sites 
 ## People due diligence for a deal
 
 - **id:** `company-deal-diligence`
-- **What you get:** An integration-risk scorecard for a buyer and a target: momentum, capability overlap, location overlap, culture gap, HR systems and the employers already recruiting the target's people, rated Low, Medium or High with the evidence.
-- **Use it when:** When a deal is rumoured or announced, before integration planning, or when a partner company is up for sale. Use "Is a deal's integration under way?" in the first 12 months after closing, "Talent risk after a rival's acquisition" 6-24 months after a deal closes to track whether the target's people are leaving, and "A company's acquisitions and talent impact" to screen all of a buyer's recent deals.
+- **What you get:** An integration-risk scorecard for an acquirer and a target: momentum, capability overlap, location overlap, culture gap, HR systems and the employers already recruiting the target's people, rated Low, Medium or High with the evidence.
+- **Use it when:** A deal is rumoured or announced, before integration planning, or when a partner company is up for sale. Use "Is a deal's integration under way?" in the first 12 months after closing, "Talent risk after a rival's acquisition" 6-24 months after a deal closes to track whether the target's people are leaving, and "A company's acquisitions and talent impact" to screen all of an acquirer's recent deals.
 - **Best for:** CHRO & HR Leadership, HR Business Partner, Workforce Planner & People Analytics
 - **Time:** 6–10 min
-- **Inputs:** Buyer (e.g. novartis.com); Target (e.g. aviditybiosciences.com); Deal stage (optional) (e.g. closed); Context (optional) (e.g. a peer's deal; which of the target's people may come to market?)
+- **Inputs:** Acquirer (e.g. novartis.com); Target (e.g. aviditybiosciences.com); Deal stage (optional) (e.g. closed); Context (optional) (e.g. a peer's deal; which of the target's people may come to market?)
 
 ### Detailed prompt
 
@@ -853,25 +853,25 @@ Compare HR teams at [Companies]: tracked HR headcount, HR sites, top 5 HR sites 
 Act as my M&A people-integration analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Buyer: [website, e.g. novartis.com]
+- Acquirer: [website, e.g. novartis.com]
 - Target: [website or name, e.g. aviditybiosciences.com]
 - Deal stage (optional): [e.g. closed]
 - Context (optional): [e.g. "a peer's deal; which of the target's people may come to market?"]
 
 STEPS (first pass: steps 1-4 and 7, about 11 lookups; then offer steps 5-6)
-1. Find both companies by website; if a buyer's country unit made the deal, use it and say so. If the target's website lands on the buyer, the profiles are merged: retry by name and say so. If the target lists the buyer as parent, the deal has closed: say so up front; if it lists another parent, say so and don't infer. If a name isn't the company I meant, show both and ask me.
+1. Find both companies by website; if an acquirer's country unit made the deal, use it and say so. If the target's website lands on the acquirer, the profiles are merged: retry by name and say so. If the target lists the acquirer as parent, the deal has closed: say so up front; if it lists another parent, say so and don't infer. If a name isn't the company I meant, show both and ask me.
 2. Scale, for both: reported headcount, people Draup tracks, hires, exits and net change (flow window).
 3. Capabilities: postings by business function, last 12 months, top 5 each. Overlap = in both top 5; target-only = in the target's top 5 only.
-4. Locations: the target's top 6 metros by hires, then the buyer's hires and exits in those metros. Target-only = no buyer moves there.
+4. Locations: the target's top 6 metros by hires, then the acquirer's hires and exits in those metros. Target-only = no acquirer moves there.
 5. Culture, for both: employer-brand score, review count, 5 pillar scores and the 3 largest sub-pillar gaps (skip low-weight ones).
 6. HR systems, for both: core HR, applicant tracking and payroll products at High or Medium usage, seen in 18 months.
-7. Who recruits from the target: top 15 destinations by exits (flow window); remove the buyer and its units, flagged parents or subsidiaries, and one-way bulk moves (flag them); keep the top 8; plus moves between the two.
+7. Who recruits from the target: top 15 destinations by exits (flow window); remove the acquirer and its units, flagged parents or subsidiaries, and one-way bulk moves (flag them); keep the top 8; plus moves between the two.
 
 OUTPUT
 - Bottom line: 2 sentences: overall risk (Low, Medium, High) and the biggest driver.
 - Recommended next step: one action with an owner and a date, and the number behind it.
 - "Risk scorecard": Area | Rating | Evidence. Rows: momentum, capability overlap, locations, culture gap, HR systems, competing employers.
-- "Side by side": Measure | Buyer | Target. Rows: headcount (reported, tracked), net change, EVP (reviews), top function, core HR platform.
+- "Side by side": Measure | Acquirer | Target. Rows: headcount (reported, tracked), net change, EVP (reviews), top function, core HR platform.
 - Gaps: no pay, retention terms or org charts.
 - Detail: function, metro, destination and product tables.
 
@@ -898,13 +898,13 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-People due diligence for [Buyer] buying [Target]: momentum, capability and location overlap, EVP gap, core HR and recruiting systems, who recruits the target's people; each rated Low, Medium or High, overall risk and one action.
+People due diligence for [Acquirer] buying [Target]: momentum, capability and location overlap, EVP gap, core HR and recruiting systems, who recruits the target's people; each rated Low, Medium or High, overall risk and one action.
 ```
 
 ### Follow-ups
 
 - For the target-only metros, how many of the target's people sit there and how long have they been at the company?
-- Which roles is the target still hiring for, and do any of them duplicate open roles at the buyer?
+- Which roles is the target still hiring for, and do any of them duplicate open roles at the acquirer?
 - Run "Talent risk after a rival's acquisition" for this deal once 6 months have passed since closing.
 - Turn the scorecard into a one-page integration briefing for the steering committee. Check your Draup licence before publishing Draup data externally.
 
@@ -912,13 +912,13 @@ People due diligence for [Buyer] buying [Target]: momentum, capability and locat
 
 - Run it before the deal closes if you can: once Draup merges the profiles, pre-deal comparisons get harder.
 - Small targets often have few employee reviews, so treat their employer-brand score as a direction to probe in interviews, not a verdict.
-- The "competing employers" row is your retention watch-list: those companies already know how to recruit the target's people. If the target's job ads stop while the buyer's jump, hiring has often already been merged.
+- The "competing employers" row is your retention watch-list: those companies already know how to recruit the target's people. If the target's job ads stop while the acquirer's jump, hiring has often already been merged.
 
 ## A company's acquisitions and talent impact
 
 - **id:** `company-acquisitions`
 - **What you get:** Every acquisition a company made in the last 1-3 years with size and intent, and for the largest deals Draup can track, hires and exits before and after the deal, where the acquired team's leavers went and a talent-impact label for each.
-- **Use it when:** When a peer or client keeps buying companies whose people you hire, before a talent-competitor review, or to see whether a buyer keeps or loses acquired teams. Use "Talent risk after a rival's acquisition" for a deep before-and-after on one deal, "Deals that move talent in my market" for deals across an industry, "People due diligence for a deal" before a deal closes, and "Is a deal's integration under way?" for one deal closed in the last 12 months.
+- **Use it when:** A peer or client keeps buying companies whose people you hire, before a talent-competitor review, or to see whether an acquirer keeps or loses acquired teams. Use "Talent risk after a rival's acquisition" for a deep before-and-after on one deal, "Deals that move talent in my market" for deals across an industry, "People due diligence for a deal" before a deal closes, and "Is a deal's integration under way?" for one deal closed in the last 12 months.
 - **Best for:** HR Business Partner, CHRO & HR Leadership, Talent Acquisition Leader
 - **Time:** 4–6 min
 - **Inputs:** Company (e.g. novartis.com); Period (e.g. 3 years); Why I'm looking (e.g. a peer keeps buying firms we recruit from); Context (optional) (e.g. we hire RNA scientists)
@@ -929,7 +929,7 @@ People due diligence for [Buyer] buying [Target]: momentum, capability and locat
 Act as my M&A talent analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Company: [website of the buyer, e.g. novartis.com]
+- Company: [website of the acquirer, e.g. novartis.com]
 - Period: [1 year or 3 years; default 3 years]
 - Why I'm looking: [e.g. "a peer keeps buying firms we recruit from"]
 - Context (optional): [e.g. "we hire RNA scientists"]
@@ -938,11 +938,11 @@ STEPS (first pass: profile up to 3 deals, about 12 lookups; then offer the next 
 1. Find the company by website; if the profile names a parent, switch to it and say so; if it isn't the company I meant, retry by name, show both and ask me.
 2. Its acquisitions in my period: date, company, intent, location, size (USD) and whether it has its own Draup profile. Write "not stated" for any missing field; never shift values between columns.
 3. Pick up to 3 deals with a Draup profile, dated 6+ months before the flow window ends: largest disclosed size first, then newest. Mark newer deals "too recent", the rest "not profiled".
-4. For each picked deal: note whether the acquired company's profile now names the buyer as parent (if another, say the field disagrees and go by where its people moved). Pull its monthly talent flow from 6 months before the deal month to about 3 months ago (hires, exits, people tracked) and compare the 6 months before the deal month with the latest 6. Under 50 tracked: take the next eligible deal (at most 2 swaps).
-5. For each: where its leavers went (latest flow window, top 15 by exits), split into the buyer and its units (match by name), spin-outs or one-way bulk moves, and outside employers (keep the top 5).
+4. For each picked deal: note whether the acquired company's profile now names the acquirer as parent (if another, say the field disagrees and go by where its people moved). Pull its monthly talent flow from 6 months before the deal month to about 3 months ago (hires, exits, people tracked) and compare the 6 months before the deal month with the latest 6. Under 50 tracked: take the next eligible deal (at most 2 swaps).
+5. For each: where its leavers went (latest flow window, top 15 by exits), split into the acquirer and its units (match by name), spin-outs or one-way bulk moves, and outside employers (keep the top 5).
 6. Talent-impact label per deal (first match wins; editable defaults):
    - "Not trackable": no Draup profile, or under 50 people tracked before the deal.
-   - "Integrated": tracked people fell and most leavers went to the buyer.
+   - "Integrated": tracked people fell and most leavers went to the acquirer.
    - "Restructured": a spin-out or one-way bulk move took the largest share of leavers.
    - "Talent leaking": exits per month after the deal at least double the before rate, and outside employers took most leavers.
    - "Hiring frozen": hires per month after the deal under half the before rate.
@@ -960,7 +960,7 @@ OUTPUT
 RULES
 - Total disclosed value covers sized deals only; say how many have none.
 - If exits jump months after the deal month, closing may be later: split there.
-- Moves to the buyer are integration, not attrition.
+- Moves to the acquirer are integration, not attrition.
 
 STANDARD RULES (leave as is)
 - If an input still shows its bracketed example, use my saved context or ask me first.
@@ -976,7 +976,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-List [Company]'s acquisitions in the last [Period] with size and intent; for the 3 largest Draup tracks, compare hires and exits before and after the deal, show where leavers went, label each deal's talent impact, one action.
+List [Company]'s acquisitions in the last [Period] with size and intent; for the 3 largest Draup tracks, compare hires and exits before and after the deal, show where leavers went, label each deal's talent impact, one action for [Why I'm looking].
 ```
 
 ### Follow-ups
@@ -988,7 +988,7 @@ List [Company]'s acquisitions in the last [Period] with size and intent; for the
 
 ### Tips
 
-- Small acquired companies often have too few profiles to read; the deal list is still useful as a map of what capabilities the buyer is adding.
+- Small acquired companies often have too few profiles to read; the deal list is still useful as a map of what capabilities the acquirer is adding.
 - Exits that spike well after the announcement often mark the real closing or integration date.
 - A spin-out that takes a block of the acquired team usually reads as a bulk move, not as a rival recruiting them.
 
@@ -1069,7 +1069,7 @@ Decode [Company]'s job ads for [Role] (optional [Location]): postings and titles
 - **id:** `company-client-brief`
 - **What you get:** An account brief on a target client for a staffing, project RPO or full RPO pitch: hiring volume and the roles that match what you place, momentum and hiring metros, the recruiting vendors already there and how fragmented they are, contingent workforce, a dated why-now and a fit rating; for RPO, seasonal peaks, talent-acquisition leader changes and the pitch angle.
 - **Use it when:** Before a pitch, proposal or account plan for a client you don't yet serve. Use "Grow an existing client account" for a client you already recruit for, "A client's hardest roles to fill" for difficulty scores, "Which prospect to pitch first" to choose between several prospects, "Recruiting vendors across my target accounts" to compare vendor benches across targets, and "One-page company talent profile" for a neutral overview of the employer.
-- **Best for:** Talent Acquisition Leader, Recruiter & Sourcer, CHRO & HR Leadership, Staffing & RPO Firms
+- **Best for:** Talent Acquisition Leader, Recruiter & Sourcer, Staffing & RPO Firms
 - **Time:** 4–6 min
 - **Inputs:** Target client (e.g. gehealthcare.com); What we place (e.g. field service engineers and biomedical technicians); Pitch type (e.g. project RPO); Our delivery countries (optional) (e.g. United States of America, India); Our firm (optional) (e.g. Tailspin Talent Partners); Context (optional) (e.g. we have a warm contact in their service operations team)
 
@@ -1092,7 +1092,7 @@ STEPS (about 10 lookups; RPO 12)
 3. What they hire: top 6 business functions by postings, with monthly counts; then the top 25 titles in the function closest to What we place (none fits, or under 50 matching postings: titles containing its key words). Merge grade variants (I, II, senior), drop junk, flag temp or contract titles, mark matching roles (full RPO: all hiring).
 4. Momentum: matching titles' monthly counts (re-query exact titles if needed); last 3 full months vs their monthly average; note bursts (over half a role's postings in one month).
 5. Where: its sites for that function, ranked by postings, with tags (not in the site list? use the closest listed function and say so).
-6. Incumbents: talent-acquisition vendors: pull up to 40, sort by engagements yourself; total, top 5, how many have 1–2 engagements, any RPO-scale recruiting partner (10+ recruiting engagements), our firm if listed; do they deliver our roles? Then the directory's estimated contingent workforce and top providers.
+6. Incumbents: talent-acquisition vendors: pull up to 40, sort by engagements yourself; total, top 5, how many have 1–2 engagements, any RPO-scale recruiting partner (10+ recruiting engagements), our firm if listed; do they deliver our roles? Then Draup's estimated contingent workforce and top contingent-labour providers.
 7. Why now: up to 8 Human Resources priorities re-sorted by date (date a fiscal quarter by its last month); keep the newest 3 hiring-related; layoff news.
 8. RPO only: (a) each top-6 function's peak month and its ratio to its median month (full months); (b) count director-and-above hires, exits and promotions in 12 months with talent-acquisition or recruiting titles.
 9. Fit (editable; first match wins): Weak under 50 matching postings; Moderate if an HR priority says the client builds these roles in-house; Strong at 200+ postings and no vendor at 20%+ of engagements; else Moderate.
@@ -1110,7 +1110,7 @@ OUTPUT
 
 RULES
 - The client's subsidiaries and in-house recruiting arms aren't vendors.
-- Leave out the directory's hiring and attrition percentages.
+- Leave out Draup's vendor-directory hiring and attrition percentages.
 - Layoffs in functions we place lead the Bottom line.
 
 STANDARD RULES (leave as is)
@@ -1171,7 +1171,7 @@ STEPS (about 11 lookups)
 2. The client's top 25 job titles in the territory, last 12 months, with monthly counts. Merge level and part-time variants (II, senior, "pt") into role groups; keep seasonal titles separate; drop non-jobs.
 3. Label groups "ours" (roles we fill), "out of scope" (outside our desk) or "open". Coverage = "ours" postings ÷ all 25 titles' postings.
 4. Growth: the same titles, previous 12 months, both from the client-filtered postings search; a title missing from a full earlier top-25 list is "unknown". Under 30 postings in both windows: "too few"; none earlier: "new".
-5. Map the top 5 open groups to Draup roles (flag AI-suggested matches); pull their hiring difficulty in one lookup (country level if the metro is empty).
+5. Map the top 5 open groups to Draup roles (flag suggested near matches); pull their hiring difficulty in one lookup (country level if the metro is empty).
 6. Where: the client's sites for the function holding most open postings (up to 25, re-ranked by postings); then the top titles at the top 2 sites.
 7. Incumbents: talent-acquisition vendors: pull up to 40, sort by engagements yourself; total, top 5, how many have 1–2 engagements, our firm if listed. Flag broad outsourcing partners: their count may include non-recruiting work.
 8. Score each open group (editable defaults): Volume 2/1/0 by rank third of postings; Growth 2 at +20% or more, 1 from −20% to +20%, 0 below; Difficulty 2 High or Very High, 1 Moderate, 0 Low. Unknowns score 0 (marked); two unknowns can't rank first. First match wins: Lead with (5–6), Pitch next (3–4), Watch (0–2). Ties: more postings first.
@@ -1225,7 +1225,7 @@ Grow [Client]: its top 25 posted titles in [Territory], which we already fill ([
 
 - **id:** `company-prospect-rank`
 - **What you get:** A ranked shortlist of 2–3 named prospects for a staffing or RPO desk, scored on postings for the roles you place, recent momentum, how open the recruiting-vendor bench is, in-house build signals and a dated why-now, with the one to call first.
-- **Use it when:** When you have a short list of named prospects and must choose where to spend the next pitch. Use "Find clients for my staffing desk" to discover prospects across a territory, and "Client hiring brief for a staffing pitch" once you have picked one.
+- **Use it when:** You have a short list of named prospects and must choose where to spend the next pitch. Use "Find clients for my staffing desk" to discover prospects across a territory, and "Client hiring brief for a staffing pitch" once you have picked one.
 - **Best for:** Talent Acquisition Leader, Recruiter & Sourcer, Staffing & RPO Firms
 - **Time:** 4–6 min
 - **Inputs:** Prospects (e.g. kroger.com, target.com, albertsons.com); What we place (e.g. maintenance technicians and warehouse supervisors); Territory (optional) (e.g. United States of America); Context (optional) (e.g. we already place drivers in the Midwest)
@@ -1304,7 +1304,7 @@ Rank [Prospects] for [What we place] in [Territory]: matching-title postings (12
 
 - **id:** `company-site-launch`
 - **What you get:** A launch-hiring plan for a client's announced store, warehouse, plant or office: the roles it posts for that kind of site, who else hires those roles in the metro, local base pay to quote and a dated work-back timeline for your pitch.
-- **Use it when:** When a client or prospect announces a new site and you want to pitch launch hiring. Use "Map a company's sites and new locations" to find announced sites first, "Trigger events that create staffing demand" to scan many companies for openings, and "Can this city staff our new centre?" when the centre is your own company's.
+- **Use it when:** A client or prospect announces a new site and you want to pitch launch hiring. Use "Map a company's sites and new locations" to find announced sites first, "Trigger events that create staffing demand" to scan many companies for openings, and "Can this city staff our new centre?" when the centre is your own company's.
 - **Best for:** Talent Acquisition Leader, Recruiter & Sourcer, Staffing & RPO Firms
 - **Time:** 4–6 min
 - **Inputs:** Client (e.g. contosoretail.com); Site (e.g. new store near Savannah, Georgia (illustrative)); Roles we place (optional) (e.g. store leaders and department leads); Context (optional) (e.g. we staffed two store openings for another grocer)
@@ -1459,7 +1459,7 @@ Is [Client] bringing recruiting in-house? Recruiter postings (12 months vs prior
 
 - **id:** `company-hiring-peaks`
 - **What you get:** A 24-month posting calendar for up to 4 roles you fill at one client: repeating peak months, one-off bursts with their likely cause, quiet months and a surge factor, so you can time a pitch and plan recruiter capacity.
-- **Use it when:** When planning recruiter capacity for an account, timing a proposal before the client's busy season, or explaining a volume swing. Use "When to time our hiring waves" for a market-wide calendar for one role and place, "Spot a hiring freeze or spike" for a company's overall hiring direction, and "Client hiring brief for a staffing pitch" for a full pitch pack.
+- **Use it when:** Planning recruiter capacity for an account, timing a proposal before the client's busy season, or explaining a volume swing. Use "When to time our hiring waves" for a market-wide calendar for one role and place, "Spot a hiring freeze or spike" for a company's overall hiring direction, and "Client hiring brief for a staffing pitch" for a full pitch pack.
 - **Best for:** Talent Acquisition Leader, Recruiter & Sourcer, Staffing & RPO Firms
 - **Time:** 2–4 min
 - **Inputs:** Client (e.g. contosoretail.com); Roles (e.g. grocery clerk, assistant store leader, warehouse supervisor); Country (optional) (e.g. United States of America); Context (optional) (e.g. we are pitching their seasonal store hiring)
@@ -1531,10 +1531,10 @@ STANDARD RULES (leave as is)
 
 - **id:** `company-restructuring-decode`
 - **What you get:** What a company's announced job cuts actually hit: reported numbers and dates, which functions' postings fell, which job families and metros lost people, where the leavers are going, and which of your roles are exposed.
-- **Use it when:** When a peer or rival announces job cuts or a restructuring and a leader asks what it really means for your people and hiring. Use "Spot a hiring freeze or spike" to test whether a company has paused or ramped hiring without a known announcement, "Workforce moves at two peer companies" to set two peers side by side, and "Is a deal's integration under way?" when the cuts follow an acquisition.
+- **Use it when:** A peer or rival announces job cuts or a restructuring and a leader asks what it really means for your people and hiring. Use "Spot a hiring freeze or spike" to test whether a company has paused or ramped hiring without a known announcement, "Workforce moves at two peer companies" to set two peers side by side, and "Is a deal's integration under way?" when the cuts follow an acquisition.
 - **Best for:** HR Business Partner, CHRO & HR Leadership, Workforce Planner & People Analytics, Talent Acquisition Leader
 - **Time:** 4–6 min
-- **Inputs:** Company (e.g. bayer.com); Announced cut (optional) (e.g. management layers cut, announced Jan 2026); Our roles (optional) (e.g. sales managers, regulatory affairs specialists); News window (optional) (e.g. 12 months); Context (optional) (e.g. leaders ask if their people will come to market)
+- **Inputs:** Company (e.g. bayer.com); Announced cut (optional) (e.g. management layers cut (illustrative)); Our roles (optional) (e.g. sales managers, regulatory affairs specialists); News window (optional) (e.g. 12 months); Context (optional) (e.g. leaders ask if their people will come to market)
 
 ### Detailed prompt
 
@@ -1543,7 +1543,7 @@ Act as my restructuring analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
 - Company: [website, e.g. bayer.com]
-- Announced cut (optional): [with the month, e.g. "management layers cut, announced Jan 2026"; default: latest in the news]
+- Announced cut (optional): [with the month, e.g. "management layers cut (illustrative)"; default: latest in the news]
 - Our roles (optional): [e.g. sales managers, regulatory affairs specialists]
 - News window (optional): [default 12 months]
 - Context (optional): [e.g. "leaders ask if their people will come to market"]
@@ -1610,7 +1610,7 @@ Decode [Company]'s announced cuts: reported jobs and dates, function postings be
 
 - **id:** `company-country-footprint`
 - **What you get:** A company's top countries by the people Draup tracks: each country's share now vs 24 months ago, growth, hires and exits, and whether the company is building, holding or shrinking there.
-- **Use it when:** When you need to know where a peer or client's workforce sits and which countries it is building in, before a location review or a GCC benchmark. Use "Is a company moving work offshore?" once you know which home and offshore countries to test, "Map a company's sites and new locations" for metro-level sites against your cities, and "Where a company's function team sits" for one function's sites.
+- **Use it when:** You need to know where a peer or client's workforce sits and which countries it is building in, before a location review or a GCC benchmark. Use "Is a company moving work offshore?" once you know which home and offshore countries to test, "Map a company's sites and new locations" for metro-level sites against your cities, and "Where a company's function team sits" for one function's sites.
 - **Best for:** Location Strategy & GCC, HR Business Partner, Workforce Planner & People Analytics, CHRO & HR Leadership
 - **Time:** 2–4 min
 - **Inputs:** Company (e.g. unilever.com); Countries to watch (optional) (e.g. India, Poland); Context (optional) (e.g. we are choosing a second hub and want to see where peers are building)
@@ -1684,11 +1684,11 @@ Where are [Company]'s people by country? Top 5 countries by hires, each one's sh
 ## Is a deal's integration under way?
 
 - **id:** `company-deal-integration`
-- **What you get:** For a deal closed in the last 12 months: whether the target's job ads are winding down, how many of its people have moved to the buyer, talent-acquisition leader moves (counts only), integration news and an integration stage.
-- **Use it when:** When a peer or client closed an acquisition in the last year and you want to know whether the target's hiring and people are being folded into the buyer, before targeting its people or pitching integration support. Use "People due diligence for a deal" before the deal closes, "Talent risk after a rival's acquisition" 6-24 months on for a full leaver analysis, and "A company's acquisitions and talent impact" to screen all of a buyer's deals.
+- **What you get:** For a deal closed in the last 12 months: whether the target's job ads are winding down, how many of its people have moved to the acquirer, talent-acquisition leader moves (counts only), integration news and an integration stage.
+- **Use it when:** A peer or client closed an acquisition in the last year and you want to know whether the target's hiring and people are being folded into the acquirer, before targeting its people or pitching integration support. Use "People due diligence for a deal" before the deal closes, "Talent risk after a rival's acquisition" 6-24 months on for a full leaver analysis, and "A company's acquisitions and talent impact" to screen all of an acquirer's deals.
 - **Best for:** HR Business Partner, Talent Acquisition Leader, CHRO & HR Leadership
 - **Time:** 2–4 min
-- **Inputs:** Buyer (e.g. salesforce.com); Target (e.g. informatica.com); Deal month (e.g. Nov 2025); Our angle (optional) (e.g. we recruit from the target's engineering team); Context (optional) (e.g. their recruiters stopped replying to candidates)
+- **Inputs:** Acquirer (e.g. salesforce.com); Target (e.g. informatica.com); Deal month (e.g. Nov 2025); Our angle (optional) (e.g. we recruit from the target's engineering team); Context (optional) (e.g. we want to time outreach to the target's engineers)
 
 ### Detailed prompt
 
@@ -1696,37 +1696,37 @@ Where are [Company]'s people by country? Top 5 countries by hires, each one's sh
 Act as my integration-watch analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Buyer: [website, e.g. salesforce.com]
+- Acquirer: [website, e.g. salesforce.com]
 - Target: [website, e.g. informatica.com]
 - Deal month: [closing month, else announcement month, e.g. Nov 2025]
 - Our angle (optional): [e.g. "we recruit from the target's engineering team"]
-- Context (optional): [e.g. "their recruiters stopped replying to candidates"]
+- Context (optional): [e.g. "we want to time outreach to the target's engineers"]
 
 STEPS (about 9 lookups)
-1. Find both companies by website; if a name isn't the company I meant, retry by name, show both and ask me. Say if the target's profile names the buyer as parent.
+1. Find both companies by website; if a name isn't the company I meant, retry by name, show both and ask me. Say if the target's profile names the acquirer as parent.
 2. Timing: under 2 months since the deal month, run step 6 only and stop; over 12, suggest "Talent risk after a rival's acquisition" and carry on.
 3. Target's job ads: monthly postings, complete months. Average a month before vs since the deal month (deal month before the window: first 3 vs last 3 complete months). Flag any month above twice the average: often a bulk re-post.
 4. Target's people: monthly talent flow from 6 months before the deal month to about 3 months ago: hires, exits, people tracked.
-5. Where they went: destinations by exits, deal month to flow-window end, top 10. Split into the buyer and its units (flagged parent or same brand) and outside employers; share of exits to the buyer.
-6. News since the deal month, buyer or target as actor: integration, cuts, site consolidation (empty? retry without the company filter, keeping stories naming the target).
-7. Leadership: talent-acquisition leader moves at the target since the deal month, counted by type (hires, exits, promotions) and destination (buyer, other).
+5. Where they went: destinations by exits, deal month to flow-window end, top 10. Split into the acquirer and its units (flagged parent or same brand) and outside employers; share of exits to the acquirer.
+6. News since the deal month, acquirer or target as actor: integration, cuts, site consolidation (empty? retry without the company filter, keeping stories naming the target).
+7. Leadership: talent-acquisition leader moves at the target since the deal month, counted by type (hires, exits, promotions) and destination (acquirer, other).
 8. Stage (first match wins; editable defaults):
    - "Too early to tell": under 3 complete flow months since the deal, or under 30 exits since.
-   - "Absorbed": 40%+ of exits since the deal went to the buyer.
+   - "Absorbed": 40%+ of exits since the deal went to the acquirer.
    - "Leaking": outside employers took most exits and the exit rate a month since the deal is at least 1.5x the before rate (leave bulk-transfer months out).
-   - "Merging": 15-40% of exits to the buyer, or target postings since the deal under half the before average.
+   - "Merging": 15-40% of exits to the acquirer, or target postings since the deal under half the before average.
    - "Running separately": everything else.
 
 OUTPUT
 - Bottom line: 2 sentences: the stage, its biggest number, and what it means for us.
 - Recommended next step: one action with an owner and a date, and the number behind it.
-- "Integration signals": Signal | Reading | Window. Rows: target postings a month (before → since); people tracked (deal month → latest); exits to the buyer (count, share); exits a month (before → since); leader moves; news.
-- "Where leavers went": Destination | Exits since the deal | Buyer or outside. Top 6.
+- "Integration signals": Signal | Reading | Window. Rows: target postings a month (before → since); people tracked (deal month → latest); exits to the acquirer (count, share); exits a month (before → since); leader moves; news.
+- "Where leavers went": Destination | Exits since the deal | Acquirer or outside. Top 6.
 - Gaps: Draup can't see retention packages, role mapping or internal transfers.
 - Detail: monthly postings and flow; news kept and dropped.
 
 RULES
-- Moves to the buyer and its units are integration, not attrition; never call them losses.
+- Moves to the acquirer and its units are integration, not attrition; never call them losses.
 - A one-way move of hundreds in one or two months is usually a staff transfer: report its month and size.
 
 STANDARD RULES (leave as is)
@@ -1744,21 +1744,21 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-Is [Buyer]'s integration of [Target] under way since [Deal month]? Target postings before vs since, moves to the buyer, exits, talent-acquisition leader moves (counts), news, an integration stage and one action.
+Is [Acquirer]'s integration of [Target] under way since [Deal month]? Target postings before vs since, moves to the acquirer, exits, talent-acquisition leader moves (counts), news, an integration stage and one action.
 ```
 
 ### Follow-ups
 
-- Which outside employers took the target's people since the deal? Top 10 by exits, with the buyer and its units removed.
+- Which outside employers took the target's people since the deal? Top 10 by exits, with the acquirer and its units removed.
 - Show the target's postings by business function before vs since the deal month: which functions stopped hiring first?
 - Run "Recruit from one target company" for [Target] in profile-only mode for [role].
 - Write a 120-word note for our sourcing team on whether the target's people are worth approaching now. Check your Draup licence before publishing Draup data externally.
 
 ### Tips
 
-- When a target's job ads stop while its people move to the buyer in one or two months, hiring and payroll have usually been merged; outreach then goes through the buyer's teams.
+- When a target's job ads stop while its people move to the acquirer in one or two months, hiring and payroll have usually been merged; outreach then goes through the acquirer's teams.
 - A spike in the target's postings right after the deal is often a bulk re-post or a system move, not new hiring.
-- Leavers who skip the buyer and go to rivals in rising numbers are often the best moment to approach the target's specialists.
+- Leavers who skip the acquirer and go to rivals in rising numbers are often the best moment to approach the target's specialists.
 
 ## Which of my clients are slowing?
 
@@ -1782,11 +1782,11 @@ INPUTS (edit these)
 - Context (optional): [e.g. "two renewals next quarter"]
 
 STEPS (first pass: 6 clients, 1 desk, about 12 lookups; then offer the next desk)
-1. Find each client by website. If the name returned is a subsidiary, another organisation or a fuzzy match, retry once by name, show both and ask me. Merge regional brands and units of one group.
+1. Find each client by website. If the name returned is a subsidiary, another organisation or a loose name match, retry once by name, show both and ask me. Merge regional brands and units of one group.
 2. Per desk, use 2–4 title key words, not Draup role names (role names undercount at one employer); check the 10 most common matching titles at the client with the most postings for the desk (the first client if you can't tell yet) and drop words pulling in roles we don't place.
 3. Per desk, three lookups covering all its clients (territory applied): matching postings for the last 3 complete months, the 3 before, and the same 3 months a year earlier. Print the windows.
 4. Market baseline per desk: all matching postings in the territory, job boards excluded, latest and year-earlier windows (add every industry row, including the unassigned one). Market change = latest ÷ year-earlier − 1.
-5. News, last 90 days: one search naming all clients (if empty, retry once without filters). The search returns at most 20 items and large clients can crowd out small ones: list any client with no item as "no qualifying news found", and if that client is At risk or Slowing, run one search for it alone. Keep workforce items with a client as actor: cuts, freezes, closures or sales, in-house or automated work, new sites, mergers.
+5. News, last 90 days: one search naming all clients (if empty, retry once without filters). The search returns at most 20 items and large clients can crowd out small ones: list any client with no item as "no qualifying news found", and if that client is At risk or Slowing, run one search for it alone. Keep workforce items with a client as actor: cuts, freezes, closures or sales of a business, in-house or automated work, new sites, mergers.
 6. Per client: change vs prior 3 months, vs a year earlier, and the gap to the market change (points).
 7. Verdict, first match wins (editable defaults):
    - Thin = under 30 postings in both the latest and year-earlier windows: counts only. If most clients are Thin, say so in the Bottom line and offer to rerun with 6-month windows (last 6 complete months vs the same 6 a year earlier).
@@ -1824,7 +1824,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-For my clients [websites], compare postings for [roles we place] in the last 3 months with the prior 3, a year ago and the market; add 90 days of news; call each At risk, Slowing, Steady or Growing.
+For my clients [Clients], compare postings for [Roles we place for them] in the last 3 months with the prior 3, a year ago and the market; add 90 days of news; call each At risk, Slowing, Steady or Growing.
 ```
 
 ### Follow-ups
@@ -1849,7 +1849,7 @@ For my clients [websites], compare postings for [roles we place] in the last 3 m
 - **Use it when:** At the annual academy or L&D strategy refresh, before choosing a learning platform or delivery partner, or when leadership asks what peers are doing on reskilling. Use "What's on a company's HR agenda" for one company's full HR priorities, "A company's HR tech stack" for every HR system at one company, and "How our people rate learning vs peers" for employees' view of learning.
 - **Best for:** L&D & Skills, CHRO & HR Leadership, HR Business Partner
 - **Time:** 4–6 min
-- **Inputs:** Peers (e.g. vodafone.com, bt.com, telekom.com); Our company (optional) (e.g. fabrikam.com); Focus (optional) (e.g. reskilling for cloud and AI); Context (optional) (e.g. choosing a learning platform next year)
+- **Inputs:** Peers (e.g. vodafone.com, bt.com, telekom.com); Our company (optional) (e.g. contosotelecom.com); Focus (optional) (e.g. reskilling for cloud and AI); Context (optional) (e.g. choosing a learning platform next year)
 
 ### Detailed prompt
 
@@ -1858,12 +1858,12 @@ Act as my learning-strategy analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
 - Peers: [up to 3 company websites, e.g. vodafone.com, bt.com, telekom.com — skip if you ran the start-here prompt]
-- Our company (optional): [website, e.g. fabrikam.com, to set us beside the peers]
+- Our company (optional): [website, e.g. contosotelecom.com, to set us beside the peers]
 - Focus (optional): [e.g. reskilling for cloud and AI; default: all learning]
 - Context (optional): [e.g. "choosing a learning platform next year"]
 
 STEPS
-1. Find each company by website; if the name returned is a different organisation, a subsidiary or a fuzzy match, retry once by name, show both and ask me. Say which names were used.
+1. Find each company by website; if the name returned is a different organisation, a subsidiary or a loose name match, retry once by name, show both and ask me. Say which names were used.
 2. Priorities: pull each company's Human Resources priorities that list Learning & Development as a work area (up to 10). Draup attaches that work area to most HR priorities, so keep only those whose name or description is about reskilling, upskilling, training, academies, education partnerships or certifications; list the rest under Detail as "hiring or leadership priorities with a learning tag". For each kept one give: name, one-line summary in your words, source (earnings call or news) and calendar month. Newest first; drop items over 18 months old (editable default) and say how many. Focus matches first.
 3. Technology: pull each company's tech-stack products for the Learning & Development work area (up to 50; the list is sorted by product type, so a shorter pull silently cuts off content libraries, virtual classrooms and simulators). If exactly 50 come back, say the list may be cut and offer the rest. Keep High or Medium usage with last evidence within 18 months (the rest under Detail). Group: learning platform (learning management or experience platform), content library, course authoring, virtual classroom, coaching, digital adoption, language learning, other (put science or engineering software tagged as learning, such as simulation tools, here and never call it a learning platform). Ignore the confidence score.
 4. Partners: pull each company's vendors with active Learning & Development engagements (up to 10): name, engagement count, delivery locations, relationship type. Mark Specialist if Learning & Development is its only work area with this company, otherwise Generalist (it delivers other kinds of work too).

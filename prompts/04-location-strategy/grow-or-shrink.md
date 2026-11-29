@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Grow or shrink each of our sites
 
@@ -15,13 +15,13 @@
 | Placeholder | Example |
 |---|---|
 | `[Our company]` | northwindhealth.com |
-| `[Sites to review (optional)]` | Pune, Krakow, Manila |
+| `[Sites to review]` | Optional: Pune, Krakow, Manila |
 | `[Benchmark role]` | Java Developer (Manila: Customer Service Representative) |
-| `[Our headcount per site (optional)]` | Pune 1,200; Krakow 450; Manila 900 |
+| `[Our headcount per site]` | Optional: Pune 1,200; Krakow 450; Manila 900 |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my location-strategy analyst. Use Draup for Talent for every fact.
@@ -33,7 +33,7 @@ INPUTS (edit these)
 - Our headcount per site (optional): [e.g. Pune 1,200; Krakow 450]
 
 STEPS
-1. Find our company by website (subsidiary or fuzzy match: retry once by name, show both, ask me). Resolve sites and roles.
+1. Find our company by website (subsidiary or loose name match: retry once by name, show both, ask me). Resolve sites and roles.
 2. Pull our sites (all functions, 40 rows). Each metro repeats per function with the same site workforce: de-duplicate by metro, summing our postings. No sites named: take the largest tracked; let me swap. First pass: 3 sites (about 15 lookups); offer the 4th.
 3. One lookup: our talent flow at the review sites (hires, exits, net); two more for coverage (reported headcount, tracked workforce).
 4. Pay: one lookup per benchmark role covering every site and its country; pay gap = site ÷ national median − 1.
@@ -70,7 +70,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-Grow, Hold, Reshape or Exit-watch for each of [Our company]'s sites [Sites] using [Benchmark role]: pool growth, hiring difficulty, pay vs national median, our net hiring in the metro and competing postings trend; ranked.
+Grow, Hold, Reshape or Exit-watch for each of [Our company]'s sites [Sites to review] using [Benchmark role]: pool growth, hiring difficulty, pay vs national median, our net hiring in the metro and competing postings trend; ranked.
 ```
 
 </details>
@@ -113,15 +113,8 @@ Draft a one-page footprint memo for the leadership team from this. Check your Dr
 - [Supply risk at our existing sites](../../prompts/01-talent-supply/site-risk.md): A Red/Amber/Green supply-risk read for 3–4 critical roles at each site you already run: pool size, projected yearly growth against the national trend, your headcount's share of each pool, and pools Draup can't size, with the site and role to act on first.
 - [Where we lose people, site by site](../../prompts/05-talent-competitors/site-by-site-losses.md): Your own sites ranked by attrition rate against the company rate, with the companies taking the most leavers at the two hottest sites and a Hot spot / Watch / Normal call per site.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `extract_entities`, `search_talent_entities_v3`, `get_account_key_locations`, `accounts_talent_flow_insights_locations_v3`, `get_account_details_v3`, `accounts_talent_flow_top_metrics_v3`, `get_base_pay_by_role_locations`, `get_talent_size_compare_roles_v3`, `talent_dashboard_talent_hdi_analyze_roles`, `talent_demand_visualize_job_post_ym`
-
-Status: **tested live**. Prompt id: `location-grow-or-shrink`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Location and GCC strategy](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Location and GCC strategy](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

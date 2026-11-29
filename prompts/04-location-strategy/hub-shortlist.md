@@ -1,8 +1,8 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Shortlist cities for a new hub
 
-> **A ranked shortlist of up to 4 candidate cities (3 when you give 3 roles) for a team of up to 3 roles, scored on talent supply, base pay, hiring difficulty and cost of living with weights you can change, and the one city to visit first.**
+> **A ranked shortlist of up to 4 candidate cities (3 per pass if you give 3 roles) for a team of up to 3 roles, scored on talent supply, base pay, hiring difficulty and cost of living with weights you can change, and the one city to visit first.**
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
@@ -15,14 +15,15 @@
 | Placeholder | Example |
 |---|---|
 | `[Roles]` | Data Engineer, Financial Analyst |
-| `[Headcount mix (optional)]` | 30 Data Engineers, 20 Financial Analysts |
+| `[Headcount mix]` | Optional: 30 Data Engineers, 20 Financial Analysts |
 | `[Candidate cities]` | Kraków, Lisbon, Bucharest, Budapest |
-| `[Weights (optional)]` | supply 35, pay 25, difficulty 25, cost of living 15 |
-| `[Context (optional)]` | must overlap UK working hours; we already have 40 people in Lisbon |
+| `[Weights]` | Optional: supply 35, pay 25, difficulty 25, cost of living 15 |
+| `[Context]` | Optional: must overlap UK working hours; we already have 40 people in Lisbon |
+| `[Industry]` | Optional: Insurance (adds a peer-centre count) |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my location-strategy analyst. Use Draup for Talent for every fact.
@@ -117,15 +118,8 @@ Turn this into a one-slide summary for our location committee. Check your Draup 
 - [Which cities can absorb our hiring?](../../prompts/09-workforce-planning/cities-absorb.md): A ranked shortlist of up to 5 cities in a country that could absorb your planned hires for one role, scored on talent pool, supply growth, hiring difficulty and median base pay, with your plan as a share of each pool and a suggested split.
 - [Team cost across three locations](../../prompts/09-workforce-planning/team-cost-scenario.md): A side-by-side scenario for one mixed team (up to 6 roles) in three candidate locations: annual base payroll in local currency and USD, each role's share of the local talent pool and hiring difficulty, and the recommended location or split.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`extract_entities`, `search_talent_entities_v3`, `get_talent_size_compare_roles_v3`, `get_base_pay_by_role_locations`, `talent_dashboard_talent_hdi_analyze_roles`, `demographics_data`, `get_universe_companies_count`
-
-Status: **tested live**. Prompt id: `location-hub-shortlist`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Location and GCC strategy](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Location and GCC strategy](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

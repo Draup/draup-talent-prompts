@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Ask how Draup calculates a number
 
@@ -8,17 +8,19 @@
 |---|---|---|---|---|
 | Someone asks where a Draup number comes from and how far to trust it, or before a Draup figure goes on a slide or into a board pack. Use "Check Draup's coverage of your markets" instead to see how solid the data is for specific roles and places. | CHRO & HR Leadership, HR Business Partner, DEI & Early Careers, L&D & Skills | Everyone | 1–2 min |  |
 
+**Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot.
+
 ## 1. Fill in
 
 | Placeholder | Example |
 |---|---|
 | `[Metric or question]` | How is Draup's hiring difficulty score calculated? |
 | `[Audience]` | our CFO, a hiring manager, or the board's people committee |
-| `[Number in hand (optional)]` | the hiring-difficulty score on our nursing slide, with its role and city |
+| `[Number in hand]` | Optional: the hiring-difficulty score on our nursing slide, with its role and city |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my people-analytics advisor. Answer only from Draup's own help-centre content, through the Draup for Talent connector. Don't use outside knowledge or guess at methodology; label anything that isn't from the help centre.
@@ -102,15 +104,8 @@ What does Draup say it doesn't track, such as time-to-fill, and which Draup meas
 - [Turn any answer into a slide](../../prompts/17-executive-briefings/answer-to-slide.md): One presentation-ready slide from any earlier answer: an action title, five bullets, one table of up to 5 rows, a source line and speaker notes, with the key numbers re-checked against Draup before they go on the page.
 - [Check our exit data against Draup](../../prompts/05-talent-competitors/exit-data-check.md): A side-by-side of where your HR system says leavers went and where Draup sees them go, with the matches and gaps per company and a short guide to which source to quote for which question.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_knowledge_base_data`
-
-Status: **tested live**. Prompt id: `setup-how-draup-measures`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Start here](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Start here](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

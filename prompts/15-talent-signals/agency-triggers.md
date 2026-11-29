@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Trigger events that create staffing demand
 
@@ -8,7 +8,7 @@
 |---|---|---|---|---|
 | Weekly or monthly for business development planning. Use "What changed this month for my role" instead when you want the market picture for one role rather than prospects, and "A client's hardest roles to fill" once you have a client to pitch. In-house teams watching new local employers should use "Newly funded companies near my hubs". | Recruiter & Sourcer, Talent Acquisition Leader, Staffing & RPO Firms | Staffing & RPO firms | 4–6 min | Hiring demand, News signals, Company workforce |
 
-**Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
+**Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Set up your staffing or RPO desk](../../prompts/00-start-here/agency-desk.md) once in the chat so your desks, the roles you place, your clients and your markets fill in automatically.
 
 ## 1. Fill in
 
@@ -16,14 +16,14 @@
 |---|---|
 | `[Market]` | Toronto |
 | `[Roles we place]` | Software Development Engineer, Data Engineer |
-| `[Industry focus (optional)]` | Banking & Financial Services |
-| `[News window (optional)]` | last 60 days |
-| `[Our firm (optional)]` | Tailspin Talent Partners |
-| `[Context (optional)]` | we place contract developers |
+| `[Industry focus]` | Optional: Banking & Financial Services |
+| `[News window]` | Optional: last 60 days |
+| `[Our firm]` | Optional: Tailspin Talent Partners |
+| `[Context]` | Optional: we place contract developers |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my business-development analyst for a staffing and recruitment firm. Use Draup for Talent for every fact.
@@ -107,18 +107,11 @@ Which job titles are the Rising companies posting most in this market?
 
 - [What changed this month for my role](../../prompts/15-talent-signals/role-market-monthly.md): A monthly brief for one role in one market: postings last month vs the month before and a year earlier, which in-house employers stepped up or pulled back over the last 90 days, the staffing-firm share, and news that explains the moves.
 - [Newly funded companies near my hubs](../../prompts/15-talent-signals/funded-near-hubs.md): Companies that raised money or opened or expanded offices in your hub cities in the last 90 days, whether they have started posting jobs in your function there, and which of your teams they are most likely to recruit from.
-- [A client's hardest roles to fill](../../prompts/02-hiring-difficulty/client-hard-roles.md): For one client or prospect: what it posted most in your territory over 12 months, those roles ranked by Draup's 0–10 hiring-difficulty score, and who else competes for the hardest ones, ready to use as a staffing pitch angle.
+- [A client's hardest roles to fill](../../prompts/02-hiring-difficulty/client-hard-roles.md): For one client or prospect: what it posted most in your market over 12 months, those roles ranked by Draup's 0–10 hiring-difficulty score, and who else competes for the hardest ones, ready to use as a staffing pitch angle.
 - [Staff a client's new site launch](../../prompts/13-company-workforce/site-launch.md): A launch-hiring plan for a client's announced store, warehouse, plant or office: the roles it posts for that kind of site, who else hires those roles in the metro, local base pay to quote and a dated work-back timeline for your pitch.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `talent_demand_top_companies_v3`, `build_news_filters_v3`, `get_signal_news_v3`, `get_account_id`, `accounts_hiring_timeline_v3`
-
-Status: **tested live**. Prompt id: `signals-agency-triggers`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Talent signals](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Talent signals](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

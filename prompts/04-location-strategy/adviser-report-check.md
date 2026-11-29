@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Check an adviser's city report
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| When a consultant, real-estate adviser or the city's investment agency has handed you a city report and you must vouch for its numbers before a board or steering committee. Use "Check Draup against our salary survey" when the outside source is a pay survey covering many roles, and "One-page city talent profile" when you want Draup's own view of the city without an outside report. | Location Strategy & GCC, CHRO & HR Leadership, Workforce Planner & People Analytics | In-house HR & TA | 4–6 min | Talent supply, Pay & rewards, Hiring difficulty, Hiring demand, Company workforce, Location ecosystem |
+| A consultant, real-estate adviser or the city's investment agency has handed you a city report and you must vouch for its numbers before a board or steering committee. Use "Check Draup against our salary survey" when the outside source is a pay survey covering many roles, and "One-page city talent profile" when you want Draup's own view of the city without an outside report. | Location Strategy & GCC, CHRO & HR Leadership, Workforce Planner & People Analytics | In-house HR & TA | 4–6 min | Talent supply, Pay & rewards, Hiring difficulty, Hiring demand, Company workforce, Location ecosystem |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -16,12 +16,12 @@
 |---|---|
 | `[City]` | Hyderabad |
 | `[Adviser's claims]` | Data Analyst pool 40,000; Underwriter median base pay INR 7 lakh; 30 insurers run centres here |
-| `[Industry (optional)]` | Insurance |
-| `[Context (optional)]` | board meets in 3 weeks |
+| `[Industry]` | Optional: Insurance |
+| `[Context]` | Optional: board meets in 3 weeks |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my location-strategy analyst checking an outside adviser's numbers. Use Draup for Talent for every fact.
@@ -70,7 +70,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-Check [up to 8 adviser claims] for [City] against Draup's talent pools, base pay, difficulty, postings and peer-centre counts: gap and verdict per claim, and questions to send back to the adviser.
+Check [Adviser's claims] (up to 8) for [City] against Draup's talent pools, base pay, difficulty, postings and peer-centre counts: gap and verdict per claim, and questions to send back to the adviser.
 ```
 
 </details>
@@ -109,15 +109,8 @@ Turn the Claim check into one slide for the steering committee. Check your Draup
 - [Industry peers with centres in a city](../../prompts/04-location-strategy/industry-centres.md): How many companies in your industry run a capability centre in a city, the 10 largest, how many people Draup tracks for each locally, which are growing or flagged for expansion or layoffs, and the big local employers without a tagged centre.
 - [Location decision memo](../../prompts/17-executive-briefings/location-decision-memo.md): A one-page decision memo choosing between 2–3 candidate cities for a planned team: the recommendation, options compared on talent pool, hiring difficulty, annual base-pay cost of the team, local competition and country basics, the risks, and the decision you're asking for.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`extract_entities`, `search_talent_entities_v3`, `get_talent_size_compare_roles_v3`, `get_base_pay_compare_roles_v3`, `talent_dashboard_talent_hdi_analyze_roles`, `get_talent_demand_across_locations`, `get_universe_companies_count`, `demographics_data`
-
-Status: **tested live**. Prompt id: `location-adviser-report-check`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Location and GCC strategy](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Location and GCC strategy](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

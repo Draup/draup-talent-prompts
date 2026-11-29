@@ -7,7 +7,7 @@ How many people do a role, where they sit, how fast the pool is growing and how 
 - **id:** `supply-pool-size`
 - **What you get:** Draup's estimate of how many people do one role in one place, its likely range, projected yearly growth against the national trend, and how experienced and settled those people are.
 - **Use it when:** You need a fast, defensible answer to 'how many of these people are there, and is the pool growing?' for a hiring plan, a business case or a hiring-manager conversation. Use "Compare one role across cities" instead when you are choosing between two or more places.
-- **Best for:** Workforce Planner & People Analytics, Talent Acquisition Leader, Location Strategy & GCC, HR Business Partner
+- **Best for:** Workforce Planner & People Analytics, Talent Acquisition Leader, Location Strategy & GCC, HR Business Partner, Staffing & RPO Firms
 - **Time:** 1–2 min
 - **Inputs:** Role (e.g. Data Engineer); Place (e.g. Hyderabad); Hiring need (optional) (e.g. 60 hires in the next 12 months); Context (optional) (e.g. we already employ 40 data engineers in Pune)
 
@@ -34,7 +34,7 @@ OUTPUT
 - Recommended next step: one concrete action (who does what, by when) and the single number that justifies it.
 - "The pool": Measure | Value | Unit and window. Rows: estimate; 95% range; projected supply growth; share of the national pool; national projected growth; profiles behind the estimate; precision; last refreshed.
 - "Experience and tenure": Years of experience | % of profiles (5 rows), then one line with median experience and median tenure and what they suggest (median tenure under about 3 years often signals a mobile pool; over 5, a settled one that needs a stronger pitch).
-- Gaps: what Draup doesn't have here (growth history (the growth figure is a forecast), who is open to a move, contractors outside the estimate) and what to check internally (your time-to-fill, offer-acceptance rate and referral yield for this role).
+- Gaps: what Draup doesn't have here (growth history, since the growth figure is a forecast; who is open to a move; contractors outside the estimate) and what to check internally (your time-to-fill, offer-acceptance rate and referral yield for this role).
 - Detail: the year-by-year experience mix.
 
 RULES
@@ -439,7 +439,7 @@ Split the Draup talent pool for [Role] in [Place] into junior, mid and senior ba
 - **Use it when:** Your site or hub decision depends on leads and managers rather than total headcount, and you have a shortlist of places. Use "Junior, mid and senior availability" instead for the full junior-to-senior split in one place, and "Compare one role across cities" for total pools with experience and tenure medians.
 - **Best for:** Location Strategy & GCC, Workforce Planner & People Analytics, Talent Acquisition Leader
 - **Time:** 2–4 min
-- **Inputs:** Role (e.g. Cloud Engineer); Places (e.g. Toronto, Manchester, Kuala Lumpur); Senior band (optional) (e.g. 12–20 years); Senior hires (optional) (e.g. 6 in the next 12 months); Context (optional) (e.g. the hub needs its own leads)
+- **Inputs:** Role (e.g. Cloud Engineer); Places (e.g. Toronto, Manchester, Kuala Lumpur); Senior band (optional) (e.g. 12+ years); Senior hires (optional) (e.g. 6 in the next 12 months); Context (optional) (e.g. the hub needs its own leads)
 
 ### Detailed prompt
 
@@ -495,7 +495,7 @@ For [Role] across [Places], how deep is the senior bench? Use one experience ban
 
 - Show each place's own experience cut-offs and say whether the ranking changes with them.
 - Add the modelled median base pay for the senior band in each place.
-- Rerun with a 8–12 year band to see the lead-level pool rather than the most experienced people.
+- Rerun with an 8–12 year band to see the lead-level pool rather than the most experienced people.
 - For the place with the thinnest bench, which nearby cities hold more senior talent for this role?
 
 ### Tips
@@ -508,7 +508,7 @@ For [Role] across [Places], how deep is the senior bench? Use one experience ban
 
 - **id:** `supply-team-pyramid`
 - **What you get:** For a planned team shape (roles × junior, mid and senior targets) in 2–3 places, the share of each level's local pool your targets would take, a Can staff / Staff with changes / Can't staff call per place, and the band or place swap that fixes each stretched cell.
-- **Use it when:** When a new team or hub has a planned shape (for example 40 people at 60/30/10 junior, mid and senior) and you are choosing or defending the place. Use "Junior, mid and senior availability" for one role in one place, "Size several roles across several places" for all-experience pools with no team shape, and "Can this city staff our new centre?" when the city is chosen and timeline and competition matter.
+- **Use it when:** A new team or hub has a planned shape (for example 40 people at 60/30/10 junior, mid and senior) and you are choosing or defending the place. Use "Junior, mid and senior availability" for one role in one place, "Size several roles across several places" for all-experience pools with no team shape, and "Can this city staff our new centre?" when the city is chosen and timeline and competition matter.
 - **Best for:** Workforce Planner & People Analytics, Location Strategy & GCC, Talent Acquisition Leader
 - **Time:** 4–6 min
 - **Inputs:** Places (e.g. Lisbon, Pune, Kraków); Team shape (e.g. 40 people: 20 Data Engineers, 12 Data Scientists, 8 Cyber Security Engineers; 60% junior, 30% mid, 10% senior); Bands (optional) (e.g. Junior 0–3, Mid 4–8, Senior 9+ years); Context (optional) (e.g. Northwind Health is choosing where to stand up a data and security hub next year)
@@ -522,7 +522,7 @@ INPUTS (edit these)
 - Places: [2–3 cities, metro areas or countries, e.g. Lisbon, Pune, Kraków]
 - Team shape: [total, role mix and level split, e.g. "40 people: 20 Data Engineers, 12 Data Scientists, 8 Cyber Security Engineers; 60% junior, 30% mid, 10% senior"]
 - Bands (optional): [years of experience per level; default Junior 0–3, Mid 4–8, Senior 9+ (editable default)]
-- Context (optional): [e.g. "Northwind Health is choosing where to put a data and security hub"]
+- Context (optional): [e.g. "Northwind Health is choosing where to stand up a data and security hub next year"]
 
 STEPS
 1. Resolve every role and place to Draup's exact names and say which were used; a common title may not be a Draup role (e.g. Software Engineer → Software Development Engineer): use the nearest role and say so. First pass: 4 roles × 3 places; offer the rest.
@@ -1021,7 +1021,7 @@ Track [Pools to track] against [Last quarter's figures]: each pool's change with
 
 - **id:** `supply-skill-hotspots`
 - **What you get:** For one role and one scarce skill, the metros in a country where people in that role most often list the skill: the skill-filtered pool with its range, its share of each metro's role pool against the national share, and median base pay, so you find skill clusters rather than just big cities.
-- **Use it when:** When a skill, not the title, defines the hire (e.g. AUTOSAR for embedded engineers, a specific control platform for controls engineers) and you need to know which cities to source from or site in. Use "Where the talent sits in a country" for the role without a skill filter, and "Size a niche skill combination" to test several must-have skills in one place.
+- **Use it when:** A skill, not the title, defines the hire (e.g. AUTOSAR for embedded engineers, a specific control platform for controls engineers) and you need to know which cities to source from or site in. Use "Where the talent sits in a country" for the role without a skill filter, and "Size a niche skill combination" to test several must-have skills in one place.
 - **Best for:** Talent Acquisition Leader, Recruiter & Sourcer, Location Strategy & GCC, Workforce Planner & People Analytics
 - **Time:** 4–6 min
 - **Inputs:** Role (e.g. Embedded Software Engineer); Skill (e.g. AUTOSAR); Country (e.g. United States); Cities to check (optional) (e.g. Greenville (South Carolina)); Context (optional) (e.g. Fabrikam Manufacturing needs 8 AUTOSAR engineers for a vehicle-controls programme)
@@ -1098,7 +1098,7 @@ Where in [Country] do [Role] who list [Skill] cluster? Size the skill pool in th
 
 - **id:** `supply-skill-countries`
 - **What you get:** For one role and one skill across 3–5 countries, how many people list the skill, its share of each country's role pool, the role's national base pay in USD, and which country is deepest and which is best value.
-- **Use it when:** When a skill, not the title, decides the hire and the country is still open, for example a lakehouse team or a cloud-security platform team. Use "Where a skill clusters in a country" for metros inside one country, "Size a niche skill combination" for several must-have skills in one place, and "Source countries for international recruitment" when people will relocate to you.
+- **Use it when:** A skill, not the title, decides the hire and the country is still open, for example a lakehouse team or a cloud-security platform team. Use "Where a skill clusters in a country" for metros inside one country, "Size a niche skill combination" for several must-have skills in one place, and "Source countries for international recruitment" when people will relocate to you.
 - **Best for:** Workforce Planner & People Analytics, Location Strategy & GCC, Total Rewards & Compensation
 - **Time:** 4–6 min
 - **Inputs:** Role (e.g. Data Engineer); Skill (e.g. Databricks); Countries (e.g. Poland, Portugal, Romania, India); Context (optional) (e.g. Contoso Retail needs a 15-person lakehouse team and is open on country)
@@ -1115,7 +1115,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "Contoso Retail needs a 15-person lakehouse team and is open on country"]
 
 STEPS
-1. Resolve Role, Skill and each country (in full, e.g. United Kingdom) and say which names were used. A product may carry another Draup name or map to several skills (e.g. Zscaler → Zscaler Platform): list them and count people listing any. First pass: 4 countries; offer the rest.
+1. Resolve Role, Skill and each country (in full, e.g. United Kingdom) and say which names were used. A product may carry another Draup name or map to several skills (e.g. Databricks may also appear as Databricks Lakehouse): list them and count people listing any. First pass: 4 countries; offer the rest.
 2. For each country separately, pull the role's estimate twice: without the skill (estimate, 95% range, projected growth) and with it required (estimate, 95% range, profiles).
 3. Skill share = skill estimate ÷ role estimate, same country only.
 4. Pull the role's base pay for every country in one lookup: median (local and USD), 10th–90th percentile, confidence. Role pay, not a skill premium.

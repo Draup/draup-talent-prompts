@@ -1,10 +1,10 @@
-[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Glossary](../guides/glossary.md)
+[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Getting started](../guides/getting-started.md) · [Glossary](../guides/glossary.md)
 
 # Prompts for Total Rewards & Compensation
 
 Benchmark base pay, set ranges and geo differentials, and build savings cases.
 
-63 prompts, grouped by job.
+61 prompts, grouped by job.
 
 **First:** [connect Draup for Talent](../guides/connect.md), then run [Tell your AI your hiring context](../prompts/00-start-here/about-me.md) once per chat so every answer is tailored to your hiring context.
 
@@ -62,13 +62,11 @@ Benchmark base pay, set ranges and geo differentials, and build savings cases.
 | [Will this offer compress our team?](../prompts/03-pay-benchmarks/offer-compression.md) | For one new-hire offer, which current employees in the same role and place would earn less than the newcomer despite equal or more experience, where each stands against Draup's experience-band median, and what each fix would cost. | 2–4 min |
 | [Structure increase by country](../prompts/03-pay-benchmarks/structure-increase.md) | An indicative salary-structure increase for each of 2–4 countries, built from Draup's latest country inflation figure and where your midpoints sit against Draup's market medians, with the method shown so reward can adjust it. | 4–6 min |
 | [Benefits norms across countries for a role](../prompts/03-pay-benchmarks/benefits-by-country.md) | The benefits employers name most in job postings for one role in 2–4 countries side by side, banded as norm, common or niche within each country, sorted into global and local norms, with your own gaps per country. | 2–4 min |
-| [Contract rates across several cities](../prompts/03-pay-benchmarks/contract-rate-map.md) | For one role you place on contract, a map of up to 4 cities showing where posted hourly and weekly rates run richest or leanest against local staff base pay, so you know where to send available contractors and what to quote. | 4–6 min |
 | [Pay quote sheet for my hubs](../prompts/03-pay-benchmarks/hub-quote-sheet.md) | One sheet of Draup base pay for up to 5 roles in up to 3 hub cities, at the experience level you hire, in local and one reporting currency, with every thin or placeholder figure flagged before a recruiter quotes it. | 2–4 min |
 | [Country pay index for a global structure](../prompts/03-pay-benchmarks/country-index.md) | A pay index for up to 12 countries against your reference country, built separately for store and head-office benchmark roles, with a suggested multiplier per country, a flag where one multiplier cannot fit both groups, and a raise, lower or hold call against your current multipliers. | 4–6 min |
 | [Pay zones across our store network](../prompts/03-pay-benchmarks/national-zones.md) | A draft geographic pay-zone map for a national store network: each metro's median base pay for your main store roles as a percentage of the national median, a zone per metro, role-specific and placeholder metros flagged, and moves against your current zones. | 4–6 min |
 | [Slot roles into our grade structure](../prompts/03-pay-benchmarks/grade-slotting.md) | Each benchmark role placed in the grade whose midpoint is closest to Draup's market median in one place, with borderline and wide-market roles flagged, a fit, possible-move or regrade-review verdict against today's grade, and any roles whose market order contradicts your grade order. | 2–4 min |
 | [Check Draup against our salary survey](../prompts/03-pay-benchmarks/survey-check.md) | For up to 10 role-and-place rows, your survey median beside Draup's market median with the gap, an agree, explainable-gap, divergent or check-job-match verdict, whether the differences are systematic or role-specific, and which rows Draup supports and which to price on the survey alone. | 2–4 min |
-| [Build the case for higher rates](../prompts/03-pay-benchmarks/rate-increase-case.md) | For one contract role in one market, evidence for or against a rate increase at a client review: how far posted contract rates have moved past your current rate in a year, which test increase still keeps your market position, demand and hiring-difficulty pressure, and the counter-points the client will raise. | 4–6 min |
 | [Build our annual market data file](../prompts/03-pay-benchmarks/market-data-file.md) | A fixed-column market data file for up to 10 job codes in one country and up to 2 cities: Draup's median, 10th–90th percentiles, salaries, confidence, refresh date and a usable, thin, indicative or placeholder flag per row, as a table and a paste-ready comma-separated block you can load and keep as next cycle's baseline. | 2–4 min |
 | [Explain new pay ranges to managers](../prompts/03-pay-benchmarks/manager-range-brief.md) | A manager-ready sheet for up to 6 roles in one country: how each midpoint moved, where the new range sits against Draup's market median, how hard the role is to hire, how the change compares with the latest inflation figure, a message type and talking point per role, and short answers to three questions managers ask. | 2–4 min |
 
@@ -76,7 +74,7 @@ Benchmark base pay, set ranges and geo differentials, and build savings cases.
 
 | Prompt | What you get | Time |
 |---|---|---|
-| [Shortlist cities for a new hub](../prompts/04-location-strategy/hub-shortlist.md) | A ranked shortlist of up to 4 candidate cities (3 when you give 3 roles) for a team of up to 3 roles, scored on talent supply, base pay, hiring difficulty and cost of living with weights you can change, and the one city to visit first. | 4–6 min |
+| [Shortlist cities for a new hub](../prompts/04-location-strategy/hub-shortlist.md) | A ranked shortlist of up to 4 candidate cities (3 per pass if you give 3 roles) for a team of up to 3 roles, scored on talent supply, base pay, hiring difficulty and cost of living with weights you can change, and the one city to visit first. | 4–6 min |
 | [Two cities head to head](../prompts/04-location-strategy/head-to-head.md) | A side-by-side verdict on two finalist cities for one team: talent pool and growth, base pay, hiring difficulty, postings per month and crowding, and living costs, with the winner per factor and overall. | 4–6 min |
 | [Nearshore options for a high-cost home team](../prompts/04-location-strategy/nearshore.md) | For one role, 3–4 nearshore countries compared with your home city on talent pool, base pay and saving per head, hiring difficulty, governance and time zone, plus the best metros inside the top country. | 4–6 min |
 | [Cheaper second-tier cities in a country](../prompts/04-location-strategy/second-tier-cities.md) | The best alternatives to a country's main hub for one role: metros with enough talent and lower median pay, checked for pay confidence, hiring difficulty, projected supply growth, competition for the talent and cost of living, with a quick supply-only or pay-only mode for a first screen. | 4–6 min |
@@ -156,11 +154,11 @@ Benchmark base pay, set ranges and geo differentials, and build savings cases.
 
 - [**Choose a city for a new hub**](../playbooks/playbook-new-hub-city.md): Go from a list of candidate cities to a signed-off location for a new hub or capability centre, with its staffing plan and annual base-pay cost.
 - [**Annual pay review for a job family**](../playbooks/playbook-annual-pay-review.md): Refresh a job family's pay ranges against the market and take a costed, prioritised recommendation to the remuneration committee.
-- [**Launch a campus hiring programme**](../playbooks/playbook-launch-campus-program.md): Set up a graduate programme from scratch: size the competition, pick target schools, split the intake, set a competitive offer and write the campus pitch.
 - [**Set up in a new country**](../playbooks/playbook-enter-new-country.md): Decide whether and how you can staff a country you don't operate in yet, before any city is chosen.
 - [**Find and fix attrition hotspots**](../playbooks/playbook-attrition-hotspots.md): Find the teams and career stages under the most external pull, understand why people leave, and decide on fixes for pay, brand or individual stay conversations.
-- [**Review our staffing suppliers**](../playbooks/playbook-supplier-review.md): Decide which staffing suppliers to keep, check their risk and rates, and shortlist and vet replacements where you need them.
+
+Prefer paper? [Download the Total Rewards & Compensation cheat sheet (PDF)](../pdf/roles/total-rewards.pdf).
 
 ---
 
-[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Glossary](../guides/glossary.md)
+[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Getting started](../guides/getting-started.md) · [Glossary](../guides/glossary.md)

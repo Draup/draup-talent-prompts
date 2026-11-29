@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Centre openings by industry or place
 
@@ -16,15 +16,15 @@
 |---|---|
 | `[Industry (optional if you give a place)]` | Banking & Financial Services |
 | `[Place (optional if you give an industry)]` | India, or a city such as Hyderabad |
-| `[Window (optional)]` | last 6 months |
-| `[Centre types (optional)]` | technology, engineering, delivery, shared services |
-| `[Our cities (optional)]` | Hyderabad, Manila |
-| `[Our company (optional)]` | Contoso Retail |
-| `[Context (optional)]` | we plan a second centre in 2027 |
+| `[Window]` | Optional: last 6 months |
+| `[Centre types]` | Optional: technology, engineering, delivery, shared services |
+| `[Our cities]` | Optional: Hyderabad, Manila |
+| `[Our company]` | Optional: Contoso Retail |
+| `[Context]` | Optional: we plan a second centre in 2027 |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my location-signals analyst. Use Draup for Talent for every fact.
@@ -36,6 +36,7 @@ INPUTS (edit these)
 - Centre types (optional): [default capability, technology, engineering, delivery, shared-services and contact centres, and hiring regional headquarters]
 - Our cities (optional): [e.g. Hyderabad, Manila]
 - Our company (optional): [e.g. Contoso Retail; left out]
+- Context (optional): [e.g. "we plan a second centre in 2027"]
 
 STEPS
 1. Resolve Industry and Place to Draup's exact names and say which were used.
@@ -117,15 +118,8 @@ Turn the centre table into a one-slide market update for our site leadership. Ch
 - [Where rivals are building sites](../../prompts/04-location-strategy/rival-footprints.md): For 2–3 named competitors: where their sites and capability centres are, which cities they're gaining people in, what they've announced in the last 12 months, and a Building / Scaling / Stable / Shrinking status per city set against your own cities.
 - [Industry peers with centres in a city](../../prompts/04-location-strategy/industry-centres.md): How many companies in your industry run a capability centre in a city, the 10 largest, how many people Draup tracks for each locally, which are growing or flagged for expansion or layoffs, and the big local employers without a tagged centre.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`extract_entities`, `get_signal_news_v3`, `get_account_id`, `accounts_hiring_timeline_v3`, `talent_demand_visualize_job_title_v3`
-
-Status: **tested live**. Prompt id: `signals-industry-centres`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Talent signals](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Talent signals](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

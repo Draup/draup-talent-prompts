@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Match your watch-list to Draup's names
 
@@ -8,20 +8,22 @@
 |---|---|---|---|---|
 | You have more names than the start-here prompt handles (a job catalogue, a requisition list, a competitor set), or internal titles like "Software Engineer III" that don't match Draup's names. Use "Tell your AI your hiring context" instead to set up a chat with a handful of roles and places. For specialty, contract or local titles Draup doesn't name (an ICU or travel nurse), follow up with "Stand-in roles for titles Draup doesn't name". | Recruiter & Sourcer, Workforce Planner & People Analytics, Total Rewards & Compensation, L&D & Skills | Everyone | 4–6 min |  |
 
+**Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot.
+
 ## 1. Fill in
 
 | Placeholder | Example |
 |---|---|
 | `[Roles or internal job titles]` | Clinical Nurse II, Revenue Cycle Specialist, Software Engineer III, Site Reliability Engineer |
-| `[Skills (optional)]` | Epic EHR, SAP S/4HANA, Kubernetes, Workday |
+| `[Skills]` | Optional: Epic EHR, SAP S/4HANA, Kubernetes, Workday |
 | `[Places]` | Phoenix, Dallas-Fort Worth, Manila, Guadalajara |
 | `[Companies]` | hcahealthcare.com, optum.com, Kaiser Permanente |
-| `[Industries (optional)]` | hospitals, banks, IT services |
-| `[Context (optional)]` | titles come from our job catalogue; levels run I to IV |
+| `[Industries]` | Optional: hospitals, banks, IT services |
+| `[Context]` | Optional: titles come from our job catalogue; levels run I to IV |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my talent-data librarian. Use Draup for Talent for every fact.
@@ -39,7 +41,7 @@ STEPS
 2. Judge each hit by the job, not the words. Reject a hit that shares words but describes a different job (e.g. a staff-nurse title landing on a nurse-consultant role). No good hit: search the occupation in plain words (e.g. "registered nurse", "medical biller"). Use a suggested name only after searching it on its own returns it as an exact match. If only skills come back, say so and offer the closest role. If one title spans several Draup roles (e.g. "SAP consultant"), list up to 5 and ask.
 3. Skills: find exact Draup skill names. Where Draup splits a product into modules or editions (e.g. Workday, SAP S/4HANA), list the main options and ask which matter.
 4. Places: find each Draup metro name (e.g. "Bengaluru Area, India"). Resolve cities together and check each against the state and country I meant; retry alone, with province or state, any that came back as a country, wider region or wrong place (London → UK), then search Draup's place list; still wrong: mark it "country only", "wider area" or "not found".
-5. Companies: look up by website first, by name if no website, and show the match. A website match scores 1; lower, or a different organisation, means it wasn't recognised: retry by name. Show scores; mark AI-suggested matches. Check parent versus subsidiary or brand and ask which to keep.
+5. Companies: look up by website first, by name if no website, and show the match. A website match scores 1; lower, or a different organisation, means it wasn't recognised: retry by name. Show scores; mark suggested near matches. Check parent versus subsidiary or brand and ask which to keep.
 6. Industries: map each to Draup's industry or sub-industry name (e.g. hospitals → Hospitals & Healthcare Services).
 
 OUTPUT
@@ -68,7 +70,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-Match these to Draup's exact names: roles or job titles [Roles], skills [Skills], places [Places], companies [Companies]. Set levels aside, list what needs my decision with options, then give one paste-ready MY DRAUP NAMES block.
+Match these to Draup's exact names: roles or job titles [Roles or internal job titles], skills [Skills], places [Places], companies [Companies]. Set levels aside, list what needs my decision with options, then give one paste-ready MY DRAUP NAMES block.
 ```
 
 </details>
@@ -107,19 +109,12 @@ Run "Turn our job levels into experience bands" for the roles you matched and ou
 ## Related prompts
 
 - [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md): Your assistant remembers your organisation, critical roles, locations, talent competitors, currency and pay policy, confirms Draup's exact names for them, and applies the library's data rules to every later answer in the chat.
-- [Stand-in roles for titles Draup doesn't name](../../prompts/00-start-here/stand-ins.md): For each specialty, contract or local title Draup doesn't list (an ICU nurse, a travel nurse, a unit secretary), the nearest Draup role, how much of the title's own postings it holds, a narrower from posting titles or a Draup skill with its real share, what the stand-in misses, and a paste-ready STAND-INS block for later chats.
+- [Stand-in roles for titles Draup doesn't name](../../prompts/00-start-here/stand-ins.md): For each specialty, contract or local title Draup doesn't list (an ICU nurse, a travel nurse, a unit secretary), the nearest Draup role, how much of the title's own postings it holds, a narrower cut from posting titles or a Draup skill with its real share, what the stand-in misses, and a paste-ready STAND-INS block for later chats.
 - [Map our skills list to the market](../../prompts/08-skills-and-roles/taxonomy-map.md): Each item in your internal skills framework matched to Draup's market skill name (exact, close, partial or no market equivalent), with postings demand, the skills employers pair it with, and a short list of items to rename or retire.
 - [Score a niche role Draup doesn't name](../../prompts/02-hiring-difficulty/niche-title.md): For an internal or niche title Draup doesn't list, the closest Draup role and its difficulty score, the skills that set the niche apart, the niche's share of the pool and of postings, and whether it is harder than the parent role suggests.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_talent_dashboard_locations`, `get_account_id`
-
-Status: **tested live**. Prompt id: `setup-watch-list`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Start here](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Start here](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

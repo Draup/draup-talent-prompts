@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Map a company's roles and skills
 
@@ -15,11 +15,11 @@
 | Placeholder | Example |
 |---|---|
 | `[Company]` | unilever.com |
-| `[Functions (optional)]` | Sales & Marketing, ER&D |
+| `[Functions]` | Optional: Sales & Marketing, ER&D |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my organisation-design analyst. Use Draup for Talent for every fact.
@@ -30,7 +30,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "we're redesigning Fabrikam Manufacturing's R&D job families"]
 
 STEPS
-1. Find the company by website and check the name returned is the company I meant; if it is a different organisation, a subsidiary or a fuzzy match, retry once by name, show both and ask me. Use Draup's exact name from then on.
+1. Find the company by website and check the name returned is the company I meant; if it is a different organisation, a subsidiary or a loose name match, retry once by name, show both and ask me. Use Draup's exact name from then on.
 2. Pull the company's job postings by business function (last 12 months, all functions) with the monthly trend. The first and last months are partial: leave them out when judging direction.
 3. For each chosen function (up to 3), pull the company's roles in that function, ranked by posting volume: the top 8 roles with role family, top skills, tools, titles used and main work activities, plus the total number of distinct roles.
 4. Pull the skills Draup labels "Trending Up" and "Declining" at this company, top 8 of each by postings, with their monthly trend.
@@ -104,15 +104,8 @@ Turn this into a one-slide summary for our org-design steering group. Check your
 - [Where a company's function team sits](../../prompts/13-company-workforce/function-footprint.md): How one function (finance, HR, IT, R&D and others) is spread across a company's sites: tracked headcount, top sites with ranges and tags, concentration, operating model, growing and quiet sites, what it is hiring for and which vendors do the work.
 - [How a company's job mix is shifting](../../prompts/13-company-workforce/job-mix.md): Which job families at a company gained or lost share of its workforce over 24 months, measured against the company's own growth, with a check against what its postings say now, so you can see (for example) operations shrinking while technology and data grow.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `accounts_hiring_demand_category_v3`, `accounts_get_skills_architecture_v3`
-
-Status: **tested live**. Prompt id: `skills-company-architecture`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Skills and job architecture](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Skills and job architecture](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

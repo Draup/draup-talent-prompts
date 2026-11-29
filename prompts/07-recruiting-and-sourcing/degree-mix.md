@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Degree mix of the talent pool
 
@@ -16,13 +16,14 @@
 |---|---|
 | `[Job title]` | machine learning engineer |
 | `[Place]` | Toronto |
-| `[Degree asked for (optional)]` | master's or above |
-| `[Experience band (optional)]` | 0–5 years |
-| `[Compare with (optional)]` | Montreal, or the title data scientist |
+| `[Degree asked for]` | Optional: master's or above |
+| `[Experience band]` | Optional: 0–5 years |
+| `[Compare with]` | Optional: Montreal, or the title data scientist |
+| `[Title variants]` | Optional: ml engineer |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my sourcing strategist. Use Draup for Talent for every fact.
@@ -109,15 +110,8 @@ Run "Build a Boolean search string" for this role without any degree terms and s
 - [Which degrees feed a role](../../prompts/12-campus-and-early-careers/degrees-for-role.md): The degree majors that produce graduates for a role's job family in a country or metro, ranked by completions and sorted into core and adjacent majors, so you know which departments and degrees to target.
 - [Schools early-career hires come from](../../prompts/12-campus-and-early-careers/feeder-schools.md): The universities that people in their first three years in a role, in a city or at a named competitor, actually studied at, set against each university's graduate output to show under-tapped and over-performing campuses.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`extract_entities`, `visualize_highest_education_degree`, `recruitment_visualize_gender`, `visualize_schools`
-
-Status: **tested live**. Prompt id: `sourcing-degree-mix`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Recruiting and sourcing](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Recruiting and sourcing](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

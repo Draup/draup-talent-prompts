@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Talent affected by recent layoffs
 
@@ -16,12 +16,12 @@
 |---|---|
 | `[Role]` | Mechanical Engineer |
 | `[Place]` | Germany |
-| `[Industry (optional)]` | Automotive |
-| `[Window (optional)]` | 90 days |
+| `[Industry]` | Optional: Automotive |
+| `[Window]` | Optional: 90 days |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my sourcing researcher. Use Draup for Talent for every fact.
@@ -37,7 +37,7 @@ STEPS
 2. Layoff news in [Place] over the window (cuts, consultations, exit dates, phases, voluntary schemes); with an Industry, mark which items belong to it rather than filtering on it. Drop items whose tagged company isn't in the headline or highlights. One event = one company's programme: merge outlets and follow-ups, keeping the latest timing fact. Note jobs cut (as reported), functions or sites named, and every stated timing fact.
 3. Likely free from, first match wins: Now = exits done, closure or administration, or a stated leave date passed; Within weeks = a stated leave date within 60 days (editable default) or cuts starting now; After consultation = consultation open (its stated end, or "end not stated"); Phased = a voluntary scheme or phases beyond 6 months (show the end year); else Not stated. Use only timing written in the items, never notice periods from memory. Recheck date = stated consultation end or first exit date, else 30 days out (editable default).
 4. If Industry is given, pull Draup's list of companies whose workforce shrank in that industry (headcount change %). Keep up to 5 that also appear in the news; if fewer, check at most 2 more decliners for [Role] profiles in [Place] (the list has no location; inside step 5's cap). Flag spin-offs, divestments and defunct firms (no people released).
-5. For up to 6 companies (editable default), re-resolve each by website (never reuse the news tag) and count people currently holding [Role] or its common title variants there in [Place] (Draup profiles). Different organisation or fuzzy match? Show both and ask me. No profiles under its exact name? Try its parent or local entity once; still none = "unknown".
+5. For up to 6 companies (editable default), re-resolve each by website (never reuse the news tag) and count people currently holding [Role] or its common title variants there in [Place] (Draup profiles). Different organisation or loose name match? Show both and ask me. No profiles under its exact name? Try its parent or local entity once; still none = "unknown".
 6. Priority, first match wins (editable defaults): Low = a voluntary scheme only; High = cuts name [Role]'s function (or, for a city, sites there) and the company is in the top third of this table by role holders; Medium = one of the two (unknown count = not met); Low = neither.
 
 OUTPUT
@@ -90,7 +90,7 @@ Run "Recruit from one target company" for the High-priority company.
 ```
 
 ```text
-Draft an 80-word outreach note for engineers at restructuring companies that never mentions the layoffs. Check your Draup licence before publishing Draup data externally.
+Draft an 80-word outreach note for [Role] people at restructuring companies that never mentions the layoffs. Check your Draup licence before publishing Draup data externally.
 ```
 
 ```text
@@ -111,15 +111,8 @@ Repeat the role-holder counts for [Peer role].
 - [Layoff tracker for an industry or region](../../prompts/15-talent-signals/layoff-tracker.md): A deduplicated ledger of layoffs in an industry, a country or both over the last 90 days, with jobs cut as reported, functions, sites and timing, whether the biggest cutters are still hiring, and the themes that matter for your workforce plan.
 - [Who is hiring this role most](../../prompts/06-hiring-demand/top-hirers.md): A ranked list of the employers posting most for one role in one market, split into companies hiring for themselves, IT-services and consulting firms, and staffing firms, with each one's share of postings, change on the previous window and a New / Ramping / Steady / Slowing label.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `build_news_filters_v3`, `get_signal_news_v3`, `ecosystem_get_organization_decreasing_workforce`, `get_account_id`, `recruitment_visualize_gender`
-
-Status: **tested live**. Prompt id: `sourcing-layoff-talent`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Recruiting and sourcing](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Recruiting and sourcing](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

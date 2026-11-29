@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Compare how peers use vendors
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| When you need evidence for a vendor strategy, an RPO or MSP decision, or a board question such as "do our peers outsource recruiting?". Use "Which vendors a company uses" for the full picture of one company, "Outsourcing landscape in an industry" for the whole industry rather than named peers, and "Shortlist vendors for an RFP" when you need names to invite rather than a benchmark. | Workforce Planner & People Analytics, CHRO & HR Leadership, Talent Acquisition Leader | In-house HR & TA | 4–6 min | Vendors & contingent, Company workforce |
+| You need evidence for a vendor strategy, an RPO or MSP decision, or a board question such as "do our peers outsource recruiting?". Use "Which vendors a company uses" for the full picture of one company, "Outsourcing landscape in an industry" for the whole industry rather than named peers, and "Shortlist vendors for an RFP" when you need names to invite rather than a benchmark. | Workforce Planner & People Analytics, CHRO & HR Leadership, Talent Acquisition Leader | In-house HR & TA | 4–6 min | Vendors & contingent, Company workforce |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -14,14 +14,14 @@
 
 | Placeholder | Example |
 |---|---|
-| `[Our company (optional)]` | northwindhealth.com |
+| `[Our company]` | Optional: northwindhealth.com |
 | `[Peers]` | pfizer.com, merck.com, astrazeneca.com |
 | `[Workload to compare]` | Talent Acquisition |
-| `[Context (optional)]` | moving to a single RPO partner? |
+| `[Context]` | Optional: moving to a single RPO partner? |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my workforce-sourcing benchmark analyst. Use Draup for Talent for every fact.
@@ -33,7 +33,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "moving to a single RPO partner?"]
 
 STEPS
-1. Find each company by website and confirm it is the parent, not a subsidiary or AI-suggested look-alike (no match or a wrong one: retry once by name, show both and ask me). Cap the first pass at 4 companies. Map the workload to Draup's exact name, no look-alikes (e.g. "recruiting" = Talent Acquisition); say which names you used.
+1. Find each company by website and confirm it is the parent, not a subsidiary or similar-sounding company Draup suggests (no match or a wrong one: retry once by name, show both and ask me). Cap the first pass at 4 companies. Map the workload to Draup's exact name, no look-alikes (e.g. "recruiting" = Talent Acquisition); say which names you used.
 2. Pull all companies' directory profiles in one lookup: reported headcount, active vendor engagements and the top 10 vendor partners for each. Work out engagements per 1,000 reported employees.
 3. Shared vendors: every vendor in the top-10 lists of 2 or more companies, with the companies it serves.
 4. For each company, pull its vendors in the workload ranked by engagements, largest first (up to 25; if alphabetical, sort yourself), merging name variants of one vendor: total vendor count, engagements summed (say if only the top 25), top vendor share, top 3 share, Strategic Partners, and vendors with only 1–2 engagements.
@@ -108,15 +108,8 @@ Turn this into a one-slide summary for our vendor-strategy review. Check your Dr
 - [Compare HR teams across peers](../../prompts/13-company-workforce/hr-team-benchmark.md): A side-by-side view of 2-4 companies' HR functions: tracked HR headcount and sites, largest HR sites and where they sit, HR share of postings, recruiting vendors, and an operating-model label for each.
 - [Own centre or partner: decision memo](../../prompts/17-executive-briefings/captive-or-partner-memo.md): A one-page memo on whether to staff a block of work in one city with your own centre or an outsourcing partner: talent pool and difficulty per role, your own annual base-pay cost, how strongly service providers already hire these roles there, what peers do, a lean with the reasons, risks and the decision to take.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `get_universe_companies_v3`, `get_outsourcing_engagement_details`, `get_relevant_workloads`
-
-Status: **tested live**. Prompt id: `vendors-peer-benchmark`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Contingent workforce and vendors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Contingent workforce and vendors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

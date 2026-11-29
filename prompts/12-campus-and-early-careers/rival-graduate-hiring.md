@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Track a rival's graduate hiring
 
@@ -15,14 +15,14 @@
 | Placeholder | Example |
 |---|---|
 | `[Rival company]` | capgemini.com |
-| `[Place (optional)]` | Poland |
-| `[Role (optional)]` | Software Development Engineer |
-| `[Cities (optional)]` | Kraków, Wrocław, Poznań |
-| `[Entry-level band (optional)]` | 0–2 years required |
+| `[Place]` | Optional: Poland |
+| `[Role]` | Optional: Software Development Engineer |
+| `[Cities]` | Optional: Kraków, Wrocław, Poznań |
+| `[Entry-level band]` | Optional: 0–2 years required |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my competitive-intelligence analyst for early careers. Use Draup for Talent for every fact.
@@ -32,10 +32,10 @@ INPUTS (edit these)
 - Place (optional): [a country or metro area, e.g. Poland; default: worldwide]
 - Role (optional): [limit to one role, e.g. Software Development Engineer; default: all roles; services firms often title juniors "analyst" or "consultant"]
 - Cities (optional): [up to 3 metro areas to compare, e.g. Kraków, Wrocław, Poznań]
-- Entry-level band (optional): [default 0–2 years required (editable default)]
+- Entry-level band (optional): [default 0–2 years required]
 
 STEPS
-1. Find the company by website and check the name returned is the one I meant; if it is another organisation, a subsidiary or a fuzzy match, retry once by name, show both and ask me. Resolve Place, Role and Cities to Draup's exact names. Say which names were used.
+1. Find the company by website and check the name returned is the one I meant; if it is another organisation, a subsidiary or a loose name match, retry once by name, show both and ask me. Resolve Place, Role and Cities to Draup's exact names. Say which names were used.
 2. Windows: the last 12 complete months and the 12 months before, as explicit date windows.
 3. The rival's postings (in the place, and for the role if given) in each window, for all levels and for the entry-level band: add up the industry breakdown each time, including no industry. Work out the entry-level share and both growth rates.
 4. Top 10 entry-level job titles in the latest window.
@@ -110,15 +110,8 @@ Write a short internal note for our campus team on how to respond to this rival.
 - [Spot a hiring freeze or spike](../../prompts/13-company-workforce/freeze-or-spike.md): A verdict on whether a company is freezing, spiking, recovering or cutting while it hires, backed by monthly postings, year-on-year change, the functions moving, hires and exits against a year ago, and dated layoff news.
 - [Junior vs senior demand for my roles](../../prompts/06-hiring-demand/junior-senior.md): For up to 4 roles in one market: the share of postings open to 0–2 years and the share asking 5+ years, this year vs last, with junior postings' own growth and a signal per role, so you can see whether entry-level demand is shrinking before you set graduate intake.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `extract_entities`, `search_talent_entities_v3`, `talent_demand_visualize_verticals_v3`, `talent_demand_visualize_job_title_v3`, `talent_demand_visualize_core_skills_v3`
-
-Status: **tested live**. Prompt id: `campus-rival-graduate-hiring`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Campus and early careers](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Campus and early careers](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

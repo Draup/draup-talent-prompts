@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Grow an existing client account
 
@@ -8,7 +8,7 @@
 |---|---|---|---|---|
 | Before a quarterly business review, account plan or renewal with a client you already serve. Use "Client hiring brief for a staffing pitch" to win a client you don't serve yet, "Is a client bringing recruiting in-house?" when the account's volume is falling, "When a client's hiring peaks" to time the ask, and "A client's hardest roles to fill" for difficulty scores alone. | Talent Acquisition Leader, Recruiter & Sourcer, Staffing & RPO Firms | Staffing & RPO firms | 4–6 min | Company workforce, Hiring demand, Hiring difficulty, Vendors & contingent |
 
-**Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
+**Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Set up your staffing or RPO desk](../../prompts/00-start-here/agency-desk.md) once in the chat so your desks, the roles you place, your clients and your markets fill in automatically.
 
 ## 1. Fill in
 
@@ -16,13 +16,13 @@
 |---|---|
 | `[Client]` | fabrikam.com |
 | `[Roles we already fill]` | warehouse associate, delivery driver (illustrative) |
-| `[What our desk can place (optional)]` | supervisors, drivers, technicians |
-| `[Territory (optional)]` | United States of America |
-| `[Our firm (optional)]` | Tailspin Talent Partners |
+| `[What our desk can place]` | Optional: supervisors, drivers, technicians |
+| `[Territory]` | Optional: United States of America |
+| `[Our firm]` | Optional: Tailspin Talent Partners |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my account-growth analyst at a staffing firm. Use Draup for Talent for every fact.
@@ -39,7 +39,7 @@ STEPS (about 11 lookups)
 2. The client's top 25 job titles in the territory, last 12 months, with monthly counts. Merge level and part-time variants (II, senior, "pt") into role groups; keep seasonal titles separate; drop non-jobs.
 3. Label groups "ours" (roles we fill), "out of scope" (outside our desk) or "open". Coverage = "ours" postings ÷ all 25 titles' postings.
 4. Growth: the same titles, previous 12 months, both from the client-filtered postings search; a title missing from a full earlier top-25 list is "unknown". Under 30 postings in both windows: "too few"; none earlier: "new".
-5. Map the top 5 open groups to Draup roles (flag AI-suggested matches); pull their hiring difficulty in one lookup (country level if the metro is empty).
+5. Map the top 5 open groups to Draup roles (flag suggested near matches); pull their hiring difficulty in one lookup (country level if the metro is empty).
 6. Where: the client's sites for the function holding most open postings (up to 25, re-ranked by postings); then the top titles at the top 2 sites.
 7. Incumbents: talent-acquisition vendors: pull up to 40, sort by engagements yourself; total, top 5, how many have 1–2 engagements, our firm if listed. Flag broad outsourcing partners: their count may include non-recruiting work.
 8. Score each open group (editable defaults): Volume 2/1/0 by rank third of postings; Growth 2 at +20% or more, 1 from −20% to +20%, 0 below; Difficulty 2 High or Very High, 1 Moderate, 0 Low. Unknowns score 0 (marked); two unknowns can't rank first. First match wins: Lead with (5–6), Pitch next (3–4), Watch (0–2). Ties: more postings first.
@@ -109,18 +109,11 @@ Draft a 150-word note to our sponsor proposing a pilot on the top open role grou
 
 - [Client hiring brief for a staffing pitch](../../prompts/13-company-workforce/client-brief.md): An account brief on a target client for a staffing, project RPO or full RPO pitch: hiring volume and the roles that match what you place, momentum and hiring metros, the recruiting vendors already there and how fragmented they are, contingent workforce, a dated why-now and a fit rating; for RPO, seasonal peaks, talent-acquisition leader changes and the pitch angle.
 - [Is a client bringing recruiting in-house?](../../prompts/13-company-workforce/recruiting-insourcing.md): A renewal-risk read for an RPO or staffing account: whether the client's own recruiting team is growing (recruiter postings, HR team movement, HR sites), what its HR priorities say about internal hiring, how many recruiting vendors it still uses, and a verdict with the evidence.
-- [A client's hardest roles to fill](../../prompts/02-hiring-difficulty/client-hard-roles.md): For one client or prospect: what it posted most in your territory over 12 months, those roles ranked by Draup's 0–10 hiring-difficulty score, and who else competes for the hardest ones, ready to use as a staffing pitch angle.
+- [A client's hardest roles to fill](../../prompts/02-hiring-difficulty/client-hard-roles.md): For one client or prospect: what it posted most in your market over 12 months, those roles ranked by Draup's 0–10 hiring-difficulty score, and who else competes for the hardest ones, ready to use as a staffing pitch angle.
 - [Client market pack for a business review](../../prompts/17-executive-briefings/client-qbr-pack.md): A client-ready one-pager for a staffing or RPO account lead: the client's hiring momentum this quarter vs last quarter and a year ago, its postings for the roles you place, who it loses talent to, and pay and hiring difficulty for those roles in its main location, with three talking points and one proposal.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `accounts_hiring_demand_category_v3`, `talent_demand_visualize_job_title_v3`, `search_talent_entities_v3`, `talent_dashboard_talent_hdi_analyze_roles`, `get_account_key_locations`, `get_outsourcing_engagement_details`
-
-Status: **tested live**. Prompt id: `company-grow-account`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Company workforce](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Company workforce](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

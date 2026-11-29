@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Market map for a leadership search
 
@@ -8,22 +8,22 @@
 |---|---|---|---|---|
 | You've won or are pitching a retained or executive search (for example a head of data, plant director or finance director) and need the market map for the kick-off or the client update. Use "Find a leader for the new centre" when the search is tied to one candidate city for a site launch, and "Leader moves in my function at rivals" for recent moves in and out of rival leadership teams. In-house HR checking succession cover should start with "External bench for a succession plan". | Recruiter & Sourcer, Talent Acquisition Leader, Staffing & RPO Firms | Staffing & RPO firms | 6–10 min | Talent pool profiles, Pay & rewards, Hiring demand |
 
-**Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
+**Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Set up your staffing or RPO desk](../../prompts/00-start-here/agency-desk.md) once in the chat so your desks, the roles you place, your clients and your markets fill in automatically.
 
 ## 1. Fill in
 
 | Placeholder | Example |
 |---|---|
 | `[Leadership title]` | head of data |
-| `[Title variants (optional)]` | chief data officer, director of data |
-| `[Exclude words (optional)]` | data protection, data centre, privacy |
+| `[Title variants]` | Optional: chief data officer, director of data |
+| `[Exclude words]` | Optional: data protection, data centre, privacy |
 | `[Place]` | United Kingdom |
-| `[Minimum experience (optional)]` | 12 years |
-| `[Client (optional)]` | Contoso Retail |
+| `[Minimum experience]` | Optional: 12 years |
+| `[Client]` | Optional: Contoso Retail |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my executive-search researcher. Use Draup for Talent for every fact.
@@ -114,15 +114,8 @@ Run "Recruit from one target company" for the top employer on the list.
 - [Leader moves in my function at rivals](../../prompts/05-talent-competitors/function-leader-moves.md): Counts of leadership hires, exits and promotions in one function (HR and talent acquisition, engineering, product or any other) at up to 3 rivals over the last year, where departing leaders went, whether their teams followed, and what the pattern may signal. No names.
 - [Compare the senior bench across cities](../../prompts/01-talent-supply/senior-bench.md): For one role across up to 5 places: how many experienced people sit in one common senior band, what share of each pool that is, and a deep, workable or thin verdict for staffing leads and managers.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`extract_entities`, `visualize_job_title`, `visualize_account`, `visualize_locations`, `visualize_current_org_experience`, `talent_demand_top_companies_v3`, `search_talent_entities_v3`, `get_base_pay_compare_roles_v3`, `get_base_pay_by_role_locations`
-
-Status: **tested live**. Prompt id: `sourcing-leadership-market-map`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Recruiting and sourcing](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Recruiting and sourcing](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

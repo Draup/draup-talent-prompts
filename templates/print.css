@@ -1,4 +1,4 @@
-@page { size: A4; margin: 16mm 15mm 18mm; @bottom-right { content: counter(page); } }
+@page { size: A4; margin: 16mm 15mm 18mm; @bottom-right { content: counter(page); font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 8pt; color: #5b6676; } }
 :root { --ink:#16202e; --muted:#5b6676; --line:#dfe3ea; --accent:#146ef5; --soft:#eef4fe; --mark:#fff1c7; --markink:#6b4a00; }
 * { box-sizing: border-box; }
 html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
@@ -14,12 +14,16 @@ h4 { font-size: 9pt; text-transform: uppercase; letter-spacing: .06em; color: va
 p { margin: 0 0 2mm; }
 .desc { color: var(--muted); margin-bottom: 4mm; }
 .cat { break-before: page; }
-.pb { break-before: auto; margin-top: 8mm; padding-top: 4mm; border-top: 2px solid var(--line); }
+.pb { break-before: page; margin-top: 0; padding-top: 0; border-top: 0; }
+.pb-head { break-inside: avoid; break-after: avoid; }
 .pb h2 { break-after: avoid; }
 .toc ol { columns: 2; padding-left: 5mm; } .toc span { color: var(--muted); }
-.prompt { border: 1px solid var(--line); border-radius: 3mm; padding: 4mm 5mm; margin: 0 0 4mm; break-inside: avoid-page; }
+.prompt { border: 1px solid var(--line); border-radius: 3mm; padding: 4mm 5mm; margin: 0 0 4mm; break-inside: auto; }
+.prompt > h3, .prompt > .outcome, .prompt > .meta, .prompt h4 { break-after: avoid; }
+.prompt li { break-inside: avoid; }
+pre { orphans: 3; widows: 3; }
 .outcome { font-weight: 600; }
-.meta { font-size: 8.8pt; color: var(--muted); } .meta b { color: var(--ink); margin-left: 2mm; } .meta b:first-child { margin-left: 0; }
+.meta { font-size: 8.8pt; color: var(--muted); } .meta b { color: var(--ink); margin-left: 2mm; white-space: nowrap; } .meta b:first-child { margin-left: 0; }
 .note { background: #fbeadf; color: #8a3d0f; padding: 1.5mm 3mm; border-radius: 2mm; font-size: 9pt; }
 pre { white-space: pre-wrap; word-break: break-word; font-family: "SF Mono", Menlo, Consolas, monospace; font-size: 8.4pt; line-height: 1.42; background: #f6f7f9; border: 1px solid var(--line); border-radius: 2mm; padding: 3mm; margin: 0 0 2mm; }
 mark { background: var(--mark); color: var(--markink); border-radius: 1mm; padding: 0 .5mm; }
@@ -33,7 +37,7 @@ ul, ol { margin: 0 0 2mm; padding-left: 5mm; } li { margin-bottom: 1mm; }
 .q pre { font-size: 8pt; }
 .steps > li { margin-bottom: 4mm; break-inside: avoid; }
 .qs-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; }
-.box { border: 1px solid var(--line); border-radius: 3mm; padding: 4mm; background: #fff; }
+.box { border: 1px solid var(--line); border-radius: 3mm; padding: 4mm; background: #fff; break-inside: avoid; }
 .box.accent { background: var(--soft); border-color: #cfdcf5; }
 .steps3 { counter-reset: s; list-style: none; padding: 0; }
 .steps3 li { counter-increment: s; padding-left: 9mm; position: relative; margin-bottom: 3mm; }
@@ -50,7 +54,8 @@ ol.tight li { margin-bottom: 1mm; }
 table.compact { font-size: 8.6pt; }
 table.compact td:first-child { width: 34%; font-weight: 600; }
 .nowrap { white-space: nowrap; }
-h3.grp-h { margin-top: 4mm; color: var(--accent); }
+h3.grp-h { margin-top: 4mm; color: var(--accent); break-after: avoid; }
+.grp-block table.compact tr:first-child { break-before: avoid; }
 .q .lnk { font-size: 8.5pt; margin: -1mm 0 0; }
 code { font-family: "SF Mono", Menlo, Consolas, monospace; font-size: 8.6pt; white-space: nowrap; background: #f6f7f9; padding: 0 1mm; border-radius: 1mm; }
 .legend span { display: inline-block; padding: 0.5mm 2mm; border-radius: 2mm; color: #fff; font-weight: 700; font-size: 8.5pt; margin-right: 1mm; }
@@ -58,3 +63,6 @@ code { font-family: "SF Mono", Menlo, Consolas, monospace; font-size: 8.6pt; whi
 table { break-inside: avoid; }
 table.compact { break-inside: auto; }
 table.compact tr { break-inside: avoid; }
+.toc table { break-inside: auto; }
+.toc tr { break-inside: avoid; }
+.toc h2 { break-after: avoid; }

@@ -10,7 +10,7 @@ You help talent, HR and workforce teams get decision-ready answers from **Draup 
 
 ## How to use this skill
 
-1. **Check that Draup data is available.** The Draup for Talent connector (Claude) or plugin (ChatGPT) must be connected. If it isn't, tell the user how to connect it: Claude https://claude.ai/directory/draup-for-talent · ChatGPT https://chatgpt.com/plugins/plugin_asdk_app_6ad0b72ec66c8191a18824950ffe0a60 · any other MCP client: https://draup.com/talent/data/model-context-protocol. Don't answer from general knowledge as if it were Draup data.
+1. **Check that Draup data is available.** Draup for Talent must be connected (Claude connector, ChatGPT plugin, or the Microsoft 365 Copilot and Teams agent). If it isn't, tell the user how to connect it: Claude https://claude.ai/directory/draup-for-talent · ChatGPT https://chatgpt.com/plugins/plugin_asdk_app_6ad0b72ec66c8191a18824950ffe0a60 · Microsoft 365 Copilot and Teams https://marketplace.microsoft.com/en-us/product/wa200012890 · any other MCP client: add https://mcp.draup.com/mcp/talent (setup help: https://draup.com/talent/data/model-context-protocol). Don't answer from general knowledge as if it were Draup data.
 2. **Understand the job.** Work out what the user wants to get done (e.g. size a talent pool, set a pay range, choose a city, beat a talent competitor) and their role if known.
 3. **Pick the prompt.** Open `references/index.md`, choose the single best prompt by its "Use it when" line, then open its category file. For multi-step goals, check `references/playbooks.md`.
 4. **Fill the inputs.** Take inputs from the user's message or earlier context (their organisation, roles, locations, talent competitors, pay policy). If required inputs are missing, ask for them together in one short message (at most two questions). Don't run on example values. If the user names a role or place Draup doesn't have, say so in your first line and use the nearest Draup role or the country.
@@ -48,6 +48,9 @@ If the user is new, suggest they first tell you about themselves using the start
 | Weekly talent news on my competitors | `signals-weekly-sweep` (Weekly talent sweep of my competitors) | `signals-layoff-tracker` |
 | Which staffing or RPO vendors does [company] use? | `vendors-company-map` (Which vendors a company uses) | `vendors-due-diligence` |
 | Board or executive talent brief | `exec-board-market-brief` (Board brief on a talent market) | `exec-answer-to-slide` |
+| Which companies should my staffing desk go after? | `vendors-agency-prospects` (Find clients for my staffing desk) | `signals-agency-triggers` |
+| What contract or bill rate for [role] in [city]? | `pay-contract-rates` (Contract rates for a role) | `vendors-bill-rate-check` |
+| Are our pay ranges still competitive? | `pay-range-audit` (Audit our pay ranges against market) | `pay-posted-range-check` |
 
 For anything else, search `references/index.md` by the job the user wants done.
 
@@ -65,9 +68,9 @@ For anything else, search `references/index.md` by the job the user wants done.
 - **Workforce planning** (`references/workforce-planning.md`): Build, buy or borrow; whether a hiring plan is feasible; scenarios, peer benchmarks and critical-role risk.
 - **Employer brand** (`references/employer-brand.md`): Employer-brand scorecards, head-to-heads with rivals, and messages that play to your strengths.
 - **Diverse talent pipelines** (`references/diverse-talent.md`): Gender mix of talent pools and cities, realistic slate goals and where to find diverse talent (aggregate data only).
-- **Campus and early careers** (`references/campus-and-early-careers.md`): Universities, graduate output, entry-level demand and pay, and campus program plans.
-- **Company workforce** (`references/company-workforce.md`): The talent profile of any company: hiring, sites, function headcount, HR priorities and HR tech.
-- **Industry talent outlook** (`references/industry-outlook.md`): Top employers, growing and shrinking companies, startups and the skills an industry's tech implies.
+- **Campus and early careers** (`references/campus-and-early-careers.md`): Universities, graduate output, entry-level demand and pay, and campus programme plans.
+- **Company workforce** (`references/company-workforce.md`): The talent profile of any company: hiring, sites, function headcount, HR priorities and HR tech, plus acquisitions and restructuring, and client briefs for staffing and RPO firms.
+- **Industry talent outlook** (`references/industry-outlook.md`): How an industry is hiring: league tables, monthly trends, hiring mix, growers and shrinkers, startups, hard-to-fill roles, pay in two countries and a board-ready outlook.
 - **Talent signals** (`references/talent-signals.md`): Layoffs, centre openings, leadership moves and M&A, with a weekly sweep and signal-to-action plans.
 - **Contingent workforce and vendors** (`references/contingent-and-vendors.md`): Staffing, RPO and IT-services vendors, outsourced work, contract mix and vendor due diligence.
 - **Executive briefings** (`references/executive-briefings.md`): Board packs, quarterly talent reports, decision memos and slide versions of any answer.

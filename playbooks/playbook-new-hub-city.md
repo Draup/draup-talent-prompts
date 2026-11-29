@@ -1,4 +1,4 @@
-[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Glossary](../guides/glossary.md)
+[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Getting started](../guides/getting-started.md) · [Glossary](../guides/glossary.md)
 
 # Choose a city for a new hub
 
@@ -6,7 +6,7 @@
 
 **For:** Location Strategy & GCC, Workforce Planner & People Analytics, CHRO & HR Leadership, Total Rewards & Compensation · **Time:** About 40–50 min · **Steps:** 8
 
-**Step 0.** [Connect Draup for Talent](../guides/connect.md) and run [Tell your AI your hiring context](../prompts/00-start-here/about-me.md) so your assistant knows your hiring context. Then run the steps below in the same chat.
+**Step 0.** [Connect Draup for Talent](../guides/connect.md) and run [Tell your AI your hiring context](../prompts/00-start-here/about-me.md) so your assistant knows your hiring context. Then run the steps below in the same chat. If the work spans days or weeks, keep it in one Claude Project, or paste the answers you carry forward into the new chat.
 
 ## Step 1. Country risk screen
 
@@ -34,7 +34,7 @@ Rank [Candidate cities] for a hub hiring [Roles] in [Headcount mix]: talent pool
 
 ## Step 3. Two cities head to head
 
-Gives a factor-by-factor verdict on the two finalists. Use the same roles, headcount and weights as step 2. Carry forward the winner and the factor that decided it; if neither city can carry the whole team, run "Split one team across two cities" before going on.
+Gives a factor-by-factor verdict on the two finalists. Use the same roles, headcount and weights as step 2. Carry forward the winner and the factor that decided it; if neither city can carry the whole team, run [Split one team across two cities](../prompts/04-location-strategy/team-split.md) before going on.
 
 Open the full prompt: [Two cities head to head](../prompts/04-location-strategy/head-to-head.md)
 
@@ -58,7 +58,7 @@ Can [City] staff our centre of [Role mix] within [Ramp]? Per role: planned hires
 
 ## Step 5. One-city centre business case
 
-Puts the annual base-pay bill (median and 10th–90th percentile bounds, local currency and USD), staffing verdicts, peers already in the city and country basics on one page for finance. Use the role mix as adjusted in step 4 and your own cost loading for benefits and employer taxes. To show which industry peers already run centres there, add "Industry peers with centres in a city" and "What peers run from their centres".
+Puts the annual base-pay bill (median and 10th–90th percentile bounds, local currency and USD), staffing verdicts, peers already in the city and country basics on one page for finance. Use the role mix as adjusted in step 4 and your own cost loading for benefits and employer taxes. To show which industry peers already run centres there, add [Industry peers with centres in a city](../prompts/04-location-strategy/industry-centres.md) and [What peers run from their centres](../prompts/04-location-strategy/peer-centre-scope.md).
 
 Open the full prompt: [One-city centre business case](../prompts/04-location-strategy/centre-business-case.md)
 
@@ -77,7 +77,7 @@ Open the full prompt: [Peer centre ramp and attrition benchmarks](../prompts/04-
 Quick version:
 
 ```text
-For [peers] in [cities], show how fast each centre grew over 24 months, its stage, local attrition over the latest 12 months, and whether [our plan, e.g. 500 people in 18 months] is within peer precedent.
+For [Peers] in [Cities], show how fast each centre grew over 24 months, its stage, local attrition over the latest 12 months, and whether [Our plan] is within peer precedent.
 ```
 
 ## Step 7. Check an adviser's city report
@@ -89,12 +89,12 @@ Open the full prompt: [Check an adviser's city report](../prompts/04-location-st
 Quick version:
 
 ```text
-Check [up to 8 adviser claims] for [City] against Draup's talent pools, base pay, difficulty, postings and peer-centre counts: gap and verdict per claim, and questions to send back to the adviser.
+Check [Adviser's claims] (up to 8) for [City] against Draup's talent pools, base pay, difficulty, postings and peer-centre counts: gap and verdict per claim, and questions to send back to the adviser.
 ```
 
 ## Step 8. Location decision memo
 
-Packages the choice for sign-off: the recommendation, the finalists compared side by side, the risks and the decision you're asking for. Enter the two finalists plus the location where the work sits today as the comparison, so leadership sees the case against the status quo. Once the city is chosen, "Which roles to move offshore first" sets the first-wave scope.
+Packages the choice for sign-off: the recommendation, the finalists compared side by side, the risks and the decision you're asking for. Enter the two finalists plus the location where the work sits today as the comparison, so leadership sees the case against the status quo. Once the city is chosen, if the hub takes over work from existing sites, [Which roles to move offshore first](../prompts/04-location-strategy/transition-waves.md) sets the first-wave scope.
 
 Open the full prompt: [Location decision memo](../prompts/17-executive-briefings/location-decision-memo.md)
 
@@ -110,4 +110,4 @@ A one-page decision memo naming the recommended city, backed by a country risk s
 
 ---
 
-[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Glossary](../guides/glossary.md)
+[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Getting started](../guides/getting-started.md) · [Glossary](../guides/glossary.md)

@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Peer centre ramp and attrition benchmarks
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| When finance asks "how fast can we really get to full size, and what attrition do we budget for?" for a new or growing centre. Use "Which rivals are growing in our city" to rank who is building up and losing people in one city, "Industry peers with centres in a city" to find which peers are there first, and "One-city centre business case" to cost the centre once the ramp and attrition assumptions are set. | Location Strategy & GCC, Workforce Planner & People Analytics, CHRO & HR Leadership | In-house HR & TA | 4–6 min | Talent flow, Company workforce, Location ecosystem, News signals |
+| Finance asks "how fast can we really get to full size, and what attrition do we budget for?" for a new or growing centre. Use "Which rivals are growing in our city" to rank who is building up and losing people in one city, "Industry peers with centres in a city" to find which peers are there first, and "One-city centre business case" to cost the centre once the ramp and attrition assumptions are set. | Location Strategy & GCC, Workforce Planner & People Analytics, CHRO & HR Leadership | In-house HR & TA | 4–6 min | Talent flow, Company workforce, Location ecosystem, News signals |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -16,12 +16,12 @@
 |---|---|
 | `[Cities]` | Hyderabad, Pune |
 | `[Peers]` | metlife.com, chubb.com, zurich.com |
-| `[Our plan (optional)]` | 500 people in 18 months |
-| `[Context (optional)]` | finance wants an attrition assumption for the business case |
+| `[Our plan]` | Optional: 500 people in 18 months |
+| `[Context]` | Optional: finance wants an attrition assumption for the business case |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my capability-centre benchmarking analyst. Use Draup for Talent for every fact.
@@ -33,7 +33,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "finance needs an attrition assumption"]
 
 STEPS (first pass: up to 6 peer-city pairs, about 10 lookups; then offer more)
-1. Resolve each city to Draup's metro name. Find each peer by website; if the match is another organisation, a subsidiary or fuzzy, retry by name, show both and ask me.
+1. Resolve each city to Draup's metro name. Find each peer by website; if the match is another organisation, a subsidiary or a loose name match, retry by name, show both and ask me.
 2. Per peer and city, one monthly series, 24 months ending about 3 months ago, filtered to the city: hires, exits and people Draup tracks there at month end. Under 50 tracked throughout: "no tracked centre here".
 3. If the last 1–2 months each show hires or exits under a third of the previous 6 months' average, treat them as incomplete: leave them out and say so. "Latest 12 months" = the 12 complete months before them.
 4. Stage, first match wins (editable defaults): Small (under 100 tracked at the end: counts only); Launch ramp (up 50%+ over the series); Scaling (up 15% to under 50%); Steady (−5% to under +15%); Shrinking (below −5%).
@@ -69,7 +69,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-For [peers] in [cities], show how fast each centre grew over 24 months, its stage, local attrition over the latest 12 months, and whether [our plan, e.g. 500 people in 18 months] is within peer precedent.
+For [Peers] in [Cities], show how fast each centre grew over 24 months, its stage, local attrition over the latest 12 months, and whether [Our plan] is within peer precedent.
 ```
 
 </details>
@@ -112,15 +112,8 @@ Turn the benchmark into one steering-committee slide. Check your Draup licence b
 - [Which rivals are growing in our city](../../prompts/05-talent-competitors/city-race.md): For one metro, a ranking of up to 5 companies (rivals plus you) by net talent gain over the latest tracked year, with local hires, exits, growth and attrition rates, so you know who is building up and who is losing people you could hire.
 - [Turn a headcount target into hires](../../prompts/09-workforce-planning/headcount-to-hires.md): From today's and target headcount per role, the hires you actually need (growth plus backfill for attrition), a first Green/Amber/Red check of each line against its talent pool and hiring difficulty, the base-pay cost at market median, and plan lines ready to paste into a stress test.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`extract_entities`, `get_account_id`, `accounts_talent_flow_workforce_trends_v3`, `get_signal_news_v3`
-
-Status: **tested live**. Prompt id: `location-peer-ramp-attrition`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Location and GCC strategy](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Location and GCC strategy](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

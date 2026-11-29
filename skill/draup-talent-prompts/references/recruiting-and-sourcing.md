@@ -7,9 +7,9 @@ Target and feeder companies, schools, search strings, intake briefs and candidat
 - **id:** `sourcing-target-companies`
 - **What you get:** The 15 employers where people in your role and city work today, split into in-house employers and IT-services or consulting firms, each flagged if it is also advertising the same role, plus five companies to search first.
 - **Use it when:** You have a new req and need to know which companies to search first. Use "Feeder companies behind a role" instead when you want the employers that trained today's people (one step back), "Who is hiring this role most" when you care about who competes with you for the same candidates, and "Where people with a skill stack work" when the job title is too generic to search on. Use "Industry peers hiring my role, by hub" when you recruit within one industry (e.g. fintech) and want your industry peers and recruit-from industries per city, since this list cannot be filtered by industry. Use "Find a specialty inside a broad role" when the job is a specialty Draup files under a broader role (e.g. ICU nurse under Registered Nurse).
-- **Best for:** Recruiter & Sourcer, Talent Acquisition Leader
+- **Best for:** Recruiter & Sourcer, Talent Acquisition Leader, Staffing & RPO Firms
 - **Time:** 2–4 min
-- **Inputs:** Role (e.g. Data Engineer); City (e.g. Hyderabad); Experience band (optional) (e.g. 5–10 years); Exclude (optional) (e.g. Northwind Health and its sister companies)
+- **Inputs:** Role (e.g. Data Engineer); City (e.g. Hyderabad); Experience band (optional) (e.g. 5–10 years); Exclude (optional) (e.g. Northwind Health and its sister companies); Context (optional) (e.g. we can't hire from our top 3 clients)
 
 ### Detailed prompt
 
@@ -81,7 +81,7 @@ Top 15 current employers of [Role] people in [City] from Draup profiles, split i
 - **Use it when:** The obvious target companies are already worked, or you want to understand the career path into the role. Use "Target companies to source from" instead for where the talent sits today.
 - **Best for:** Recruiter & Sourcer, Talent Acquisition Leader
 - **Time:** 2–4 min
-- **Inputs:** Role (e.g. Product Manager); City (e.g. London); Experience band (optional) (e.g. 4–12 years); Exclude (optional) (e.g. Contoso Retail)
+- **Inputs:** Role (e.g. Product Manager); City (e.g. London); Experience band (optional) (e.g. 4–12 years); Exclude (optional) (e.g. Contoso Retail); Context (optional) (e.g. our best hires came from consulting)
 
 ### Detailed prompt
 
@@ -158,7 +158,7 @@ Where did today's [Role] people in [City] work before? Top past employers vs cur
 - **Use it when:** You want alumni networks to search, or partners for a pipeline. Use "Feeder companies behind a role" instead when you want the employers people worked at before, and "Degree mix of the talent pool" when the question is degree level (master's, PhD).
 - **Best for:** Recruiter & Sourcer, Talent Acquisition Leader, DEI & Early Careers
 - **Time:** 2–4 min
-- **Inputs:** Role (e.g. Cyber Security Analyst); City (e.g. Washington DC); Experience band (optional) (e.g. 3–10 years); Purpose (optional) (e.g. alumni outreach)
+- **Inputs:** Role (e.g. Cyber Security Analyst); City (e.g. Washington DC); Experience band (optional) (e.g. 3–10 years); Purpose (optional) (e.g. alumni outreach); Context (optional) (e.g. we sponsor apprenticeships)
 
 ### Detailed prompt
 
@@ -303,7 +303,7 @@ Profile people titled [Job title] in [Place] from Draup profiles, in aggregate: 
 - **Use it when:** Before planning outreach volume or deciding which target companies to work first. Use "Target companies to source from" first if you don't yet know which employers hold the talent, "Outreach volume for one req" for a weekly contact plan to a slate date, and "How a target company levels a role" when a target shows few people under your title.
 - **Best for:** Recruiter & Sourcer, Talent Acquisition Leader
 - **Time:** 4–6 min
-- **Inputs:** Role (e.g. Site Reliability Engineer); City (e.g. Bengaluru); Target employers (optional) (e.g. microsoft.com, oracle.com, sap.com); Experience band (optional) (e.g. 4–10 years)
+- **Inputs:** Role (e.g. Site Reliability Engineer); City (e.g. Bengaluru); Target employers (optional) (e.g. microsoft.com, oracle.com, sap.com); Experience band (optional) (e.g. 4–10 years); Context (optional) (e.g. must start within 60 days)
 
 ### Detailed prompt
 
@@ -318,7 +318,7 @@ INPUTS (edit these)
 - Context (optional): [anything else, e.g. "must start within 60 days"]
 
 STEPS
-1. Resolve Role, City and each target employer (by website); say which names were used. If a website returns a different organisation, a subsidiary or a fuzzy match, retry once by name, show both and ask me.
+1. Resolve Role, City and each target employer (by website); say which names were used. If a website returns a different organisation, a subsidiary or a loose name match, retry once by name, show both and ask me.
 2. Pool tenure: for people holding [Role] in [City] (Draup profiles, experience band if given), pull years at current employer. Report the median and the shares under 1, 1–2, 3–5, 6–10 and over 10 years, all from this one distribution (lowest bucket = under 1 year; top bucket = 20+).
 3. Time in title: years in current title for the same group: the median, and the share with 3+ years (editable default for "due a step up").
 4. Experience: median total experience and median tenure at current company from Draup's seniority breakdown for [Role] in [City], with its profile count.
@@ -376,7 +376,7 @@ How long have [Role] people in [City] been at their employer and in their title?
 - **Use it when:** Your search returns too few people or the hiring manager's title is unusual. Use "Build a Boolean search string" instead when you're ready to turn the titles into a ready-to-paste string.
 - **Best for:** Recruiter & Sourcer, Talent Acquisition Leader
 - **Time:** 2–4 min
-- **Inputs:** Role (e.g. UX Designer); City (e.g. Berlin); Must keep (optional) (e.g. design-system experience)
+- **Inputs:** Role (e.g. UX Designer); City (e.g. Berlin); Must keep (optional) (e.g. design-system experience); Context (optional) (e.g. current search returns under 50 people)
 
 ### Detailed prompt
 
@@ -448,9 +448,9 @@ Titles employers post and titles people use for [Role] in [City], the gap betwee
 - **id:** `sourcing-boolean-string`
 - **What you get:** Three ready-to-paste Boolean strings (narrow, balanced, broad) built from real posting titles, profile titles, the skills employers ask for and Draup's peer roles, each with its measured reach in Draup's profiles for your city.
 - **Use it when:** You're starting a search in LinkedIn Recruiter, a job board or your ATS. Use "Adjacent titles to widen the search" first if you're unsure which titles count as the same job, and "Sourcing plan for one req" when you want one string inside a full day-one plan. If the job is a specialty inside a broader role (e.g. ICU nurse), run "Find a specialty inside a broad role" first for the titles and credential in use.
-- **Best for:** Recruiter & Sourcer
+- **Best for:** Recruiter & Sourcer, Staffing & RPO Firms
 - **Time:** 4–6 min
-- **Inputs:** Role (e.g. Salesforce Developer); City (e.g. Pune); Must-have skills (optional) (e.g. Apex, Lightning Web Components); Exclude (optional) (e.g. intern, trainee, sales executive); Search tool (optional) (e.g. LinkedIn Recruiter)
+- **Inputs:** Role (e.g. Salesforce Developer); City (e.g. Pune); Must-have skills (optional) (e.g. Apex, Lightning Web Components); Exclude (optional) (e.g. intern, trainee, sales executive); Search tool (optional) (e.g. LinkedIn Recruiter); Context (optional) (e.g. product companies only)
 
 ### Detailed prompt
 
@@ -610,7 +610,7 @@ Intake brief for [Role] in [City], [Experience asked] years, budget [Budget], as
 - **Use it when:** You know which companies you recruit from and need a reason for their people to listen. Use "Recruit from one target company" instead for a full read on a single company (pool size, tenure, where its people go).
 - **Best for:** Recruiter & Sourcer, Talent Acquisition Leader
 - **Time:** 4–6 min
-- **Inputs:** My company (e.g. northwindhealth.com); Target employers (e.g. deloitte.com, accenture.com); Role (e.g. Data Engineer); City (e.g. Hyderabad); My pay range (optional) (e.g. INR 2,200,000–2,800,000 annual base); My strengths (optional) (e.g. hybrid 2 days, owns the data platform end to end)
+- **Inputs:** My company (e.g. northwindhealth.com); Target employers (e.g. deloitte.com, accenture.com); Role (e.g. Data Engineer); City (e.g. Hyderabad); My pay range (optional) (e.g. INR 2,200,000–2,800,000 annual base); My strengths (optional) (e.g. hybrid 2 days, owns the data platform end to end); Context (optional) (e.g. we can't match consulting bonuses)
 
 ### Detailed prompt
 
@@ -627,7 +627,7 @@ INPUTS (edit these)
 - Context (optional): [anything else, e.g. "we can't match consulting bonuses"]
 
 STEPS
-1. Resolve each company by website, plus Role and City; say which names were used. If a website returns a different organisation, a subsidiary or a fuzzy match, retry once by name, show both and ask me. If my company isn't in Draup, continue with My strengths only and say so.
+1. Resolve each company by website, plus Role and City; say which names were used. If a website returns a different organisation, a subsidiary or a loose name match, retry once by name, show both and ask me. If my company isn't in Draup, continue with My strengths only and say so.
 2. Employer brand: for my company and each target, pull Draup's employer-brand scores for [City]. Under about 300 city reviews or missing sub-scores? Use company-level scores and say so. Keep only the index, review count, pillar scores and sub-scores with weights.
 3. For each target, find its 3 weakest sub-scores among those with weight over half the average (editable default). Put my score next to each.
 4. Edge = my score 0.5+ higher; tie = within 0.3 either way (no meaningful difference); anything else = no edge (editable defaults).
@@ -686,7 +686,7 @@ Compare [My company] with [Target employers] on Draup employer-brand scores in [
 - **Use it when:** Writing a search or a job ad where certifications matter (project management, cloud, security, healthcare, safety). Use "Build a Boolean search string" instead for titles and skills. Use "Where credential holders work and live" when you want to search on one credential.
 - **Best for:** Recruiter & Sourcer, Talent Acquisition Leader, L&D & Skills
 - **Time:** 2–4 min
-- **Inputs:** Role (e.g. Project Manager); Place (e.g. Singapore); Required certifications (optional) (e.g. PMP, PRINCE2)
+- **Inputs:** Role (e.g. Project Manager); Place (e.g. Singapore); Required certifications (optional) (e.g. PMP, PRINCE2); Context (optional) (e.g. IT projects, not construction)
 
 ### Detailed prompt
 
@@ -780,7 +780,7 @@ STEPS
 2. Layoff news in [Place] over the window (cuts, consultations, exit dates, phases, voluntary schemes); with an Industry, mark which items belong to it rather than filtering on it. Drop items whose tagged company isn't in the headline or highlights. One event = one company's programme: merge outlets and follow-ups, keeping the latest timing fact. Note jobs cut (as reported), functions or sites named, and every stated timing fact.
 3. Likely free from, first match wins: Now = exits done, closure or administration, or a stated leave date passed; Within weeks = a stated leave date within 60 days (editable default) or cuts starting now; After consultation = consultation open (its stated end, or "end not stated"); Phased = a voluntary scheme or phases beyond 6 months (show the end year); else Not stated. Use only timing written in the items, never notice periods from memory. Recheck date = stated consultation end or first exit date, else 30 days out (editable default).
 4. If Industry is given, pull Draup's list of companies whose workforce shrank in that industry (headcount change %). Keep up to 5 that also appear in the news; if fewer, check at most 2 more decliners for [Role] profiles in [Place] (the list has no location; inside step 5's cap). Flag spin-offs, divestments and defunct firms (no people released).
-5. For up to 6 companies (editable default), re-resolve each by website (never reuse the news tag) and count people currently holding [Role] or its common title variants there in [Place] (Draup profiles). Different organisation or fuzzy match? Show both and ask me. No profiles under its exact name? Try its parent or local entity once; still none = "unknown".
+5. For up to 6 companies (editable default), re-resolve each by website (never reuse the news tag) and count people currently holding [Role] or its common title variants there in [Place] (Draup profiles). Different organisation or loose name match? Show both and ask me. No profiles under its exact name? Try its parent or local entity once; still none = "unknown".
 6. Priority, first match wins (editable defaults): Low = a voluntary scheme only; High = cuts name [Role]'s function (or, for a city, sites there) and the company is in the top third of this table by role holders; Medium = one of the two (unknown count = not met); Low = neither.
 
 OUTPUT
@@ -818,7 +818,7 @@ Layoff news in [Place] ([Industry]) last 90 days, deduped: jobs cut as reported,
 - Extend the window to 180 days and add [Industry].
 - Recheck the After consultation events on their recheck dates and update the table with any new exit dates or final numbers.
 - Run "Recruit from one target company" for the High-priority company.
-- Draft an 80-word outreach note for engineers at restructuring companies that never mentions the layoffs. Check your Draup licence before publishing Draup data externally.
+- Draft an 80-word outreach note for [Role] people at restructuring companies that never mentions the layoffs. Check your Draup licence before publishing Draup data externally.
 - Repeat the role-holder counts for [Peer role].
 
 ### Tips
@@ -850,7 +850,7 @@ INPUTS (edit these)
 - My company (optional): [website, e.g. contosoretail.com — skip if you ran the start-here prompt]
 
 STEPS
-1. Resolve the target by website, Role and City. Different organisation, subsidiary, fuzzy or AI-suggested match? Retry once by name, show both and ask me.
+1. Resolve the target by website, Role and City. Different organisation, subsidiary, loose or suggested near match? Retry once by name, show both and ask me.
 2. Pool: [Role] holders at [Target] in [City] today (Draup profiles); years at the company: median and shares under 3, 3–5 and over 10, from one distribution.
 3. Profile only (no verdict): for the same people, top 8 metros (skip for one metro), inferred gender mix (male, female, unknown) and previous employers with 2+ profiles, top 8 (others grouped; no universities, student teams or own subsidiaries). Then go to OUTPUT.
 4. Where its people go: [Target]'s talent flow in [City], filtered to [Role]'s job family from Draup's role definition. Top 8 destinations by exits with hires back, total exits and exit rate. Empty, or under 30 family exits? Also run all functions, labelled.
@@ -911,7 +911,7 @@ Should we recruit [Role] from [Target company] in [City]? Role holders, tenure, 
 - **Use it when:** Your home city is fished out, or the role can be remote or relocated. Use "Target companies to source from" instead for employers inside one city.
 - **Best for:** Recruiter & Sourcer, Talent Acquisition Leader
 - **Time:** 2–4 min
-- **Inputs:** Role (e.g. Data Scientist); Country (e.g. Spain); Home city (e.g. Madrid); Work model (optional) (e.g. remote within the country)
+- **Inputs:** Role (e.g. Data Scientist); Country (e.g. Spain); Home city (e.g. Madrid); Region (optional) (e.g. Catalonia); Work model (optional) (e.g. remote within the country); Context (optional) (e.g. we pay home-city rates wherever people live)
 
 ### Detailed prompt
 
@@ -1060,7 +1060,7 @@ For [Role] relocating to [Destination], compare [Source countries] (up to 3): ta
 - **Use it when:** The title is too generic or too varied to search on, for example streaming engineers who call themselves software engineers. Use "Size a niche skill combination" instead to size the pool with a range, and "Target companies to source from" when a clear job title defines the talent.
 - **Best for:** Recruiter & Sourcer, Talent Acquisition Leader
 - **Time:** 2–4 min
-- **Inputs:** Skills (e.g. Apache Kafka, Apache Flink); Place (e.g. Bengaluru); Role (optional) (e.g. Data Engineer); Experience band (optional) (e.g. 4–10 years); Exclude (optional) (e.g. Northwind Health)
+- **Inputs:** Skills (e.g. Apache Kafka, Apache Flink); Place (e.g. Bengaluru); Role (optional) (e.g. Data Engineer); Experience band (optional) (e.g. 4–10 years); Exclude (optional) (e.g. Northwind Health); Context (optional) (e.g. real-time payments work)
 
 ### Detailed prompt
 
@@ -1135,7 +1135,7 @@ Where do people who list [Skills] in [Place] work now? Top 15 current employers 
 - **Use it when:** Day one of a new req, when you want one page covering where to search, what to type and what to say. Use "Target companies to source from", "Build a Boolean search string", "Other cities to source from" or "Candidate pitch versus target employers" when you need any one of these in depth, and "Intake meeting brief for a new req" before the hiring-manager meeting.
 - **Best for:** Recruiter & Sourcer, Talent Acquisition Leader
 - **Time:** 6–10 min
-- **Inputs:** Role (e.g. Cyber Security Analyst); City (e.g. Warsaw); Must-have skills (optional) (e.g. Splunk, incident response); My strengths (optional) (e.g. fully remote within Poland, 24/7 SOC with a career ladder); Exclude (optional) (e.g. Fabrikam Manufacturing and its clients)
+- **Inputs:** Role (e.g. Cyber Security Analyst); City (e.g. Warsaw); Must-have skills (optional) (e.g. Splunk, incident response); My strengths (optional) (e.g. fully remote within Poland, 24/7 SOC with a career ladder); Exclude (optional) (e.g. Fabrikam Manufacturing and its clients); Context (optional) (e.g. two hires by end of quarter)
 
 ### Detailed prompt
 
@@ -1210,7 +1210,7 @@ Day-one sourcing plan for [Role] in [City]: 5 companies to search first, titles 
 - **Use it when:** The req is a specialty (ICU, ED or OR nurse; payments QA engineer; SAP FICO consultant) and broad-role answers feel generic. Use "Target companies to source from" instead when the job is a Draup role in its own right, and "Build a Boolean search string" afterwards to turn the titles into a string.
 - **Best for:** Recruiter & Sourcer, Talent Acquisition Leader
 - **Time:** 4–6 min
-- **Inputs:** Specialty (e.g. ICU nurse); Specialty words (e.g. ICU, critical care, intensive care); City (e.g. Dallas–Fort Worth); Specialty skill (optional) (e.g. critical care); Leave out (optional) (e.g. NICU, PICU, pediatric)
+- **Inputs:** Specialty (e.g. ICU nurse); Specialty words (e.g. ICU, critical care, intensive care); City (e.g. Dallas–Fort Worth); Specialty skill (optional) (e.g. critical care); Leave out (optional) (e.g. NICU, PICU, pediatric); Context (optional) (e.g. adult ICU, nights)
 
 ### Detailed prompt
 
@@ -1267,9 +1267,9 @@ For [Specialty] in [City], filed under a broader Draup role: specialty-titled pr
 ### Follow-ups
 
 - Build Narrow, Balanced and Broad Boolean strings for this specialty using the titles and marking credential above.
-- Run the same specialty map for San Antonio and Houston and compare the specialty-titled pools.
+- Run the same specialty map for [City B] and [City C] and compare the specialty-titled pools.
 - Which of the top 5 holding employers have announced job cuts in the last 90 days?
-- Write a two-line outreach opener for specialty nurses at the top holding employers. Check your Draup licence before publishing Draup data externally.
+- Write a two-line outreach opener for these specialists at the top holding employers. Check your Draup licence before publishing Draup data externally.
 
 ### Tips
 
@@ -1284,7 +1284,7 @@ For [Specialty] in [City], filed under a broader Draup role: specialty-titled pr
 - **Use it when:** A credential is the real filter for the req and you want to search on it. Use "Credential stack for a role" first to decide which credentials to require, and "Find a specialty inside a broad role" when a specialty title, not a credential, defines the talent.
 - **Best for:** Recruiter & Sourcer, Talent Acquisition Leader
 - **Time:** 4–6 min
-- **Inputs:** Credential (e.g. CISSP / Certified Information Systems Security Professional); Region (e.g. Texas); City (optional) (e.g. Austin); Title words (optional) (e.g. security, cyber)
+- **Inputs:** Credential (e.g. CISSP / Certified Information Systems Security Professional); Region (e.g. Texas); City (optional) (e.g. Austin); Title words (optional) (e.g. security, cyber); Context (optional) (e.g. need people who can start within 60 days)
 
 ### Detailed prompt
 
@@ -1357,7 +1357,7 @@ Where people listing [Credential] live in [Region] (top 10 metros) and work in [
 - **Use it when:** You place this role in this city and want to work both sides at once: who to pitch and where to source. Use "Who is hiring this role most" instead for posting trends over time, and "Target companies to source from" for an in-house sourcing list.
 - **Best for:** Recruiter & Sourcer, Talent Acquisition Leader, Staffing & RPO Firms
 - **Time:** 4–6 min
-- **Inputs:** Role (e.g. Registered Nurse); City (e.g. Dallas–Fort Worth); Specialty words (optional) (e.g. ICU, critical care); My clients (optional) (e.g. Northwind Health)
+- **Inputs:** Role (e.g. Registered Nurse); City (e.g. Dallas–Fort Worth); Specialty words (optional) (e.g. ICU, critical care); My clients (optional) (e.g. Northwind Health); Context (optional) (e.g. we place contract and permanent staff)
 
 ### Detailed prompt
 
@@ -1580,7 +1580,7 @@ Counts-only market map for [Leadership title] (+ variants) in [Place], [Minimum 
 - **Use it when:** A hiring manager wants a master's or PhD, or you are sourcing for research-heavy, quant or ML roles where advanced degrees matter. Use "Schools that produce this talent" instead when you want alumni networks and pipeline partners rather than the degree levels, and "Which degrees feed a role" for graduate completions by major.
 - **Best for:** Recruiter & Sourcer, Talent Acquisition Leader
 - **Time:** 2–4 min
-- **Inputs:** Job title (e.g. machine learning engineer); Place (e.g. Toronto); Degree asked for (optional) (e.g. master's or above); Experience band (optional) (e.g. 0–5 years); Compare with (optional) (e.g. Montreal, or the title data scientist)
+- **Inputs:** Job title (e.g. machine learning engineer); Place (e.g. Toronto); Degree asked for (optional) (e.g. master's or above); Experience band (optional) (e.g. 0–5 years); Compare with (optional) (e.g. Montreal, or the title data scientist); Title variants (optional) (e.g. ml engineer)
 
 ### Detailed prompt
 
@@ -1651,9 +1651,9 @@ For people titled [Job title] in [Place], show the highest-degree mix (bachelor'
 - **id:** `sourcing-outreach-volume`
 - **What you get:** How many people to contact each week to reach a slate of a given size by your date, built from the measured reach of your search, the share of that pool likely to move and your own response and conversion rates, with a warning when the plan would exhaust the market.
 - **Use it when:** After you have a search string and before you commit to a slate date with the hiring manager. Use "Build a Boolean search string" first if you don't yet have a string and its reach, and "How movable is this talent pool" when you want tenure by target employer rather than a weekly contact plan.
-- **Best for:** Recruiter & Sourcer, Talent Acquisition Leader
+- **Best for:** Recruiter & Sourcer, Talent Acquisition Leader, Staffing & RPO Firms
 - **Time:** 2–4 min
-- **Inputs:** Role (e.g. Machine Learning Engineer); City (e.g. Toronto); Titles to search (e.g. machine learning engineer, ml engineer); Slate size and date (e.g. 5 qualified candidates by 15 January); My rates (optional) (e.g. 25% reply, 30% of replies pass screen)
+- **Inputs:** Role (e.g. Machine Learning Engineer); City (e.g. Toronto); Titles to search (e.g. machine learning engineer, ml engineer); Slate size and date (e.g. 5 qualified candidates by 15 January); My rates (optional) (e.g. 25% reply, 30% of replies pass screen); Must-have skills (optional) (e.g. PyTorch, Kubernetes); Already contacted (optional) (e.g. 60 people in the last month)
 
 ### Detailed prompt
 
@@ -1822,7 +1822,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "we avoid consultancies"]
 
 STEPS
-1. Resolve Role and City; say which names were used. Find Our company by website; if the match looks wrong (a subsidiary, another organisation, a fuzzy match), retry by name, show both and ask me.
+1. Resolve Role and City; say which names were used. Find Our company by website; if the match looks wrong (a subsidiary, another organisation, a loose name match), retry by name, show both and ask me.
 2. Pool: current employers of people holding Role in City (Draup profiles), top 30 after dropping self-employed, freelance, universities, our group and mis-matched rows (a generic name or foreign unit with an implausibly high count: set aside, say so). List academies and graduate programmes that place trainees at clients separately; never Untapped unless we hire at entry level. Merge group units; tag each: bank or fintech, consulting or IT services, product or tech, other.
 3. Our list: total hires; set aside unknown and generic rows ("a startup") with their share. Each named company: pool rank (1–30) or "outside top 30", exact name matches only.
 4. Measures:
@@ -1904,7 +1904,7 @@ INPUTS (edit these)
 - Our ladder (optional): [levels with years, e.g. Engineer 2–5, Senior 5–9, Staff 9+ — skip if you ran the start-here prompt]
 
 STEPS
-1. Resolve City and each company by website. Different organisation, subsidiary or fuzzy match? Retry once by name, show both and ask me. First pass: 2 companies (about 12 lookups).
+1. Resolve City and each company by website. Different organisation, subsidiary or loose name match? Retry once by name, show both and ask me. First pass: 2 companies (about 12 lookups).
 2. Titles: each company's current profile titles in [City] containing my Work family words. Use the top 30; merge spelling variants; drop interns, contractors, one-offs and different jobs (e.g. test or quality engineers).
 3. Ladder: sort titles into steps, lowest first: entry (junior, associate, graduate, I), core (no prefix, II, III), senior, staff, lead, principal. Managers are a separate track, left out. Give profiles per step and name steps the company doesn't use (e.g. "no Staff: Lead follows Senior").
 4. Experience: for 2 steps per company (default: my level's step and the one above; a third on request), total years of experience at the company in [City]: median and count. Titles match on words, so exclude the higher steps' words and "manager" (count Senior without Staff, Lead, Principal, Manager); say which.
@@ -1939,7 +1939,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-For [target companies] in [city], list the titles they use for [work family], sort them into level steps, and compare the median years of experience per step with the market's. Which titles match our [level]?
+For [Target companies] in [City], list the titles they use for [Work family], sort them into level steps, and compare the median years of experience per step with the market's. Which titles match our [Our level]?
 ```
 
 ### Follow-ups
@@ -2018,7 +2018,7 @@ For [Role] in [Area], show where people whose work history includes military ser
 
 ### Follow-ups
 
-- Run the same check for our three other priority technician roles and rank which has the most military-experienced talent near our sites.
+- Run the same check for our three other priority roles and rank which has the most military-experienced talent near our sites.
 - Draft a recruiter outreach note for military-experienced people in this role, with no claims about anyone's service.
 - Run "Pay range for one role and city" for this role in the top concentrated metro so we know the base to quote.
 - Turn this into a half-page brief for our veterans' employee network and talent-acquisition leads.

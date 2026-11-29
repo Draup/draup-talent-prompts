@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Where we lose people, site by site
 
@@ -15,12 +15,13 @@
 | Placeholder | Example |
 |---|---|
 | `[Our company]` | northwindhealth.com |
-| `[Sites (optional)]` | Bengaluru, Hyderabad, Dallas |
-| `[Job families (optional)]` | Software Developers |
+| `[Sites]` | Optional: Bengaluru, Hyderabad, Dallas |
+| `[Job families]` | Optional: Software Developers |
+| `[Context]` | Optional: site leaders say attrition is worst in Hyderabad |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my retention analyst. Use Draup for Talent for every fact.
@@ -32,7 +33,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "site leaders say attrition is worst in Hyderabad"]
 
 STEPS
-1. Find our company by website; if the match is a subsidiary, another organisation or a fuzzy match, retry by name, show both and ask me. Resolve named sites to Draup's metro names.
+1. Find our company by website; if the match is a subsidiary, another organisation or a loose name match, retry by name, show both and ask me. Resolve named sites to Draup's metro names.
 2. Latest tracked 12 months, with my family filter: our total exits and attrition rate (the company baseline). Reported headcount; coverage = (unfiltered exits ÷ unfiltered rate × 100) ÷ reported headcount.
 3. Our top 10 metros by exits, same window and filter, with hires and net. Keep the sites I named, or the top 5 by exits. Say what share of our total exits the top 10 metros hold.
 4. For each kept site (first pass 5): its exits and attrition rate with the same filter; ratio = site rate ÷ company baseline.
@@ -109,15 +110,8 @@ Turn the site table into a one-page brief for site leaders, with one action per 
 - [Grow or shrink each of our sites](../../prompts/04-location-strategy/grow-or-shrink.md): A Grow, Hold, Reshape or Exit-watch call for each of up to 4 sites you already run, from local pool growth, hiring difficulty, pay against the national median, your own net hiring in the metro and the trend in other employers' postings.
 - [Supply risk at our existing sites](../../prompts/01-talent-supply/site-risk.md): A Red/Amber/Green supply-risk read for 3–4 critical roles at each site you already run: pool size, projected yearly growth against the national trend, your headcount's share of each pool, and pools Draup can't size, with the site and role to act on first.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `extract_entities`, `get_account_details_v3`, `accounts_talent_flow_top_metrics_v3`, `accounts_talent_flow_insights_locations_v3`, `accounts_talent_flow_insights_companies_v3`
-
-Status: **tested live**. Prompt id: `rivals-site-by-site-losses`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Talent competitors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Talent competitors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Stress-test our hiring plan
 
@@ -16,11 +16,11 @@
 |---|---|
 | `[Hiring plan]` | Data Scientist \| Bengaluru \| 40 \| INR 2,600,000; Product Manager \| Toronto \| 6 \| CAD 150,000; Data Scientist \| Toronto \| 10 \| CAD 100,000 |
 | `[Timeframe]` | 12 months |
-| `[Context (optional)]` | Toronto lines are backfills; Bengaluru is a new team |
+| `[Context]` | Optional: Toronto lines are backfills; Bengaluru is a new team |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my workforce-planning analyst. Use Draup for Talent for every fact.
@@ -65,7 +65,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-Stress-test my hiring plan [Hiring plan: role | location | hires | budgeted base] over [Timeframe]: per line, plan as % of the talent pool, hiring difficulty and budget vs Draup's base-pay range; rate Red/Amber/Green and give 3 fixes.
+Stress-test my hiring plan [Hiring plan] (role | location | hires | budgeted base) over [Timeframe]: per line, plan as % of the talent pool, hiring difficulty and budget vs Draup's base-pay range; rate Red/Amber/Green and give 3 fixes.
 ```
 
 </details>
@@ -103,15 +103,8 @@ Turn the plan check into a one-slide summary for the CHRO with the three fixes.
 - [Rank open roles by hiring difficulty](../../prompts/02-hiring-difficulty/rank-open-roles.md): Your open requisitions in one location ranked hardest to easiest on Draup's 0–10 score, with band, main driver and talent pool, the surprises worth a second look, and a suggested split of recruiter time.
 - [Recommend an offer range for a req](../../prompts/03-pay-benchmarks/offer-range.md): Floor, target and stretch base pay for one req or up to 5 at once, built from Draup's pay benchmark, the experience-band median and hiring difficulty, with a flag per req showing which offer needs approval first, and the risk at each point plus manager talking points when there is one req.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_talent_size_compare_roles_v3`, `talent_dashboard_talent_hdi_analyze_roles`, `get_base_pay_compare_roles_v3`, `get_talent_size_hotspots_by_roles`
-
-Status: **tested live**. Prompt id: `planning-plan-stress-test`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Workforce planning](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Workforce planning](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

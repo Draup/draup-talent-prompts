@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # People priorities of our industry's biggest employers
 
@@ -15,12 +15,12 @@
 | Placeholder | Example |
 |---|---|
 | `[Industry]` | Life Sciences |
-| `[Peers (optional)]` | pfizer.com, novartis.com, sanofi.com |
-| `[Context (optional)]` | we are Northwind Health, setting next year's HR priorities |
+| `[Peers]` | Optional: pfizer.com, novartis.com, sanofi.com |
+| `[Context]` | Optional: we are Northwind Health, setting next year's HR priorities |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my HR strategy analyst. Use Draup for Talent for every fact.
@@ -32,7 +32,7 @@ INPUTS (edit these)
 
 STEPS
 1. Resolve [Industry] to Draup's exact name and say which was used. Use a top-level industry from Draup's postings-by-industry list (e.g. Life Sciences); a sub-industry such as Biotechnology returns empty lists, so use its parent and say so.
-2. If [Peers] are given, find each by website and check the name returned is the company I meant; if it is a different organisation, a subsidiary or a fuzzy match, retry once by name, show both and ask me. If no peers are given, pull Draup's list of the industry's biggest employers and take the top 3 in-house employers, skipping service providers (contract research, contract manufacturing, IT services, staffing), companies mainly in another industry and implausible names; say which you skipped.
+2. If [Peers] are given, find each by website and check the name returned is the company I meant; if it is a different organisation, a subsidiary or a loose name match, retry once by name, show both and ask me. If no peers are given, pull Draup's list of the industry's biggest employers and take the top 3 in-house employers, skipping service providers (contract research, contract manufacturing, IT services, staffing), companies mainly in another industry and implausible names; say which you skipped.
 3. For each company, pull up to 8 of its Human Resources priorities and keep the 4 newest. Keep the priority name, a one-line summary in your own words, the HR work areas it names (e.g. Talent Acquisition, Learning & Development), the source (earnings call or news) and its month or quarter. Draup lists earnings-call priorities before newer news ones, so sort by date yourself; translate fiscal quarters to calendar months (e.g. April–March FY2027-Q2 = Jul–Sep 2026). Drop priorities older than 18 months (editable default) and say how many.
 4. Group the kept priorities into up to 5 themes (e.g. AI upskilling; leadership succession; launch or growth hiring; workforce transitions and redeployment; retention). Status, checked in this order: "Shared" if 2 or more companies have it; "Fading" if its newest evidence is over 12 months old; "Single" otherwise.
 5. For each Shared theme, give its workforce implication for us and one question it raises for our own plan.
@@ -104,15 +104,8 @@ Turn the themes table into a one-slide peer benchmark for our HR leadership team
 - [What a company's strategy means for talent](../../prompts/09-workforce-planning/strategy-talent-impact.md): One company's stated priorities (yours, a client's or a rival's) turned into workforce implications: the functions and workloads each priority needs, whether job postings back it up, and which roles to grow, hold, retrain or watch.
 - [What's on a company's HR agenda](../../prompts/13-company-workforce/hr-agenda.md): A company's HR priorities from earnings calls and news, tagged by theme and dated, checked against its hiring, and compared with the HR priorities typical of its industry.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`extract_entities`, `get_account_id`, `ecosystem_get_vertical_organization_top_employers`, `get_account_priorities_v3`
-
-Status: **tested live**. Prompt id: `industry-peer-priorities`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Industry talent outlook](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Industry talent outlook](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

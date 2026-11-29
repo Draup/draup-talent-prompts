@@ -6,7 +6,7 @@ labels: feedback
 
 **Prompt** (title or link)
 
-**What you filled in** (please use a public company; no confidential customer data)
+**What you filled in** (roles, places or public companies only; no confidential employee, candidate or client data)
 
 **What came back** (a short description is fine)
 

@@ -1,4 +1,4 @@
-[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Glossary](../guides/glossary.md)
+[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Getting started](../guides/getting-started.md) · [Glossary](../guides/glossary.md)
 
 # Monthly book-of-business review
 
@@ -6,7 +6,7 @@
 
 **For:** Staffing & RPO Firms, Talent Acquisition Leader, Recruiter & Sourcer · **Time:** About 25–35 min · **Steps:** 5
 
-**Step 0.** [Connect Draup for Talent](../guides/connect.md) and run [Tell your AI your hiring context](../prompts/00-start-here/about-me.md) so your assistant knows your hiring context. Then run the steps below in the same chat.
+**Step 0.** [Connect Draup for Talent](../guides/connect.md) and run [Set up your staffing or RPO desk](../prompts/00-start-here/agency-desk.md) so your assistant knows your hiring context. Then run the steps below in the same chat. If the work spans days or weeks, keep it in one Claude Project, or paste the answers you carry forward into the new chat.
 
 ## Step 1. Which of my clients are slowing?
 
@@ -17,7 +17,7 @@ Open the full prompt: [Which of my clients are slowing?](../prompts/13-company-w
 Quick version:
 
 ```text
-For my clients [websites], compare postings for [roles we place] in the last 3 months with the prior 3, a year ago and the market; add 90 days of news; call each At risk, Slowing, Steady or Growing.
+For my clients [Clients], compare postings for [Roles we place for them] in the last 3 months with the prior 3, a year ago and the market; add 90 days of news; call each At risk, Slowing, Steady or Growing.
 ```
 
 ## Step 2. Is a client bringing recruiting in-house?
@@ -74,4 +74,4 @@ A health call on every major client, a renewal plan for the account at risk, an 
 
 ---
 
-[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Glossary](../guides/glossary.md)
+[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Getting started](../guides/getting-started.md) · [Glossary](../guides/glossary.md)

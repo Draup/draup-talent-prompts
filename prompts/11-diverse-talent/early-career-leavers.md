@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Are we losing early-career women faster?
 
@@ -16,12 +16,12 @@
 |---|---|
 | `[Our company]` | northwindhealth.com |
 | `[Place]` | Bengaluru |
-| `[Experience band (optional)]` | 0–4 years |
-| `[Job title (optional)]` | software engineer |
+| `[Experience band]` | Optional: 0–4 years |
+| `[Job title]` | Optional: software engineer |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my DEI and early-careers analyst. Use Draup for Talent for every fact.
@@ -33,7 +33,7 @@ INPUTS (edit these)
 - Job title (optional): [as people write it on profiles, e.g. software engineer; blank = all roles]
 
 STEPS
-1. Resolve Place to Draup's exact name. Find my company by website; if the name returned is a different organisation, a subsidiary or a fuzzy match, retry once by name, show both and ask me.
+1. Resolve Place to Draup's exact name. Find my company by website; if the name returned is a different organisation, a subsidiary or a loose name match, retry once by name, show both and ask me.
 2. Current staff: count Draup profiles at my company now, in the place, with the band (and title), by inferred gender (women, men, unknown).
 3. Early-career leavers: count profiles in the place, same band and title, that list my company as an earlier employer and work elsewhere now, by inferred gender. People back with us after an earlier stint (converted interns, returners) are excluded.
 4. Market baseline: the same band and title in the place, all employers, by inferred gender.
@@ -81,11 +81,11 @@ Run the same check for [Rival website] in the same place and band so we can see 
 ```
 
 ```text
-Repeat it with the job title [software engineer] so we compare like with like inside our biggest graduate track.
+Repeat it with the job title [Job title, e.g. software engineer] so we compare like with like inside our biggest graduate track.
 ```
 
 ```text
-Run it for our other graduate cities, [Greater London] and [Austin], and put the three verdicts in one table.
+Run it for our other graduate cities, [City 2] and [City 3] (e.g. Greater London and Austin), and put the three verdicts in one table.
 ```
 
 ```text
@@ -106,15 +106,8 @@ Draft a one-paragraph note for our DEI council on what this does and doesn't sho
 - [Where a rival's leavers go](../../prompts/05-talent-competitors/leaver-destinations.md): The companies a rival's people moved to over the latest tracked year, how many came to you and your rank, who is out-recruiting you for them, and any layoff news that widens the pool.
 - [Where early-career talent works now](../../prompts/12-campus-and-early-careers/early-career-employers.md): The employers and cities where people with 0–3 years in a role currently work, so you know who you compete with for graduates and where to recruit juniors with a first job behind them.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`extract_entities`, `get_account_id`, `recruitment_visualize_gender`, `visualize_account`
-
-Status: **tested live**. Prompt id: `diversity-early-career-leavers`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Diverse talent pipelines](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Diverse talent pipelines](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

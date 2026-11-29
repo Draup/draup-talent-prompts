@@ -9,11 +9,12 @@ licensed under the MIT License (see LICENSE-CODE).
 "Draup", "Draup for Talent" and related names and logos are trademarks of
 Draup, Inc. These licenses do not grant any right to use them except as needed to
 describe the origin of this work. Using these prompts requires your own access
-to Claude and to Draup; the data they return is governed by your Draup
+to an AI assistant (Claude, ChatGPT or Microsoft 365 Copilot) and to Draup; the data they return is governed by your Draup
 subscription terms, not by this repository's licenses.
 
-"Claude" is a trademark of Anthropic and "ChatGPT" is a trademark of OpenAI.
-This project is not affiliated with or endorsed by Anthropic or OpenAI.
+"Claude" is a trademark of Anthropic, "ChatGPT" is a trademark of OpenAI, and
+"Microsoft 365", "Copilot" and "Teams" are trademarks of Microsoft. This project
+is not affiliated with or endorsed by Anthropic, OpenAI or Microsoft.
 
 Company names that appear as examples are used for illustration only. Names
 used for "your" firm, customers and partners (such as Northwind, Contoso and
@@ -21,9 +22,9 @@ Fabrikam) are fictional.
 
 Logos
 -----
-The Draup logo is a trademark of Draup, Inc. The Claude, ChatGPT/OpenAI and
-GitHub icons (from Simple Icons, CC0) are trademarks of Anthropic, OpenAI and
-GitHub respectively, and are used only to show where the library works.
+The Draup logo is a trademark of Draup, Inc. The Claude, ChatGPT/OpenAI,
+Microsoft Teams and GitHub icons (from Simple Icons, CC0) are trademarks of
+Anthropic, OpenAI, Microsoft and GitHub respectively, and are used only to show where the library works.
 
 How to credit this work
 -----------------------

@@ -1,8 +1,8 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Grow, hold or reshape our roles
 
-> **A Grow, Hold, Watch or Reshape call for up to 4 of your current roles in one location, built from 24 months of job postings, projected talent supply, Draup's digitisation label and base pay, with what to do about each role's backfills next year.**
+> **A Grow, Hold, Watch or Reshape call for up to 4 of your current roles in one location, built from 24 months of job postings, projected talent supply, Draup's automation label and base pay, with what to do about each role's backfills next year.**
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
@@ -16,11 +16,11 @@
 |---|---|
 | `[Current roles]` | Accounts Payable Administrator, Customer Service Representative, Data Analyst, Store Manager |
 | `[Location]` | Minneapolis |
-| `[Context (optional)]` | deciding which roles to stop backfilling in 2027; 35 in accounts payable, 120 in customer service |
+| `[Context]` | Optional: deciding which roles to stop backfilling in 2027; 35 in accounts payable, 120 in customer service |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my strategic workforce planner. Use Draup for Talent for every fact.
@@ -34,7 +34,7 @@ STEPS
 1. Resolve every role and the location; a common title may not be a Draup role: use the nearest and say so. First pass: 4 roles; offer the rest.
 2. One lookup for all roles: talent size (95% range, projected growth per year). One lookup: base pay (median, 10th–90th percentile, confidence, salaries).
 3. Per role, monthly job postings in the location for the 24 most recent complete months. Months arrive sorted by count: re-sort by date; a missing month is zero. Change = latest 12 months vs the 12 before. If the latest 12 months are under 5% of talent size, retry once by the role's common job titles, say which count you used and mark it "by title" (titles can pull in neighbouring roles). Under 30 postings in either window = trend "unknown".
-4. Per role, Draup's digitisation label (label only, matched ignoring capitals; missing = "not labelled"). Labels from least to most exposed: Digital Natives, Digitally Influenced, Digitally Disrupted, Highly Automated.
+4. Per role, Draup's automation label (label only, matched regardless of capital letters; missing = "not labelled"). Labels from least to most exposed: Digital Natives, Digitally Influenced, Digitally Disrupted, Highly Automated.
 5. Call each role (editable defaults; first match wins):
    - Unknown: trend unknown and not labelled.
    - Reshape: postings down 10% or more and labelled "Digitally Disrupted" or "Highly Automated".
@@ -46,7 +46,7 @@ STEPS
 OUTPUT
 - Bottom line: 2 sentences: which roles to grow and which to redesign, and why.
 - Recommended next step: one action (who, what, by when) and the data point behind it.
-- "Role calls": Role | Postings, last 12 months (change) | Digitisation label | Growth/yr (projected) | Call. Reshape and Watch first.
+- "Role calls": Role | Postings, last 12 months (change) | Automation label | Growth/yr (projected) | Call. Reshape and Watch first.
 - "Backfill stance": Role | Stance for next year | Why (one number).
 - Gaps: your attrition, automation roadmap, consultation obligations.
 - Detail: per role: talent size range, median base pay (10th–90th percentile, local, USD, confidence, salaries), postings by quarter.
@@ -73,7 +73,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-For [Current roles] in [Location], compare 24 months of job postings, projected supply growth, Draup's digitisation label and base pay, call each role Grow, Hold, Watch or Reshape, and say how to handle next year's backfills.
+For [Current roles] in [Location], compare 24 months of job postings, projected supply growth, Draup's automation label and base pay, call each role Grow, Hold, Watch or Reshape, and say how to handle next year's backfills.
 ```
 
 </details>
@@ -111,15 +111,8 @@ Turn the role calls into a one-page note for the CHRO with the backfill stance f
 - [Automation exposure for a role mix](../../prompts/08-skills-and-roles/automation-labels.md): Your role mix grouped by Draup's automation label, with each role's two-year posting trend in your market, so you can see which exposed roles are already losing demand and where to start reskilling.
 - [Grow or shrink each of our sites](../../prompts/04-location-strategy/grow-or-shrink.md): A Grow, Hold, Reshape or Exit-watch call for each of up to 4 sites you already run, from local pool growth, hiring difficulty, pay against the national median, your own net hiring in the metro and the trend in other employers' postings.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_talent_size_compare_roles_v3`, `get_base_pay_compare_roles_v3`, `talent_demand_visualize_job_post_ym`, `role_description_v3`
-
-Status: **tested live**. Prompt id: `planning-grow-hold-reshape`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Workforce planning](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Workforce planning](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

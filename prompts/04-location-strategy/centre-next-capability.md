@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Can our centre take on higher-value work?
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| When a centre that runs operations, testing or support is asked to take on analytics, AI, cyber or actuarial work and you need to know whether the city can supply it. Use "Can this city staff our new centre?" for a new centre's full role mix and ramp, "Is our current site getting harder?" to check the site's health for the roles it already hires, and "What peers run from their centres" to see the full scope of named peers. | Location Strategy & GCC, CHRO & HR Leadership, Workforce Planner & People Analytics, HR Business Partner | In-house HR & TA | 4–6 min | Talent supply, Hiring difficulty, Pay & rewards, Hiring demand |
+| A centre that runs operations, testing or support is asked to take on analytics, AI, cyber or actuarial work and you need to know whether the city can supply it. Use "Can this city staff our new centre?" for a new centre's full role mix and ramp, "Is our current site getting harder?" to check the site's health for the roles it already hires, and "What peers run from their centres" to see the full scope of named peers. | Location Strategy & GCC, CHRO & HR Leadership, Workforce Planner & People Analytics, HR Business Partner | In-house HR & TA | 4–6 min | Talent supply, Hiring difficulty, Pay & rewards, Hiring demand |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -17,12 +17,12 @@
 | `[City]` | Pune |
 | `[Current anchor role]` | Software Test Engineer |
 | `[New capabilities]` | Data Scientist 25, Machine Learning Engineer 15, Cyber Security Analyst 20, Actuarial Analyst 10 |
-| `[Industry (optional)]` | Insurance |
-| `[Context (optional)]` | we run claims operations and testing; the business wants fraud analytics next |
+| `[Industry]` | Optional: Insurance |
+| `[Context]` | Optional: we run claims operations and testing; the business wants fraud analytics next |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my centre-strategy analyst. Use Draup for Talent for every fact.
@@ -74,7 +74,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-Our [City] centre wants to add [up to 4 roles with hires]: share of local pool, hiring difficulty, pay step-up over [anchor role], industry peers already hiring it here, and a call and two-year sequence per role.
+Our [City] centre wants to add [New capabilities] (up to 4): share of local pool, hiring difficulty, pay step-up over [Current anchor role], industry peers already hiring it here, and a call and two-year sequence per role.
 ```
 
 </details>
@@ -113,15 +113,8 @@ Price the Year 1 roles against the anchor role's pay band and show the budget ga
 - [Find easier cities for a hard role](../../prompts/02-hiring-difficulty/easier-places.md): The largest metros for a role in one country, ranked by Draup's 0–10 hiring-difficulty score with talent pool and median base pay, and a shortlist of up to 3 cities where the role is easier than where you hire today.
 - [Map our shift to future roles](../../prompts/09-workforce-planning/role-transition-map.md): A reskill-or-hire call for every pairing of today's roles with the future roles you need in one location: shared skills, pay gap and the future role's talent pool and hiring difficulty, plus how many to reskill and how many to hire for each future role.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`extract_entities`, `search_talent_entities_v3`, `get_talent_size_compare_roles_v3`, `talent_dashboard_talent_hdi_analyze_roles`, `get_base_pay_compare_roles_v3`, `get_talent_demand_across_locations`, `talent_demand_top_companies_v3`
-
-Status: **tested live**. Prompt id: `location-centre-next-capability`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Location and GCC strategy](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Location and GCC strategy](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

@@ -1,4 +1,4 @@
-[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Glossary](../guides/glossary.md)
+[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Getting started](../guides/getting-started.md) · [Glossary](../guides/glossary.md)
 
 # Build a gender-balanced shortlist
 
@@ -6,7 +6,7 @@
 
 **For:** DEI & Early Careers, Recruiter & Sourcer, Talent Acquisition Leader · **Time:** About 15–20 min · **Steps:** 5
 
-**Step 0.** [Connect Draup for Talent](../guides/connect.md) and run [Tell your AI your hiring context](../prompts/00-start-here/about-me.md) so your assistant knows your hiring context. Then run the steps below in the same chat.
+**Step 0.** [Connect Draup for Talent](../guides/connect.md) and run [Tell your AI your hiring context](../prompts/00-start-here/about-me.md) so your assistant knows your hiring context. Then run the steps below in the same chat. If the work spans days or weeks, keep it in one Claude Project, or paste the answers you carry forward into the new chat.
 
 ## Step 1. Is a balanced shortlist realistic here?
 
@@ -29,7 +29,7 @@ Open the full prompt: [Requirements that narrow the women's pool](../prompts/11-
 Quick version:
 
 ```text
-Test [Job titles] in [Place]: women's share (inferred, among known) with each must-have ([Experience], up to 4 [Skills]) alone and all together, against the whole pool; show which requirement narrows the women's pool or everyone.
+Test [Job titles] in [Place]: women's share (inferred, among known) with each must-have ([Experience must-have], up to 4 [Skill must-haves]) alone and all together, against the whole pool; show which requirement narrows the women's pool or everyone.
 ```
 
 ## Step 3. Adjacent roles with more women
@@ -41,12 +41,12 @@ Open the full prompt: [Adjacent roles with more women](../prompts/11-diverse-tal
 Quick version:
 
 ```text
-For [Role] in [Place], compare women's share (inferred) in the closest Draup peer roles and [Extra roles], with pool size, and flag which adjacent roles offer a wider, more balanced route into the role.
+For [Role] in [Place], compare women's share (inferred) in the closest Draup peer roles and [Extra roles to test], with pool size, and flag which adjacent roles offer a wider, more balanced route into the role.
 ```
 
 ## Step 4. Where women in a role work
 
-Lists the 10–15 employers where the most women in the role work in your place, as aggregate counts, against the market share. Use it as a target-company list and pass it to "Candidate pitch versus target employers" for the message.
+Lists the 10–15 employers where the most women in the role work in your place, as aggregate counts, against the market share. Use it as a target-company list and pass it to [Candidate pitch versus target employers](../prompts/07-recruiting-and-sourcing/pitch-angles.md) for the message.
 
 Open the full prompt: [Where women in a role work](../prompts/11-diverse-talent/women-employers.md)
 
@@ -74,4 +74,4 @@ An honest slate target, the requirement to relax, extra roles and employers to s
 
 ---
 
-[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Glossary](../guides/glossary.md)
+[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Getting started](../guides/getting-started.md) · [Glossary](../guides/glossary.md)

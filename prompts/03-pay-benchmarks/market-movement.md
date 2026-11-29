@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Market pay movement since our last review
 
@@ -15,13 +15,13 @@
 | Placeholder | Example |
 |---|---|
 | `[Baseline]` | Data Analyst \| United Kingdom \| GBP 41,000 \| Draup, Nov last year; Supply Chain Analyst \| India \| INR 1,120,000 \| salary survey, Oct last year |
-| `[Range midpoints (optional)]` | Data Analyst UK GBP 43,000; Supply Chain Analyst India INR 1,150,000 |
-| `[Movement threshold (optional)]` | ±3% (default) |
-| `[Context (optional)]` | next year's ranges, Contoso Retail analytics and supply-chain teams |
+| `[Range midpoints]` | Optional: Data Analyst UK GBP 43,000; Supply Chain Analyst India INR 1,150,000 |
+| `[Movement threshold]` | Optional: ±3% (default) |
+| `[Context]` | Optional: next year's ranges, Contoso Retail analytics and supply-chain teams |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my reward analyst running the annual range refresh. Use Draup for Talent for every fact.
@@ -112,15 +112,8 @@ Turn this into a one-page note for the pay committee, Moved-up rows first, with 
 - [Pay brief for the remuneration committee](../../prompts/17-executive-briefings/remco-pay-brief.md): A committee-ready brief on base pay for up to 5 critical roles in 1–2 locations: where your pay or range midpoints sit against Draup's market median and 10th–90th percentile, which hard-to-hire roles lag, the annual cost to close those gaps and the decision to ask for.
 - [Brand problem or pay problem?](../../prompts/10-employer-brand/pay-or-brand.md): For one role and the rival you lose people to in one metro, a clear call on whether the gap looks like pay (Draup base pay by employer against the market) or brand (themes where the rival's employees rate it higher), so you know whether to fund a pay review or a brand campaign.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_base_pay_compare_roles_v3`
-
-Status: **tested live**. Prompt id: `pay-market-movement`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Pay benchmarks](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Pay benchmarks](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

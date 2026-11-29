@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Workforce plan memo for a new capability
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| When the business wants a new capability (generative AI, cyber, data, a new product line) and HR must say what it takes before budgets are set. Use "Build, buy or borrow a capability" for the deeper sourcing decision on a single role, and "Location decision memo" when the open question is where, not what. | CHRO & HR Leadership, Workforce Planner & People Analytics, HR Business Partner | In-house HR & TA | 6–10 min | Talent supply, Hiring difficulty, Pay & rewards, Hiring demand |
+| The business wants a new capability (generative AI, cyber, data, a new product line) and HR must say what it takes before budgets are set. Use "Build, buy or borrow a capability" for the deeper sourcing decision on a single role, and "Location decision memo" when the open question is where, not what. | CHRO & HR Leadership, Workforce Planner & People Analytics, HR Business Partner | In-house HR & TA | 6–10 min | Talent supply, Hiring difficulty, Pay & rewards, Hiring demand |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -15,14 +15,14 @@
 | Placeholder | Example |
 |---|---|
 | `[Capability]` | generative AI engineering |
-| `[Team (optional)]` | 30 people: 10 Machine Learning Engineers, 8 Data Engineers, 6 Data Scientists, 6 AI engineers |
+| `[Team]` | Optional: 30 people: 10 Machine Learning Engineers, 8 Data Engineers, 6 Data Scientists, 6 AI engineers |
 | `[Location]` | Lisbon |
 | `[Timeline]` | 12 months |
-| `[Current bench (optional)]` | 12 data engineers in Porto we could reskill |
+| `[Current bench]` | Optional: 12 data engineers in Porto we could reskill |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my strategic workforce planner writing a capability memo for the executive team. Use Draup for Talent for every fact.
@@ -113,15 +113,8 @@ Turn "The ask" and "Team plan" into one slide for the budget meeting.
 - [Build, buy or borrow a capability](../../prompts/09-workforce-planning/build-buy-borrow.md): A recommended build/buy/borrow mix for one capability in one location, scored on market supply, hiring difficulty and pay, the adjacent roles you could reskill (with their skill overlap), and the vendors you already use for that work.
 - [Team cost across three locations](../../prompts/09-workforce-planning/team-cost-scenario.md): A side-by-side scenario for one mixed team (up to 6 roles) in three candidate locations: annual base payroll in local currency and USD, each role's share of the local talent pool and hiring difficulty, and the recommended location or split.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_talent_size_compare_roles_v3`, `talent_dashboard_talent_hdi_analyze_roles`, `get_base_pay_compare_roles_v3`, `talent_demand_visualize_verticals_v3`, `talent_demand_top_companies_v3`
-
-Status: **tested live**. Prompt id: `exec-new-capability-memo`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Executive briefings](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Executive briefings](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

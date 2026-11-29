@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Big STEM campuses with gender balance
 
@@ -15,14 +15,14 @@
 | Placeholder | Example |
 |---|---|
 | `[Place]` | Hyderabad |
-| `[Role you hire graduates into (optional)]` | Data Engineer |
-| `[Minimum STEM graduates (optional)]` | 300 a year |
-| `[Job title for the early-career check (optional)]` | data engineer |
-| `[Context (optional)]` | graduate engineering programme of 60 hires; aiming for 40% women |
+| `[Role you hire graduates into]` | Optional: Data Engineer |
+| `[Minimum STEM graduates]` | Optional: 300 a year |
+| `[Job title for the early-career check]` | Optional: data engineer |
+| `[Context]` | Optional: graduate engineering programme of 60 hires; aiming for 40% women |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my early-careers strategist with a DEI lens. Use Draup for Talent for every fact.
@@ -75,7 +75,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-Shortlist universities in [Place] with big STEM output and a high Draup gender diversity index (0–10), narrowed to [Role] if given, plus women-only colleges; then compare women's share of early-career vs all [Job title]s there.
+Shortlist universities in [Place] with big STEM output and a high Draup gender diversity index (0–10), narrowed to [Role you hire graduates into] if given, plus women-only colleges; then compare women's share of early-career vs all [Job title for the early-career check] profiles there.
 ```
 
 </details>
@@ -114,15 +114,8 @@ Turn the shortlist into a one-page brief for our campus team. Check your Draup l
 - [Build a target-school list across cities](../../prompts/12-campus-and-early-careers/target-school-list.md): One tiered list of anchor, core and opportunistic universities across 2–4 cities, built from graduates in the role's fields, where working juniors actually studied, and each school's gender diversity index.
 - [Schools early-career hires come from](../../prompts/12-campus-and-early-careers/feeder-schools.md): The universities that people in their first three years in a role, in a city or at a named competitor, actually studied at, set against each university's graduate output to show under-tapped and over-performing campuses.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`extract_entities`, `search_talent_entities_v3`, `role_description_v3`, `university_hiring_universities`, `recruitment_visualize_gender`
-
-Status: **tested live**. Prompt id: `diversity-campus-women`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Diverse talent pipelines](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Diverse talent pipelines](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

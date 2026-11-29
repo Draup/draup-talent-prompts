@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Turn any answer into a slide
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| After any prompt in this library, when you need to present the result to leaders. Use "Board brief on a talent market" when you need a full one-page brief rather than a single slide, "Answer a leader's talent question" when you don't have an answer yet, and "Board Q&A prep for a talent paper" to prepare for the questions the slide will draw. | CHRO & HR Leadership, Workforce Planner & People Analytics, Talent Acquisition Leader, HR Business Partner | Everyone | 2–4 min | Talent supply, Pay & rewards, Hiring difficulty, Hiring demand, Talent flow |
+| After any prompt in this library, when you need to present the result to leaders. Use "Board brief on a talent market" when you need a full one-page brief rather than a single slide, "Answer a leader's talent question" when you don't have an answer yet, and "Board Q&A prep for a talent paper" to prepare for the questions the slide will draw. | CHRO & HR Leadership, Workforce Planner & People Analytics, Talent Acquisition Leader, HR Business Partner, Staffing & RPO Firms | Everyone | 2–4 min | Talent supply, Pay & rewards, Hiring difficulty, Hiring demand, Talent flow |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -16,12 +16,12 @@
 |---|---|
 | `[Source answer]` | the answer above, or paste it |
 | `[Audience]` | executive committee |
-| `[Message (optional)]` | we should staff the new data team in Lisbon |
-| `[Format (optional)]` | 16:9 slide text for PowerPoint |
+| `[Message]` | Optional: we should staff the new data team in Lisbon |
+| `[Format]` | Optional: 16:9 slide text for PowerPoint |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my executive communications partner. Turn an analysis into one slide a leader can read in 30 seconds. Use Draup for Talent only to re-check numbers.
@@ -112,15 +112,8 @@ Draft the email that sends this slide to the executive committee. Check your Dra
 - [Ask how Draup calculates a number](../../prompts/00-start-here/how-draup-measures.md): A plain-English, shareable explanation of how Draup builds a metric such as hiring difficulty, talent size, supply growth, base pay or the employer-brand score, how far to trust it, a slide footnote and the help-centre link.
 - [One-page city talent profile](../../prompts/04-location-strategy/city-profile.md): A one-page profile of one city: cost of living, safety and commute, country-level governance, tax and inflation, the 10 biggest employers after cleaning, and (optional) talent pool, base pay and hiring difficulty for up to 3 of your roles.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_base_pay_by_role_locations`, `get_talent_size_compare_roles_v3`, `talent_dashboard_talent_hdi_analyze_roles`, `talent_demand_visualize_verticals_v3`
-
-Status: **tested live**. Prompt id: `exec-answer-to-slide`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Executive briefings](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Executive briefings](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

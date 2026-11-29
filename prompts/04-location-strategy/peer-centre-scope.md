@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # What peers run from their centres
 
@@ -16,13 +16,13 @@
 |---|---|
 | `[City]` | Hyderabad |
 | `[Peers]` | metlife.com, chubb.com, zurich.com |
-| `[Our planned scope (optional)]` | IT, data, claims operations, actuarial support |
-| `[My company (optional)]` | Woodgrove Insurance |
-| `[Context (optional)]` | board wants peer evidence before approving a 500-person charter |
+| `[Our planned scope]` | Optional: IT, data, claims operations, actuarial support |
+| `[My company]` | Optional: Woodgrove Insurance |
+| `[Context]` | Optional: board wants peer evidence before approving a 500-person charter |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my capability-centre benchmarking analyst. Use Draup for Talent for every fact.
@@ -35,7 +35,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "board wants peer evidence before approving our charter"]
 
 STEPS
-1. Resolve the city and say which name was used. Find each peer by website; if the name returned is a different organisation, a subsidiary or a fuzzy match, retry once by name, show both and ask me. First pass: 3 peers.
+1. Resolve the city and say which name was used. Find each peer by website; if the name returned is a different organisation, a subsidiary or a loose name match, retry once by name, show both and ask me. First pass: 3 peers.
 2. For each peer, two pulls: (a) its job postings in the city by business function, last 12 months; (b) the people Draup tracks at the peer in the city at the end of the latest complete month (about 3 months ago). Under 50 tracked people: label it "no sizeable tracked presence".
 3. For each peer, pull its top 10 posted titles in the city (last 12 months) and group them into work types (software, data and AI, testing, business analysis, industry operations such as claims, KYC or payments, risk and actuarial, finance, HR, leadership), and say what share of the peer's city postings the top 10 cover.
 4. Per peer: share of its city postings in each function, its two largest work types, and how many leadership titles appear in its top 10.
@@ -70,7 +70,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-For [up to 3 peers] in [City]: the people Draup tracks there, which functions and job types they posted for there in the last 12 months, a scope label each, and whether [our planned functions] are proven locally.
+For [Peers] (up to 3) in [City]: the people Draup tracks there, which functions and job types they posted for there in the last 12 months, a scope label each, and whether [Our planned scope] are proven locally.
 ```
 
 </details>
@@ -109,15 +109,8 @@ Turn this into one slide for the steering committee. Check your Draup licence be
 - [Where a company's function team sits](../../prompts/13-company-workforce/function-footprint.md): How one function (finance, HR, IT, R&D and others) is spread across a company's sites: tracked headcount, top sites with ranges and tags, concentration, operating model, growing and quiet sites, what it is hiring for and which vendors do the work.
 - [Centre openings by industry or place](../../prompts/15-talent-signals/industry-centres.md): New and expanded capability, technology, shared-services, delivery and contact centres announced over the last 6 months by companies in your industry, in a country or city you name, or both: seats or jobs as reported, a check of whether each company's hiring in that city has started, which cities are heating up, and what was filtered out as noise.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`extract_entities`, `get_account_id`, `accounts_talent_flow_workforce_trends_v3`, `talent_demand_visualize_job_title_v3`, `talent_demand_top_business_function_v3`
-
-Status: **tested live**. Prompt id: `location-peer-centre-scope`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Location and GCC strategy](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Location and GCC strategy](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

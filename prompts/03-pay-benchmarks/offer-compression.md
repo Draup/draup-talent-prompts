@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Will this offer compress our team?
 
@@ -16,12 +16,12 @@
 |---|---|
 | `[New-hire offer]` | Data Analyst \| Atlanta \| 3 years \| USD 88,000 |
 | `[Team]` | T1, 7, USD 84,000; T2, 4, USD 86,500; T3, 2, USD 74,000; T4, 9, USD 96,000 |
-| `[Squeeze margin (optional)]` | 3% (default) |
-| `[Context (optional)]` | two analysts left this year; budget for fixes is tight |
+| `[Squeeze margin]` | Optional: 3% (default) |
+| `[Context]` | Optional: two analysts left this year; budget for fixes is tight |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my reward analyst checking internal equity before an offer goes out. Use Draup for Talent for every fact.
@@ -78,7 +78,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-Check a [New-hire offer] for [Role] in [Place] against my team [code, years, base]: who would earn less with equal or more experience, each person against Draup's experience-band median, and the cost of each fix. Base pay only.
+Check a [New-hire offer] (role | place | years | base) against my team [Team] (code, years, base): who would earn less with equal or more experience, each person against Draup's experience-band median, and the cost of each fix. Base pay only.
 ```
 
 </details>
@@ -116,15 +116,8 @@ Add these people and run the same check: [code, years, base].
 - [Keep an employee leaving for a rival](../../prompts/05-talent-competitors/keep-a-leaver.md): A Counter, Retain without a counter or Let go call for one resigning employee, backed by where their base sits against the experience-band market median, what the destination is known to pay, how many people have moved between you, and the employer-brand themes where each side wins, plus three talking points.
 - [Turn our job levels into experience bands](../../prompts/00-start-here/job-levels.md): Each of your internal levels (I–IV, Senior, Lead) mapped to a years-of-experience range for your critical roles in one place, sense-checked against Draup's talent size and modelled pay per band, plus a paste-ready block so later prompts filter by level.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_base_pay_compare_roles_v3`
-
-Status: **tested live**. Prompt id: `pay-offer-compression`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Pay benchmarks](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Pay benchmarks](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

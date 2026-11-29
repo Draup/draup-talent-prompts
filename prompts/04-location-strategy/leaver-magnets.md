@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Where local centre staff move to
 
@@ -16,13 +16,13 @@
 |---|---|
 | `[City]` | Hyderabad |
 | `[Peer centres]` | wellsfargo.com, jpmorganchase.com, hsbc.com |
-| `[Job family (optional)]` | Software Developers |
-| `[Our company (optional)]` | northwindhealth.com |
-| `[Context (optional)]` | we open a 300-person technology and claims centre here next year |
+| `[Job family]` | Optional: Software Developers |
+| `[Our company]` | Optional: northwindhealth.com |
+| `[Context]` | Optional: we open a 300-person technology and claims centre here next year |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my location and retention analyst. Use Draup for Talent for every fact.
@@ -35,7 +35,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "we open a 300-person centre here next year"]
 
 STEPS
-1. Resolve the city to Draup's metro name. Find each peer by website; a different organisation, subsidiary or fuzzy match: retry once by name, show both, ask me. Check a job family against those Draup tracks.
+1. Resolve the city to Draup's metro name. Find each peer by website; a different organisation, subsidiary or loose name match: retry once by name, show both, ask me. Check a job family against those Draup tracks.
 2. Per peer, filtered to the city (and job family): exits and exit rate, default window (one lookup each).
 3. Per peer, same filters: top 15 destinations by exits, with moves back (one lookup each).
 4. Clean each list: drop the peer's parent, subsidiaries and same-brand units, "Self Employed" and unnamed rows; merge one group's entries. A destination taking 15+ of a peer's leavers with no moves back, or over 10% of its exits with under a tenth as many back, is a likely transfer, divestiture or outsourcing move: "set aside", out of the ranking (editable defaults; ask me if unsure).
@@ -111,15 +111,8 @@ Draft a retention brief for our centre leadership on the top 3 local magnets. Ch
 - [Where a rival's leavers go](../../prompts/05-talent-competitors/leaver-destinations.md): The companies a rival's people moved to over the latest tracked year, how many came to you and your rank, who is out-recruiting you for them, and any layoff news that widens the pool.
 - [Which rivals are growing in our city](../../prompts/05-talent-competitors/city-race.md): For one metro, a ranking of up to 5 companies (rivals plus you) by net talent gain over the latest tracked year, with local hires, exits, growth and attrition rates, so you know who is building up and who is losing people you could hire.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`extract_entities`, `get_account_id`, `accounts_talent_flow_top_metrics_v3`, `accounts_talent_flow_insights_companies_v3`
-
-Status: **tested live**. Prompt id: `location-leaver-magnets`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Location and GCC strategy](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Location and GCC strategy](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

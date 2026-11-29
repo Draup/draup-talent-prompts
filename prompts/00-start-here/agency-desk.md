@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Set up your staffing or RPO desk
 
@@ -7,6 +7,8 @@
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
 | You run a staffing, RPO or search desk with several clients and want every chat to know who you place for, what and where. Use "Tell your AI your hiring context" instead for a single in-house team, and "Find clients for my staffing desk" when you are looking for new clients rather than setting up for current ones. | Recruiter & Sourcer, Talent Acquisition Leader, Workforce Planner & People Analytics, Staffing & RPO Firms | Staffing & RPO firms | 4–6 min |  |
+
+**Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot.
 
 ## 1. Fill in
 
@@ -18,12 +20,12 @@
 | `[Delivery locations]` | Charlotte, Pune, Guadalajara |
 | `[Companies I recruit from]` | accenture.com, infosys.com |
 | `[Currency]` | USD |
-| `[Pricing basis (optional)]` | bill rate = base pay × our markup |
-| `[Prospect clients (optional)]` | bankofamerica.com |
+| `[Pricing basis]` | Optional: bill rate = base pay × our markup |
+| `[Prospect clients]` | Optional: bankofamerica.com |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 You are the research partner for my staffing, RPO or search desk. Use Draup for Talent for every fact.
@@ -50,7 +52,7 @@ OUTPUT (now)
 - Recommended next step: decisions first (e.g. a client also on my recruit-from list), then where to paste MY DESK.
 - "Needs your call": What I wrote | Options in Draup | Why it's unclear.
 - "Desk map" (up to 10 rows): Client (Draup name) | Roles I place (Draup names) | Locations | Note (subsidiary of…, wider area, conflict with recruit-from list).
-- "MY DESK": one plain-text block grouped as Clients (website → Draup name: roles), Locations, Recruit-from companies, Prospects, ready to paste as MY DRAUP NAMES into "Set up a Claude Project once" or at the top of any chat.
+- "MY DESK": one plain-text block grouped as Clients (website → Draup name: roles), Locations, Recruit-from companies, Prospects, ready to paste under MY DRAUP NAMES in "Set up a Claude Project once" or at the top of any chat.
 - Gaps: roles Draup doesn't name (e.g. specialty or travel titles), to track from my placements.
 - "Ready." plus 3 first questions for my desk, e.g. what base pay to quote a candidate.
 
@@ -106,18 +108,11 @@ Add [client website]: [roles] to MY DESK and confirm the Draup names.
 
 - [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md): Your assistant remembers your organisation, critical roles, locations, talent competitors, currency and pay policy, confirms Draup's exact names for them, and applies the library's data rules to every later answer in the chat.
 - [Set up a Claude Project once](../../prompts/00-start-here/claude-project.md): Instructions for a Claude Project so every chat in it already knows your organisation, critical roles, locations, talent competitors, currency and pay policy, and follows the library's data rules without pasting anything.
-- [Find clients for my staffing desk](../../prompts/16-contingent-and-vendors/agency-prospects.md): A ranked prospect list for a staffing or search desk: employers posting most for the roles you place in your territory, their demand growth, how hard the roles are to fill, and which rival agencies already supply them.
+- [Find clients for my staffing desk](../../prompts/16-contingent-and-vendors/agency-prospects.md): A ranked prospect list for a staffing or search desk: employers posting most for the roles you place in your market, their demand growth, how hard the roles are to fill, and which rival agencies already supply them.
 - [Clients of a rival staffing firm](../../prompts/16-contingent-and-vendors/rival-clients.md): A displacement list built from one rival staffing or RPO firm: its client base and engagements, the companies in your industry that use it, how deep it sits at the top 4 (engagements, workloads, tier) and the opening at each.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `search_talent_entities_v3`, `extract_entities`
-
-Status: **tested live**. Prompt id: `setup-agency-desk`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Start here](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Start here](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

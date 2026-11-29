@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Slate odds for all open requisitions
 
@@ -15,12 +15,12 @@
 | Placeholder | Example |
 |---|---|
 | `[Requisitions]` | Data Engineer · data engineer · Chicago · 7+ years · 2 women in 5; Product Manager · product manager, senior product manager · Bengaluru · 5–12 years · 2 women in 5 |
-| `[Default slate target (optional)]` | at least 2 women in a final slate of 5 |
-| `[Context (optional)]` | Q3 requisition review; 14 open |
+| `[Default slate target]` | Optional: at least 2 women in a final slate of 5 |
+| `[Context]` | Optional: Q3 requisition review; 14 open |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my talent-acquisition analyst for diverse slates. Use Draup for Talent for every fact; show the arithmetic.
@@ -66,7 +66,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-For each open requisition [Role · titles · place · band · slate target], up to 5, show women's share (Draup, inferred), the chance a slate meets its target, the longlist needed, a verdict, and one lever for the hardest.
+For each open requisition [Requisitions] (role · titles · place · band · slate target), up to 5, show women's share (Draup, inferred), the chance a slate meets its target, the longlist needed, a verdict, and one lever for the hardest.
 ```
 
 </details>
@@ -104,15 +104,8 @@ Turn this table into one slide for the DEI council. Check your Draup licence bef
 - [Outreach volume for one req](../../prompts/07-recruiting-and-sourcing/outreach-volume.md): How many people to contact each week to reach a slate of a given size by your date, built from the measured reach of your search, the share of that pool likely to move and your own response and conversion rates, with a warning when the plan would exhaust the market.
 - [How movable is this talent pool](../../prompts/07-recruiting-and-sourcing/approachability.md): How long people in your role and city have been with their employer and in their title, which target employers have the most short-tenure people, and what that means for outreach volume and message.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`extract_entities`, `recruitment_visualize_gender`
-
-Status: **tested live**. Prompt id: `diversity-slate-portfolio`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Diverse talent pipelines](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Diverse talent pipelines](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

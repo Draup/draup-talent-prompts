@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Remote employers competing for a role
 
@@ -16,12 +16,12 @@
 |---|---|
 | `[Role]` | Data Analyst |
 | `[Country]` | United States of America |
-| `[My company (optional)]` | Northwind Health |
-| `[Context (optional)]` | two of our last five analyst offers were declined for remote roles |
+| `[My company]` | Optional: Northwind Health |
+| `[Context]` | Optional: two of our last five analyst offers were declined for remote roles |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my talent-competition analyst. Use Draup for Talent for every fact.
@@ -33,7 +33,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "two of our last five analyst offers went to remote roles"]
 
 STEPS
-1. Resolve [Role] and [Country] to Draup's exact names (full country names such as "United States of America"; short forms can return nothing), using the nearest role where a title isn't a Draup role; resolve my company by website (reject AI-suggested look-alikes; a subsidiary or other organisation: retry once by name, show both, ask me). Say which names you used. First pass: 6–8 lookups.
+1. Resolve [Role] and [Country] to Draup's exact names (full country names such as "United States of America"; short forms can return nothing), using the nearest role where a title isn't a Draup role; resolve my company by website (reject similar-sounding companies Draup suggests; a subsidiary or other organisation: retry once by name, show both, ask me). Say which names you used. First pass: 6–8 lookups.
 2. Remote share: the location-type split for the 12 most recent complete months and the 12 before. Explicitly remote ÷ all postings in each window, written "at least X%", with the change in points.
 3. Remote employers: the top 30 employers posting explicitly remote roles for [Role] in [Country], both windows, job portals excluded. (Remote lists carry many boards.)
 4. Clean: drop job boards, aggregators and remote-job sites still listed; merge group brands (a parent and its units) and name variants; tag in-house, IT services or consulting, or staffing. Match across windows; an employer absent before shows "below N" (the previous list's 30th count).
@@ -97,7 +97,7 @@ Draft a short note for our leadership on remote competition for this role, using
 ```
 
 ```text
-Agencies: turn the ramping in-house remote employers into a prospect list with their volumes.
+Agencies: turn the ramping in-house remote employers into a client-lead list with their volumes.
 ```
 
 ## Tips for better results
@@ -114,15 +114,8 @@ Agencies: turn the ramping in-house remote employers into a prospect list with t
 - [Remote and relocation pay zones](../../prompts/03-pay-benchmarks/remote-zones.md): A pay-zone map for up to 8 cities built from a basket of up to 4 benchmark roles: each city's index against your base, its zone, where roles disagree, and the adjusted salary for a relocating employee.
 - [Hybrid and remote evidence for leadership](../../prompts/17-executive-briefings/flex-policy-evidence.md): An evidence page for a hybrid or remote policy decision: the explicitly remote share of job ads at you and up to 3 peers, the market floor for your key roles, and Draup's Work Design & Flexibility employee score for each company, with a read-out and three implications.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_account_id`, `talent_demand_visualize_location_type`, `talent_demand_top_companies_v3`
-
-Status: **tested live**. Prompt id: `demand-remote-employers`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Hiring demand](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Hiring demand](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

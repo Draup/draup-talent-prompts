@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # New roles my rivals started posting
 
@@ -15,14 +15,14 @@
 | Placeholder | Example |
 |---|---|
 | `[Rivals]` | microsoft.com, google.com, salesforce.com |
-| `[Place (optional)]` | India |
-| `[Function (optional)]` | ER&D |
-| `[Windows (optional)]` | last 30 days vs the 90 days before |
-| `[Context (optional)]` | we are building a cloud security team in Hyderabad |
+| `[Place]` | Optional: India |
+| `[Function]` | Optional: ER&D |
+| `[Windows]` | Optional: last 30 days vs the 90 days before |
+| `[Context]` | Optional: we are building a cloud security team in Hyderabad |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my competitor-hiring analyst. Use Draup for Talent for every fact.
@@ -43,7 +43,8 @@ STEPS
    - Stepped up: earlier titles exist, but the 30-day count is at least double the earlier monthly average (90-day count ÷ 3).
    - Otherwise routine: drop it.
    Themes past the first 10 are "not checked"; say so.
-5. One news search over the last 90 days for the rivals with at least one New theme (centre setups, acquisitions, new units), to find a likely reason. 6. Read across rivals: any theme New or Stepped up at 2 or more rivals is a market move, not one company's plan.
+5. One news search over the last 90 days for the rivals with at least one New theme (centre setups, acquisitions, new units), to find a likely reason.
+6. Read across rivals: any theme New or Stepped up at 2 or more rivals is a market move, not one company's plan.
 
 OUTPUT
 - Bottom line: 2 sentences: what our rivals started hiring for and what it means for our hiring plan.
@@ -112,15 +113,8 @@ Turn the across-rivals themes into three bullets for our monthly talent review. 
 - [Which rivals are cutting, and who gains](../../prompts/05-talent-competitors/cutting-who-gains.md): One ranked list of up to 3 rivals by recruiting opportunity: job-cut or restructuring news from the last 90 days, where each rival's leavers have been going, your share and rank, and who is beating you to that talent.
 - [Rival hiring for my roles](../../prompts/06-hiring-demand/rival-roles.md): For up to 3 named competitors and up to 3 of your roles in one market: each rival's postings per role this year vs last, a New / Ramping / Steady / Slowing / Not posting label per cell, a recent-quarter turn flag and where your company ranks among them.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `extract_entities`, `talent_demand_visualize_job_title_v3`, `get_signal_news_v3`
-
-Status: **tested live**. Prompt id: `signals-new-rival-roles`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Talent signals](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Talent signals](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

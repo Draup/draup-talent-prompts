@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Our engagement survey against the market
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| When you present engagement-survey results to the executive committee or board and someone asks "how does this compare outside?". Use "Our employer-brand scorecard" for the brand view alone without survey data, and "Employer brand vs three rivals" for a full head-to-head on every theme. | CHRO & HR Leadership, HR Business Partner, Talent Acquisition Leader | In-house HR & TA | 2–4 min | Employer brand |
+| You present engagement-survey results to the executive committee or board and someone asks "how does this compare outside?". Use "Our employer-brand scorecard" for the brand view alone without survey data, and "Employer brand vs three rivals" for a full head-to-head on every theme. | CHRO & HR Leadership, HR Business Partner, Talent Acquisition Leader | In-house HR & TA | 2–4 min | Employer brand |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -14,28 +14,28 @@
 
 | Placeholder | Example |
 |---|---|
-| `[Our company]` | contoso.com |
+| `[Our company]` | woodgrovebank.com |
 | `[Peers]` | travelers.com, allstate.com, thehartford.com |
 | `[Survey results]` | Career growth 58% favourable (norm 66%); Pay fairness 52% (60%); Job security 61% (65%) |
-| `[Scale (optional)]` | % favourable |
-| `[Context (optional)]` | the board asks how we compare outside |
+| `[Scale]` | Optional: % favourable |
+| `[Context]` | Optional: the board asks how we compare outside |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my people-insights lead preparing our engagement survey readout. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Our company: [website, e.g. contoso.com — skip if you ran the start-here prompt]
+- Our company: [website, e.g. woodgrovebank.com — skip if you ran the start-here prompt]
 - Peers: [2–3 websites, e.g. travelers.com, allstate.com, thehartford.com — skip if you ran the start-here prompt]
 - Survey results: [up to 8 themes, each with our score and our benchmark, e.g. "Career growth 58% favourable (norm 66%); Pay fairness 52% (60%); Job security 61% (65%)"]
 - Scale (optional): ["% favourable" (default) or "1–5 mean"]
 - Context (optional): [e.g. "the board asks how we compare outside"]
 
 STEPS
-1. Find each company by website; if the name returned is a subsidiary, venture arm or fuzzy match, retry by name, show both and ask me. First pass: us and 2 peers; offer the third.
+1. Find each company by website; if the name returned is a subsidiary, venture arm or loose name match, retry by name, show both and ask me. First pass: us and 2 peers; offer the third.
 2. Per company, one lookup: brand index, review count, the 18 theme scores and weights. Thin = weight under 30 or under 0.5% of that company's total.
 3. Map each survey theme to the closest Draup theme (e.g. career growth → Career Advancement; pay fairness → Compensation; managers → Leadership & Management; job security → Work Environment & Safety, approximate). Mark weak matches "approximate"; no sensible match = "No market equivalent", left out of the grid.
 4. Inside view per theme: Above if our score beats our benchmark by 5% of the scale or more (5 points favourable, 0.2 on a 1–5 mean), Below if as far under, else In line (editable).
@@ -114,15 +114,8 @@ Draft three recruiting messages from our Confirmed and Untold strengths. Check y
 - [Board workforce scorecard against peers](../../prompts/17-executive-briefings/peer-scorecard.md): A fixed-layout quarterly scorecard of you against 2–3 peers: tracked hiring rate, exit rate and workforce growth, job postings with their year-on-year change, and Draup's employer-brand score with its review count, ranked where ranking is fair, with three "so what" lines.
 - [Board Q&A prep for a talent paper](../../prompts/17-executive-briefings/board-qa-prep.md): The 8 questions directors are most likely to ask about your talent paper, each with a one-line answer backed by a re-checked Draup number (window and unit) or a clear "internal data needed" marker, plus the 2 questions the paper should answer before it goes out.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `Account_Candidate_Attraction`
-
-Status: **tested live**. Prompt id: `brand-survey-vs-market`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Employer brand](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Employer brand](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

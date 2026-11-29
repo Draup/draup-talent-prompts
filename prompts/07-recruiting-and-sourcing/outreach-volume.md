@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Outreach volume for one req
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| After you have a search string and before you commit to a slate date with the hiring manager. Use "Build a Boolean search string" first if you don't yet have a string and its reach, and "How movable is this talent pool" when you want tenure by target employer rather than a weekly contact plan. | Recruiter & Sourcer, Talent Acquisition Leader | Everyone | 2–4 min | Talent pool profiles, Hiring difficulty |
+| After you have a search string and before you commit to a slate date with the hiring manager. Use "Build a Boolean search string" first if you don't yet have a string and its reach, and "How movable is this talent pool" when you want tenure by target employer rather than a weekly contact plan. | Recruiter & Sourcer, Talent Acquisition Leader, Staffing & RPO Firms | Everyone | 2–4 min | Talent pool profiles, Hiring difficulty |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -18,11 +18,13 @@
 | `[City]` | Toronto |
 | `[Titles to search]` | machine learning engineer, ml engineer |
 | `[Slate size and date]` | 5 qualified candidates by 15 January |
-| `[My rates (optional)]` | 25% reply, 30% of replies pass screen |
+| `[My rates]` | Optional: 25% reply, 30% of replies pass screen |
+| `[Must-have skills]` | Optional: PyTorch, Kubernetes |
+| `[Already contacted]` | Optional: 60 people in the last month |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my recruiting operations analyst. Use Draup for Talent for every fact; my own rates are inputs, not Draup data.
@@ -109,15 +111,8 @@ Draft a 3-line update for the hiring manager on the slate date and the weekly ou
 - [Rescue a req that won't fill](../../prompts/02-hiring-difficulty/rescue-req.md): Every lever on a stalled requisition sized against the req as it stands (must-have skills, experience, pay, place and role), the two to pull first, and a short script to agree them with the hiring manager.
 - [Recommend an offer range for a req](../../prompts/03-pay-benchmarks/offer-range.md): Floor, target and stretch base pay for one req or up to 5 at once, built from Draup's pay benchmark, the experience-band median and hiring difficulty, with a flag per req showing which offer needs approval first, and the risk at each point plus manager talking points when there is one req.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `recruitment_visualize_gender`, `visualize_current_org_experience`, `talent_dashboard_talent_hdi_analyze_roles`
-
-Status: **tested live**. Prompt id: `sourcing-outreach-volume`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Recruiting and sourcing](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Recruiting and sourcing](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

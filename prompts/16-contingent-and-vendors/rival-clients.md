@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Clients of a rival staffing firm
 
@@ -6,9 +6,9 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| When you plan a competitive campaign against one rival agency or RPO, or want to know where a rival is strong before a pitch. Use "How much hiring runs through agencies" to see which rival agencies post most in a job market, "Vet a staffing, RPO or IT vendor" for an employer's due-diligence view of one vendor, and "Recruiting vendors across my target accounts" to start from your own account list instead of the rival's. | Talent Acquisition Leader, Recruiter & Sourcer, CHRO & HR Leadership, Staffing & RPO Firms | Staffing & RPO firms | 2–4 min | Vendors & contingent, Company directory |
+| You plan a competitive campaign against one rival agency or RPO, or want to know where a rival is strong before a pitch. Use "How much hiring runs through agencies" to see which rival agencies post most in a job market, "Vet a staffing, RPO or IT vendor" for an employer's due-diligence view of one vendor, and "Recruiting vendors across my target accounts" to start from your own account list instead of the rival's. | Talent Acquisition Leader, Recruiter & Sourcer, CHRO & HR Leadership, Staffing & RPO Firms | Staffing & RPO firms | 2–4 min | Vendors & contingent, Company directory |
 
-**Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
+**Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Set up your staffing or RPO desk](../../prompts/00-start-here/agency-desk.md) once in the chat so your desks, the roles you place, your clients and your markets fill in automatically.
 
 ## 1. Fill in
 
@@ -16,12 +16,12 @@
 |---|---|
 | `[Rival firm]` | cielotalent.com |
 | `[Our industry focus]` | Life Sciences |
-| `[Our firm (optional)]` | Tailspin Talent Partners |
-| `[Context (optional)]` | planning a displacement campaign next quarter |
+| `[Our firm]` | Optional: Tailspin Talent Partners |
+| `[Context]` | Optional: planning a displacement campaign next quarter |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my competitive-intelligence analyst at a staffing and RPO firm. Use Draup for Talent for every fact.
@@ -107,15 +107,8 @@ Turn the displacement list into a one-page campaign brief for our sales team.
 - [How much hiring runs through agencies](../../prompts/06-hiring-demand/agency-share.md): The share of postings placed by staffing and recruitment firms for up to 4 roles in one market (or one role in up to 4 markets), this year vs last, with the agencies behind it, untagged posters that look like agencies and, optionally, each rival agency's trend and key clients.
 - [Client hiring brief for a staffing pitch](../../prompts/13-company-workforce/client-brief.md): An account brief on a target client for a staffing, project RPO or full RPO pitch: hiring volume and the roles that match what you place, momentum and hiring metros, the recruiting vendors already there and how fragmented they are, contingent workforce, a dated why-now and a fit rating; for RPO, seasonal peaks, talent-acquisition leader changes and the pitch angle.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `extract_entities`, `accounts_customers_summary_v3`, `customers_deals_v3`, `get_universe_companies_v3`, `get_outsourcing_engagement_details`
-
-Status: **tested live**. Prompt id: `vendors-rival-clients`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Contingent workforce and vendors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Contingent workforce and vendors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

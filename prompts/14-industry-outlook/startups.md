@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Startups competing for talent in a city
 
@@ -16,12 +16,12 @@
 |---|---|
 | `[Industry]` | Enterprise Software |
 | `[City]` | Toronto |
-| `[Role focus (optional)]` | Senior Software Engineer |
-| `[Context (optional)]` | we are Contoso Retail opening a digital product hub in Toronto |
+| `[Role focus]` | Optional: Senior Software Engineer |
+| `[Context]` | Optional: we are Contoso Retail opening a digital product hub in Toronto |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my local talent-competition analyst. Use Draup for Talent for every fact.
@@ -107,15 +107,8 @@ Agencies: which three Active competitors have the broadest role mix and might ne
 - [Who I'd compete with in a city](../../prompts/04-location-strategy/local-competition.md): The employers you'd compete with for talent in one city: the biggest local employers (optionally in your industry), the companies posting most for your roles, and the overlap that marks your direct rivals, with whether their local sites are hiring hard.
 - [Position our brand in a new city](../../prompts/10-employer-brand/new-city.md): For a city where you have few or no employee reviews, how the local employers hiring your role score on employer brand, and the open position your company can credibly claim when you start recruiting there.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`extract_entities`, `ecosystem_get_vertical_organization_top_startups`, `talent_demand_top_companies_v3`, `talent_demand_visualize_job_title_v3`
-
-Status: **tested live**. Prompt id: `industry-startups`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Industry talent outlook](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Industry talent outlook](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

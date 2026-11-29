@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Board workforce scorecard against peers
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| Every quarter, as the standing people-KPI page in a board or people-committee pack, with the same peers and layout each time. Use "Quarterly talent report on rivals" for the quarter's events and the talent flow between you and named rivals, and "Hiring and attrition rates vs rivals" for a deeper rates analysis corrected for internal and acquisition moves, and "Assemble the quarterly board talent pack" to combine a shorter scorecard with the market call and risk ratings in one pack. | CHRO & HR Leadership, Workforce Planner & People Analytics, HR Business Partner | In-house HR & TA | 6–10 min | Talent flow, Company workforce, Hiring demand, Employer brand |
+| Every quarter, as the standing people-KPI page in a board or people-committee pack, with the same peers and layout each time. Use "Quarterly talent report on rivals" for the quarter's events and the talent flow between you and named rivals, "Hiring and attrition rates vs rivals" for a deeper rates analysis corrected for internal and acquisition moves, and "Assemble the quarterly board talent pack" to combine a shorter scorecard with the market call and risk ratings in one pack. | CHRO & HR Leadership, Workforce Planner & People Analytics, HR Business Partner | In-house HR & TA | 6–10 min | Talent flow, Company workforce, Hiring demand, Employer brand |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -16,12 +16,12 @@
 |---|---|
 | `[Our company]` | northwindhealth.com |
 | `[Peers]` | cvshealth.com, elevancehealth.com, centene.com |
-| `[Previous scorecard (optional)]` | paste last quarter's table |
-| `[Context (optional)]` | our HR system shows 9% voluntary attrition |
+| `[Previous scorecard]` | Optional: paste last quarter's table |
+| `[Context]` | Optional: our HR system shows 9% voluntary attrition |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my people-analytics lead building the board's standing workforce scorecard. Use Draup for Talent for every fact.
@@ -112,15 +112,8 @@ Turn the scorecard into one board slide with a 60-word commentary. Check your Dr
 - [Hiring and attrition rates vs rivals](../../prompts/05-talent-competitors/rates-vs-rivals.md): A side-by-side of hiring rate, attrition rate and net workforce growth for you and up to 3 rivals over the same tracked year, corrected for internal and acquisition moves, with coverage flags and the stand-out months.
 - [Critical-role risk register](../../prompts/09-workforce-planning/critical-role-risk.md): A scored risk register for up to 6 critical roles in one location: hiring difficulty, pool depth, supply growth, pay and which employers post for them, combined with your own bench and attrition (if you paste them) into Red/Amber/Green with one mitigation per role.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `get_account_details_v3`, `accounts_talent_flow_workforce_trends_v3`, `talent_demand_top_companies_v3`, `Account_Candidate_Attraction`, `accounts_talent_flow_insights_companies_v3`
-
-Status: **tested live**. Prompt id: `exec-peer-scorecard`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Executive briefings](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Executive briefings](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

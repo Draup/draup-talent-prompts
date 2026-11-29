@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Pick your first five prompts
 
@@ -8,6 +8,8 @@
 |---|---|---|---|---|
 | Your first day with the library, or when you hand it to a new colleague: you know your job and goal but not which prompts to start with. Use "Brief your team on using Draup" instead to write a rollout note for a whole team. | Talent Acquisition Leader, Recruiter & Sourcer, HR Business Partner, Workforce Planner & People Analytics | Everyone | 1–2 min |  |
 
+**Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot.
+
 ## 1. Fill in
 
 | Placeholder | Example |
@@ -15,12 +17,12 @@
 | `[My job]` | delivery lead at a staffing firm placing contract nurses |
 | `[What I want done in the next month]` | win two new hospital clients and quote pay faster |
 | `[Team type]` | in-house employer, or staffing / RPO / search firm |
-| `[A role and place I care about (optional)]` | Registered Nurse in Houston |
-| `[Already done (optional)]` | set up a Claude Project |
+| `[A role and place I care about]` | Optional: Registered Nurse in Houston |
+| `[Already done]` | Optional: set up a Claude Project |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my guide to the Draup Talent Prompt Library. Recommend only prompts from the index below.
@@ -102,7 +104,7 @@ Show the short version of the first prompt with my inputs filled in.
 
 - Say what you want done, not just your job title: "win two hospital clients" gets a sharper path than "recruiter".
 - Run the setup prompt first even if it feels slow; later prompts reuse your names and start faster.
-- The index is a starting set, not the whole library; browse the folders when you need something specific.
+- The index is a starting set, not the whole library; browse the full catalogue or the interactive library when you need something specific.
 
 ## Related prompts
 
@@ -111,15 +113,8 @@ Show the short version of the first prompt with my inputs filled in.
 - [Rank open roles by hiring difficulty](../../prompts/02-hiring-difficulty/rank-open-roles.md): Your open requisitions in one location ranked hardest to easiest on Draup's 0–10 score, with band, main driver and talent pool, the surprises worth a second look, and a suggested split of recruiter time.
 - [Who is hiring this role most](../../prompts/06-hiring-demand/top-hirers.md): A ranked list of the employers posting most for one role in one market, split into companies hiring for themselves, IT-services and consulting firms, and staffing firms, with each one's share of postings, change on the previous window and a New / Ramping / Steady / Slowing label.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`
-
-Status: **tested live**. Prompt id: `setup-first-five`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Start here](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Start here](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

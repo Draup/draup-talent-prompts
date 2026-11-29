@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Compare HR teams across peers
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| When redesigning your HR operating model, building a case for HR shared services or a capability centre, or benchmarking recruiting outsourcing. Use "Where a company's function team sits" to look at one company's HR footprint in more depth. | CHRO & HR Leadership, HR Business Partner, Workforce Planner & People Analytics | In-house HR & TA | 4–6 min | Company workforce, Hiring demand, Vendors & contingent |
+| Redesigning your HR operating model, building a case for HR shared services or a capability centre, or benchmarking recruiting outsourcing. Use "Where a company's function team sits" to look at one company's HR footprint in more depth. | CHRO & HR Leadership, HR Business Partner, Workforce Planner & People Analytics | In-house HR & TA | 4–6 min | Company workforce, Hiring demand, Vendors & contingent |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -15,12 +15,12 @@
 | Placeholder | Example |
 |---|---|
 | `[Companies]` | jpmorganchase.com, citigroup.com, hsbc.com |
-| `[Focus (optional)]` | where HR shared services sit |
-| `[Context (optional)]` | we're moving HR operations to a capability centre |
+| `[Focus]` | Optional: where HR shared services sit |
+| `[Context]` | Optional: we're moving HR operations to a capability centre |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my HR operating-model analyst. Use Draup for Talent for every fact.
@@ -107,15 +107,8 @@ Write a one-page benchmark summary for our HR leadership team. Check your Draup 
 - [Compare how peers use vendors](../../prompts/16-contingent-and-vendors/peer-benchmark.md): A side-by-side benchmark of up to 4 companies: how heavily each relies on outside vendors, which vendors they share, and how each sources one chosen workload (consolidated, core plus tail, mixed or fragmented).
 - [Benchmark peers' hiring for a skill set](../../prompts/08-skills-and-roles/peer-skill-benchmark.md): For 2–3 peer companies, the share of their job postings asking for a skill set you choose (e.g. data and AI skills), this year against last, so you can see who is building that capability fastest and how far ahead or behind your own build is.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `get_globalization_summary`, `get_account_key_locations`, `get_account_hiring_summary`, `get_outsourcing_engagement_details`
-
-Status: **tested live**. Prompt id: `company-hr-team-benchmark`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Company workforce](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Company workforce](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

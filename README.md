@@ -6,7 +6,7 @@
 
 <p align="center"><a href="https://draup.github.io/draup-talent-prompts/"><b>Open the interactive library &rarr;</b></a></p>
 
-<p align="center"><a href="https://claude.ai/directory/draup-for-talent"><b>Add to Claude</b></a> · <a href="https://chatgpt.com/plugins/plugin_asdk_app_6ad0b72ec66c8191a18824950ffe0a60"><b>Add to ChatGPT</b></a> · <a href="https://marketplace.microsoft.com/en-us/product/wa200012890"><b>Add to Teams &amp; Copilot</b></a> · <a href="guides/use-as-a-skill.md">Use as a skill</a> · <a href="guides/connect.md#option-3-any-mcp-client-custom-connector">Other MCP clients</a> · <a href="https://draup.github.io/draup-talent-prompts/">Interactive library</a> · <a href="#download-the-guides">PDF guides</a></p>
+<p align="center"><a href="https://claude.ai/directory/draup-for-talent"><b>Add to Claude</b></a> · <a href="https://chatgpt.com/plugins/plugin_asdk_app_6ad0b72ec66c8191a18824950ffe0a60"><b>Add to ChatGPT</b></a> · <a href="https://marketplace.microsoft.com/en-us/product/wa200012890"><b>Add to Teams &amp; Copilot</b></a> · <a href="guides/use-as-a-skill.md">Use as a skill</a> · <a href="guides/connect.md#option-4-any-mcp-client-custom-connector">Other MCP clients</a> · <a href="https://draup.github.io/draup-talent-prompts/">Interactive library</a> · <a href="#download-the-guides">PDF guides</a></p>
 
 ## Start in 3 steps
 
@@ -17,13 +17,15 @@
 | **Claude** | [Add Draup for Talent from Claude's directory](https://claude.ai/directory/draup-for-talent), click **Connect** and sign in with your Draup account. |
 | **ChatGPT** | [Add the Draup for Talent plugin](https://chatgpt.com/plugins/plugin_asdk_app_6ad0b72ec66c8191a18824950ffe0a60) and sign in with your Draup account. |
 | **Microsoft 365 Copilot or Teams** | [Get the Draup for Talent agent](https://marketplace.microsoft.com/en-us/product/wa200012890) from the Microsoft Marketplace (your admin may need to approve it). |
-| **Claude Code, Cursor, VS Code or your own agent** | Add Draup as a custom MCP connector: [step-by-step setup](guides/connect.md#option-3-any-mcp-client-custom-connector). |
+| **Claude Code, Cursor, VS Code or your own agent** | Add Draup as a custom MCP connector: [step-by-step setup](guides/connect.md#option-4-any-mcp-client-custom-connector). |
 
 > **Want your AI to pick the prompt for you?** Add the whole library as a skill. [See below](#use-the-whole-library-as-a-skill).
 
-**2. Tell your assistant about you, once.** Paste [Tell your AI your hiring context](prompts/00-start-here/about-me.md) at the top of a new chat with your organisation, critical roles, locations, talent competitors and pay policy. In Claude you can save it in a Project so it's always on.
+**2. Tell your assistant about you, once.** Paste [Tell your AI your hiring context](prompts/00-start-here/about-me.md) at the top of a new chat with your organisation, critical roles, locations, talent competitors and pay policy. In Claude you can save it in a Project so it's always on: [Set up a Claude Project once](prompts/00-start-here/claude-project.md).
 
 **3. Pick a prompt, fill the `[brackets]`, paste.** Every prompt has a detailed version for the best results, a quick version, and follow-ups to keep going.
+
+Full walkthrough with tips and troubleshooting: [Getting started](guides/getting-started.md).
 
 > Every answer opens with a two-line **bottom line** and closes with a **recommended next step** (what to do, who does it, by when) and the **gaps** to check in your own HR data.
 
@@ -32,7 +34,7 @@
 
 ```mermaid
 flowchart LR
-    A["1. You paste a prompt<br/>and fill in the role, place or company"] --> B["2. Claude or ChatGPT<br/>plans the research"]
+    A["1. You paste a prompt<br/>and fill in the role, place or company"] --> B["2. Claude, ChatGPT or Copilot<br/>plans the research"]
     B --> C["3. Draup for Talent<br/>returns live Draup data"]
     C --> D["4. You get a decision-ready answer:<br/>bottom line, tables,<br/>next step, gaps"]
 ```
@@ -52,23 +54,23 @@ flowchart LR
 
 ## Start here: pick your role
 
-Each role page opens with the 5 prompts that role uses most, in order.
+Each role page opens with the 5 prompts we recommend for that role, in order.
 
 | Your role | Start with | Then try |
 |---|---|---|
 | [**Talent Acquisition Leader**](roles/talent-acquisition-leader.md) | [Rank open roles by hiring difficulty](prompts/02-hiring-difficulty/rank-open-roles.md) | [Intake meeting brief for a new req](prompts/07-recruiting-and-sourcing/intake-brief.md), [Who is hiring this role most](prompts/06-hiring-demand/top-hirers.md) |
 | [**Recruiter & Sourcer**](roles/recruiter-sourcer.md) | [Intake meeting brief for a new req](prompts/07-recruiting-and-sourcing/intake-brief.md) | [Target companies to source from](prompts/07-recruiting-and-sourcing/target-companies.md), [Build a Boolean search string](prompts/07-recruiting-and-sourcing/boolean-string.md) |
-| [**HR Business Partner**](roles/hr-business-partner.md) | [One-page company talent profile](prompts/13-company-workforce/talent-profile.md) | [Who we lose to and hire from](prompts/05-talent-competitors/lose-to-hire-from.md), [Critical-role risk register](prompts/09-workforce-planning/critical-role-risk.md) |
-| [**Workforce Planner & People Analytics**](roles/workforce-planner.md) | [Build, buy or borrow a capability](prompts/09-workforce-planning/build-buy-borrow.md) | [Can we hire this many here?](prompts/09-workforce-planning/hire-feasibility.md), [How big is the talent pool?](prompts/01-talent-supply/pool-size.md) |
+| [**HR Business Partner**](roles/hr-business-partner.md) | [Quarterly talent review for my business unit](prompts/17-executive-briefings/bu-quarterly-review.md) | [Who we lose to and hire from](prompts/05-talent-competitors/lose-to-hire-from.md), [Rank our teams by attrition pressure](prompts/05-talent-competitors/team-attrition-pressure.md) |
+| [**Workforce Planner & People Analytics**](roles/workforce-planner.md) | [How big is the talent pool?](prompts/01-talent-supply/pool-size.md) | [Can we hire this many here?](prompts/09-workforce-planning/hire-feasibility.md), [Which cities can absorb our hiring?](prompts/09-workforce-planning/cities-absorb.md) |
 | [**Total Rewards & Compensation**](roles/total-rewards.md) | [Pay range for one role and city](prompts/03-pay-benchmarks/range-one-city.md) | [One role's pay across cities](prompts/03-pay-benchmarks/role-across-cities.md), [Pay by years of experience](prompts/03-pay-benchmarks/experience-ladder.md) |
 | [**Location Strategy & GCC**](roles/location-strategy-gcc.md) | [Shortlist cities for a new hub](prompts/04-location-strategy/hub-shortlist.md) | [One-page city talent profile](prompts/04-location-strategy/city-profile.md), [Country risk screen](prompts/04-location-strategy/country-risk.md) |
 | [**L&D & Skills**](roles/learning-and-skills.md) | [Define a role from market data](prompts/08-skills-and-roles/role-profile.md) | [Rising and fading skills for a role](prompts/08-skills-and-roles/rising-fading.md), [Reskilling path between two roles](prompts/08-skills-and-roles/reskilling-path.md) |
 | [**DEI & Early Careers**](roles/dei-early-careers.md) | [Gender mix of a talent pool](prompts/11-diverse-talent/gender-mix.md) | [Is a balanced shortlist realistic here?](prompts/11-diverse-talent/slate-check.md), [Set a realistic representation goal](prompts/11-diverse-talent/goal-setting.md) |
 | [**CHRO & HR Leadership**](roles/chro-hr-leadership.md) | [Board brief on a talent market](prompts/17-executive-briefings/board-market-brief.md) | [Quarterly talent report on rivals](prompts/17-executive-briefings/quarterly-rival-report.md), [Industry talent snapshot](prompts/14-industry-outlook/snapshot.md) |
-| [**Staffing & RPO Firms**](roles/staffing-rpo-firms.md) | [Find clients for my staffing desk](prompts/16-contingent-and-vendors/agency-prospects.md) | [A client's hardest roles to fill](prompts/02-hiring-difficulty/client-hard-roles.md), [Client hiring brief for a staffing pitch](prompts/13-company-workforce/client-brief.md) |
+| [**Staffing & RPO Firms**](roles/staffing-rpo-firms.md) | [Find clients for my staffing desk](prompts/16-contingent-and-vendors/agency-prospects.md) | [Trigger events that create staffing demand](prompts/15-talent-signals/agency-triggers.md), [Client hiring brief for a staffing pitch](prompts/13-company-workforce/client-brief.md) |
 
 <details>
-<summary><b>The 12 most popular prompts</b></summary>
+<summary><b>12 great prompts to start with</b></summary>
 
 | Prompt | What you get | Time |
 |---|---|---|
@@ -76,7 +78,7 @@ Each role page opens with the 5 prompts that role uses most, in order.
 | [Compare hiring difficulty across cities](prompts/02-hiring-difficulty/compare-places.md) | One role in 2–5 places side by side: Draup's 0–10 hiring-difficulty score and band, the two drivers behind each score, talent pool, supply growth and median base pay, with the place to hire first. | 2–4 min |
 | [Pay range for one role and city](prompts/03-pay-benchmarks/range-one-city.md) | A defensible base-pay benchmark for one role in one city: median, 10th–90th percentile range, confidence, the salaries behind it and how the city compares with the national median, in local currency and USD. | 1–2 min |
 | [One role's pay across cities](prompts/03-pay-benchmarks/role-across-cities.md) | A geo pay index for one role across up to 8 cities or countries: median base pay in local currency and USD, each place indexed to your base city, plus range and confidence, cheapest first. | 1–2 min |
-| [Shortlist cities for a new hub](prompts/04-location-strategy/hub-shortlist.md) | A ranked shortlist of up to 4 candidate cities (3 when you give 3 roles) for a team of up to 3 roles, scored on talent supply, base pay, hiring difficulty and cost of living with weights you can change, and the one city to visit first. | 4–6 min |
+| [Shortlist cities for a new hub](prompts/04-location-strategy/hub-shortlist.md) | A ranked shortlist of up to 4 candidate cities (3 per pass if you give 3 roles) for a team of up to 3 roles, scored on talent supply, base pay, hiring difficulty and cost of living with weights you can change, and the one city to visit first. | 4–6 min |
 | [Who we lose to and hire from](prompts/05-talent-competitors/lose-to-hire-from.md) | Your top 10 talent destinations and top 10 talent sources by job moves over the latest tracked year, with your own subsidiaries and acquisitions taken out, the net balance against each company and a coverage check. | 2–4 min |
 | [Who is hiring this role most](prompts/06-hiring-demand/top-hirers.md) | A ranked list of the employers posting most for one role in one market, split into companies hiring for themselves, IT-services and consulting firms, and staffing firms, with each one's share of postings, change on the previous window and a New / Ramping / Steady / Slowing label. | 2–4 min |
 | [Intake meeting brief for a new req](prompts/07-recruiting-and-sourcing/intake-brief.md) | A one-page intake brief, for you or ready to forward to the hiring manager: what the role is, how big the local pool is (and how much of it fits the experience ask), how hard it is to hire, the pay band against your budget, who you'll compete with, how each of the manager's asks compares with the market, and three trade-offs to agree. | 6–10 min |
@@ -103,9 +105,9 @@ Each role page opens with the 5 prompts that role uses most, in order.
 | [**Workforce planning**](prompts/09-workforce-planning/README.md) | Build, buy or borrow; whether a hiring plan is feasible; scenarios, peer benchmarks and critical-role risk. | 31 |
 | [**Employer brand**](prompts/10-employer-brand/README.md) | Employer-brand scorecards, head-to-heads with rivals, and messages that play to your strengths. | 17 |
 | [**Diverse talent pipelines**](prompts/11-diverse-talent/README.md) | Gender mix of talent pools and cities, realistic slate goals and where to find diverse talent (aggregate data only). | 26 |
-| [**Campus and early careers**](prompts/12-campus-and-early-careers/README.md) | Universities, graduate output, entry-level demand and pay, and campus program plans. | 24 |
-| [**Company workforce**](prompts/13-company-workforce/README.md) | The talent profile of any company: hiring, sites, function headcount, HR priorities and HR tech. | 25 |
-| [**Industry talent outlook**](prompts/14-industry-outlook/README.md) | Top employers, growing and shrinking companies, startups and the skills an industry's tech implies. | 16 |
+| [**Campus and early careers**](prompts/12-campus-and-early-careers/README.md) | Universities, graduate output, entry-level demand and pay, and campus programme plans. | 24 |
+| [**Company workforce**](prompts/13-company-workforce/README.md) | The talent profile of any company: hiring, sites, function headcount, HR priorities and HR tech, plus acquisitions and restructuring, and client briefs for staffing and RPO firms. | 25 |
+| [**Industry talent outlook**](prompts/14-industry-outlook/README.md) | How an industry is hiring: league tables, monthly trends, hiring mix, growers and shrinkers, startups, hard-to-fill roles, pay in two countries and a board-ready outlook. | 16 |
 | [**Talent signals**](prompts/15-talent-signals/README.md) | Layoffs, centre openings, leadership moves and M&A, with a weekly sweep and signal-to-action plans. | 17 |
 | [**Contingent workforce and vendors**](prompts/16-contingent-and-vendors/README.md) | Staffing, RPO and IT-services vendors, outsourced work, contract mix and vendor due diligence. | 19 |
 | [**Executive briefings**](prompts/17-executive-briefings/README.md) | Board packs, quarterly talent reports, decision memos and slide versions of any answer. | 25 |
@@ -119,7 +121,7 @@ Each playbook chains prompts into one end-to-end job. Run the steps in one chat.
 | [**Open a hard-to-fill req**](playbooks/playbook-hard-to-fill-req.md) | Turn a new, urgent or unusual requisition into an agreed spec, an offer range, a target-company list, a pitch and a search string before sourcing starts. | About 25–35 min |
 | [**Choose a city for a new hub**](playbooks/playbook-new-hub-city.md) | Go from a list of candidate cities to a signed-off location for a new hub or capability centre, with its staffing plan and annual base-pay cost. | About 40–50 min |
 | [**Annual pay review for a job family**](playbooks/playbook-annual-pay-review.md) | Refresh a job family's pay ranges against the market and take a costed, prioritised recommendation to the remuneration committee. | About 35–45 min |
-| [**Stop losing people to one rival**](playbooks/playbook-beat-talent-competitor.md) | Confirm which rival takes your people, find where and at what career stage you lose, decide whether pay or brand is the gap, and arm recruiters and managers with an honest response. | About 15–25 min |
+| [**Stop losing people to one rival**](playbooks/playbook-beat-talent-competitor.md) | Confirm which rival takes your people, find where and at what career stage you lose, decide whether pay or brand is the gap, and arm recruiters and managers with an honest response. | About 20–30 min |
 | [**Plan next year's hiring**](playbooks/playbook-next-year-hiring-plan.md) | Turn headcount targets into a hiring plan that has been tested against the market, sourced build-buy-borrow where it won't fill, sized in scenarios and matched to recruiter capacity. | About 20–30 min |
 | [**Launch a campus hiring programme**](playbooks/playbook-launch-campus-program.md) | Set up a graduate programme from scratch: size the competition, pick target schools, split the intake, set a competitive offer and write the campus pitch. | About 25–35 min |
 | [**Build a gender-balanced shortlist**](playbooks/playbook-diverse-slate.md) | Test whether a gender-balanced shortlist is realistic for a requisition and widen the pool with evidence, using aggregate market data only. | About 15–20 min |
@@ -127,7 +129,7 @@ Each playbook chains prompts into one end-to-end job. Run the steps in one chat.
 | [**Quarterly board talent update**](playbooks/playbook-board-talent-update.md) | Produce the quarterly board talent pack: a peer scorecard, critical-role and enterprise talent risks, and answers ready for directors' questions. | About 30–45 min |
 | [**Reskill roles exposed to AI**](playbooks/playbook-reskill-for-ai.md) | Find which of your roles are most exposed to automation, pick realistic destination roles and feeder teams, cost the reskilling against hiring and win leadership backing. | About 35–45 min |
 | [**Set up in a new country**](playbooks/playbook-enter-new-country.md) | Decide whether and how you can staff a country you don't operate in yet, before any city is chosen. | About 25–35 min |
-| [**Win a new client account**](playbooks/playbook-agency-win-client.md) | For a staffing, RPO or search firm: find the best prospect in your territory, build the account brief, lead with its hardest roles and price the work. | About 20–30 min |
+| [**Win a new client account**](playbooks/playbook-agency-win-client.md) | For a staffing, RPO or search firm: find the best prospective client in your market, build the account brief, lead with its hardest roles and price the work. | About 20–30 min |
 | [**Quarterly competitor talent report**](playbooks/playbook-quarterly-competitor-report.md) | Produce a consistent quarterly read on up to three talent competitors: their hiring and attrition, what roles they're posting, their leadership and policy moves, and what it means for you. | About 20–30 min |
 | [**Refresh our employer brand**](playbooks/playbook-employer-brand-refresh.md) | Rebuild your recruiting message on evidence: where your brand wins and loses against rivals, whether pay or brand is the real gap, which benefits to lead with and where to spend campaign budget. | About 20–30 min |
 | [**Workforce plan for a new product line**](playbooks/playbook-new-product-line.md) | Tell the business what team a new product line needs, where to put it, what it will cost and how to source each role, before budgets are set. | About 25–35 min |
@@ -141,7 +143,7 @@ Each playbook chains prompts into one end-to-end job. Run the steps in one chat.
 | [**Scope and price an RPO bid**](playbooks/playbook-agency-rpo-bid.md) | When an RPO or project-recruiting request lands, size the work from market evidence, lead with the prospect's hardest roles and price the bid. | About 30–40 min |
 | [**Quarterly business-unit talent review**](playbooks/playbook-hrbp-quarterly-bu-review.md) | Give a business-unit leader a quarterly talent review: how the unit's workforce is moving, who it loses people to, which critical roles are at risk and what managers should do. | About 30–40 min |
 | [**Build a three-year workforce plan**](playbooks/playbook-three-year-workforce-plan.md) | Build a multi-year strategic workforce plan grounded in market evidence: locked names, external assumptions, which roles grow or change, the target shape, the hires needed and how to close each gap. | About 45–60 min |
-| [**Plan the people side of a deal**](playbooks/playbook-deal-people-diligence.md) | Assess the talent risks of an acquisition, merger or divestiture before signing, learn from comparable past deals and track integration after close. | About 25–35 min |
+| [**Plan the people side of an acquisition or merger**](playbooks/playbook-deal-people-diligence.md) | Assess the talent risks of an acquisition, merger or divestiture before signing, learn from comparable past deals and track integration after close. | About 25–35 min |
 | [**Quarterly DEI council pack**](playbooks/playbook-dei-council-pack.md) | Produce a consistent quarterly pack for the DEI council: representation in key roles against the market, where the pipeline narrows, slate realism for open roles and inclusion against peers, using aggregate data only. | About 30–40 min |
 | [**Annual academy refresh**](playbooks/playbook-annual-academy-refresh.md) | Refresh the learning academy each year: benchmark against peers, retire stale modules, decide what to teach, which certifications to fund, what to build or buy and how to staff delivery. | About 40–50 min |
 
@@ -151,7 +153,7 @@ Give your AI all the prompts at once. Then ask in plain words ("how hard is it t
 
 | You use | Do this |
 |---|---|
-| **Claude** | Download the [skill zip](dist/draup-talent-prompts-skill.zip), then in Claude go to *Customize → Skills → + → Upload a skill*. |
+| **Claude** | Download the [skill zip](dist/draup-talent-prompts-skill.zip), then in Claude go to *Customize → Skills → + → Create skill → Upload a skill*. |
 | **Claude Code** | `/plugin marketplace add Draup/draup-talent-prompts` then `/plugin install draup-talent@draup-talent-prompts` (also connects Draup). |
 | **ChatGPT** | Create a Project or custom GPT, upload [the one-file library](dist/draup-talent-prompts-all.md), and paste the [ready-made instructions](guides/use-as-a-skill.md#chatgpt-project-or-custom-gpt). |
 | **Any AI that can browse** | Paste: *"Use the Draup Talent Prompt Library at https://draup.github.io/draup-talent-prompts/llms.txt for my request."* |
@@ -168,7 +170,7 @@ Printable PDFs for sharing and offline reading:
 | [**Full prompt catalogue**](pdf/draup-talent-prompts-catalogue.pdf) | Every prompt in full, with inputs, follow-ups and tips. |
 | [**Playbooks**](pdf/draup-talent-prompts-playbooks.pdf) | Step-by-step workflows for common talent jobs. |
 | [**Brief for your IT team**](pdf/draup-for-talent-connector-it-brief.pdf) | One page to share when IT blocks external connectors: what the connector can reach, the reviews it has passed and the controls admins keep. |
-| **Role cheat sheets** | Each role's top 5, then all its quick prompts: [Talent Acquisition Leader](pdf/roles/talent-acquisition-leader.pdf) · [Recruiter & Sourcer](pdf/roles/recruiter-sourcer.pdf) · [HR Business Partner](pdf/roles/hr-business-partner.pdf) · [Workforce Planner & People Analytics](pdf/roles/workforce-planner.pdf) · [Total Rewards & Compensation](pdf/roles/total-rewards.pdf) · [Location Strategy & GCC](pdf/roles/location-strategy-gcc.pdf) · [L&D & Skills](pdf/roles/learning-and-skills.pdf) · [DEI & Early Careers](pdf/roles/dei-early-careers.pdf) · [CHRO & HR Leadership](pdf/roles/chro-hr-leadership.pdf) · [Staffing & RPO Firms](pdf/roles/staffing-rpo-firms.pdf) |
+| **Role cheat sheets** | Each role's top 5 with ready-to-paste quick prompts, then a table of more prompts for that role: [Talent Acquisition Leader](pdf/roles/talent-acquisition-leader.pdf) · [Recruiter & Sourcer](pdf/roles/recruiter-sourcer.pdf) · [HR Business Partner](pdf/roles/hr-business-partner.pdf) · [Workforce Planner & People Analytics](pdf/roles/workforce-planner.pdf) · [Total Rewards & Compensation](pdf/roles/total-rewards.pdf) · [Location Strategy & GCC](pdf/roles/location-strategy-gcc.pdf) · [L&D & Skills](pdf/roles/learning-and-skills.pdf) · [DEI & Early Careers](pdf/roles/dei-early-careers.pdf) · [CHRO & HR Leadership](pdf/roles/chro-hr-leadership.pdf) · [Staffing & RPO Firms](pdf/roles/staffing-rpo-firms.pdf) |
 | [**Skill for Claude (zip)**](dist/draup-talent-prompts-skill.zip) · [**One-file library**](dist/draup-talent-prompts-all.md) | Use the whole library as a skill in Claude, ChatGPT or any AI. |
 
 ## How every prompt is built
@@ -210,7 +212,7 @@ Each prompt is written to get a decision-ready answer, not a data dump:
 
 </details>
 
-How to read each data type: [Data guide](guides/data-guide.md) · Terms explained: [Glossary](guides/glossary.md) · Connection details: [Draup's MCP documentation](https://draup.com/talent/data/model-context-protocol)
+How to read each data type: [Data guide](guides/data-guide.md) · Terms explained: [Glossary](guides/glossary.md) · Connection details: [Draup's connection guide](https://draup.com/talent/data/model-context-protocol)
 
 ## Good to know
 
@@ -232,7 +234,7 @@ How to read each data type: [Data guide](guides/data-guide.md) · Terms explaine
 
 ## License
 
-Prompts and guides: [Creative Commons Attribution 4.0](LICENSE). Code: [MIT](LICENSE-CODE). "Draup" is a trademark of Draup, Inc.; "Claude" is a trademark of Anthropic and "ChatGPT" of OpenAI. These licenses grant no trademark rights.
+Prompts and guides: [Creative Commons Attribution 4.0](LICENSE). Code: [MIT](LICENSE-CODE). "Draup" is a trademark of Draup, Inc.; "Claude" is a trademark of Anthropic, "ChatGPT" of OpenAI, and "Microsoft 365", "Copilot" and "Teams" of Microsoft. These licenses grant no trademark rights.
 
 Free to use, share and adapt, including at work, as long as you credit *"Draup Talent Prompt Library by Draup, Inc."* and link back here. Data returned by Draup for Talent stays governed by your Draup agreement. Details: [NOTICE](NOTICE).
 

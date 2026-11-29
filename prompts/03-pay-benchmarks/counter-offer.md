@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Counter a competing offer
 
@@ -20,11 +20,11 @@
 | `[Rival employer]` | Capital One (capitalone.com) |
 | `[Rival offer]` | USD 150,000 base |
 | `[Our current offer]` | USD 128,000 |
-| `[Internal band (optional)]` | USD 115,000–145,000 |
+| `[Internal band]` | Optional: USD 115,000–145,000 |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my offer-negotiation advisor. Use Draup for Talent for every fact.
@@ -39,7 +39,7 @@ INPUTS (edit these)
 - Internal band (optional): [e.g. USD 115,000–145,000]
 
 STEPS
-1. Resolve Role, City and Rival employer to Draup's exact names. If the company returned is a different organisation, a subsidiary or a fuzzy match, retry once by name, show both and ask me.
+1. Resolve Role, City and Rival employer to Draup's exact names. If the company returned is a different organisation, a subsidiary or a loose name match, retry once by name, show both and ask me.
 2. Benchmark for Role in City: median, 10th and 90th, confidence, salaries, exchange rate.
 3. Experience reference: Draup's modelled median for Candidate experience ±1 year. At, below or within 1% of the 10th = floored: use the 10th.
 4. Hiring difficulty for Role in City: score, band, top driver.
@@ -81,7 +81,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-A [Role] candidate in [City] with [years] holds a [Rival employer] offer of [Rival offer] against our [Our current offer]: compare it with Draup's experience median and the rival's reported pay; recommend match, beat, escalate or hold. Base pay only.
+A [Role] candidate in [City] with [Candidate experience] holds a [Rival employer] offer of [Rival offer] against our [Our current offer]: compare it with Draup's experience median and the rival's reported pay; recommend match, beat, escalate or hold. Base pay only.
 ```
 
 </details>
@@ -119,15 +119,8 @@ Run "Benefits rivals advertise for a role" for [Rival employer] so I can answer 
 - [Keep an employee leaving for a rival](../../prompts/05-talent-competitors/keep-a-leaver.md): A Counter, Retain without a counter or Let go call for one resigning employee, backed by where their base sits against the experience-band market median, what the destination is known to pay, how many people have moved between you, and the employer-brand themes where each side wins, plus three talking points.
 - [Check our graduate offer package](../../prompts/12-campus-and-early-careers/offer-check.md): A verdict on your graduate offer in one place: base pay against the junior market figure, the benefits juniors see most in postings, and where named rivals score weakest on pay, growth and flexibility, with three concrete changes.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_account_id`, `get_base_pay_compare_roles_v3`, `talent_dashboard_talent_hdi_analyze_roles`, `get_talent_base_pay_by_companies_roles`
-
-Status: **tested live**. Prompt id: `pay-counter-offer`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Pay benchmarks](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Pay benchmarks](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

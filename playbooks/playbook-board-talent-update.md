@@ -1,4 +1,4 @@
-[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Glossary](../guides/glossary.md)
+[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Getting started](../guides/getting-started.md) · [Glossary](../guides/glossary.md)
 
 # Quarterly board talent update
 
@@ -6,7 +6,7 @@
 
 **For:** CHRO & HR Leadership, Workforce Planner & People Analytics, HR Business Partner · **Time:** About 30–45 min · **Steps:** 6
 
-**Step 0.** [Connect Draup for Talent](../guides/connect.md) and run [Tell your AI your hiring context](../prompts/00-start-here/about-me.md) so your assistant knows your hiring context. Then run the steps below in the same chat.
+**Step 0.** [Connect Draup for Talent](../guides/connect.md) and run [Tell your AI your hiring context](../prompts/00-start-here/about-me.md) so your assistant knows your hiring context. Then run the steps below in the same chat. If the work spans days or weeks, keep it in one Claude Project, or paste the answers you carry forward into the new chat.
 
 ## Step 1. Board workforce scorecard against peers
 
@@ -29,7 +29,7 @@ Open the full prompt: [Revenue per employee against peers](../prompts/17-executi
 Quick version:
 
 ```text
-Compare revenue and EBITDA per employee for [our company] and [up to 2 peers], with each company's revenue growth against its tracked workforce growth, and say who is adding people faster than revenue.
+Compare revenue and EBITDA per employee for [Our company] and [Peers] (up to 2), with each company's revenue growth against its tracked workforce growth, and say who is adding people faster than revenue.
 ```
 
 ## Step 3. Critical-role risk register
@@ -86,4 +86,4 @@ A two-page board talent pack with the peer scorecard, rated talent risks with ow
 
 ---
 
-[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Glossary](../guides/glossary.md)
+[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Getting started](../guides/getting-started.md) · [Glossary](../guides/glossary.md)

@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Which staffing suppliers to keep
 
@@ -14,28 +14,28 @@
 
 | Placeholder | Example |
 |---|---|
-| `[Our company]` | northwindhealth.com |
+| `[Our company]` | woodgrovebank.com |
 | `[Our suppliers]` | Randstad, Kforce, Insight Global, Robert Half, TEKsystems |
 | `[Peers]` | pnc.com, usbank.com |
 | `[Main role–market pairs]` | Business Analyst in Pittsburgh; Registered Nurse in Houston |
-| `[Context (optional)]` | cutting from 8 suppliers to 4 at the managed-service renewal |
+| `[Context]` | Optional: cutting from 8 suppliers to 4 at the managed-service renewal |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my contingent-workforce analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Our company: [website, e.g. northwindhealth.com — skip if you ran the start-here prompt]
+- Our company: [website, e.g. woodgrovebank.com — skip if you ran the start-here prompt]
 - Our suppliers: [up to 8 staffing, recruitment or RPO firms we use, e.g. Randstad, Kforce, Insight Global, Robert Half, TEKsystems]
 - Peers: [2 company websites, e.g. pnc.com, usbank.com]
 - Main role–market pairs: [1–2 roles and markets where we use agencies most, e.g. Business Analyst in Pittsburgh; Registered Nurse in Houston]
-- Context (optional): [e.g. "cutting from 8 suppliers to 4"]
+- Context (optional): [e.g. "cutting from 8 suppliers to 4 at the managed-service renewal"]
 
 STEPS
-1. Find our company and each peer by website and check each match (a different organisation, subsidiary or AI-suggested look-alike: retry once by name, show both and ask me). Resolve each role and market (a metro or a full country name). First pass: 8 suppliers and 2 pairs (about 14 lookups); offer to continue.
+1. Find our company and each peer by website and check each match (a different organisation, subsidiary or similar-sounding company Draup suggests: retry once by name, show both and ask me). Resolve each role and market (a metro or a full country name). First pass: 8 suppliers and 2 pairs (about 14 lookups); offer to continue.
 2. Market footprint: all pairs together, Draup's "Recruitment & Staffing Services" sub-industry only, job portals excluded: top 20 firms by postings in the 12 most recent complete months, then the 12 months before (print both windows). Merge group brands.
 3. Exact supplier names: match each supplier to the names in step 2. For any not found, one company lookup by name: keep the staffing firm itself (not a look-alike or a client), use the name Draup returns, and include its separately listed brands.
 4. Footprint at each company: one lookup each for our company and each peer, limited to those exact names, across all work: engagements, top 3 workloads, tier.
@@ -111,15 +111,8 @@ Turn the calls into a one-page note for our procurement and HR leads.
 - [How much hiring runs through agencies](../../prompts/06-hiring-demand/agency-share.md): The share of postings placed by staffing and recruitment firms for up to 4 roles in one market (or one role in up to 4 markets), this year vs last, with the agencies behind it, untagged posters that look like agencies and, optionally, each rival agency's trend and key clients.
 - [Contract or full-time for this role?](../../prompts/09-workforce-planning/contract-or-fulltime.md): A recommended contract/permanent split for a fixed headcount, based on how the market posts the role (contract vs permanent), which firms supply contractors, the vendors you already use for that work, and permanent base pay as the comparison point.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `search_talent_entities_v3`, `extract_entities`, `talent_demand_top_companies_v3`, `get_outsourcing_engagement_details`
-
-Status: **tested live**. Prompt id: `vendors-supplier-keep`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Contingent workforce and vendors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Contingent workforce and vendors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

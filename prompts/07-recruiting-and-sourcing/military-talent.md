@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Find talent with military experience
 
@@ -16,13 +16,13 @@
 |---|---|
 | `[Role]` | Surgical Technologist |
 | `[Area]` | Texas |
-| `[Branches (optional)]` | Army, Navy, Air Force |
-| `[Our sites (optional)]` | San Antonio, Houston |
-| `[Context (optional)]` | we run a military-transition fellowship for techs |
+| `[Branches]` | Optional: Army, Navy, Air Force |
+| `[Our sites]` | Optional: San Antonio, Houston |
+| `[Context]` | Optional: we run a military-transition fellowship for techs |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my sourcing strategist for military-experienced talent. Use Draup for Talent for every fact.
@@ -81,7 +81,7 @@ For [Role] in [Area], show where people whose work history includes military ser
 Paste these into the same chat after the first answer.
 
 ```text
-Run the same check for our three other priority technician roles and rank which has the most military-experienced talent near our sites.
+Run the same check for our three other priority roles and rank which has the most military-experienced talent near our sites.
 ```
 
 ```text
@@ -110,15 +110,8 @@ Turn this into a half-page brief for our veterans' employee network and talent-a
 - [Bootcamp and community routes into a role](../../prompts/11-diverse-talent/nondegree-routes.md): The community and technical colleges, bootcamps, non-profit training programmes and certificate programmes that appear most on the profiles of women currently in a role in one place (inferred gender, aggregate counts), ranked as partner channels for routes in that don't need a four-year degree.
 - [Pay range for one role and city](../../prompts/03-pay-benchmarks/range-one-city.md): A defensible base-pay benchmark for one role in one city: median, 10th–90th percentile range, confidence, the salaries behind it and how the city compares with the national median, in local currency and USD.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `diversity_get_entity_first_nlp_res`, `visualize_locations`, `visualize_account`
-
-Status: **tested live**. Prompt id: `sourcing-military-talent`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Recruiting and sourcing](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Recruiting and sourcing](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

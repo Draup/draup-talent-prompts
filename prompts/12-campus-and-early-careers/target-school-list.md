@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Build a target-school list across cities
 
@@ -17,12 +17,12 @@
 | `[Role]` | Data Analyst |
 | `[Cities]` | Chicago, Atlanta, Dallas-Fort Worth, Boston |
 | `[Job title for the feeder check]` | data analyst |
-| `[Schools per city (optional)]` | 5 |
-| `[Context (optional)]` | we can staff 12 campus events a year |
+| `[Schools per city]` | Optional: 5 |
+| `[Context]` | Optional: we can staff 12 campus events a year |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my campus-strategy analyst. Use Draup for Talent for every fact.
@@ -31,7 +31,7 @@ INPUTS (edit these)
 - Role: [the graduate role, e.g. Data Analyst]
 - Cities: [2–4 metro areas, e.g. Chicago, Atlanta, Dallas-Fort Worth, Boston]
 - Job title for the feeder check: [the title juniors hold, e.g. data analyst; consulting firms often use "analyst" or "consultant"; add the local-language title, e.g. "konstruktor"]
-- Schools per city (optional): [5 (editable default)]
+- Schools per city (optional): [default 5]
 - Context (optional): [e.g. "12 campus events a year"]
 
 STEPS
@@ -75,7 +75,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-For [Role] across [Cities], tier universities into anchor, core and opportunistic using job-family graduates, where early-career [Job title]s studied, and each school's gender diversity index.
+For [Role] across [Cities], tier universities into anchor, core and opportunistic using job-family graduates, where early-career [Job title for the feeder check] profiles studied, and each school's gender diversity index.
 ```
 
 </details>
@@ -113,15 +113,8 @@ Show the female share of early-career people in this role in each city, so we ca
 - [Big STEM campuses with gender balance](../../prompts/11-diverse-talent/campus-women.md): A shortlist of universities and colleges in a place that combine large STEM graduate output with a high share of women graduates (Draup's 0–10 gender diversity index), optionally narrowed to the field you hire into, plus women-only colleges worth adding and a check of whether early-career people in the role are more gender-balanced than experienced ones.
 - [Where women in a role studied](../../prompts/11-diverse-talent/women-schools.md): The top universities and colleges attended by women currently in a role in one place (inferred, aggregate), with variants merged and non-degree rows removed, and women-only colleges and diploma routes flagged, to focus campus and outreach partnerships.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `role_description_v3`, `extract_entities`, `get_academia_visualize_top_universities`, `university_hiring_universities`, `visualize_schools`
-
-Status: **tested live**. Prompt id: `campus-target-school-list`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Campus and early careers](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Campus and early careers](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

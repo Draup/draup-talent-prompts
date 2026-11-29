@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Gender balance brief for the board
 
@@ -17,13 +17,13 @@
 | `[Our company]` | fabrikam.com |
 | `[Job titles]` | software engineer, data analyst, finance manager |
 | `[Place]` | United Kingdom |
-| `[Peers (optional)]` | unilever.com, gsk.com |
-| `[Goal (optional)]` | 40% women in these roles by 2028 |
-| `[Context (optional)]` | our HR system shows 31% women in engineering |
+| `[Peers]` | Optional: unilever.com, gsk.com |
+| `[Goal]` | Optional: 40% women in these roles by 2028 |
+| `[Context]` | Optional: our HR system shows 31% women in engineering |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my people-analytics partner. Use Draup for Talent for every fact.
@@ -37,7 +37,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "our HR system shows 31% women in engineering"]
 
 STEPS
-1. Resolve the place. Find each company by website; if the name returned is a subsidiary, fuzzy match or different organisation, retry once by name, show both and ask me; drop any peer that is us. Use Draup's exact company names from then on.
+1. Resolve the place. Find each company by website; if the name returned is a subsidiary, loose name match or different organisation, retry once by name, show both and ask me; drop any peer that is us. Use Draup's exact company names from then on.
 2. Market: per title, Draup profiles in the place by inferred gender (women, men, unknown).
 3. Us: the same counts for each title, for people currently at our company.
 4. Peers: the same counts for the headline role only; offer the other titles afterwards.
@@ -115,15 +115,8 @@ Turn this page into one slide for the board. Check your Draup licence before pub
 - [Benchmark gender mix against rivals](../../prompts/11-diverse-talent/rival-benchmark.md): Women's share (inferred) of one role at up to 3 companies in one place, yours included if you wish, set against the market, so you can see who runs more balanced teams and where you stand, or learn early that Draup's counts are too thin to compare.
 - [Women's share by career stage](../../prompts/11-diverse-talent/career-stage.md): Women's share of a role at each career stage (early, mid, senior) and in its leadership title in one place, showing where representation is lowest, where it changes most, and which stage to focus hiring, promotion and retention effort on.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`extract_entities`, `get_account_id`, `recruitment_visualize_gender`
-
-Status: **tested live**. Prompt id: `exec-gender-balance-brief`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Executive briefings](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Executive briefings](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # When a client's hiring peaks
 
@@ -6,9 +6,9 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| When planning recruiter capacity for an account, timing a proposal before the client's busy season, or explaining a volume swing. Use "When to time our hiring waves" for a market-wide calendar for one role and place, "Spot a hiring freeze or spike" for a company's overall hiring direction, and "Client hiring brief for a staffing pitch" for a full pitch pack. | Talent Acquisition Leader, Recruiter & Sourcer, Staffing & RPO Firms | Staffing & RPO firms | 2–4 min | Company workforce, Hiring demand, News signals |
+| Planning recruiter capacity for an account, timing a proposal before the client's busy season, or explaining a volume swing. Use "When to time our hiring waves" for a market-wide calendar for one role and place, "Spot a hiring freeze or spike" for a company's overall hiring direction, and "Client hiring brief for a staffing pitch" for a full pitch pack. | Talent Acquisition Leader, Recruiter & Sourcer, Staffing & RPO Firms | Staffing & RPO firms | 2–4 min | Company workforce, Hiring demand, News signals |
 
-**Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
+**Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Set up your staffing or RPO desk](../../prompts/00-start-here/agency-desk.md) once in the chat so your desks, the roles you place, your clients and your markets fill in automatically.
 
 ## 1. Fill in
 
@@ -16,12 +16,12 @@
 |---|---|
 | `[Client]` | contosoretail.com |
 | `[Roles]` | grocery clerk, assistant store leader, warehouse supervisor |
-| `[Country (optional)]` | United States of America |
-| `[Context (optional)]` | we are pitching their seasonal store hiring |
+| `[Country]` | Optional: United States of America |
+| `[Context]` | Optional: we are pitching their seasonal store hiring |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my account-planning analyst at a staffing and RPO firm. Use Draup for Talent for every fact.
@@ -107,15 +107,8 @@ Draft a short note to the client's talent-acquisition lead proposing support bef
 - [When to time our hiring waves](../../prompts/09-workforce-planning/hiring-wave-timing.md): A quarter-by-quarter phasing of your hiring plan for one role in one location, based on 24 months of job postings (busy and quiet quarters that repeat in both years) and when up to 3 named peers post most.
 - [Client market pack for a business review](../../prompts/17-executive-briefings/client-qbr-pack.md): A client-ready one-pager for a staffing or RPO account lead: the client's hiring momentum this quarter vs last quarter and a year ago, its postings for the roles you place, who it loses talent to, and pay and hiring difficulty for those roles in its main location, with three talking points and one proposal.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `extract_entities`, `talent_demand_visualize_job_title_v3`, `talent_demand_visualize_job_post_ym`, `get_signal_news_v3`
-
-Status: **tested live**. Prompt id: `company-hiring-peaks`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Company workforce](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Company workforce](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

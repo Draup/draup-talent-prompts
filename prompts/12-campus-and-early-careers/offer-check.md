@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Check our graduate offer package
 
@@ -17,11 +17,11 @@
 | `[Role]` | Data Analyst |
 | `[Place]` | Atlanta |
 | `[Our offer]` | USD 72,000; health insurance, retirement match, learning budget |
-| `[Rivals (optional)]` | deloitte.com, equifax.com |
+| `[Rivals]` | Optional: deloitte.com, equifax.com |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my total-rewards analyst for early careers. Use Draup for Talent for every fact.
@@ -37,7 +37,7 @@ STEPS
 2. Pay: all-experience base pay (median, 10th–90th, confidence, salary count or "not shown") and the modelled 0–2-year median (editable default).
 3. Junior figure (first match wins): "No junior estimate" if missing or equal to the all-experience median; "At the floor" if within 5% of the 10th percentile (editable default); "Below the range" if under it; "Within the range" otherwise. Give our offer's % gap to it in annual local base (no estimate: to the 10th percentile, labelled "rough floor").
 4. Benefits: 0–2-year postings for the role in the place, last 12 months (sum the industry breakdown, including no industry), and the benefits they name; merge variants, drop junk and, outside the US, US-only items. Top 10 as shares; mark ours.
-5. Rivals, if given: find each by website; if the name returned is another organisation, a subsidiary or a fuzzy match, retry once by name and ask me. Keep only each company-level brand index, review count, and the Compensation, Career Advancement, Learning & Skill Development and Work Design & Flexibility sub-scores.
+5. Rivals, if given: find each by website; if the name returned is another organisation, a subsidiary or a loose name match, retry once by name and ask me. Keep only each company-level brand index, review count, and the Compensation, Career Advancement, Learning & Skill Development and Work Design & Flexibility sub-scores.
 6. Verdicts (editable defaults; first match wins): base "Competitive" if at or above the market figure, "Close" if up to 5% below, "Behind" otherwise; against a rough floor or an "At the floor" figure, "Below floor: check locally" instead of "Behind". Over 30% apart: check the role match first. Each top-5 benefit we lack is a "Gap".
 
 OUTPUT
@@ -107,15 +107,8 @@ Draft a graduate careers-page section on our package. Check your Draup licence b
 - [Benefits rivals advertise for a role](../../prompts/03-pay-benchmarks/benefits-advertised.md): The top benefits employers advertise in job postings for a role and place, up to 3 competitors' benefits banded as standard, frequent or targeted, and a gap, match or lead call on each benefit, checked against how employees rate your benefits, flexibility, pay and learning when you add your company.
 - [Which benefits should we lead with?](../../prompts/10-employer-brand/benefits.md): A lead, match or don't-lead call on each benefit area for one role, from what your rivals advertise in their postings (standard block vs targeted offers) and how employees rate your benefits, flexibility, pay and learning against theirs.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_base_pay_compare_roles_v3`, `talent_demand_visualize_verticals_v3`, `talent_demand_top_benefits`, `get_account_id`, `Account_Candidate_Attraction`
-
-Status: **tested live**. Prompt id: `campus-offer-check`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Campus and early careers](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Campus and early careers](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

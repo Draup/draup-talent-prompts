@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Graduate pitch against rival employers
 
@@ -16,13 +16,13 @@
 |---|---|
 | `[Role]` | Software Development Engineer |
 | `[City]` | Pune |
-| `[Rivals (optional)]` | equifax.com, nice.com |
-| `[Our company (optional)]` | northwindhealth.com |
-| `[Context (optional)]` | we can't match bank salaries but run a rotation programme |
+| `[Rivals]` | Optional: equifax.com, nice.com |
+| `[Our company]` | Optional: northwindhealth.com |
+| `[Context]` | Optional: we can't match the biggest payers but run a rotation programme |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my early-careers employer-brand strategist. Use Draup for Talent for every fact.
@@ -32,12 +32,12 @@ INPUTS (edit these)
 - City: [a metro area, e.g. Pune]
 - Rivals (optional): [up to 3 websites to use instead of the top hirers, e.g. equifax.com; useful when your real rivals share your industry]
 - Our company (optional): [our website if Draup tracks us, e.g. northwindhealth.com — skip if you ran the start-here prompt]
-- Context (optional): [e.g. "we can't match bank salaries but run a rotation programme"]
+- Context (optional): [e.g. "we can't match the biggest payers but run a rotation programme"]
 
 STEPS
 1. Resolve Role and City to Draup's exact names and say which were used.
 2. Unless I named rivals: pull the top 15 employers of entry-level postings (0–2 years required) for the role in the city, last 12 months, leaving out job portals. Drop job boards and staffing firms, label IT-services firms, and take the top 3 remaining employers (tie for 3rd: take the exact company match, name the other).
-3. Find each rival (and our company) by website or name and check the name returned is the company meant; if it is another organisation, a subsidiary or a fuzzy match, retry once, show both and ask me.
+3. Find each rival (and our company) by website or name and check the name returned is the company meant; if it is another organisation, a subsidiary or a loose name match, retry once, show both and ask me.
 4. Pull Draup's employer-brand score for each at company level; keep only the index, review count, and sub-scores with their weights.
 5. Keep the graduate-relevant sub-scores: Learning & Skill Development, Career Advancement, Compensation, Work Design & Flexibility, Team & Collaboration, Leadership & Management. Ignore sub-scores under 2% of that company's total weight (editable default).
 6. For each rival find its weakest and strongest graduate-relevant area, and any area where all three are weak.
@@ -72,7 +72,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-Who are the top 3 entry-level hirers for [Role] in [City]? Compare their employer-brand scores on learning, career growth, pay and flexibility, and give three campus pitch lines that beat them.
+For [Role] in [City], take the top 3 entry-level hirers (or [Rivals]), compare their employer-brand scores on learning, career growth, pay and flexibility, and give three campus pitch lines that beat them.
 ```
 
 </details>
@@ -110,15 +110,8 @@ Turn the pitch lines into a careers-fair banner and two social posts. Check your
 - [Recruiter pitch card against a rival](../../prompts/10-employer-brand/pitch-card.md): A one-screen card a recruiter can use with candidates at (or holding an offer from) one named rival: up to three honest reasons to choose you, topics to handle with care, answers to likely objections, and how many people move between the two.
 - [Candidate pitch versus target employers](../../prompts/07-recruiting-and-sourcing/pitch-angles.md): Three pitch lines per target employer, built from where its employees rate it weakest and where your company scores better or has a real strength, plus a check of your pay range against the local market band.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `talent_demand_top_companies_v3`, `get_account_id`, `Account_Candidate_Attraction`
-
-Status: **tested live**. Prompt id: `campus-graduate-pitch`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Campus and early careers](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Campus and early careers](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

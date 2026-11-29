@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Hourly equivalents for frontline roles
 
@@ -16,20 +16,20 @@
 |---|---|
 | `[Roles]` | Warehouse Associate, Cashier, Shop Assistant, Store Manager |
 | `[Places]` | Dallas, Chicago, United Kingdom |
-| `[Standard hours (optional)]` | 2,080 a year (40 × 52); United Kingdom 1,950 |
-| `[Our rates (optional)]` | Warehouse Associate USD 18.50 in Dallas; Cashier USD 15.00 in Dallas |
-| `[Statutory minimum (optional)]` | the adult legal minimum per place, from payroll |
-| `[Context (optional)]` | peak-season hiring of 300 associates across two distribution centres |
+| `[Standard hours]` | Optional: 2,080 a year (40 × 52); United Kingdom 1,950 |
+| `[Our rates]` | Optional: Warehouse Associate USD 18.50 in Dallas; Cashier USD 15.00 in Dallas |
+| `[Statutory minimum]` | Optional: the adult legal minimum per place, from payroll |
+| `[Context]` | Optional: peak-season hiring of 300 associates across two distribution centres |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my frontline pay analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Roles: [up to 4 frontline roles, e.g. Warehouse Associate, Healthcare Assistant, Store Manager]
+- Roles: [up to 4 frontline roles, e.g. Warehouse Associate, Cashier, Shop Assistant, Store Manager]
 - Places: [up to 3 cities or countries, e.g. Dallas, United Kingdom]
 - Standard hours (optional): [paid full-time hours a year, per place if they differ; default 2,080 (40 × 52), e.g. "United Kingdom 1,950"]
 - Our rates (optional): [current hourly rates, e.g. "Warehouse Associate USD 18.50 in Dallas"]
@@ -113,15 +113,8 @@ Draft the hourly pay line for our peak-season job ad. Check your Draup licence b
 - [Plan a seasonal frontline hiring peak](../../prompts/09-workforce-planning/seasonal-peak.md): For high-volume frontline roles (store, warehouse, contact centre), the months the market's hiring peaks in both of the last two years, how much temporary and part-time hiring the market uses, your peak as a share of the pool and of peak postings, base pay with an hourly estimate, and a month-by-month hiring calendar.
 - [Contract rate card for a bid](../../prompts/16-contingent-and-vendors/rate-card.md): A bid-ready contract rate card for up to 10 roles in one place: Draup's market base pay turned into a pay basis per hour or day, floor, target and ceiling bill rates at your multipliers, optional rates by experience level, and a flag on every role whose pay data is too thin to price.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_base_pay_compare_roles_v3`
-
-Status: **tested live**. Prompt id: `pay-hourly-frontline`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Pay benchmarks](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Pay benchmarks](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

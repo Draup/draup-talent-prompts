@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Which vendors a company uses
 
@@ -15,13 +15,13 @@
 | Placeholder | Example |
 |---|---|
 | `[Company]` | pfizer.com |
-| `[Function focus (optional)]` | HR and recruiting |
-| `[Delivery city (optional)]` | Bengaluru |
-| `[Context (optional)]` | consolidating IT vendors next year |
+| `[Function focus]` | Optional: HR and recruiting |
+| `[Delivery city]` | Optional: Bengaluru |
+| `[Context]` | Optional: consolidating IT vendors next year |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my vendor-intelligence analyst. Use Draup for Talent for every fact.
@@ -33,7 +33,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "consolidating IT vendors next year"]
 
 STEPS
-1. Find the company by website and confirm it is the parent, not a subsidiary, captive centre or AI-suggested look-alike; if there is no match or a wrong one, retry once by name, show both and ask me. Resolve the delivery city to Draup's location name.
+1. Find the company by website and confirm it is the parent, not a subsidiary, captive centre or similar-sounding company Draup suggests; if there is no match or a wrong one, retry once by name, show both and ask me. Resolve the delivery city to Draup's location name.
 2. Pull the company's total active vendor engagements from its directory profile.
 3. Pull the workloads it outsources most (Draup ranks them but gives no counts) and keep the top 4. If I gave a function focus, map it to up to 4 Draup workloads instead (no look-alikes) and say which (e.g. HR and recruiting = Talent Acquisition, Payroll, Compensation & Benefits).
 4. Pull the vendor list ranked by engagements, largest first, top 15 (sort yourself if rows come back alphabetical): vendor, engagements, workloads, delivery locations, tier, and the total vendor count.
@@ -109,15 +109,8 @@ Run "Vet a staffing, RPO or IT vendor" on the top vendor in the first table.
 - [A company's HR tech stack](../../prompts/13-company-workforce/hr-tech-stack.md): The HR systems Draup detects at a company, cleaned and grouped by area (core HR, recruiting, learning, payroll, rewards, engagement, service delivery), with the likely main platform per area, recent additions, checks on named products and its recruiting vendors.
 - [Compare HR teams across peers](../../prompts/13-company-workforce/hr-team-benchmark.md): A side-by-side view of 2-4 companies' HR functions: tracked HR headcount and sites, largest HR sites and where they sit, HR share of postings, recruiting vendors, and an operating-model label for each.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `get_universe_companies_v3`, `get_account_top_outsourced_workloads`, `get_outsourcing_engagement_details`, `get_relevant_workloads`, `extract_entities`
-
-Status: **tested live**. Prompt id: `vendors-company-map`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Contingent workforce and vendors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Contingent workforce and vendors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

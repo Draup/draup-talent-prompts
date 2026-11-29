@@ -25,7 +25,7 @@ INPUTS (edit these)
 STEPS
 1. Resolve the role to Draup's exact role name and the location to Draup's place name, and say which names were used. If only near matches exist, show the 3 closest and pick the best, saying why.
 2. Pull Draup's role record: role family, occupation, description, responsibilities, occupation code (O*NET code and title), automation label and peer roles. Ignore any skill list inside the role record.
-3. Pull job postings for the role in the location, last 12 months, leaving out job boards: the top 15 skills by number of postings, the top 8 job titles, and total postings (the sum of every industry bucket).
+3. Pull job postings for the role in the location, last 12 months, leaving out job boards: the top 15 skills by number of postings, the top 8 job titles, and total postings (the total across all industries).
 4. Pull Draup's ordered skill list for the role (top 20). Mark each posting skill "core" if it is also in Draup's list, or "market-specific" if it is not. List Draup-list skills missing from postings as "check".
 5. Pick the 8 peer roles closest in work (same family first) and say in one line each how they differ, from their names and this role's record only.
 6. If I gave our title or definition, compare it with steps 2–4 and list up to 5 gaps: skills or responsibilities the market expects that ours lacks, or the reverse.
@@ -98,7 +98,7 @@ INPUTS (edit these)
 
 STEPS
 1. Resolve the role and both places. Compare like with like (two countries or two cities); if I mix them, say so. Write countries in full.
-2. For each market (last 12 months, job boards left out), pull: total postings for the role (the sum of every industry bucket), the top 20 skills, the top 10 job titles, and the minimum experience asked (distribution, median, and how many postings state one).
+2. For each market (last 12 months, job boards left out), pull: total postings for the role (the total across all industries), the top 20 skills, the top 10 job titles, and the minimum experience asked (distribution, median, and how many postings state one).
 3. Work out shares: postings naming the skill ÷ that market's total postings. A skill missing from one market's top 20 is "below top 20 (under X%)", X being that market's 20th skill's share; compare it as X and say so.
 4. Classify each skill, first match wins (editable defaults): Thin market = under 50 postings in a market (for a city, retry the country; if still thin, say the comparison is weak and draw no verdicts); Role name = repeats the role's own name; Stronger in A = at least 10 points higher in A and at least 1.5 times B's share; Stronger in B = the mirror; Global core = 20%+ in both; Local only = in one market's top 20 and below the other's; Shared = the rest.
 5. Titles: the 3 most common titles in each market, and whether the same wording or level words are used.
@@ -172,7 +172,7 @@ STEPS
 1. Resolve the role and location to Draup's exact names and say which were used.
 2. Set two explicit windows: Recent = the 12 months ending at Window end; Previous = the 12 months before that. Print both date ranges.
 3. For each window, pull the top 50 skills in job postings for the role in the location (job boards left out), with posting counts. Use identical filters in both pulls.
-4. For each window, pull total postings for the role (the sum of every industry bucket) and report the % change separately.
+4. For each window, pull total postings for the role (the total across all industries) and report the % change separately.
 5. Work out each skill's share of skill mentions: its postings ÷ the sum of postings across the top 50 skills in that window. This corrects for volume changes. Momentum = Recent share ÷ Previous share.
 6. Merge only true duplicates (a product and its "(Generic Product)" form, spelling variants; keep near-synonyms separate but side by side) and drop items that aren't skills for this role. Two differently named skills whose counts are within 1% of each other in both windows are one tag counted twice: keep the larger and list the merge. If a platform the role clearly depends on (e.g. a cloud provider) is missing from both top 50s, say it is probably filed as a product rather than a skill and point to "Software and tools named in postings". List what you merged or dropped.
 7. Classify (editable defaults): Emerging = momentum 1.25 or higher, or new to the top 50 with a Recent share of 0.5% or more; Fading = momentum 0.85 or lower, or dropped out of the top 50; Stable = the rest. Check low volume first, then Emerging, then Fading. The 5 largest Stable skills are the "foundation skills".
@@ -243,7 +243,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "we're redesigning Fabrikam Manufacturing's R&D job families"]
 
 STEPS
-1. Find the company by website and check the name returned is the company I meant; if it is a different organisation, a subsidiary or a fuzzy match, retry once by name, show both and ask me. Use Draup's exact name from then on.
+1. Find the company by website and check the name returned is the company I meant; if it is a different organisation, a subsidiary or a loose name match, retry once by name, show both and ask me. Use Draup's exact name from then on.
 2. Pull the company's job postings by business function (last 12 months, all functions) with the monthly trend. The first and last months are partial: leave them out when judging direction.
 3. For each chosen function (up to 3), pull the company's roles in that function, ranked by posting volume: the top 8 roles with role family, top skills, tools, titles used and main work activities, plus the total number of distinct roles.
 4. Pull the skills Draup labels "Trending Up" and "Declining" at this company, top 8 of each by postings, with their monthly trend.
@@ -392,7 +392,7 @@ INPUTS (edit these)
 STEPS
 1. Resolve the role, the location and each rival (by website; check the name returned is the company I meant, retry once by name if not, and merge its recruiting entities). Say which names were used.
 2. Pull postings for the role at all rivals in one view: postings per rival, last 12 months. A rival with fewer than 20 postings is "thin": keep it, but don't describe its focus (editable default). If every rival is thin, widen to the country, then global, and say so; if still thin, say rivals may use another Draup role.
-3. For each rival, pull the top 20 skills in its postings for the role, with counts. Then pull the market's top 20 (job boards left out) and the market's total postings for the role (the sum of every industry bucket).
+3. For each rival, pull the top 20 skills in its postings for the role, with counts. Then pull the market's top 20 (job boards left out) and the market's total postings for the role (the total across all industries).
 4. Map each item in our spec to the closest Draup skill name; mark items with no close match "no Draup equivalent".
 5. Work out shares: postings naming the skill ÷ that rival's (or the market's) postings for the role.
 6. Sort skills, first match wins (editable defaults): Keep = in our spec and in 20%+ of postings at 2+ rivals or the market; Add = not in ours and in 20%+ at 2+ rivals or the market; Distinctive = 20%+ at one rival only; Rethink = in ours and under 5% or below every top 20; Check = other spec items. A market skill that replaces one of ours is an alternative, not an Add.
@@ -459,10 +459,10 @@ INPUTS (edit these)
 - Companies: [2–3 peers by website, e.g. barclays.com, lloydsbankinggroup.com, natwestgroup.com; add your own company if Draup tracks it]
 - Skill set: [3–5 skills, e.g. SQL, Python, Machine Learning, Artificial Intelligence, Data Engineering]
 - Location: [country or city, e.g. United Kingdom; default: global]
-- Context (optional): [e.g. "Contoso Retail's board wants to know if our data-skills build is keeping pace"]
+- Context (optional): [e.g. "Woodgrove Bank's board wants to know if our data-skills build is keeping pace"]
 
 STEPS
-1. Find each company by website. If the result is a subsidiary, a brand or an AI-suggested match, try the company name once and show what matched. A group can post under several entities (e.g. a group and its main domestic bank): include the main posting entities of the same group and say which. Resolve each skill to Draup's skill name and the location to Draup's name; say which names were used.
+1. Find each company by website. If the result is a subsidiary, a brand or a suggested near match, try the company name once and show what matched. A group can post under several entities (e.g. a group and its main domestic bank): include the main posting entities of the same group and say which. Resolve each skill to Draup's skill name and the location to Draup's name; say which names were used.
 2. Set two explicit windows: Recent = the last 12 complete months; Previous = the 12 months before. Print both.
 3. For each window, pull postings per company in one comparison (all postings), then again filtered to postings naming any skill in the set. A posting counts once however many of the skills it names.
 4. Merge each group's entities, then work out Skill-set share = skill-set postings ÷ all postings, per company and window. Change = Recent share minus Previous share, in percentage points.
@@ -536,7 +536,7 @@ INPUTS (edit these)
 STEPS
 1. Resolve both roles and the location to Draup's exact names; say which were used.
 2. Pull Draup's role record for both roles: family, description, automation label and peer roles. Any peer of either role whose work sits between the two is a possible stepping stone; across families, check the target's peers first.
-3. Pull the top 25 skills in job postings for each role in the location (last 12 months, job boards left out) and both roles' total postings (the sum of every industry bucket).
+3. Pull the top 25 skills in job postings for each role in the location (last 12 months, job boards left out) and both roles' total postings (the total across all industries).
 4. Classify each target-role skill: Shared (also in the current role's top 25); Adjacent (a close relative of a current skill, with a one-line reason); Gap (neither). Rank by share of target-role postings.
 5. Sequence the learning (editable defaults): wave 1 = Adjacent skills plus Gap skills in 50%+ of target postings; wave 2 = other Gap skills in 30%+; wave 3 = the rest.
 6. Pull median base pay for both roles in the location (one comparison) and both talent pools' size and projected supply growth per year.
@@ -612,7 +612,7 @@ INPUTS (edit these)
 
 STEPS
 1. Resolve every role and the location to Draup's exact names; say which were used. Flag any of our roles mapped to a broader Draup role whose top posted skills describe other work, and treat its row as a proxy.
-2. Pull the top 25 skills in job postings for the target role in the location (last 12 months, job boards left out) and its total postings (the sum of every industry bucket). A skill's share = its postings ÷ that total.
+2. Pull the top 25 skills in job postings for the target role in the location (last 12 months, job boards left out) and its total postings (the total across all industries). A skill's share = its postings ÷ that total.
 3. Pull the top 25 skills in postings for each current role, with the same location and filters. Drop items that aren't skills for the role.
 4. For each current role, mark every target skill: Shared (also in that role's top 25), Adjacent (a close relative of one of its skills, with a one-line reason) or Gap.
 5. Score each current role: Coverage = the number of Shared plus Adjacent skills out of the target's 25; Weighted coverage = (postings behind Shared skills + half the postings behind Adjacent skills) ÷ postings behind all 25 target skills. Rank by Weighted coverage; within 5 points is a tie (editable default).
@@ -687,7 +687,7 @@ INPUTS (edit these)
 STEPS
 1. Resolve the role and location to Draup's exact names. If the role appears only as a suggested match, confirm it returns a Draup description before using it. Say which names were used.
 2. Pull Draup's role description and responsibilities.
-3. Pull postings for the role in the location (last 12 months, job boards left out): top 15 skills, top 8 soft skills, top 8 job titles, total postings (the sum of every industry bucket), and the distribution of minimum experience asked, with its median.
+3. Pull postings for the role in the location (last 12 months, job boards left out): top 15 skills, top 8 soft skills, top 8 job titles, total postings (the total across all industries), and the distribution of minimum experience asked, with its median.
 4. Read the 2–3 most recent full postings for the role in the location, for structure and common sections only. Prefer in-house employers; skip recruitment-agency ads if others exist. Never copy sentences, names or contact details from them.
 5. Write the job description: title (the most common market title unless I gave one); a 2–3 sentence summary; 6–8 responsibilities; Must have (the top 3–5 skills in 20%+ of postings, leaving out the skill that repeats the role's name, plus my must-haves); Nice to have (the next skills, down to 10%); experience as a range around the market median (median minus 2 to median plus 2 years), never a hard floor; and a short "About the team" placeholder. Thresholds are editable defaults.
 6. Run an inclusion check: remove gender-coded and age-coded words, unnecessary degree requirements and jargon; keep Must have to 8 items or fewer.
@@ -760,7 +760,7 @@ INPUTS (edit these)
 STEPS
 1. Resolve the role and location.
 2. List from our job description: the title, years of experience asked, and every requirement as written, keeping its required/preferred split.
-3. Pull postings for the role in the location (last 12 months, job boards left out): the top 25 skills, the top 10 job titles, the minimum experience asked (distribution, median, and how many postings state one) and total postings (the sum of every industry bucket). Under 50 postings, use the country and say so.
+3. Pull postings for the role in the location (last 12 months, job boards left out): the top 25 skills, the top 10 job titles, the minimum experience asked (distribution, median, and how many postings state one) and total postings (the total across all industries). Under 50 postings, use the country and say so.
 4. Map each requirement to the closest Draup skill. Mark items with no close match "no Draup equivalent" and requirements that repeat the role's name "role name". Share = postings naming the skill ÷ total postings.
 5. Verdict per requirement, first match wins (editable defaults): Role name; No Draup equivalent (keep only if the hiring manager can say why); Keep = 20%+ of postings; Make preferred = a required item at 5–19.9%; Question = a required item under 5% or below the market top 25 (show "under X%", X = the 25th skill's share); Fine as preferred = the rest.
 6. List up to 5 market skills in 20%+ of postings that we never mention. An alternative to a tool we already name is not a gap.
@@ -1087,7 +1087,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-In [Location], show the share of job postings mentioning AI terms by business function, last 12 months vs the previous 12, then the top titles and skills in AI-mentioning [Function] postings. Keep IT and R&D out of the headline.
+In [Location], show the share of job postings mentioning AI terms by business function, last 12 months vs the previous 12, then the top titles and skills in AI-mentioning [Function to drill into] postings. Keep IT and R&D out of the headline.
 ```
 
 ### Follow-ups
@@ -1125,7 +1125,7 @@ INPUTS (edit these)
 
 STEPS
 1. Resolve the skill to Draup's skill name(s). A product can map to several Draup skills (e.g. cloud and on-premise editions): list them and use all of them unless I say otherwise. Resolve the location. Say which names were used.
-2. Pull job postings asking for the skill in the location (and industry, if given), last 12 months, job boards left out: total postings (the sum of every industry bucket), the top 12 job titles, the top business functions and the top 6 kinds of work.
+2. Pull job postings asking for the skill in the location (and industry, if given), last 12 months, job boards left out: total postings (the total across all industries), the top 12 job titles, the top business functions and the top 6 kinds of work.
 3. Pull the top 15 skills in the same postings. The skill itself and its variants usually come first: use them to confirm the match, then treat the next 12 as "paired skills" (the top 10 up front, the rest under Detail).
 4. Group the titles into 4–6 role clusters (e.g. consultants, data-migration specialists, finance users, sales roles) and give each cluster's postings.
 5. Split builders from users: clusters where the skill is the core of the job (consultants, architects, developers) vs clusters that use it as a tool (analysts, planners, managers).
@@ -1196,7 +1196,7 @@ STEPS
 1. Resolve the location to Draup's exact name and say which was used.
 2. For each item, search Draup's skill names. Take the exact match if there is one; otherwise up to 2 of the closest Draup skills, with one line on how each differs in meaning. Mark the match: Exact; Close (same meaning, different wording); Partial (narrower or broader); or None (nothing close, or only role names come back).
 3. For each matched Draup skill, pull job postings asking for it in the location (last 12 months, job boards left out) with the top 4 skills in those postings. The first row should be the skill itself: its count is the skill's postings and confirms the match. The next 3 rows are the skills employers most often pair it with. If the first row is a different skill, the match failed: say so and try the next candidate once.
-4. Pull total postings in the location once (the sum of every industry bucket, job boards left out), then band each skill by its share of them (editable defaults): High = 0.1%+; Medium = 0.01–0.099%; Low = 0.002–0.0099%; Thin = under 0.002%.
+4. Pull total postings in the location once (the total across all industries, job boards left out), then band each skill by its share of them (editable defaults): High = 0.1%+; Medium = 0.01–0.099%; Low = 0.002–0.0099%; Thin = under 0.002%.
 5. Spot behaviours and values (e.g. "customer empathy", "ownership"): job-posting skill lists often don't carry them. Mark them "behaviour: not a posted skill" instead of forcing a match.
 6. Build the rename-or-retire list: items with a Close match whose Draup wording is clearer, items marked None, and items with Thin demand.
 
@@ -1267,7 +1267,7 @@ INPUTS (edit these)
 
 STEPS
 1. Resolve each role and the location. Common job titles may not be Draup roles: use the nearest role, confirm a suggested match returns postings, and say so. If I list more than 4 roles, do the first 4 and offer the rest as a second pass.
-2. For each role, pull the top 15 skills in postings in the location (last 12 months, job boards left out) and total postings (the sum of every industry bucket). If a role has under 50 postings, use the country for that role and say so (editable default).
+2. For each role, pull the top 15 skills in postings in the location (last 12 months, job boards left out) and total postings (the total across all industries). If a role has under 50 postings, use the country for that role and say so (editable default).
 3. Work out shares: postings naming the skill ÷ that role's total postings. A skill missing from a role's top 15 is "below top 15 (under X%)", X being that role's 15th skill's share.
 4. Merge only true duplicates in Draup's naming (e.g. a skill and its "design" variant) and say what you merged.
 5. Classify each skill, first match wins (editable defaults): Role name = repeats a role's own name (list it, keep it out of the matrix); Shared core = 20%+ of postings in 3 or more roles; Shared pair = 20%+ in exactly 2 roles; Owned = 20%+ in one role only; Supporting = in a role's top 15 but under 20% everywhere.
@@ -1527,7 +1527,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-For [Roles] in [Location], compare skills in job postings, last 12 months vs the previous 12, add each role's automation label and top certifications, and give me a ranked teach-now, teach-next and stop list.
+For [Roles in the job family] in [Location], compare skills in job postings, last 12 months vs the previous 12, add each role's automation label and top certifications, and give me a ranked teach-now, teach-next and stop list.
 ```
 
 ### Follow-ups
@@ -1568,7 +1568,7 @@ INPUTS (edit these)
 STEPS
 1. Resolve the role and location. Match each skill to Draup's skill list for the role, searching skill names only for misses (if several fit, show them and ask); show each Draup name. Never size an unrecognised skill: mark it "Not in Draup".
 2. Pool: pull the role's talent size in the location with no skills, then the estimate requiring each skill on its own (one lookup per skill). Pool share = skill estimate ÷ base estimate.
-3. Demand: Recent = the last 12 full months, Previous = the 12 before; print both. Per window, pull the top 100 skills in the role's postings in the location (job boards left out) and total postings (the sum of every industry bucket). Posting share = Recent skill postings ÷ Recent total. Momentum = the skill's share of top-100 skill mentions, Recent ÷ Previous.
+3. Demand: Recent = the last 12 full months, Previous = the 12 before; print both. Per window, pull the top 100 skills in the role's postings in the location (job boards left out) and total postings (the total across all industries). Posting share = Recent skill postings ÷ Recent total. Momentum = the skill's share of top-100 skill mentions, Recent ÷ Previous.
 4. Pressure = posting share ÷ pool share.
 5. Verdict, first match wins (editable defaults). Scarce = pool share under 10% or pressure 1.5+. Abundant = pool share 20%+ and pressure under 1.0. Rising = momentum 1.25+, or new to the Recent top 100.
    a. Not enough data: Not in Draup, profile count masked or under 30, or under 30 Recent postings.
@@ -1690,7 +1690,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-For [Audience roles] in [Location], map the skills in each of my [Modules] to job postings, last 12 months vs the previous 12, and tell me which modules to refresh, which are current and which rising skills no module teaches.
+For [Audience roles] in [Location], map the skills in each of my [Modules and the skills each teaches] to job postings, last 12 months vs the previous 12, and tell me which modules to refresh, which are current and which rising skills no module teaches.
 ```
 
 ### Follow-ups
@@ -1814,7 +1814,7 @@ STEPS
 1. Resolve the roles and location; say which names were used.
 2. Pull base pay for both roles in one lookup: median, 10th–90th percentile, confidence, salaries.
 3. Pull the target's hiring difficulty (with drivers) and talent size in the location.
-4. Pull the target's total postings, last 12 full months and the 12 before (sum of every industry bucket, job boards left out); growth in %.
+4. Pull the target's total postings, last 12 full months and the 12 before (total across all industries, job boards left out); growth in %.
 5. First-year cost per filled seat, local currency (editable model; show each line):
    - Build = training cost + lost output (months to proficiency ÷ 12 × feeder median × 50%) + pay step-up (target median minus feeder median, if positive; 0 without a feeder).
    - Buy = cost per external hire + ramp-up (3 months ÷ 12 × target median × 50%) + market premium (difficulty 5+: half the gap between the target's median and 90th percentile; else 0).
@@ -1854,7 +1854,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-For [Seats to fill] [Target role] seats in [Location], compare first-year cost per seat of reskilling [Feeder role] (training [Training cost], [Months to proficiency] months) with hiring, using Draup's pay, hiring difficulty, pool size and posting trend.
+For [Seats to fill] [Target role] seats in [Location], compare first-year cost per seat of reskilling [Feeder role] (training [Training cost per person], [Months to proficiency] months) with hiring, using Draup's pay, hiring difficulty, pool size and posting trend.
 ```
 
 ### Follow-ups
@@ -1894,7 +1894,7 @@ INPUTS (edit these)
 STEPS
 1. Resolve the roles and location to Draup's exact names; say which were used.
 2. Windows: Recent = the last 12 full months; Previous = the 12 before. Print both.
-3. For each role and window, count all postings and postings mentioning any AI term (the sum of every industry bucket, job boards left out, identical filters). AI share = AI-term postings ÷ all postings. Change = Recent minus Previous share (points) and the ratio Recent ÷ Previous.
+3. For each role and window, count all postings and postings mentioning any AI term (the total across all industries, job boards left out, identical filters). AI share = AI-term postings ÷ all postings. Change = Recent minus Previous share (points) and the ratio Recent ÷ Previous.
 4. For each role, Recent window only, pull the top 25 skills in its AI-term postings. Keep AI skills and AI tools (e.g. ChatGPT, Generative AI, Prompt Engineering); drop the role's ordinary skills. Flag a tool a term may have pulled in wrongly (e.g. a coding assistant matched by "Copilot" in a non-coding role) and keep it out of the verdicts. Skill share = its postings ÷ the role's Recent total postings.
 5. Role verdict, first match wins (editable defaults):
    a. Too thin: under 500 postings in either window; rerun once at country or global level and label it.
@@ -1969,8 +1969,8 @@ INPUTS (edit these)
 - Context (optional): [e.g. "our academy buys vendor courses and builds telecom modules in-house"]
 
 STEPS
-1. Resolve the role, the industry and the location to Draup's exact names; say which were used. Use one of step 2's industry buckets; map a sub-industry to its bucket (e.g. Pharmaceuticals → Life Sciences) and say so. An empty industry pull means a name mismatch, not zero: fix it and retry once.
-2. Market baseline: pull the top 40 skills in job postings for the role in the location (last 12 months, job boards left out) and the role's total postings (the sum of every industry bucket in the same pull). Share = a skill's postings ÷ total postings.
+1. Resolve the role, the industry and the location to Draup's exact names; say which were used. Use one of step 2's industry groups; map a sub-industry to its group (e.g. Pharmaceuticals → Life Sciences) and say so. An empty industry pull means a name mismatch, not zero: fix it and retry once.
+2. Market baseline: pull the top 40 skills in job postings for the role in the location (last 12 months, job boards left out) and the role's total postings (the total across all industries in the same pull). Share = a skill's postings ÷ total postings.
 3. Industry view: pull the top 25 skills in the role's postings from employers whose primary industry is my industry, same location and filters. Industry share = skill postings ÷ the industry's bucket total from step 2.
 4. Thin check (editable defaults): if the industry has under 300 postings for the role in the location, or its top skill appears in under 100, rerun steps 2 and 3 at country or global level and label every figure with the level used.
 5. Lift = industry share ÷ market share. A skill in the industry top 25 but outside the market top 40 gets "market share below X%", X being the 40th skill's share, and its lift is "at least" industry share ÷ X.
@@ -2049,7 +2049,7 @@ INPUTS (edit these)
 - Cohort (optional): [e.g. 25 people finishing in June]
 
 STEPS
-1. Resolve both roles and the location; say which names were used. Find our company by website; if the match is a different organisation, a subsidiary or fuzzy, retry once by name, show both and ask me.
+1. Resolve both roles and the location; say which names were used. Find our company by website; if the match is a different organisation, a subsidiary or a loose name match, retry once by name, show both and ask me.
 2. Pay: base pay for both roles in one comparison (median, 10th–90th percentile, confidence, salaries). Step-up = destination median ÷ feeder median − 1. If I gave planned pay, Gap = planned pay ÷ destination median − 1, and versus the destination's 10th percentile (new joiners start low).
 3. Destination role: hiring difficulty in the location (with drivers), talent size and growth/yr (projected).
 4. Likely hirers: the top 20 companies posting for the destination role in the location (last 12 months, job boards left out). Drop boards still listed, merge name variants, tag each in-house, IT services or consulting, or staffing; keep the top 8 non-staffing employers (IT services and consulting stay in); if fewer than 8 remain, say so.
@@ -2132,7 +2132,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "we promote to Senior after about 4 years"]
 
 STEPS
-1. Find each company by website. If the name returned is a different organisation, a subsidiary or a fuzzy match, retry once by name, show both and ask me. Resolve the place.
+1. Find each company by website. If the name returned is a different organisation, a subsidiary or a loose name match, retry once by name, show both and ask me. Resolve the place.
 2. Build one title filter per level: the title family plus that level's word. The lowest level excludes every higher level word plus intern, trainee, manager and director. Say which title words each level used.
 3. For each company and level (at most 9 lookups), pull current profiles by total years of experience. Record profiles, median total years and the share below the level's early-promotion mark.
 4. Companies use their own level words. A level with under 30 profiles at a company (editable default) is marked "level word may not be used here" and left out of the verdict: ask me for that company's word and offer to rerun. Every company under 100 profiles at a level (editable default): call its verdict directional.
@@ -2165,7 +2165,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-For [title family] at [our company] vs [peers], show median total experience and early-promotion share at each level [levels and their title words], with a verdict per level for promotion calibration.
+For [Title family] at [Our company] vs [Peers], show median total experience and early-promotion share at each of [Levels], with a verdict per level for promotion calibration.
 ```
 
 ### Follow-ups
@@ -2283,7 +2283,7 @@ INPUTS (edit these)
 STEPS
 1. Resolve both roles, the location and the industry to Draup's exact names; say which were used.
 2. Window: the last 12 full months; print it.
-3. For each role, pull the top 25 behavioural (soft) skills named in job postings in the location (job boards left out) and the role's total postings (the sum of every industry bucket). Share = postings naming the skill ÷ the role's total postings. If either role has under 100 postings, rerun that role at country level (or global) and label it.
+3. For each role, pull the top 25 behavioural (soft) skills named in job postings in the location (job boards left out) and the role's total postings (the total across all industries). Share = postings naming the skill ÷ the role's total postings. If either role has under 100 postings, rerun that role at country level (or global) and label it.
 4. Clean both lists before comparing: drop language wording (e.g. "Conversational Proficiency"), "Improvisation", items that are really technical in these roles (e.g. "Networking" in network roles) and anything that is not a behaviour; merge true synonyms only. List every drop and merge under Detail.
 5. Classify each To-role skill, first match wins (editable defaults):
    a. Thin: under 5% of To-role postings or under 30 postings: context only, never a call.
@@ -2326,7 +2326,7 @@ Compare the behavioural skills in job postings for [From role] and [To role] in 
 
 ### Follow-ups
 
-- Run the same comparison for the stepping-stone role between these two roles.
+- Run the same comparison for the stepping-stone role from "Reskilling path between two roles" (or name one: [Stepping-stone role]).
 - Turn the top three behaviours into a one-page coaching guide for managers of people in the pathway.
 - Repeat the comparison at global level and tell me which gaps hold in both views.
 - Write three behavioural interview questions for the To role that test the New-for-the-move skills.
@@ -2407,7 +2407,7 @@ For an academy in [Location] teaching [Subject skills] to future [Practitioner r
 ### Follow-ups
 
 - Run the same check for a second delivery city and tell me where trainers are easier to hire.
-- Profile the top two training providers from the list with "Vet a staffing, RPO or IT vendor".
+- Profile the top two training providers from the list (who they are, size and hiring trend), using "Vet a staffing, RPO or IT vendor" as the template.
 - Draft a part-time internal faculty proposal for our practitioners, using the practitioner premium as the case.
 - Which certifications do postings for the practitioner role ask for most? I want the faculty to hold them.
 

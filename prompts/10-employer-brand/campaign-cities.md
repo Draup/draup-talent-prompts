@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Where to focus brand campaigns
 
@@ -15,14 +15,14 @@
 | Placeholder | Example |
 |---|---|
 | `[Our company]` | contosoretail.com |
-| `[Cities (optional)]` | Charlotte, Chicago, Milwaukee (blank = the 3 metros where we lose the most people) |
-| `[Country (optional)]` | United States of America |
-| `[Job family (optional)]` | Software Developers |
-| `[Context (optional)]` | one regional campaign budget for next year |
+| `[Cities]` | Optional: Charlotte, Chicago, Milwaukee (blank = the 3 metros where we lose the most people) |
+| `[Country]` | Optional: United States of America |
+| `[Job family]` | Optional: Software Developers |
+| `[Context]` | Optional: one regional campaign budget for next year |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my employer-brand investment advisor. Use Draup for Talent for every fact.
@@ -35,7 +35,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "one regional campaign budget"]
 
 STEPS
-1. Resolve the company by website (wrong organisation, subsidiary or fuzzy match: retry by name, show both, ask me), cities to Draup metro names, Job family to our Draup job-family name; say which were used.
+1. Resolve the company by website (wrong organisation, subsidiary or loose name match: retry by name, show both, ask me), cities to Draup metro names, Job family to our Draup job-family name; say which were used.
 2. Pull our talent flow by metro (Country and Job family if given; 10 rows). No cities given: take the 3 with the most moves out, skipping country or "remote" rows.
 3. Per city, pull our talent flow by company in that metro (8 rows, by moves out); drop our own units (parent, subsidiaries, same brand), job boards and bulk moves; merge duplicates. Top destination = the local rival; note its share of our moves out there.
 4. Pull our and the rival's brand scores for the city, one company per request (index, reviews, pillars, 18 themes); count each view's Solid themes; list themes the rival leads by 0.3+, Solid in both.
@@ -110,15 +110,8 @@ Turn the two funded cities into a 200-word budget request for our CHRO.
 - [Where we lose people, site by site](../../prompts/05-talent-competitors/site-by-site-losses.md): Your own sites ranked by attrition rate against the company rate, with the companies taking the most leavers at the two hottest sites and a Hot spot / Watch / Normal call per site.
 - [One-page company talent profile](../../prompts/13-company-workforce/talent-profile.md): A one-page talent profile of any employer: size and data coverage, what and where it is hiring, whether its workforce is growing, where it adds people, its HR agenda and employer-brand score, plus one action.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `extract_entities`, `get_talent_flow_job_family_suggestions`, `accounts_talent_flow_insights_locations_v3`, `accounts_talent_flow_insights_companies_v3`, `Account_Candidate_Attraction`
-
-Status: **tested live**. Prompt id: `brand-campaign-cities`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Employer brand](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Employer brand](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

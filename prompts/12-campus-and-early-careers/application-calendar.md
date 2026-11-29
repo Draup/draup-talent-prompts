@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # When to open graduate applications
 
@@ -16,13 +16,13 @@
 |---|---|
 | `[Graduate role]` | Software Development Engineer |
 | `[Countries]` | United States of America, United Kingdom, India |
-| `[Scheme words per country (optional)]` | US: new grad, intern, entry level; UK: graduate, intern, placement; India: fresher, trainee, intern |
-| `[Our current timing (optional)]` | US September; UK October; India August |
-| `[Context (optional)]` | Northwind Health hires 45 graduates a year across three countries |
+| `[Scheme words per country]` | Optional: US: new grad, intern, entry level; UK: graduate, intern, placement; India: fresher, trainee, intern |
+| `[Our current timing]` | Optional: US September; UK October; India August |
+| `[Context]` | Optional: Northwind Health hires 45 graduates a year across three countries |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my early-careers market analyst. Use Draup for Talent for every fact.
@@ -116,15 +116,8 @@ Rerun with the entry band set to 0–2 years and say whether the peak months mov
 - [When to time our hiring waves](../../prompts/09-workforce-planning/hiring-wave-timing.md): A quarter-by-quarter phasing of your hiring plan for one role in one location, based on 24 months of job postings (busy and quiet quarters that repeat in both years) and when up to 3 named peers post most.
 - [Is demand rising or falling?](../../prompts/06-hiring-demand/trend.md): A 24-month view of postings for one role or skill in one market: this 12 months vs the previous 12, the latest quarter vs a year earlier, peak and low months, the industries driving the change, and a plain verdict.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `talent_demand_visualize_job_post_ym`, `talent_demand_visualize_job_title_v3`
-
-Status: **tested live**. Prompt id: `campus-application-calendar`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Campus and early careers](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Campus and early careers](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

@@ -6,7 +6,7 @@ Build, buy or borrow; whether a hiring plan is feasible; scenarios, peer benchma
 
 - **id:** `planning-build-buy-borrow`
 - **What you get:** A recommended build/buy/borrow mix for one capability in one location, scored on market supply, hiring difficulty and pay, the adjacent roles you could reskill (with their skill overlap), and the vendors you already use for that work.
-- **Use it when:** When a business unit asks for a new capability (for example 40 site reliability engineers) and you must decide how to source it before headcount is approved. Use "Contract or full-time for this role?" when the sourcing route is settled and you only need the employment mix for a fixed headcount, and "Map our shift to future roles" when several of today's roles could feed several future roles.
+- **Use it when:** A business unit asks for a new capability (for example 40 site reliability engineers) and you must decide how to source it before headcount is approved. Use "Contract or full-time for this role?" when the sourcing route is settled and you only need the employment mix for a fixed headcount, and "Map our shift to future roles" when several of today's roles could feed several future roles.
 - **Best for:** Workforce Planner & People Analytics, HR Business Partner, CHRO & HR Leadership
 - **Time:** 4–6 min
 - **Inputs:** Capability (role) (e.g. Site Reliability Engineer); Location (e.g. Hyderabad); Headcount needed (e.g. 40 in 12 months); Our company website (e.g. northwindhealth.com); Adjacent roles (optional) (e.g. DevOps Engineer, Cloud Engineer); Context (optional) (e.g. we have 25 DevOps engineers in Hyderabad today)
@@ -25,7 +25,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "25 DevOps engineers in Hyderabad"]
 
 STEPS
-1. Resolve the role, location and adjacent roles. Find our company by website and check it is the company I meant; if it is another organisation, a subsidiary or a fuzzy match, retry by name, show both and ask me.
+1. Resolve the role, location and adjacent roles. Find our company by website and check it is the company I meant; if it is another organisation, a subsidiary or a loose name match, retry by name, show both and ask me.
 2. Buy: pull the role's talent size (95% range, growth per year), difficulty with drivers and base pay (median, 10th–90th percentile, confidence, salaries) in the location.
 3. Build: use the adjacent roles I named, else roles my Context says we employ, else the 2 closest of Draup's related roles (skip ERP and sales roles). Pull the same size, difficulty and pay, and compare each with the target's top 15 skills from Draup's skill list (not the role description): shared and missing.
 4. Borrow: resolve the nearest workload to Draup's exact workload name first (e.g. "Artificial Intelligence & Data Science", not "Artificial Intelligence"; a near-miss name returns no vendors rather than an error), then list our company's vendors active in it, sorted by engagements yourself: vendor, engagements, delivery locations, relationship type. If our company isn't in Draup, rate Borrow "not checked".
@@ -61,7 +61,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-Build, buy or borrow [Headcount needed] [Capability] in [Location]? Score buying (pool, growth, difficulty, pay), building (our bench or 2–3 adjacent roles: skill overlap, pay gap) and borrowing (our vendors for this work); recommend a mix.
+Build, buy or borrow [Headcount needed] [Capability (role)] in [Location]? Score buying (pool, growth, difficulty, pay), building (our bench or 2–3 adjacent roles: skill overlap, pay gap) and borrowing (our vendors for this work); recommend a mix.
 ```
 
 ### Follow-ups
@@ -81,7 +81,7 @@ Build, buy or borrow [Headcount needed] [Capability] in [Location]? Score buying
 
 - **id:** `planning-role-transition-map`
 - **What you get:** A reskill-or-hire call for every pairing of today's roles with the future roles you need in one location: shared skills, pay gap and the future role's talent pool and hiring difficulty, plus how many to reskill and how many to hire for each future role.
-- **Use it when:** When a strategy shift moves work from today's roles to new ones (for example mechanical design to embedded software and functional safety) and you need a portfolio view before a reskilling budget is set. Use "Reskilling path between two roles" for the learning plan of one pair, and "Build, buy or borrow a capability" when one future role also needs a vendor option. Use "Grow, hold or reshape our roles" first if you still need to decide which current roles shrink.
+- **Use it when:** A strategy shift moves work from today's roles to new ones (for example mechanical design to embedded software and functional safety) and you need a portfolio view before a reskilling budget is set. Use "Reskilling path between two roles" for the learning plan of one pair, and "Build, buy or borrow a capability" when one future role also needs a vendor option. Use "Grow, hold or reshape our roles" first if you still need to decide which current roles shrink.
 - **Best for:** Workforce Planner & People Analytics, L&D & Skills, HR Business Partner, CHRO & HR Leadership
 - **Time:** 4–6 min
 - **Inputs:** Current roles (e.g. Mechanical/Machine Design Engineer, Embedded Software Engineer); Future roles (e.g. ADAS Engineer, Functional Safety Engineer); Location (e.g. Pune); Future headcount (optional) (e.g. ADAS Engineer 25, Functional Safety Engineer 15); Context (optional) (e.g. we employ 300 mechanical design engineers and 80 embedded engineers in Pune)
@@ -219,7 +219,7 @@ Can we hire [Planned hires] [Role] in [Location] within [Timeframe]? Show the pl
 - Split the plan between [Location] and the best fallback location so neither goes above 2% of its pool, and show the base-pay difference.
 - Which of the competing employers are shrinking or announcing layoffs, so we can recruit from them first?
 - Phase the plan by quarter so each quarter stays Green on share of pool.
-- Write a short client-ready note explaining the verdict and the fallback options. Check your Draup licence before publishing Draup data externally.
+- Write a short note for the hiring manager (or your client) explaining the verdict and the fallback options. Check your Draup licence before publishing Draup data externally.
 
 ### Tips
 
@@ -231,7 +231,7 @@ Can we hire [Planned hires] [Role] in [Location] within [Timeframe]? Show the pl
 
 - **id:** `planning-plan-scenarios`
 - **What you get:** For up to 3 hiring lines in one location, a Green/Amber/Red verdict at three volumes and two timeframes, plus the tipping points: how many hires each line can take before it turns Amber and then Red.
-- **Use it when:** When leaders debate how big or how fast a hiring plan should be, or finance wants a range rather than one number. Use "Can we hire this many here?" for a deep check of one fixed number with rival hirers and fallback cities, and "Stress-test our hiring plan" to test budgets across many lines.
+- **Use it when:** Leaders debate how big or how fast a hiring plan should be, or finance wants a range rather than one number. Use "Can we hire this many here?" for a deep check of one fixed number with rival hirers and fallback cities, and "Stress-test our hiring plan" to test budgets across many lines.
 - **Best for:** Workforce Planner & People Analytics, CHRO & HR Leadership, HR Business Partner
 - **Time:** 2–4 min
 - **Inputs:** Hiring lines (e.g. Embedded Software Engineer 40; Functional Safety Engineer 12); Location (e.g. Pune); Scenarios (optional) (e.g. best 70%, base 100%, worst 150% of plan); Timeframes (optional) (e.g. 12 months and 6 months); Context (optional) (e.g. worst case = a second vehicle programme is approved)
@@ -251,7 +251,7 @@ INPUTS (edit these)
 STEPS
 1. Resolve the roles and location.
 2. For all roles in the location, one lookup per measure: talent size (95% range, projected growth per year, profile count) and hiring difficulty with drivers. If a size is masked (e.g. "< 50") or implausibly small, say so and use the area holding the pool.
-3. For each role, total job postings in the location over the last 12 months (add every industry bucket, including unclassified). If postings are under 5% of talent size, retry once by common job titles; say which count you used.
+3. For each role, total job postings in the location over the last 12 months (add up all industries, including unclassified). If postings are under 5% of talent size, retry once by common job titles; say which count you used.
 4. For each line, scenario and timeframe, with yearly rate = hires × 12 ÷ months: share of pool = hires ÷ talent size; share of yearly growth = yearly rate ÷ (talent size × projected growth per year); share of postings = yearly rate ÷ 12-month postings.
 5. Rate each case (editable defaults; check in this order, first match wins):
    - Red: share of pool over 5% (2.5% under 12 months), share of postings over 25%, share of yearly growth over 100% or zero/negative growth, or Very High difficulty.
@@ -356,7 +356,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-Stress-test my hiring plan [Hiring plan: role | location | hires | budgeted base] over [Timeframe]: per line, plan as % of the talent pool, hiring difficulty and budget vs Draup's base-pay range; rate Red/Amber/Green and give 3 fixes.
+Stress-test my hiring plan [Hiring plan] (role | location | hires | budgeted base) over [Timeframe]: per line, plan as % of the talent pool, hiring difficulty and budget vs Draup's base-pay range; rate Red/Amber/Green and give 3 fixes.
 ```
 
 ### Follow-ups
@@ -376,7 +376,7 @@ Stress-test my hiring plan [Hiring plan: role | location | hires | budgeted base
 
 - **id:** `planning-hiring-wave-timing`
 - **What you get:** A quarter-by-quarter phasing of your hiring plan for one role in one location, based on 24 months of job postings (busy and quiet quarters that repeat in both years) and when up to 3 named peers post most.
-- **Use it when:** When a hiring plan is approved and you need to phase it across quarters, or your drives keep colliding with competitors' peaks. Use "Is demand rising or falling?" for the overall market trend, and "Best, base and worst hiring cases" to settle the plan's size first. For a seasonal peak of frontline roles, use "Plan a seasonal frontline hiring peak".
+- **Use it when:** A hiring plan is approved and you need to phase it across quarters, or your drives keep colliding with competitors' peaks. Use "Is demand rising or falling?" for the overall market trend, and "Best, base and worst hiring cases" to settle the plan's size first. For a seasonal peak of frontline roles, use "Plan a seasonal frontline hiring peak".
 - **Best for:** Workforce Planner & People Analytics, Talent Acquisition Leader, HR Business Partner
 - **Time:** 2–4 min
 - **Inputs:** Role (e.g. Embedded Software Engineer); Location (e.g. Pune); Planned hires (e.g. 40 over the next 4 quarters); Peers (optional) (e.g. bosch.com, kpit.com); Context (optional) (e.g. our financial year starts in April; notice periods are 90 days)
@@ -394,7 +394,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "our financial year starts in April; notice periods are 90 days"]
 
 STEPS
-1. Resolve the role and location to Draup's exact names and say which were used. Find each peer by website and check it is the company I meant; if it is another organisation, a subsidiary or a fuzzy match, retry by name, show both and ask me.
+1. Resolve the role and location to Draup's exact names and say which were used. Find each peer by website and check it is the company I meant; if it is another organisation, a subsidiary or a loose name match, retry by name, show both and ask me.
 2. Pull monthly job postings for the role in the location for the 24 most recent complete months (leave out the current part-month). Months arrive sorted by count: re-sort them by date, and treat a missing month as zero.
 3. Split the series into two 12-month windows. In each, month index = the month's postings ÷ that window's monthly average × 100; a calendar quarter's index = the average of its three months' indices. A quarter is a repeat peak if its index is 110 or more in both windows and a repeat lull if it is 90 or less in both (editable defaults); otherwise "no clear pattern".
 4. Trend: postings in the last 12 months vs the 12 before, to show whether the whole market is heating or cooling.
@@ -447,7 +447,7 @@ Phase [Planned hires] [Role] in [Location] by quarter: 24 months of postings to 
 
 - **id:** `planning-cities-absorb`
 - **What you get:** A ranked shortlist of up to 5 cities in a country that could absorb your planned hires for one role, scored on talent pool, supply growth, hiring difficulty and median base pay, with your plan as a share of each pool and a suggested split.
-- **Use it when:** When the hiring number is fixed but the city is open, for example "where in Germany can we add 60 mechanical engineers?". Use "Team cost across three locations" when you've narrowed it to 2–3 sites and need a mixed team's cost, and "Shortlist cities for a new hub" when you already have candidate cities and want cost of living in the score.
+- **Use it when:** The hiring number is fixed but the city is open, for example "where in Germany can we add 60 mechanical engineers?". Use "Team cost across three locations" when you've narrowed it to 2–3 sites and need a mixed team's cost, and "Shortlist cities for a new hub" when you already have candidate cities and want cost of living in the score.
 - **Best for:** Workforce Planner & People Analytics, Location Strategy & GCC, Talent Acquisition Leader
 - **Time:** 4–6 min
 - **Inputs:** Role (e.g. Mechanical Engineer); Country (e.g. Germany); Planned hires (e.g. 60 in 12 months); Must-include cities (optional) (e.g. Munich, Berlin); Pay ceiling (optional) (e.g. EUR 85,000 median base)
@@ -522,7 +522,7 @@ Which cities in [Country] can absorb [Planned hires] [Role]? Rank the top 5 by t
 
 - **id:** `planning-team-cost-scenario`
 - **What you get:** A side-by-side scenario for one mixed team (up to 6 roles) in three candidate locations: annual base payroll in local currency and USD, each role's share of the local talent pool and hiring difficulty, and the recommended location or split.
-- **Use it when:** When you're choosing where to place a new team or capability-centre pod and finance wants base-pay cost next to hiring risk. Use "Which cities can absorb our hiring?" instead when you don't have a shortlist of locations yet.
+- **Use it when:** You're choosing where to place a new team or capability-centre pod and finance wants base-pay cost next to hiring risk. Use "Which cities can absorb our hiring?" instead when you don't have a shortlist of locations yet.
 - **Best for:** Workforce Planner & People Analytics, Total Rewards & Compensation, Location Strategy & GCC
 - **Time:** 4–6 min
 - **Inputs:** Team (e.g. Data Engineer x12, Business Analyst x6, Quality Assurance Engineer x8); Locations (e.g. Pune, Manila, Krakow); Summary currency (e.g. USD); Cost loading (optional) (e.g. 1.3x base for benefits and employer taxes)
@@ -663,14 +663,15 @@ Risk register for [Critical roles] in [Location]: hiring difficulty, pool size, 
 ### Tips
 
 - Paste incumbents and attrition per role: market data shows how hard a role is to replace, your data shows how exposed you are.
-- Name your real talent competitors; the rival-pull score is far more useful when it tracks the employers you actually lose people to. Give internal data for every role, or none, so the totals compare like with like.
+- Name your real talent competitors; the rival-pull score is far more useful when it tracks the employers you actually lose people to.
+- Give internal data for every role, or none, so the totals compare like with like.
 - Re-run it every quarter with the same roles; a role moving from Amber to Red is often the earliest warning you'll get.
 
 ## How fast are peers growing this function?
 
 - **id:** `planning-peer-function-growth`
 - **What you get:** A benchmark of how fast up to 4 companies (yours included) grew one job family over the latest 12 months of job moves Draup has complete: hires, exits, net change and growth rate, next to each company's overall growth and the function's share of the workforce, so you can tell whether your build-out is ahead of or behind peers.
-- **Use it when:** When a leader asks "are we growing our AI and data team as fast as our peers?", or you need an outside benchmark for a function's growth target or a shift in workforce mix. Use "What a company's strategy means for talent" to read one company's stated priorities and hiring mix, "Talent flow for one function" to see where one function's people come from and go, and "Hiring and attrition rates vs rivals" for exit rates to set an attrition assumption.
+- **Use it when:** A leader asks "are we growing our AI and data team as fast as our peers?", or you need an outside benchmark for a function's growth target or a shift in workforce mix. Use "What a company's strategy means for talent" to read one company's stated priorities and hiring mix, "Talent flow for one function" to see where one function's people come from and go, and "Hiring and attrition rates vs rivals" for exit rates to set an attrition assumption.
 - **Best for:** Workforce Planner & People Analytics, HR Business Partner, CHRO & HR Leadership
 - **Time:** 4–6 min
 - **Inputs:** Our company website (e.g. northwindhealth.com); Peers (e.g. pfizer.com, astrazeneca.com, novartis.com); Function (job family) (e.g. Artificial Intelligence & Data Science); Country (optional) (e.g. United States of America)
@@ -687,7 +688,7 @@ INPUTS (edit these)
 - Country (optional): [e.g. United States of America; default: global]
 
 STEPS
-1. Find each company by website and check it is the company I meant; if it is another organisation, a subsidiary or a fuzzy match, retry by name, show both and ask me. Use the parent. If our company isn't in Draup, say so and benchmark the peers only.
+1. Find each company by website and check it is the company I meant; if it is another organisation, a subsidiary or a loose name match, retry by name, show both and ask me. Use the parent. If our company isn't in Draup, say so and benchmark the peers only.
 2. Resolve the function to Draup's exact job-family names: list the job families Draup tracks at the first peer and pick the closest one, or up to three that together make up the function (e.g. Cyber Security and IT Security), and use the same set for every company; if none fits, search Draup's job-family list by keyword. Say which families were used.
 3. For each company, pull the monthly talent-flow table for that job family (and country, if given) over the default window, the 12 months ending about 3 months ago. Add up hires and exits; net = hires − exits; starting workforce = the first month's tracked workforce minus that month's net; growth % = net ÷ starting workforce.
 4. For each company, pull the same monthly table with no job-family filter, for the same window and country: company-wide growth % (same method), and the function's share of the tracked workforce at the start and end of the window.
@@ -723,7 +724,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-Benchmark how fast [Our company website] and [Peers] grew [Function] over the latest 12 months of job moves: hires, exits, net and growth %, versus overall growth and the function's share of staff. Ahead or behind?
+Benchmark how fast [Our company website] and [Peers] grew [Function (job family)] over the latest 12 months of job moves: hires, exits, net and growth %, versus overall growth and the function's share of staff. Ahead or behind?
 ```
 
 ### Follow-ups
@@ -760,7 +761,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "we support the industrial software business unit"]
 
 STEPS
-1. Find the company by website and check it is the company I meant; if it is another organisation, a subsidiary or a fuzzy match, retry by name, show both and ask me. Use the parent and Draup's exact name.
+1. Find the company by website and check it is the company I meant; if it is another organisation, a subsidiary or a loose name match, retry by name, show both and ask me. Use the parent and Draup's exact name.
 2. Pull its stated priorities, up to 8, newest first (filtered to the function focus if I gave one): name, function, workloads involved, source (earnings call or news) and quarter or month. Use the priority names, functions and workloads; ignore the use cases, tech products and vendors attached to them.
 3. Pull the company's job postings in the last 12 months by workload (top 10). Then pull postings for the workloads named in the priorities in one lookup; read only the rows for those workloads (other rows are co-tagged on the same postings). Trend: compare the latest 3 full months with the 3 before, ignoring the partial first and last months.
 4. Pull the company's talent-flow headline for the 12 months ending about 3 months ago: hires, exits and net workforce change, to show whether it is growing or shrinking overall.
@@ -886,7 +887,7 @@ Industry shifts for [Our industry] and [Critical roles]: which industries take m
 
 - **id:** `planning-contract-or-fulltime`
 - **What you get:** A recommended contract/permanent split for a fixed headcount, based on how the market posts the role (contract vs permanent), which firms supply contractors, the vendors you already use for that work, and permanent base pay as the comparison point.
-- **Use it when:** When a hiring manager asks for contractors (or permanent staff) and you want to test that against the market before approving. Use "Build, buy or borrow a capability" instead when you're still deciding whether to develop, hire or outsource the capability as a whole.
+- **Use it when:** A hiring manager asks for contractors (or permanent staff) and you want to test that against the market before approving. Use "Build, buy or borrow a capability" instead when you're still deciding whether to develop, hire or outsource the capability as a whole.
 - **Best for:** Workforce Planner & People Analytics, Talent Acquisition Leader, HR Business Partner
 - **Time:** 2–4 min
 - **Inputs:** Role (e.g. Quality Assurance Engineer); Location (e.g. London); Headcount (e.g. 12); Duration of need (e.g. 9 months, then 4 ongoing); Our company website (e.g. northwindhealth.com)
@@ -904,7 +905,7 @@ INPUTS (edit these)
 - Our company website: [e.g. northwindhealth.com — skip if you ran the start-here prompt]
 
 STEPS
-1. Resolve the role and location to Draup's exact names and find our company by website; check the name returned is our company (a different organisation, subsidiary or fuzzy match: retry once by name, show both and ask me; not in Draup: say so and skip step 4). Map the role to Draup's nearest workload (e.g. Software Testing for QA, Application Development & Maintenance for developers); say which.
+1. Resolve the role and location to Draup's exact names and find our company by website; check the name returned is our company (a different organisation, subsidiary or loose name match: retry once by name, show both and ask me; not in Draup: say so and skip step 4). Map the role to Draup's nearest workload (e.g. Software Testing for QA, Application Development & Maintenance for developers); say which.
 2. Pull the work-type mix of job postings for the role in the location over about the last 12 months: Full-Time, Contract, Temporary, Freelancer, Part-Time, Intern and unstated. Calculate the contract share (Contract + Temporary + Freelancer) of postings that state a work type, and the unstated share of all postings.
 3. Pull the top 15 employers posting contract or temporary roles for this role in the location. Leave out job boards and aggregators, flag likely staffing firms, consultancies and IT-services firms by name, and keep the top 8.
 4. Pull our company's vendors with active engagements in that workload: vendor, engagements, delivery locations, relationship type. Pull up to 2 pages; sort by engagements yourself.
@@ -948,7 +949,7 @@ Contract or permanent for [Headcount] [Role] in [Location] over [Duration of nee
 - Which of our vendors in this workload deliver from [Location] or a cheaper nearby hub?
 - Compare the contract share for this role in [Second location] and [Third location].
 - Draft the business case for converting the ongoing contractors to permanent hires after 9 months, using permanent median base pay.
-- Write a client-ready note recommending the contract/permanent mix for this role. Check your Draup licence before publishing Draup data externally.
+- Write a short note for the hiring manager (or your client) recommending the contract/permanent mix for this role. Check your Draup licence before publishing Draup data externally.
 
 ### Tips
 
@@ -960,7 +961,7 @@ Contract or permanent for [Headcount] [Role] in [Location] over [Duration of nee
 
 - **id:** `planning-junior-or-experienced`
 - **What you get:** An experience-mix recommendation for one role in one location: how the talent pool splits by years of experience, the pool size and modelled base pay for junior, mid and senior bands, what experience job postings ask for, and the annual base cost of the mix.
-- **Use it when:** When you set the seniority mix of a hiring plan or a new team, or decide whether to fund an academy or graduate programme. Use "Build, buy or borrow a capability" instead when reskilling people from other roles is part of the answer.
+- **Use it when:** You set the seniority mix of a hiring plan or a new team, or decide whether to fund an academy or graduate programme. Use "Build, buy or borrow a capability" instead when reskilling people from other roles is part of the answer.
 - **Best for:** Workforce Planner & People Analytics, Talent Acquisition Leader, L&D & Skills
 - **Time:** 2–4 min
 - **Inputs:** Role (e.g. UI/UX Designer); Location (e.g. Toronto); Planned hires (e.g. 15); Experience bands (optional) (e.g. Junior 0–2, Mid 3–7, Senior 8+ years); Context (optional) (e.g. we can mentor up to 4 juniors per senior)
@@ -1036,7 +1037,7 @@ Junior or experienced for [Planned hires] [Role] in [Location]? Show the pool by
 
 - **id:** `planning-headcount-to-hires`
 - **What you get:** From today's and target headcount per role, the hires you actually need (growth plus backfill for attrition), a first Green/Amber/Red check of each line against its talent pool and hiring difficulty, the base-pay cost at market median, and plan lines ready to paste into a stress test.
-- **Use it when:** When finance or a business leader gives you headcount targets ("customer service flat at 120, data analysts from 40 to 55") and you must turn them into a hiring number before anyone can test it. Use "Stress-test our hiring plan" once you already have hires and budgets per line, and "Best, base and worst hiring cases" to see how far each line can stretch.
+- **Use it when:** Finance or a business leader gives you headcount targets ("customer service flat at 120, data analysts from 40 to 55") and you must turn them into a hiring number before anyone can test it. Use "Stress-test our hiring plan" once you already have hires and budgets per line, and "Best, base and worst hiring cases" to see how far each line can stretch.
 - **Best for:** Workforce Planner & People Analytics, HR Business Partner, Talent Acquisition Leader
 - **Time:** 4–6 min
 - **Inputs:** Headcount plan (e.g. Data Analyst | Minneapolis | 40 | 55 | 12%; Customer Service Representative | Minneapolis | 120 | 120 | 30%; Data Engineer | Bengaluru | 20 | 45); Timeframe (e.g. 12 months); Our company website (optional) (e.g. contosoretail.com); Context (optional) (e.g. customer service target may fall 10% if the new self-service channel launches)
@@ -1054,7 +1055,7 @@ INPUTS (edit these)
 
 STEPS
 1. Resolve every role and location; say which names were used. First pass: 4 lines, up to 2 locations.
-2. Attrition: use mine. Lines without it: if I gave our website, find our company (not ours, a subsidiary or a fuzzy match: retry once by name, show both, ask me) and use its company-wide exit rate from Draup's talent-flow data, labelled "Draup proxy"; else backfill is "not calculated". A proxy above 25% a year (editable default) or driven by a spin-off, sale or layoff wave is likely distorted: show it, don't use it, ask me.
+2. Attrition: use mine. Lines without it: if I gave our website, find our company (not ours, a subsidiary or a loose name match: retry once by name, show both, ask me) and use its company-wide exit rate from Draup's talent-flow data, labelled "Draup proxy"; else backfill is "not calculated". A proxy above 25% a year (editable default) or driven by a spin-off, sale or layoff wave is likely distorted: show it, don't use it, ask me.
 3. Per line: backfill = average of today and target × attrition × months ÷ 12. Total = (target − today) + backfill, rounded up, never below 0 (on a shrinking line leavers absorb the cut first).
 4. Per location, one lookup per measure for its roles: talent size, difficulty with drivers, base pay.
 5. Rate each line (editable defaults; first match wins): Red = over 5% of pool or Very High difficulty; Amber = over 2% of pool or High difficulty; Green = everything else. Scale pool cut-offs by months ÷ 12 (18 months: ×1.5) and say so. A missing measure: rate on the rest, adding "(difficulty not checked)" or similar. No hires: "No hiring".
@@ -1089,7 +1090,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-Turn my [Headcount plan: role | location | today | target | attrition %] over [Timeframe] into hires (growth plus backfill), check each line against pool and difficulty, cost it at median base pay, and give paste-ready plan lines.
+Turn my [Headcount plan] (role | location | today | target | attrition %) over [Timeframe] into hires (growth plus backfill), check each line against pool and difficulty, cost it at median base pay, and give paste-ready plan lines.
 ```
 
 ### Follow-ups
@@ -1108,7 +1109,7 @@ Turn my [Headcount plan: role | location | today | target | attrition %] over [T
 ## Grow, hold or reshape our roles
 
 - **id:** `planning-grow-hold-reshape`
-- **What you get:** A Grow, Hold, Watch or Reshape call for up to 4 of your current roles in one location, built from 24 months of job postings, projected talent supply, Draup's digitisation label and base pay, with what to do about each role's backfills next year.
+- **What you get:** A Grow, Hold, Watch or Reshape call for up to 4 of your current roles in one location, built from 24 months of job postings, projected talent supply, Draup's automation label and base pay, with what to do about each role's backfills next year.
 - **Use it when:** At annual planning, when leaders ask which roles to keep backfilling, which to grow and which to redesign rather than replace. Use "Vet a backfill or new-hire request" for a single vacancy this week, "Automation exposure for a role mix" when you only need the automation picture, and "Map our shift to future roles" once you know which roles shrink and need a reskilling plan.
 - **Best for:** Workforce Planner & People Analytics, CHRO & HR Leadership, HR Business Partner
 - **Time:** 4–6 min
@@ -1128,7 +1129,7 @@ STEPS
 1. Resolve every role and the location; a common title may not be a Draup role: use the nearest and say so. First pass: 4 roles; offer the rest.
 2. One lookup for all roles: talent size (95% range, projected growth per year). One lookup: base pay (median, 10th–90th percentile, confidence, salaries).
 3. Per role, monthly job postings in the location for the 24 most recent complete months. Months arrive sorted by count: re-sort by date; a missing month is zero. Change = latest 12 months vs the 12 before. If the latest 12 months are under 5% of talent size, retry once by the role's common job titles, say which count you used and mark it "by title" (titles can pull in neighbouring roles). Under 30 postings in either window = trend "unknown".
-4. Per role, Draup's digitisation label (label only, matched ignoring capitals; missing = "not labelled"). Labels from least to most exposed: Digital Natives, Digitally Influenced, Digitally Disrupted, Highly Automated.
+4. Per role, Draup's automation label (label only, matched regardless of capital letters; missing = "not labelled"). Labels from least to most exposed: Digital Natives, Digitally Influenced, Digitally Disrupted, Highly Automated.
 5. Call each role (editable defaults; first match wins):
    - Unknown: trend unknown and not labelled.
    - Reshape: postings down 10% or more and labelled "Digitally Disrupted" or "Highly Automated".
@@ -1140,7 +1141,7 @@ STEPS
 OUTPUT
 - Bottom line: 2 sentences: which roles to grow and which to redesign, and why.
 - Recommended next step: one action (who, what, by when) and the data point behind it.
-- "Role calls": Role | Postings, last 12 months (change) | Digitisation label | Growth/yr (projected) | Call. Reshape and Watch first.
+- "Role calls": Role | Postings, last 12 months (change) | Automation label | Growth/yr (projected) | Call. Reshape and Watch first.
 - "Backfill stance": Role | Stance for next year | Why (one number).
 - Gaps: your attrition, automation roadmap, consultation obligations.
 - Detail: per role: talent size range, median base pay (10th–90th percentile, local, USD, confidence, salaries), postings by quarter.
@@ -1166,7 +1167,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-For [Current roles] in [Location], compare 24 months of job postings, projected supply growth, Draup's digitisation label and base pay, call each role Grow, Hold, Watch or Reshape, and say how to handle next year's backfills.
+For [Current roles] in [Location], compare 24 months of job postings, projected supply growth, Draup's automation label and base pay, call each role Grow, Hold, Watch or Reshape, and say how to handle next year's backfills.
 ```
 
 ### Follow-ups
@@ -1258,7 +1259,7 @@ Plan [Peak hires] for [Roles and locations]: the market's repeat peak months fro
 
 - **id:** `planning-plan-vs-rivals`
 - **What you get:** For up to 2 lines of your hiring plan, how your planned hires compare with the employers posting most for the same role and city, how fast up to 3 named rivals' postings are changing, and where you would be the most visible hirer in the market.
-- **Use it when:** When a hiring plan is close to final and leaders ask "will we stand out or get lost, and is anyone scaling faster than us?". Use "Who is hiring this role most" for a sourcing view of competing employers without your plan, and "Which rivals are growing in our city" for rivals' overall workforce growth from talent flow.
+- **Use it when:** A hiring plan is close to final and leaders ask "will we stand out or get lost, and is anyone scaling faster than us?". Use "Who is hiring this role most" for a sourcing view of competing employers without your plan, and "Which rivals are growing in our city" for rivals' overall workforce growth from talent flow.
 - **Best for:** Workforce Planner & People Analytics, Talent Acquisition Leader, CHRO & HR Leadership
 - **Time:** 2–4 min
 - **Inputs:** Hiring plan (e.g. Warehouse Associate | Columbus, Ohio | 300; Data Engineer | Dallas | 30); Rivals (e.g. lowes.com, bestbuy.com, walmart.com); Context (optional) (e.g. we are Contoso Retail; the Columbus hires are for a new distribution centre)
@@ -1274,7 +1275,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "we are Contoso Retail; the Columbus hires are for a new distribution centre"]
 
 STEPS
-1. Resolve every role and location. Find each rival by website; if the name returned is another organisation, a subsidiary or a fuzzy match, retry once by name, show both and ask me. First pass: 2 lines.
+1. Resolve every role and location. Find each rival by website; if the name returned is another organisation, a subsidiary or a loose name match, retry once by name, show both and ask me. First pass: 2 lines.
 2. Windows: window 2 = the 12 most recent complete months, window 1 = the 12 before.
 3. Per line, the top 15 employers posting for the role in the location in window 2, no job boards. Merge duplicates, flag likely staffing and IT-services or consulting firms by name (some carry no industry tag); the largest in-house poster is the market leader.
 4. Per line, the rivals' postings in one lookup per window, so rivals outside the top 15 still appear. A rival with no row has no matching postings: write 0 and say so.
@@ -1310,7 +1311,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-Compare my [Hiring plan: role | location | hires] with the top employers posting for each role and city, show how [Rivals]' postings changed over two 12-month windows, and flag where we'd be the most visible hirer.
+Compare my [Hiring plan] (role | location | hires) with the top employers posting for each role and city, show how [Rivals]' postings changed over two 12-month windows, and flag where we'd be the most visible hirer.
 ```
 
 ### Follow-ups
@@ -1333,7 +1334,7 @@ Compare my [Hiring plan: role | location | hires] with the top employers posting
 - **Use it when:** At annual or quarterly planning once the hiring plan is set, or when TA leadership has to justify more recruiters or contract support. Use "Stress-test our hiring plan" first to check whether each line is achievable at all, and "When to time our hiring waves" to shift hires into quieter months and flatten the peak.
 - **Best for:** Talent Acquisition Leader, Workforce Planner & People Analytics
 - **Time:** 4–6 min
-- **Inputs:** Hiring plan (e.g. Registered Nurse, Phoenix, 10/10/10/10; Pharmacy Technician, Tucson, 12/6/6/0; Data Analyst, Phoenix, 2/2/2/2); Recruiters today (optional) (e.g. Phoenix: 3 at 80%; Tucson: 1 at 50%); Hires per recruiter per quarter by band (e.g. Low 18, Moderate 12, High 8, Very High 5 (editable defaults)); Line overrides (optional) (e.g. Pharmacy Technician: 15 per quarter); Context (optional) (e.g. plan starts in January; one sourcer shared with another region)
+- **Inputs:** Hiring plan (e.g. Registered Nurse, Phoenix, 10/10/10/10; Pharmacy Technician, Tucson, 12/6/6/0; Data Analyst, Phoenix, 2/2/2/2); Recruiters today (optional) (e.g. Phoenix: 3 at 80%; Tucson: 1 at 50%); Hires per recruiter per quarter (e.g. Low 18, Moderate 12, High 8, Very High 5 (editable defaults)); Line overrides (optional) (e.g. Pharmacy Technician: 15 per quarter); Context (optional) (e.g. plan starts in January; one sourcer shared with another region)
 
 ### Detailed prompt
 
@@ -1409,7 +1410,7 @@ How many recruiters does [Hiring plan] need each quarter? Weight each line by hi
 
 - **id:** `planning-outplacement-map`
 - **What you get:** An outplacement map for up to 4 roles being cut in up to 2 cities: how many openings exist for each role now and whether demand is rising or falling, the in-house employers hiring it, adjacent roles worth pointing people to, and the local base-pay range, with a Tight/Workable/Absorbable outlook per role and city.
-- **Use it when:** When roles are being cut or a site is closing and HR needs an external job-market picture for the people affected: for outplacement providers, consultation packs or exit support. Use "Redeployment memo for roles at risk" to make the case for moving people internally first, and "Grow, hold or reshape our roles" to decide which roles shrink in the first place.
+- **Use it when:** Roles are being cut or a site is closing and HR needs an external job-market picture for the people affected: for outplacement providers, consultation packs or exit support. Use "Redeployment memo for roles at risk" to make the case for moving people internally first, and "Grow, hold or reshape our roles" to decide which roles shrink in the first place.
 - **Best for:** HR Business Partner, CHRO & HR Leadership, Workforce Planner & People Analytics
 - **Time:** 4–6 min
 - **Inputs:** Affected roles and people (e.g. Customer Service Representative: Dallas 120, Phoenix 40; Accounts Payable Administrator: Dallas 25); Cities (e.g. Dallas, Phoenix); Our company (optional) (e.g. contosoretail.com); Context (optional) (e.g. exits end of March; many bilingual staff)
@@ -1486,7 +1487,7 @@ For [Affected roles and people] in [Cities]: openings in the last 6 months and t
 
 - **id:** `planning-peer-work-mix-shift`
 - **What you get:** For you and up to two peers, how the balance between a growing group of job families (e.g. software and embedded engineering) and a legacy group (e.g. mechanical and manufacturing engineering) moved over 24 months, with spin-offs and acquisitions taken out, a label per company and your gap to the peer median.
-- **Use it when:** When leadership asks whether competitors are moving from old work to new work faster than you (hardware to software, branch to digital, field to remote service), or before setting a mix target in a strategic workforce plan. Use "How fast are peers growing this function?" to benchmark one job family's growth, "How a company's job mix is shifting" for every family at one company, and "Map our shift to future roles" to plan your own reskill-or-hire moves.
+- **Use it when:** Leadership asks whether competitors are moving from old work to new work faster than you (hardware to software, branch to digital, field to remote service), or before setting a mix target in a strategic workforce plan. Use "How fast are peers growing this function?" to benchmark one job family's growth, "How a company's job mix is shifting" for every family at one company, and "Map our shift to future roles" to plan your own reskill-or-hire moves.
 - **Best for:** HR Business Partner, Workforce Planner & People Analytics, CHRO & HR Leadership, L&D & Skills
 - **Time:** 4–6 min
 - **Inputs:** Companies (e.g. fabrikam.com, aptiv.com, borgwarner.com); Growing group (e.g. software and embedded engineering); Legacy group (e.g. mechanical design, automobile and manufacturing engineering); Country (optional) (e.g. United States of America)
@@ -1504,7 +1505,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "our plan moves 15% of engineering to software by 2028"]
 
 STEPS (first pass: 3 companies, about 12 lookups; then offer a fourth)
-1. Find each company by website; if the match is another organisation, a subsidiary or fuzzy, retry by name, show both and ask me. Use the parent. If ours isn't in Draup, compare the peers only.
+1. Find each company by website; if the match is another organisation, a subsidiary or a loose name match, retry by name, show both and ask me. Use the parent. If ours isn't in Draup, compare the peers only.
 2. Map each group to 1–4 of Draup's exact job-family names: list the job families Draup tracks at the first peer and search Draup's job-family names for the words in each group. Use the same names for every company and say which you used; a family in both groups is not allowed.
 3. For each company, pull the monthly count of people Draup tracks in the growing group over the 24 months ending about 3 months ago (one lookup), then the same for the legacy group (one lookup), with my country if given.
 4. Structural breaks: if either series moves 10% or more in a single month, treat it as a likely spin-off, divestiture or acquisition. Pull that company's top 5 destinations or sources by moves over the window to name it, and measure that company from the month after the break, saying so.
@@ -1541,7 +1542,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-For [our company] and up to 2 [peers]: people Draup tracks in [growing job families] vs [legacy job families] over 24 months, growing share start→end, spin-offs removed, label per company, our gap to the peer median.
+For [Companies] (ours first, then up to 2 peers): people Draup tracks in [Growing group] vs [Legacy group] over 24 months, growing share start→end, spin-offs removed, label per company, our gap to the peer median.
 ```
 
 ### Follow-ups
@@ -1562,7 +1563,7 @@ For [our company] and up to 2 [peers]: people Draup tracks in [growing job famil
 
 - **id:** `planning-three-year-gap`
 - **What you get:** For up to 8 role-location lines of a multi-year plan, each line's planned hires against today's talent pool and against the new talent Draup projects the pool will add each year, with hiring difficulty, a Red/Amber/Green gap rating and one lever per stretched line.
-- **Use it when:** When you build a two- or three-year strategic workforce plan (for example sizing the cyber and data talent gap for 2027–2029) and need to know which lines outrun the market over the whole horizon, not just next year. Use "Stress-test our hiring plan" for a 12-month plan with budgets, "Best, base and worst hiring cases" to test volumes for one location, and "Turn a headcount target into hires" first if you only have headcount targets.
+- **Use it when:** You build a two- or three-year strategic workforce plan (for example sizing the cyber and data talent gap for 2027–2029) and need to know which lines outrun the market over the whole horizon, not just next year. Use "Stress-test our hiring plan" for a 12-month plan with budgets, "Best, base and worst hiring cases" to test volumes for one location, and "Turn a headcount target into hires" first if you only have headcount targets.
 - **Best for:** Workforce Planner & People Analytics, CHRO & HR Leadership, HR Business Partner
 - **Time:** 4–6 min
 - **Inputs:** Plan lines (e.g. Data Engineer | London | 25 | 30 | 35; Cyber Security Analyst | Krakow | 20 | 20 | 20); Plan years (e.g. 2027–2029); Context (optional) (e.g. hires include backfill; Krakow is our lower-cost hub)
@@ -1616,7 +1617,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-For my plan [Role | Location | hires per year] over [Plan years]: each line's 3-year share of the talent pool, share of projected new supply per year and hiring difficulty; rate Red/Amber/Green with one lever each.
+For my plan [Plan lines] (role | location | hires per year) over [Plan years]: each line's 3-year share of the talent pool, share of projected new supply per year and hiring difficulty; rate Red/Amber/Green with one lever each.
 ```
 
 ### Follow-ups
@@ -1655,7 +1656,7 @@ INPUTS (edit these)
 
 STEPS
 1. Resolve roles and locations to Draup's names (nearest role for a common title; say so). First pass: up to 3 lines in up to 2 locations; offer the rest.
-2. Find each company by website; if the match is another organisation, a subsidiary or fuzzy, retry once by name, show both and ask me.
+2. Find each company by website; if the match is another organisation, a subsidiary or a loose name match, retry once by name, show both and ask me.
 3. Per location, one lookup for all its roles: talent size (95% range, projected growth per year). Per location, one lookup for all its roles: base pay (median, 10th–90th percentile, confidence, salaries).
 4. Per line, monthly postings in its location for the 24 most recent complete months; re-sort by date; a missing month is zero. Window A = latest 12 months, B = the 12 before; change in %.
 5. Exit rates: if I named a function, list the job families Draup tracks at our company and pick the matching ones; say which. For our company, pull Draup's exit rate over the 12 months ending about 3 months ago, once for the function (all its families together) and once company-wide; for the peer, pull the company-wide rate and offer its function rate as a follow-up. Tracked base = exits ÷ exit rate × 100.
@@ -1690,7 +1691,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-For [Role | Location lines], give model-ready assumptions: talent pool and projected growth, postings this 12 months vs last, median base pay with range, and exit rates at [our company] (for [Function] and company-wide) and [peer].
+For [Role-location lines], give model-ready assumptions: talent pool and projected growth, postings this 12 months vs last, median base pay with range, and exit rates at [Our company website] (for [Function for exit rates] and company-wide) and [Peer website].
 ```
 
 ### Follow-ups
@@ -1710,7 +1711,7 @@ For [Role | Location lines], give model-ready assumptions: talent pool and proje
 
 - **id:** `planning-freeze-exemptions`
 - **What you get:** An Exempt, Exempt critical vacancies only or Pause call for up to 6 roles under a hiring freeze, based on how much market demand presses on each talent pool, hiring difficulty and the postings trend, with the in-house employers that would take the candidates and the base-pay cost of the exemptions.
-- **Use it when:** When the executive committee announces a hiring freeze or cost programme and HR must say which roles cannot wait without becoming much harder to refill later. Use "Grow, hold or reshape our roles" for the structural, annual decision on which roles to keep backfilling, and "Critical-role risk register" for a full risk score per role with your own bench and attrition.
+- **Use it when:** The executive committee announces a hiring freeze or cost programme and HR must say which roles cannot wait without becoming much harder to refill later. Use "Grow, hold or reshape our roles" for the structural, annual decision on which roles to keep backfilling, and "Critical-role risk register" for a full risk score per role with your own bench and attrition.
 - **Best for:** CHRO & HR Leadership, Workforce Planner & People Analytics, HR Business Partner, Talent Acquisition Leader
 - **Time:** 4–6 min
 - **Inputs:** Roles under the freeze (e.g. Actuarial Analyst, Claims Adjuster, Data Scientist, Customer Service Representative); Location (e.g. United States of America); Our open roles (optional) (e.g. Actuarial Analyst 12, Claims Adjuster 40); Context (optional) (e.g. six-month external freeze from January)
@@ -1770,7 +1771,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-For [Roles] in [Location], compare 12 months of postings with each talent pool, hiring difficulty and the postings trend against the whole market, and call each role Exempt, Exempt critical vacancies only or Pause, with the exemptions' base-pay cost.
+For [Roles under the freeze] in [Location], compare 12 months of postings with each talent pool, hiring difficulty and the postings trend against the whole market, and call each role Exempt, Exempt critical vacancies only or Pause, with the exemptions' base-pay cost.
 ```
 
 ### Follow-ups
@@ -1785,13 +1786,13 @@ For [Roles] in [Location], compare 12 months of postings with each talent pool, 
 - Run it before the freeze list is fixed: an exemption argued with market data in week one is easier than a reversal three months later.
 - Large countries often give similar difficulty scores across roles; market pressure and the trend usually separate them better.
 - Pair each Exempt call with your own time to fill and vacancy cost; the market shows how hard refilling will be, only your data shows what waiting costs.
-- Revisit Pause calls monthly: a role that turns Cooling now into rising postings may need to come off the freeze list.
+- Revisit Pause calls monthly: a paused role whose postings start rising again may need to come off the freeze list.
 
 ## Experience mix of a role at peers
 
 - **id:** `planning-peer-experience-mix`
 - **What you get:** For one role, how peers' people split by years of experience and by time at their current employer, set against the whole market in your country, with a shape verdict per company you can use to design your own pyramid.
-- **Use it when:** When you design or defend the target seniority mix for a critical role (for example whether your data engineering population is too junior or too senior) and want evidence from named peers, not just the market. Use "Junior, mid and senior availability" for the market's mix alone, "Career stages peers hire into a function" to see how peers hire rather than how they are shaped today, and "Hire junior and train, or experienced?" to cost a mix for one location.
+- **Use it when:** You design or defend the target seniority mix for a critical role (for example whether your data engineering population is too junior or too senior) and want evidence from named peers, not just the market. Use "Junior, mid and senior availability" for the market's mix alone, "Career stages peers hire into a function" to see how peers hire rather than how they are shaped today, and "Hire junior and train, or experienced?" to cost a mix for one location.
 - **Best for:** Workforce Planner & People Analytics, HR Business Partner, CHRO & HR Leadership
 - **Time:** 4–6 min
 - **Inputs:** Role (e.g. Data Engineer); Peers (e.g. bankofamerica.com, wellsfargo.com); Our company (optional) (e.g. woodgrovebank.com — skip if you ran the start-here prompt); Market baseline (e.g. United States of America); Our own mix (optional) (e.g. 0–5 yrs 30%, 6–14 yrs 50%, 15+ yrs 20%; median tenure 4 yrs); Context (optional) (e.g. redesigning our data engineering pyramid)
@@ -1810,7 +1811,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "redesigning our data engineering pyramid"]
 
 STEPS
-1. Find each company by website; if the name returned is a different organisation, a subsidiary or a fuzzy match, retry once by name, show both and ask me. First pass: 3 companies; offer the rest. Resolve the country.
+1. Find each company by website; if the name returned is a different organisation, a subsidiary or a loose name match, retry once by name, show both and ask me. First pass: 3 companies; offer the rest. Resolve the country.
 2. Title check: pull the current job titles that match the role at the first company. Titles match on words, not the exact phrase: list any of the top 30 that are clearly a different job (e.g. "data protection engineer", "data center engineer"). If they add up to more than 5% of the count (editable default), exclude those phrases in every later lookup and say which.
 3. For each company and for the market (the role in the country): the spread of total years of experience with its median, and the spread of years at the current employer with its median.
 4. Group experience into 0–5, 6–14 and 15+ years (Draup's top value means 20 or more). Group tenure into under 3 years, 3–4 and 5+. Shares use each lookup's own total; the Profiles column shows the experience lookup's total.
@@ -1845,7 +1846,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-For [Role] at [Peers] versus the [Country] market: share of people with 0–5, 6–14 and 15+ years' experience, median experience and time at current employer, and a shape verdict per company.
+For [Role] at [Peers] versus the [Market baseline] market: share of people with 0–5, 6–14 and 15+ years' experience, median experience and time at current employer, and a shape verdict per company.
 ```
 
 ### Follow-ups
@@ -1865,7 +1866,7 @@ For [Role] at [Peers] versus the [Country] market: share of people with 0–5, 6
 
 - **id:** `planning-peer-hiring-stage`
 - **What you get:** For one function, the share of each peer's hires over the latest tracked year that were early career, mid career or senior, against the share of their current workforce in each stage, with net change by stage, graduate-intake months and a build-or-buy verdict per company.
-- **Use it when:** When you set the early-careers versus experienced-hire split of a multi-year plan and leadership asks what peers do. Use "Experience mix of a role at peers" to see how a peer's population is shaped today, "Hire junior and train, or experienced?" for the market cost of a mix in one location, and "Which career stage we lose to rivals" for exits to rivals by stage.
+- **Use it when:** You set the early-careers versus experienced-hire split of a multi-year plan and leadership asks what peers do. Use "Experience mix of a role at peers" to see how a peer's population is shaped today, "Hire junior and train, or experienced?" for the market cost of a mix in one location, and "Which career stage we lose to rivals" for exits to rivals by stage.
 - **Best for:** Workforce Planner & People Analytics, CHRO & HR Leadership, HR Business Partner, L&D & Skills
 - **Time:** 4–6 min
 - **Inputs:** Our company (e.g. woodgrovebank.com — skip if you ran the start-here prompt); Peers (e.g. bankofamerica.com, wellsfargo.com); Function (e.g. technology: software engineering, tech management and systems); Career-stage bands (optional) (e.g. early = 0–4 years, senior = 15+ years); Our hiring mix (optional) (e.g. 18% of last year's tech hires were early career); Context (optional) (e.g. setting the early-careers share of our tech plan)
@@ -1884,7 +1885,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "setting the early-careers share of our tech plan"]
 
 STEPS
-1. Find each company by website; if the name returned is a different organisation, a subsidiary or a fuzzy match, retry once by name, show both and ask me. First pass: us plus 2 peers (about 19 short lookups; say so before starting). Note reported headcount, and pull each company's tracked people in the last month of the window with no family or experience filter: that is the coverage numerator.
+1. Find each company by website; if the name returned is a different organisation, a subsidiary or a loose name match, retry once by name, show both and ask me. First pass: us plus 2 peers (about 19 short lookups; say so before starting). Note reported headcount, and pull each company's tracked people in the last month of the window with no family or experience filter: that is the coverage numerator.
 2. Job families: list the 15 job families Draup tracks most at our company and pick those that make up the function; say which. Never pick families by name search: it returns Draup's general list, which may hold nobody here. Use the same set for every company; if a peer shows no tracked people in it, show that peer's top 15 and ask me.
 3. Per company, three month-by-month talent-flow lookups for the family set over the default window (12 months ending about 3 months ago): all experience, early band only, senior band only. Mid = all minus early minus senior.
 4. Per company and band: hires, exits and net, and tracked workforce in the last month. Early share of hires = early hires ÷ all hires; early share of workforce = early workforce ÷ all workforce; same for senior. Build ratio = early share of hires ÷ early share of workforce.
@@ -1918,7 +1919,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-For [Function] at [our company] and [Peers]: share of hires in the latest tracked year that were early career (0–4 yrs) and senior (15+) versus their share of the workforce, net change by stage, intake months and a build-or-buy verdict.
+For [Function] at [Our company] and [Peers]: share of hires in the latest tracked year that were early career (0–4 yrs) and senior (15+) versus their share of the workforce, net change by stage, intake months and a build-or-buy verdict.
 ```
 
 ### Follow-ups
@@ -2074,7 +2075,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-For a [backfill or new] [Role] request in [Location], compare it with [alternative roles] and [alternative site] on postings trend, difficulty, talent pool and base pay, and recommend Backfill, Reshape, Move, Borrow or Hold.
+For a [Request type] [Requested role] request in [Location], compare it with [Alternative roles] and [Alternative site] on postings trend, difficulty, talent pool and base pay, and recommend Backfill, Reshape, Move, Borrow or Hold.
 ```
 
 ### Follow-ups
@@ -2160,7 +2161,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-For [up to 3 key positions] in [Place], size the experienced outside pool ([12]+ years), difficulty, leader pay, tenure and who is recruiting that layer, then set it against my [internal bench] for a succession-cover verdict.
+For [Key positions] (up to 3) in [Place], size the experienced outside pool ([Minimum experience], default 12+ years), difficulty, leader pay, tenure and who is recruiting that layer, then set it against my [Internal bench] for a succession-cover verdict.
 ```
 
 ### Follow-ups
@@ -2181,7 +2182,7 @@ For [up to 3 key positions] in [Place], size the experienced outside pool ([12]+
 
 - **id:** `planning-peer-location-mix`
 - **What you get:** For you and up to two peers, what share of one function's people sits in each lower-cost country you test, how that share moved over 24 months, where each company hired the function last year, and your gap to the peer median.
-- **Use it when:** When you set the location mix in a multi-year workforce plan (for example how much of technology should sit in India or Poland by 2029) and leadership asks what comparable companies do. Use "Where a company's people are, by country" for every function at one company, "Is a company moving work offshore?" to test one peer's offshoring with news and postings, and "How fast are peers growing this function?" for how fast a function grows rather than where it sits.
+- **Use it when:** You set the location mix in a multi-year workforce plan (for example how much of technology should sit in India or Poland by 2029) and leadership asks what comparable companies do. Use "Where a company's people are, by country" for every function at one company, "Is a company moving work offshore?" to test one peer's offshoring with news and postings, and "How fast are peers growing this function?" for how fast a function grows rather than where it sits.
 - **Best for:** Workforce Planner & People Analytics, Location Strategy & GCC, CHRO & HR Leadership, HR Business Partner
 - **Time:** 4–6 min
 - **Inputs:** Our company website (e.g. woodgrovebank.com — skip if you ran the start-here prompt); Peers (e.g. hsbc.com, sc.com); Function (e.g. technology (software development and technology management)); Countries to test (e.g. India, Poland); Our target (optional) (e.g. 60% of technology in India and Poland by 2029); Context (optional) (e.g. our HR system shows 38% of technology staff in India today)
@@ -2200,7 +2201,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "38% of our technology staff are in India"]
 
 STEPS (first pass: 3 companies × 1 country or 2 × 2, about 13 lookups; then offer the rest)
-1. Find each company by website; if the match is another organisation, a subsidiary or fuzzy, retry by name, show both and ask me. Use the parent; if ours isn't in Draup, compare the peers with my target.
+1. Find each company by website; if the match is another organisation, a subsidiary or a loose name match, retry by name, show both and ask me. Use the parent; if ours isn't in Draup, compare the peers with my target.
 2. Map the function to 1–3 exact job-family names: list the families Draup tracks at the first peer and search family names for the function's words (e.g. technology → Software Developers, Software & Technology Management). Use the same set everywhere; say which.
 3. Per company: people Draup tracks in the function worldwide, monthly, over the 24 months ending about 3 months ago (one lookup); then the same per tested country (one lookup each). Share = country ÷ worldwide, same month, at start and end; change in points.
 4. Per company: the function's hires by metro in the latest 12 months, all metros up to 100 (one lookup; if more exist, say so). Group metros by country (the last part of each name); hires share = the country's hires ÷ all hires returned.
@@ -2233,7 +2234,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-For [our company] and up to two peers [websites], show what share of the [function] workforce sits in [countries] now vs 24 months ago, where each hired it last year, and our gap to the peer median.
+For [Our company website] and [Peers], show what share of the [Function] workforce sits in [Countries to test] now vs 24 months ago, where each hired it last year, and our gap to the peer median.
 ```
 
 ### Follow-ups
@@ -2310,7 +2311,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-Compare my last workforce-plan assumptions [paste lines: role, location, pool, growth, postings, median pay, date] with Draup today: which supply, growth, demand or pay figures moved enough to reopen a plan line?
+Compare my last workforce-plan assumptions [Last assumptions] (role, location, pool, growth, postings, median pay, date) with Draup today: which supply, growth, demand or pay figures moved enough to reopen a plan line?
 ```
 
 ### Follow-ups

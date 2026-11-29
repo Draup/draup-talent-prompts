@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Quote a placement fee from market pay
 
@@ -8,7 +8,7 @@
 |---|---|---|---|---|
 | You're a staffing, search or RPO firm quoting fees on a new client brief, or checking whether a client's salary budget will support the fee you expect. Use "Recommend an offer range for a req" for offer points on the same reqs (up to 5), "Contract rates for a role" for contract and temp rates, and "Which of these roles pays more" for a plain pay comparison. | Recruiter & Sourcer, Talent Acquisition Leader, Staffing & RPO Firms | Staffing & RPO firms | 2–4 min | Pay & rewards |
 
-**Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
+**Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Set up your staffing or RPO desk](../../prompts/00-start-here/agency-desk.md) once in the chat so your desks, the roles you place, your clients and your markets fill in automatically.
 
 ## 1. Fill in
 
@@ -17,13 +17,13 @@
 | `[Roles]` | Accountant 8 years, Accounting Controller, Financial Analyst 8 years |
 | `[Place]` | Dallas |
 | `[Fee rate]` | 20% of first-year base |
-| `[Client's base budget (optional)]` | Financial Analyst USD 105,000; Accounting Controller USD 135,000 |
-| `[Minimum fee (optional)]` | USD 15,000 |
-| `[Context (optional)]` | retained search for a mid-size manufacturer |
+| `[Client's base budget]` | Optional: Financial Analyst USD 105,000; Accounting Controller USD 135,000 |
+| `[Minimum fee]` | Optional: USD 15,000 |
+| `[Context]` | Optional: retained search for a mid-size manufacturer |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my staffing-firm pricing analyst. Use Draup for Talent for every fact.
@@ -78,7 +78,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-Placement-fee estimates for up to 5 [Roles, with years] in [Place] at [Fee rate] of base: Draup's market base, expected and low-to-high fee, confidence per role, and a check of [Client's base budget]. Base pay only.
+Placement-fee estimates for up to 5 [Roles] (with years where known) in [Place] at [Fee rate] of base: Draup's market base, expected and low-to-high fee, confidence per role, and a check of [Client's base budget]. Base pay only.
 ```
 
 </details>
@@ -114,17 +114,10 @@ Run "Recommend an offer range for a req" for these roles so the client sees offe
 - [Recommend an offer range for a req](../../prompts/03-pay-benchmarks/offer-range.md): Floor, target and stretch base pay for one req or up to 5 at once, built from Draup's pay benchmark, the experience-band median and hiring difficulty, with a flag per req showing which offer needs approval first, and the risk at each point plus manager talking points when there is one req.
 - [Contract rates for a role](../../prompts/03-pay-benchmarks/contract-rates.md): Where the hourly or daily rates in contract job postings sit for one role and place, set against the employee base-pay equivalent from Draup's benchmark, and where your own contract rate falls.
 - [Price a hard-to-fill search](../../prompts/02-hiring-difficulty/search-pricing.md): A data-backed case for retained, exclusive or contingent terms on one hard search: difficulty score and drivers, pool, postings pressure, rival recruiters already posting, the experience bar, and your fee at three points of the base-pay range.
-- [Which roles should our desk specialise in?](../../prompts/06-hiring-demand/desk-niche.md): An Enter / Defend / Avoid call for up to 4 candidate roles in one territory, scored on posting volume and growth, how much of the market already runs through agencies, hiring difficulty (fee potential) and median base pay (fee size), with the rival agencies already working each Enter role.
+- [Which roles should our desk specialise in?](../../prompts/06-hiring-demand/desk-niche.md): An Enter / Defend / Avoid call for up to 4 candidate roles in one market, scored on posting volume and growth, how much of the market already runs through agencies, hiring difficulty (fee potential) and median base pay (fee size), with the rival agencies already working each Enter role.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_base_pay_compare_roles_v3`
-
-Status: **tested live**. Prompt id: `pay-placement-fee`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Pay benchmarks](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Pay benchmarks](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

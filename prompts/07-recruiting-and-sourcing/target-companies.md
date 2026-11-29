@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Target companies to source from
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| You have a new req and need to know which companies to search first. Use "Feeder companies behind a role" instead when you want the employers that trained today's people (one step back), "Who is hiring this role most" when you care about who competes with you for the same candidates, and "Where people with a skill stack work" when the job title is too generic to search on. Use "Industry peers hiring my role, by hub" when you recruit within one industry (e.g. fintech) and want your industry peers and recruit-from industries per city, since this list cannot be filtered by industry. Use "Find a specialty inside a broad role" when the job is a specialty Draup files under a broader role (e.g. ICU nurse under Registered Nurse). | Recruiter & Sourcer, Talent Acquisition Leader | Everyone | 2–4 min | Talent pool profiles, Hiring demand |
+| You have a new req and need to know which companies to search first. Use "Feeder companies behind a role" instead when you want the employers that trained today's people (one step back), "Who is hiring this role most" when you care about who competes with you for the same candidates, and "Where people with a skill stack work" when the job title is too generic to search on. Use "Industry peers hiring my role, by hub" when you recruit within one industry (e.g. fintech) and want your industry peers and recruit-from industries per city, since this list cannot be filtered by industry. Use "Find a specialty inside a broad role" when the job is a specialty Draup files under a broader role (e.g. ICU nurse under Registered Nurse). | Recruiter & Sourcer, Talent Acquisition Leader, Staffing & RPO Firms | Everyone | 2–4 min | Talent pool profiles, Hiring demand |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -16,12 +16,13 @@
 |---|---|
 | `[Role]` | Data Engineer |
 | `[City]` | Hyderabad |
-| `[Experience band (optional)]` | 5–10 years |
-| `[Exclude (optional)]` | Northwind Health and its sister companies |
+| `[Experience band]` | Optional: 5–10 years |
+| `[Exclude]` | Optional: Northwind Health and its sister companies |
+| `[Context]` | Optional: we can't hire from our top 3 clients |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my sourcing researcher. Use Draup for Talent for every fact.
@@ -107,15 +108,8 @@ Build a Boolean string that targets people at the five Start here companies.
 - [Who is hiring this role most](../../prompts/06-hiring-demand/top-hirers.md): A ranked list of the employers posting most for one role in one market, split into companies hiring for themselves, IT-services and consulting firms, and staffing firms, with each one's share of postings, change on the previous window and a New / Ramping / Steady / Slowing label.
 - [Why is this role hard to hire?](../../prompts/02-hiring-difficulty/why-hard.md): A diagnosis for one role in one place: Draup's score and band, each driver explained with evidence (pool, growth, posting trend, competing employers, experience profile, pay versus national) and a lever for each.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_account_id`, `visualize_account`, `talent_demand_top_companies_v3`, `get_account_details_v3`
-
-Status: **tested live**. Prompt id: `sourcing-target-companies`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Recruiting and sourcing](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Recruiting and sourcing](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

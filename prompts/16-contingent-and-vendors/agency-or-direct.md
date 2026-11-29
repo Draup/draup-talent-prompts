@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Agency or direct for this role?
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| When a hiring manager asks for an agency, at quarterly agency-budget planning, or when a req has stalled. Use "How much hiring runs through agencies" to compare agency share across several roles or markets without a call per req, "Contract or full-time for this role?" when the question is contract versus permanent, and "Price a hard-to-fill search" if you are the agency setting terms with a client. | Talent Acquisition Leader, Workforce Planner & People Analytics | In-house HR & TA | 4–6 min | Hiring difficulty, Talent supply, Hiring demand, Pay & rewards |
+| A hiring manager asks for an agency, at quarterly agency-budget planning, or when a req has stalled. Use "How much hiring runs through agencies" to compare agency share across several roles or markets without a call per req, "Contract or full-time for this role?" when the question is contract versus permanent, and "Price a hard-to-fill search" if you are the agency setting terms with a client. | Talent Acquisition Leader, Workforce Planner & People Analytics | In-house HR & TA | 4–6 min | Hiring difficulty, Talent supply, Hiring demand, Pay & rewards |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -17,13 +17,13 @@
 | `[Reqs]` | Site Reliability Engineer, senior individual contributor, 2 openings; Payroll Analyst, individual contributor, 1; Director of Engineering, director, 1 |
 | `[Place]` | Atlanta |
 | `[Agency fee]` | 20% of first-year base |
-| `[Retained fee (optional)]` | 30% |
-| `[Days open (optional)]` | Site Reliability Engineer 75 days |
-| `[Context (optional)]` | agency budget cut next year |
+| `[Retained fee]` | Optional: 30% |
+| `[Days open]` | Optional: Site Reliability Engineer 75 days |
+| `[Context]` | Optional: agency budget cut next year |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my talent-acquisition sourcing strategist. Use Draup for Talent for every fact.
@@ -117,15 +117,8 @@ Run the same call for our remaining reqs: [Role 4], [Role 5], [Role 6].
 - [How much hiring runs through agencies](../../prompts/06-hiring-demand/agency-share.md): The share of postings placed by staffing and recruitment firms for up to 4 roles in one market (or one role in up to 4 markets), this year vs last, with the agencies behind it, untagged posters that look like agencies and, optionally, each rival agency's trend and key clients.
 - [Contract or full-time for this role?](../../prompts/09-workforce-planning/contract-or-fulltime.md): A recommended contract/permanent split for a fixed headcount, based on how the market posts the role (contract vs permanent), which firms supply contractors, the vendors you already use for that work, and permanent base pay as the comparison point.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `talent_dashboard_talent_hdi_analyze_roles`, `get_talent_size_compare_roles_v3`, `get_base_pay_compare_roles_v3`, `talent_demand_visualize_verticals_v3`, `talent_demand_top_companies_v3`
-
-Status: **tested live**. Prompt id: `vendors-agency-or-direct`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Contingent workforce and vendors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Contingent workforce and vendors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

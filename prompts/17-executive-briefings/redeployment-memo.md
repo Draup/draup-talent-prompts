@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Redeployment memo for roles at risk
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| When the business plans to automate, offshore or cut a role (branch tellers, claims processing, data entry) and HR wants leadership to back redeployment before exits. Use "Destination roles for an exposed role" to rank destinations by shared skills, and "Reskilling path between two roles" for the learning plan once a destination is chosen; use "Workforce reduction brief for the board" when the board must approve the reduction itself. | CHRO & HR Leadership, HR Business Partner, L&D & Skills, Workforce Planner & People Analytics | In-house HR & TA | 4–6 min | Roles & skills, Hiring demand, News signals |
+| The business plans to automate, offshore or cut a role (branch tellers, claims processing, data entry) and HR wants leadership to back redeployment before exits. Use "Destination roles for an exposed role" to rank destinations by shared skills, and "Reskilling path between two roles" for the learning plan once a destination is chosen; use "Workforce reduction brief for the board" when the board must approve the reduction itself. | CHRO & HR Leadership, HR Business Partner, L&D & Skills, Workforce Planner & People Analytics | In-house HR & TA | 4–6 min | Roles & skills, Hiring demand, News signals |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -18,12 +18,12 @@
 | `[Headcount affected]` | 180 across 40 branches |
 | `[Country]` | United States of America |
 | `[Industry]` | Banking & Financial Services |
-| `[Candidate destinations (optional)]` | Banking Associate, Retail Banking Specialist |
-| `[Context (optional)]` | branch automation completes in 9 months |
+| `[Candidate destinations]` | Optional: Banking Associate, Retail Banking Specialist |
+| `[Context]` | Optional: branch automation completes in 9 months |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my workforce-transition adviser writing a redeploy-first memo for the executive team. Use Draup for Talent for every fact.
@@ -116,15 +116,8 @@ Draft the two-paragraph note to affected employees' managers explaining the rede
 - [Destination roles for an exposed role](../../prompts/08-skills-and-roles/exposed-role-destinations.md): For one role Draup labels as highly exposed to automation, up to 3 less exposed destination roles ranked by how much of their posted skill set your people already share, with the bridge skills for the top two.
 - [Reskilling path between two roles](../../prompts/08-skills-and-roles/reskilling-path.md): The skill gap from a current role to a target role, built from job postings: the shared foundation, the skills to learn in waves, possible stepping-stone roles, and pay and talent-pool context for build vs buy.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `role_description_v3`, `talent_demand_visualize_job_post_ym`, `talent_demand_top_companies_v3`, `build_news_filters_v3`, `get_signal_news_v3`
-
-Status: **tested live**. Prompt id: `exec-redeployment-memo`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Executive briefings](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Executive briefings](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

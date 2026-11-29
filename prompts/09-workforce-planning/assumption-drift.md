@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Which plan assumptions moved this quarter?
 
@@ -15,12 +15,12 @@
 | Placeholder | Example |
 |---|---|
 | `[Last assumptions]` | Machine Learning Engineer \| Bengaluru \| 6,900 (6,540–7,260) \| 8.2%/yr \| 2,400 \| INR 2,600,000 \| 30 Aug 2026 |
-| `[Plan lines that depend on them (optional)]` | Bengaluru ML: 60 hires in 2027, budget at median |
-| `[Context (optional)]` | the re-forecast goes to finance on 15 December |
+| `[Plan lines that depend on them]` | Optional: Bengaluru ML: 60 hires in 2027, budget at median |
+| `[Context]` | Optional: the re-forecast goes to finance on 15 December |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my workforce-planning analyst running the quarterly re-forecast. Use Draup for Talent for every fact.
@@ -71,7 +71,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-Compare my last workforce-plan assumptions [paste lines: role, location, pool, growth, postings, median pay, date] with Draup today: which supply, growth, demand or pay figures moved enough to reopen a plan line?
+Compare my last workforce-plan assumptions [Last assumptions] (role, location, pool, growth, postings, median pay, date) with Draup today: which supply, growth, demand or pay figures moved enough to reopen a plan line?
 ```
 
 </details>
@@ -110,15 +110,8 @@ Write a 150-word re-forecast note for finance listing what changed and why.
 - [Market pay movement since our last review](../../prompts/03-pay-benchmarks/market-movement.md): How far Draup's current market medians sit from the figures you used last cycle, per role and place, with a verdict on each, the midpoint each range needs to hold its position, and a clear warning where the comparison isn't like for like.
 - [Three-year talent gap for critical roles](../../prompts/09-workforce-planning/three-year-gap.md): For up to 8 role-location lines of a multi-year plan, each line's planned hires against today's talent pool and against the new talent Draup projects the pool will add each year, with hiring difficulty, a Red/Amber/Green gap rating and one lever per stretched line.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_talent_size_compare_roles_v3`, `get_base_pay_compare_roles_v3`, `talent_demand_visualize_job_post_ym`
-
-Status: **tested live**. Prompt id: `planning-assumption-drift`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Workforce planning](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Workforce planning](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

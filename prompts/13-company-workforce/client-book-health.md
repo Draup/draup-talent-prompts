@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Which of my clients are slowing?
 
@@ -8,7 +8,7 @@
 |---|---|---|---|---|
 | Monthly or before a revenue forecast, renewal round or account-planning day, across the clients you already recruit for. Use "Is a client bringing recruiting in-house?" to dig into one At-risk account, "Grow an existing client account" for the top Growing one, and "Hiring pace alerts for my watch-list" for all-function hiring at rivals or prospects. | Recruiter & Sourcer, Talent Acquisition Leader, Staffing & RPO Firms | Staffing & RPO firms | 4–6 min | Hiring demand, Company workforce, News signals |
 
-**Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
+**Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Set up your staffing or RPO desk](../../prompts/00-start-here/agency-desk.md) once in the chat so your desks, the roles you place, your clients and your markets fill in automatically.
 
 ## 1. Fill in
 
@@ -16,13 +16,13 @@
 |---|---|
 | `[Clients]` | northwindhealth.com, contosoretail.com, fabrikam.com |
 | `[Roles we place for them]` | Nursing desk: Registered Nurse, Licensed Practical Nurse; IT desk: java, data engineer, business analyst |
-| `[Territory (optional)]` | United States of America |
-| `[Share of our revenue (optional)]` | Northwind Health 30%, Contoso Retail 15% |
-| `[Context (optional)]` | two renewals due next quarter |
+| `[Territory]` | Optional: United States of America |
+| `[Share of our revenue]` | Optional: Northwind Health 30%, Contoso Retail 15% |
+| `[Context]` | Optional: two renewals due next quarter |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my account-management analyst at a staffing and RPO firm. Use Draup for Talent for every fact.
@@ -35,11 +35,11 @@ INPUTS (edit these)
 - Context (optional): [e.g. "two renewals next quarter"]
 
 STEPS (first pass: 6 clients, 1 desk, about 12 lookups; then offer the next desk)
-1. Find each client by website. If the name returned is a subsidiary, another organisation or a fuzzy match, retry once by name, show both and ask me. Merge regional brands and units of one group.
+1. Find each client by website. If the name returned is a subsidiary, another organisation or a loose name match, retry once by name, show both and ask me. Merge regional brands and units of one group.
 2. Per desk, use 2–4 title key words, not Draup role names (role names undercount at one employer); check the 10 most common matching titles at the client with the most postings for the desk (the first client if you can't tell yet) and drop words pulling in roles we don't place.
 3. Per desk, three lookups covering all its clients (territory applied): matching postings for the last 3 complete months, the 3 before, and the same 3 months a year earlier. Print the windows.
 4. Market baseline per desk: all matching postings in the territory, job boards excluded, latest and year-earlier windows (add every industry row, including the unassigned one). Market change = latest ÷ year-earlier − 1.
-5. News, last 90 days: one search naming all clients (if empty, retry once without filters). The search returns at most 20 items and large clients can crowd out small ones: list any client with no item as "no qualifying news found", and if that client is At risk or Slowing, run one search for it alone. Keep workforce items with a client as actor: cuts, freezes, closures or sales, in-house or automated work, new sites, mergers.
+5. News, last 90 days: one search naming all clients (if empty, retry once without filters). The search returns at most 20 items and large clients can crowd out small ones: list any client with no item as "no qualifying news found", and if that client is At risk or Slowing, run one search for it alone. Keep workforce items with a client as actor: cuts, freezes, closures or sales of a business, in-house or automated work, new sites, mergers.
 6. Per client: change vs prior 3 months, vs a year earlier, and the gap to the market change (points).
 7. Verdict, first match wins (editable defaults):
    - Thin = under 30 postings in both the latest and year-earlier windows: counts only. If most clients are Thin, say so in the Bottom line and offer to rerun with 6-month windows (last 6 complete months vs the same 6 a year earlier).
@@ -78,7 +78,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-For my clients [websites], compare postings for [roles we place] in the last 3 months with the prior 3, a year ago and the market; add 90 days of news; call each At risk, Slowing, Steady or Growing.
+For my clients [Clients], compare postings for [Roles we place for them] in the last 3 months with the prior 3, a year ago and the market; add 90 days of news; call each At risk, Slowing, Steady or Growing.
 ```
 
 </details>
@@ -121,15 +121,8 @@ Turn this into a half-page note for our leadership meeting. Check your Draup lic
 - [Hiring pace alerts for my watch-list](../../prompts/15-talent-signals/hiring-pace-alerts.md): For up to 6 companies: whether last month's job postings were unusually high or low against each company's own 12-month normal, the 3-month trend, which function is driving the change and any news that explains it.
 - [Client market pack for a business review](../../prompts/17-executive-briefings/client-qbr-pack.md): A client-ready one-pager for a staffing or RPO account lead: the client's hiring momentum this quarter vs last quarter and a year ago, its postings for the roles you place, who it loses talent to, and pay and hiring difficulty for those roles in its main location, with three talking points and one proposal.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `search_talent_entities_v3`, `talent_demand_visualize_job_title_v3`, `talent_demand_top_companies_v3`, `talent_demand_visualize_verticals_v3`, `get_signal_news_v3`
-
-Status: **tested live**. Prompt id: `company-client-book-health`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Company workforce](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Company workforce](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

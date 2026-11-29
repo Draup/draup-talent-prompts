@@ -1,6 +1,6 @@
 # Campus and early careers
 
-Universities, graduate output, entry-level demand and pay, and campus program plans.
+Universities, graduate output, entry-level demand and pay, and campus programme plans.
 
 ## Top universities for a field
 
@@ -56,7 +56,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-Which universities in [Place] produce the most graduates in [Field or role]? Rank the top [How many] by field graduates, with STEM graduates, research index and type, plus 3 campuses worth a second look.
+Which universities in [Place] produce the most graduates in [Field or role]? Rank the top [How many universities] by field graduates, with STEM graduates, research index and type, plus 3 campuses worth a second look.
 ```
 
 ### Follow-ups
@@ -165,7 +165,7 @@ INPUTS (edit these)
 - Role: [the graduate role, e.g. Data Analyst]
 - Cities: [2–4 metro areas, e.g. Chicago, Atlanta, Dallas-Fort Worth, Boston]
 - Job title for the feeder check: [the title juniors hold, e.g. data analyst; consulting firms often use "analyst" or "consultant"; add the local-language title, e.g. "konstruktor"]
-- Schools per city (optional): [5 (editable default)]
+- Schools per city (optional): [default 5]
 - Context (optional): [e.g. "12 campus events a year"]
 
 STEPS
@@ -208,7 +208,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-For [Role] across [Cities], tier universities into anchor, core and opportunistic using job-family graduates, where early-career [Job title]s studied, and each school's gender diversity index.
+For [Role] across [Cities], tier universities into anchor, core and opportunistic using job-family graduates, where early-career [Job title for the feeder check] profiles studied, and each school's gender diversity index.
 ```
 
 ### Follow-ups
@@ -303,7 +303,7 @@ Brief me on [University] in [City] for [Role]: graduates, field rank, research a
 - **Use it when:** You are deciding which cities to run campus drives in, or where a campus-led or graduate-heavy site could go. Use "Top universities for a field" instead when you have already picked the city and need its full campus list, "Compare cities for graduate hiring" when you already have 2–4 named cities (including cities in different countries), "Campus plan for a new hub" once the site is decided, and "Shortlist cities for a new hub" when you are hiring experienced people.
 - **Best for:** Location Strategy & GCC, Talent Acquisition Leader, DEI & Early Careers, Workforce Planner & People Analytics
 - **Time:** 4–6 min
-- **Inputs:** Field or role (e.g. computer science, or Software Development Engineer); Country (e.g. Poland); Entry role (optional) (e.g. Software Development Engineer); Entry-level band (optional) (e.g. 0–2 years required); Candidate cities (optional) (e.g. Krakow, Wroclaw); Context (optional) (e.g. 40 graduates a year)
+- **Inputs:** Field or role (e.g. computer science, or Software Development Engineer); Country (e.g. Poland); Entry role (optional) (e.g. Software Development Engineer); Entry-level band (optional) (e.g. 0–2 years required); Candidate cities (optional) (e.g. Kraków, Wrocław); Context (optional) (e.g. 40 graduates a year)
 
 ### Detailed prompt
 
@@ -315,7 +315,7 @@ INPUTS (edit these)
 - Country: [one country, e.g. Poland]
 - Entry role (optional): [the graduate job; default: the role above; if I gave only a field, ask me]
 - Entry-level band (optional): [default 0–2 years required]
-- Candidate cities (optional): [e.g. Krakow, Wroclaw]
+- Candidate cities (optional): [e.g. Kraków, Wrocław]
 - Context (optional): [e.g. "40 graduates a year"]
 
 STEPS
@@ -451,7 +451,7 @@ Compare [Cities] for hiring graduate [Role]s: field graduates, entry-level posti
 - **Use it when:** The cities are agreed and you must decide how many graduates each one takes. Use "Compare cities for graduate hiring" instead while you are still choosing the cities, and "Campus plan for a new hub" for the full plan in one city.
 - **Best for:** Workforce Planner & People Analytics, Talent Acquisition Leader, Location Strategy & GCC, DEI & Early Careers
 - **Time:** 2–4 min
-- **Inputs:** Total intake (e.g. 60); Cities (e.g. Wroclaw, Pune, Coimbatore); Role (e.g. Electrical Engineer); Degree major (optional) (e.g. Electrical and Electronics Engineering); Max share per city (optional) (e.g. 60%); Minimum cohort (optional) (e.g. 5 graduates per city); Context (optional) (e.g. Pune must take at least 20; Fabrikam Manufacturing already runs a site there)
+- **Inputs:** Total intake (e.g. 60); Cities (e.g. Wrocław, Pune, Coimbatore); Role (e.g. Electrical Engineer); Degree major (optional) (e.g. Electrical and Electronics Engineering); Max share per city (optional) (e.g. 60%); Minimum cohort (optional) (e.g. 5 graduates per city); Context (optional) (e.g. Pune must take at least 20; Fabrikam Manufacturing already runs a site there)
 
 ### Detailed prompt
 
@@ -460,7 +460,7 @@ Act as my early-careers workforce planner. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
 - Total intake: [graduates per year to place, e.g. 60]
-- Cities: [2–4 metro areas, any country, e.g. Wroclaw, Pune, Coimbatore]
+- Cities: [2–4 metro areas, any country, e.g. Wrocław, Pune, Coimbatore]
 - Role: [the main graduate role, e.g. Electrical Engineer]
 - Degree major (optional): [default: closest to the role, e.g. Electrical and Electronics Engineering]
 - Max share per city (optional): [default 60%]
@@ -540,7 +540,7 @@ Act as my talent-market analyst for early careers. Use Draup for Talent for ever
 INPUTS (edit these)
 - Role: [the job you hire juniors into, e.g. Data Analyst]
 - Place: [a metro area or country, e.g. Manila]
-- Entry-level band (optional): [years of experience a posting asks for; default 0–2 years (editable default)]
+- Entry-level band (optional): [years of experience a posting asks for; default 0–2 years]
 - Context (optional): [e.g. "we plan 25 graduate analysts next year"]
 
 STEPS
@@ -549,7 +549,7 @@ STEPS
 3. Entry-level postings: the same total, limited to postings asking for the entry-level band.
 4. Experience profile, same window: the distribution of years required, with its median. Note how many postings state no requirement (step 2 total minus the sum of this distribution).
 5. Trend: repeat steps 2 and 3 for the 12 months before. Work out growth for both.
-6. Top 15 employers of entry-level postings, leaving out job portals. Merge a company's local legal-entity or development-centre names into its brand where the name makes it plain, and say which. Label each: in-house employer; IT services or consulting; engineering services or EPC; outsourcing or BPO; staffing or recruitment firm; job board (drop job boards); "unclear" if Draup doesn't say.
+6. Top 15 employers of entry-level postings, leaving out job portals. Merge a company's local legal-entity or development-centre names into its brand where the name makes it plain, and say which. Label each: in-house employer; IT services or consulting; engineering services or engineering-and-construction contractors; outsourcing or BPO; staffing or recruitment firm; job board (drop job boards); "unclear" if Draup doesn't say.
 7. Top 10 entry-level job titles and the top 5 industries for entry-level postings.
 
 OUTPUT
@@ -616,10 +616,10 @@ INPUTS (edit these)
 - Place (optional): [a country or metro area, e.g. Poland; default: worldwide]
 - Role (optional): [limit to one role, e.g. Software Development Engineer; default: all roles; services firms often title juniors "analyst" or "consultant"]
 - Cities (optional): [up to 3 metro areas to compare, e.g. Kraków, Wrocław, Poznań]
-- Entry-level band (optional): [default 0–2 years required (editable default)]
+- Entry-level band (optional): [default 0–2 years required]
 
 STEPS
-1. Find the company by website and check the name returned is the one I meant; if it is another organisation, a subsidiary or a fuzzy match, retry once by name, show both and ask me. Resolve Place, Role and Cities to Draup's exact names. Say which names were used.
+1. Find the company by website and check the name returned is the one I meant; if it is another organisation, a subsidiary or a loose name match, retry once by name, show both and ask me. Resolve Place, Role and Cities to Draup's exact names. Say which names were used.
 2. Windows: the last 12 complete months and the 12 months before, as explicit date windows.
 3. The rival's postings (in the place, and for the role if given) in each window, for all levels and for the entry-level band: add up the industry breakdown each time, including no industry. Work out the entry-level share and both growth rates.
 4. Top 10 entry-level job titles in the latest window.
@@ -688,7 +688,7 @@ Act as my total-rewards analyst for early careers. Use Draup for Talent for ever
 INPUTS (edit these)
 - Roles: [1–4 roles, e.g. Data Analyst, Software Development Engineer, Business Analyst]
 - Places: [one place for several roles, or up to 5 for one role, e.g. Kraków]
-- Junior band (optional): [default 0–2 years (editable default)]
+- Junior band (optional): [default 0–2 years]
 - Our current offer (optional): [e.g. PLN 7,000 a month in Poland; INR 6 lakh a year in India]
 
 STEPS
@@ -697,7 +697,7 @@ STEPS
 3. Pull the modelled median for the junior band for the same roles and places.
 4. Classify each junior figure (first match wins):
    - "No junior estimate": the role or place is missing from the junior answer, or the junior figure equals the all-experience median exactly.
-   - "At the floor": the junior figure is within 2% of the all-experience 10th percentile (editable default).
+   - "At the floor": the junior figure is within 5% of the all-experience 10th percentile (editable default).
    - "Below the range": the junior figure is under the all-experience 10th percentile.
    - "Within the range": anything else.
 5. If I gave our current offer (one per country if needed), convert it to annual base in local currency (show the maths) and compare it with the junior figure or rough floor. Over 30% apart (editable default): say to check the role match and recent local offers first.
@@ -742,7 +742,7 @@ Junior base pay (0–2 years) for [Roles] in [Places]: modelled junior median in
 
 ### Tips
 
-- If Draup's junior figure sits exactly on the 10th percentile, treat it as a ceiling check rather than a target: some entry offers in the market are likely lower.
+- If Draup's junior figure sits on the 10th percentile, treat it as a rough floor rather than a target: some entry offers in the market are likely lower, so check recent local offers.
 - Junior estimates are often missing for niche roles; a broader sibling role frequently has one.
 - Convert monthly offers to annual base before comparing; many countries quote graduate pay monthly.
 
@@ -763,7 +763,7 @@ Act as my total-rewards analyst for early careers. Use Draup for Talent for ever
 INPUTS (edit these)
 - Role: [the job you hire graduates into, e.g. Software Development Engineer]
 - Place: [a metro area or country, e.g. Bengaluru]
-- Entry-level band (optional): [years a posting asks for; default 0–2 years (editable default)]
+- Entry-level band (optional): [years a posting asks for; default 0–2 years]
 - Our current graduate benefits (optional): [e.g. health insurance, learning budget, relocation support]
 
 STEPS
@@ -844,7 +844,7 @@ STEPS
 2. Pay: all-experience base pay (median, 10th–90th, confidence, salary count or "not shown") and the modelled 0–2-year median (editable default).
 3. Junior figure (first match wins): "No junior estimate" if missing or equal to the all-experience median; "At the floor" if within 5% of the 10th percentile (editable default); "Below the range" if under it; "Within the range" otherwise. Give our offer's % gap to it in annual local base (no estimate: to the 10th percentile, labelled "rough floor").
 4. Benefits: 0–2-year postings for the role in the place, last 12 months (sum the industry breakdown, including no industry), and the benefits they name; merge variants, drop junk and, outside the US, US-only items. Top 10 as shares; mark ours.
-5. Rivals, if given: find each by website; if the name returned is another organisation, a subsidiary or a fuzzy match, retry once by name and ask me. Keep only each company-level brand index, review count, and the Compensation, Career Advancement, Learning & Skill Development and Work Design & Flexibility sub-scores.
+5. Rivals, if given: find each by website; if the name returned is another organisation, a subsidiary or a loose name match, retry once by name and ask me. Keep only each company-level brand index, review count, and the Compensation, Career Advancement, Learning & Skill Development and Work Design & Flexibility sub-scores.
 6. Verdicts (editable defaults; first match wins): base "Competitive" if at or above the market figure, "Close" if up to 5% below, "Behind" otherwise; against a rough floor or an "At the floor" figure, "Below floor: check locally" instead of "Behind". Over 30% apart: check the role match first. Each top-5 benefit we lack is a "Gap".
 
 OUTPUT
@@ -908,8 +908,8 @@ Act as my early-careers skills analyst. Use Draup for Talent for every fact.
 INPUTS (edit these)
 - Role: [the job you hire juniors into, e.g. Cyber Security Analyst]
 - Place: [a metro area or country, e.g. United States]
-- Junior band (optional): [years required in the posting; default 0–2 years (editable default)]
-- Experienced band (optional): [default 5 or more years (editable default)]
+- Junior band (optional): [years required in the posting; default 0–2 years]
+- Experienced band (optional): [default 5 or more years]
 - Context (optional): [e.g. "our graduate academy runs 12 weeks and covers networking and Python"]
 
 STEPS
@@ -1211,11 +1211,11 @@ INPUTS (edit these)
 - Job title: [the title people hold, e.g. data analyst; consulting firms often use "analyst" or "consultant"; add a local-language title if common, e.g. "analityk danych"]
 - Place: [a metro area or country, e.g. Warsaw]
 - Company (optional): [a competitor's website, e.g. accenture.com]
-- Experience band (optional): [total years of experience; default 0–3 years (editable default)]
+- Experience band (optional): [total years of experience; default 0–3 years]
 - Field of study (optional): [for the graduate comparison, e.g. Business; default: the field closest to the title]
 
 STEPS
-1. Resolve Place to Draup's exact name. If I gave a company, find it by website and check the name returned is the one I meant; if it is another organisation, a subsidiary or a fuzzy match, retry once by name, show both and ask me. Say which names were used.
+1. Resolve Place to Draup's exact name. If I gave a company, find it by website and check the name returned is the one I meant; if it is another organisation, a subsidiary or a loose name match, retry once by name, show both and ask me. Say which names were used.
 2. Pull the schools of current profiles holding the title in the place (at the company, if given) with total experience in the band; keep the top 15 after cleaning.
 3. Clean the list: merge campus, faculty, translated and renamed variants of one university; move schools (including India's junior and coaching colleges), bootcamps, training and online courses to a separate line, and affiliating universities and exam boards (degree bodies, not campuses) to another.
 4. Pull the place's universities with the most graduates in the matching field (latest year).
@@ -1283,7 +1283,7 @@ Act as my early-careers sourcing analyst. Use Draup for Talent for every fact.
 INPUTS (edit these)
 - Job title: [the title people hold, e.g. mechanical engineer; add a local-language title if common, e.g. "Maschinenbauingenieur"]
 - Place: [a metro area or country, e.g. Pune, or Germany]
-- Experience band (optional): [total years of experience; default 0–3 years (editable default)]
+- Experience band (optional): [total years of experience; default 0–3 years]
 - Our company (optional): [your employer, e.g. Fabrikam Manufacturing — skip if you ran the start-here prompt]
 
 STEPS
@@ -1346,7 +1346,7 @@ Where do early-career [Job title]s (0–3 years) in [Place] work now? Top 15 cur
 - **Use it when:** You are preparing campus talks, careers-fair stands or graduate adverts in a city where established employers dominate junior hiring. Use "Recruiter pitch card against a rival" instead for an experienced-hire pitch against one named company. Use "Check our graduate offer package" when the question is the offer itself, not the message.
 - **Best for:** Talent Acquisition Leader, DEI & Early Careers, Recruiter & Sourcer
 - **Time:** 4–6 min
-- **Inputs:** Role (e.g. Software Development Engineer); City (e.g. Pune); Rivals (optional) (e.g. equifax.com, nice.com); Our company (optional) (e.g. northwindhealth.com); Context (optional) (e.g. we can't match bank salaries but run a rotation programme)
+- **Inputs:** Role (e.g. Software Development Engineer); City (e.g. Pune); Rivals (optional) (e.g. equifax.com, nice.com); Our company (optional) (e.g. northwindhealth.com); Context (optional) (e.g. we can't match the biggest payers but run a rotation programme)
 
 ### Detailed prompt
 
@@ -1358,12 +1358,12 @@ INPUTS (edit these)
 - City: [a metro area, e.g. Pune]
 - Rivals (optional): [up to 3 websites to use instead of the top hirers, e.g. equifax.com; useful when your real rivals share your industry]
 - Our company (optional): [our website if Draup tracks us, e.g. northwindhealth.com — skip if you ran the start-here prompt]
-- Context (optional): [e.g. "we can't match bank salaries but run a rotation programme"]
+- Context (optional): [e.g. "we can't match the biggest payers but run a rotation programme"]
 
 STEPS
 1. Resolve Role and City to Draup's exact names and say which were used.
 2. Unless I named rivals: pull the top 15 employers of entry-level postings (0–2 years required) for the role in the city, last 12 months, leaving out job portals. Drop job boards and staffing firms, label IT-services firms, and take the top 3 remaining employers (tie for 3rd: take the exact company match, name the other).
-3. Find each rival (and our company) by website or name and check the name returned is the company meant; if it is another organisation, a subsidiary or a fuzzy match, retry once, show both and ask me.
+3. Find each rival (and our company) by website or name and check the name returned is the company meant; if it is another organisation, a subsidiary or a loose name match, retry once, show both and ask me.
 4. Pull Draup's employer-brand score for each at company level; keep only the index, review count, and sub-scores with their weights.
 5. Keep the graduate-relevant sub-scores: Learning & Skill Development, Career Advancement, Compensation, Work Design & Flexibility, Team & Collaboration, Leadership & Management. Ignore sub-scores under 2% of that company's total weight (editable default).
 6. For each rival find its weakest and strongest graduate-relevant area, and any area where all three are weak.
@@ -1397,7 +1397,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-Who are the top 3 entry-level hirers for [Role] in [City]? Compare their employer-brand scores on learning, career growth, pay and flexibility, and give three campus pitch lines that beat them.
+For [Role] in [City], take the top 3 entry-level hirers (or [Rivals]), compare their employer-brand scores on learning, career growth, pay and flexibility, and give three campus pitch lines that beat them.
 ```
 
 ### Follow-ups
@@ -1602,7 +1602,7 @@ OUTPUT
 
 RULES
 - Entry-level share counts only postings stating 0–2 years: call it "at least X%".
-- Junior pay is "indicative" if confidence is Low or under 30 salaries are reported; within 2% of the all-experience 10th percentile (editable default), say it sits at the floor.
+- Junior pay is "indicative" if confidence is Low or under 30 salaries are reported; within 5% of the all-experience 10th percentile (editable default), say it sits at the floor.
 - Never recommend growth on a "Too thin to call" verdict.
 
 STANDARD RULES (leave as is)
@@ -1713,7 +1713,7 @@ For [Graduate role] in [Places], list the titles early-career profiles (0–2 ye
 
 - **id:** `campus-pipeline-vs-demand`
 - **What you get:** For up to 3 roles that need a qualification or licence in one US metro: yearly graduate completions in the matching program against postings and projected pool growth, a Pipeline-short / Tight / Pipeline-rich verdict per role, and the local schools worth partnering with.
-- **Use it when:** When deciding where to fund school partnerships, clinical or apprenticeship placements, residency places or grow-your-own programmes, or when leaders ask why a licensed role never fills locally. Use "Technician pipeline from colleges and polytechnics" for technician roles with junior pay and rival hirers, "Top universities for a field" for a degree-level school ranking without the demand comparison, and "Hire junior and train, or experienced?" once you know the pipeline is short.
+- **Use it when:** Deciding where to fund school partnerships, clinical or apprenticeship placements, residency places or grow-your-own programmes, or when leaders ask why a licensed role never fills locally. Use "Technician pipeline from colleges and polytechnics" for technician roles with junior pay and rival hirers, "Top universities for a field" for a degree-level school ranking without the demand comparison, and "Hire junior and train, or experienced?" once you know the pipeline is short.
 - **Best for:** Talent Acquisition Leader, Workforce Planner & People Analytics, DEI & Early Careers
 - **Time:** 4–6 min
 - **Inputs:** Place (e.g. Columbus, Ohio); Roles (e.g. Registered Nurse, Pharmacist, Medical Technologist); Our yearly hires (optional) (e.g. Registered Nurse 400, Pharmacist 25); Context (optional) (e.g. we fund 40 clinical placements a year with two colleges)

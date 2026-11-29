@@ -1,4 +1,4 @@
-[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Glossary](../guides/glossary.md)
+[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Getting started](../guides/getting-started.md) · [Glossary](../guides/glossary.md)
 
 # Quarterly DEI council pack
 
@@ -6,7 +6,7 @@
 
 **For:** DEI & Early Careers, CHRO & HR Leadership, HR Business Partner · **Time:** About 30–40 min · **Steps:** 6
 
-**Step 0.** [Connect Draup for Talent](../guides/connect.md) and run [Tell your AI your hiring context](../prompts/00-start-here/about-me.md) so your assistant knows your hiring context. Then run the steps below in the same chat.
+**Step 0.** [Connect Draup for Talent](../guides/connect.md) and run [Tell your AI your hiring context](../prompts/00-start-here/about-me.md) so your assistant knows your hiring context. Then run the steps below in the same chat. If the work spans days or weeks, keep it in one Claude Project, or paste the answers you carry forward into the new chat.
 
 ## Step 1. Quarterly representation snapshot for key roles
 
@@ -53,7 +53,7 @@ Open the full prompt: [Slate odds for all open requisitions](../prompts/11-diver
 Quick version:
 
 ```text
-For each open requisition [Role · titles · place · band · slate target], up to 5, show women's share (Draup, inferred), the chance a slate meets its target, the longlist needed, a verdict, and one lever for the hardest.
+For each open requisition [Requisitions] (role · titles · place · band · slate target), up to 5, show women's share (Draup, inferred), the chance a slate meets its target, the longlist needed, a verdict, and one lever for the hardest.
 ```
 
 ## Step 5. Inclusion scores against peers
@@ -86,4 +86,4 @@ A like-for-like representation snapshot, the career stage where the pipeline nar
 
 ---
 
-[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Glossary](../guides/glossary.md)
+[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Getting started](../guides/getting-started.md) · [Glossary](../guides/glossary.md)

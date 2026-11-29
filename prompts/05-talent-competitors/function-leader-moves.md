@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Leader moves in my function at rivals
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| When you want to know whether rivals' leadership in a function is stable, rebuilding or losing people to someone else. Pick HR and talent acquisition to read a rival's recruiting machine: a new or departing head of talent acquisition often comes before a change in how much it hires. Use "What's behind a rival's hiring surge" to check whether postings followed, "Where a rival's leavers go" for all of a rival's leavers rather than leaders, and "Leadership shake-ups at my watch-list" for announced senior changes in the news. | HR Business Partner, Talent Acquisition Leader, CHRO & HR Leadership | Everyone | 4–6 min | Company workforce, Talent flow |
+| You want to know whether rivals' leadership in a function is stable, rebuilding or losing people to someone else. Pick HR and talent acquisition to read a rival's recruiting machine: a new or departing head of talent acquisition often comes before a change in how much it hires. Use "What's behind a rival's hiring surge" to check whether postings followed, "Where a rival's leavers go" for all of a rival's leavers rather than leaders, and "Leadership shake-ups at my watch-list" for announced senior changes in the news. | HR Business Partner, Talent Acquisition Leader, CHRO & HR Leadership | Everyone | 4–6 min | Company workforce, Talent flow |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -16,12 +16,13 @@
 |---|---|
 | `[Rivals]` | mastercard.com, visa.com, americanexpress.com |
 | `[Function]` | HR and talent acquisition, or product management |
-| `[Our company (optional)]` | contosoretail.com |
-| `[Period (optional)]` | last 12 months |
+| `[Our company]` | Optional: contosoretail.com |
+| `[Period]` | Optional: last 12 months |
+| `[Context]` | Optional: we need two TA directors |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my leadership-talent analyst. Use Draup for Talent for every fact.
@@ -70,7 +71,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-Count leadership hires, exits and promotions in [Function, e.g. HR and talent acquisition] at [Rivals] in Draup, last 12 months by half-year and level: where leavers went by company, whether teams followed, and what it may signal. No names.
+Count leadership hires, exits and promotions in [Function] at [Rivals] in Draup, last 12 months by half-year and level: where leavers went by company, whether teams followed, and what it may signal. No names.
 ```
 
 </details>
@@ -113,15 +114,8 @@ Summarise the pattern in three bullets for our CHRO or function leadership team,
 - [Leadership shake-ups at my watch-list](../../prompts/15-talent-signals/leadership-shakeups.md): Counts of senior leadership appointments, promotions and departures announced at up to 8 companies over the last quarter, by function and level, with the patterns worth acting on (for example a new technology or HR head) and what each may mean for their hiring. No names.
 - [How fast are peers growing this function?](../../prompts/09-workforce-planning/peer-function-growth.md): A benchmark of how fast up to 4 companies (yours included) grew one job family over the latest 12 months of job moves Draup has complete: hires, exits, net change and growth rate, next to each company's overall growth and the function's share of the workforce, so you can tell whether your build-out is ahead of or behind peers.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `extract_entities`, `get_account_executive_movement`, `accounts_talent_flow_insights_companies_v3`
-
-Status: **tested live**. Prompt id: `rivals-function-leader-moves`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Talent competitors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Talent competitors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

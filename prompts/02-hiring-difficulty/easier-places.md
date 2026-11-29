@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Find easier cities for a hard role
 
@@ -16,12 +16,12 @@
 |---|---|
 | `[Role]` | Embedded Software Engineer |
 | `[Country]` | Germany |
-| `[Current city (optional)]` | Munich |
-| `[Cities to score (optional)]` | 6 |
+| `[Current city]` | Optional: Munich |
+| `[Number of metros to score]` | Optional: 6 (default) |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my location-strategy analyst. Use Draup for Talent for every fact.
@@ -30,7 +30,7 @@ INPUTS (edit these)
 - Role: [one role, e.g. Embedded Software Engineer]
 - Country: [one country, e.g. Germany]
 - Current city (optional): [where the role is hard today, e.g. Munich]
-- Cities to score (optional): [default 6]
+- Number of metros to score (optional): [default 6]
 
 STEPS
 1. Resolve the role, country and current city to Draup's exact names.
@@ -108,15 +108,8 @@ Draft a remote-eligible job ad aimed at [shortlisted metro]. Check your Draup li
 - [Cheaper second-tier cities in a country](../../prompts/04-location-strategy/second-tier-cities.md): The best alternatives to a country's main hub for one role: metros with enough talent and lower median pay, checked for pay confidence, hiring difficulty, projected supply growth, competition for the talent and cost of living, with a quick supply-only or pay-only mode for a first screen.
 - [Which cities can absorb our hiring?](../../prompts/09-workforce-planning/cities-absorb.md): A ranked shortlist of up to 5 cities in a country that could absorb your planned hires for one role, scored on talent pool, supply growth, hiring difficulty and median base pay, with your plan as a share of each pool and a suggested split.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_talent_size_hotspots_by_roles`, `talent_dashboard_talent_hdi_analyze_roles`, `get_base_pay_by_role_locations`
-
-Status: **tested live**. Prompt id: `difficulty-easier-places`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Hiring difficulty](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Hiring difficulty](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

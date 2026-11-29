@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Check our exit data against Draup
 
@@ -18,11 +18,12 @@
 | `[Our leaver destinations]` | Microsoft 22; Accenture 15; Amazon 12; a startup 14; unknown 60 |
 | `[Our leavers in that period]` | 480 |
 | `[Period of our data]` | Sep 2025 – Aug 2026 |
-| `[Scope (optional)]` | India |
+| `[Scope]` | Optional: India |
+| `[Context]` | Optional: voluntary leavers only |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my people-analytics partner. Use Draup for Talent for every fact.
@@ -36,7 +37,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "voluntary leavers only"]
 
 STEPS
-1. Find our company by website; if the match is a subsidiary, another organisation or a fuzzy match, retry by name, show both and ask me. Resolve any scope.
+1. Find our company by website; if the match is a subsidiary, another organisation or a loose name match, retry by name, show both and ask me. Resolve any scope.
 2. Window: use our period if it ends no later than Draup's latest tracked month (about 3 months ago); otherwise use Draup's latest tracked 12 months and say the periods differ.
 3. With my scope: Draup's exits and attrition rate for the window. Reported headcount; coverage = (unfiltered exits ÷ unfiltered rate × 100) ÷ reported headcount.
 4. Draup's top 15 destinations by exits, same window and scope. Drop our parent, subsidiaries, rows with our brand or a former name, "Self Employed" and unnamed rows.
@@ -72,7 +73,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-Compare our HR system's leaver destinations for [Our company] ([pasted company counts], [period]) with Draup's top destinations: matches and gaps per company, coverage, and which source to quote for which question.
+Compare our HR system's leaver destinations for [Our company] ([Our leaver destinations], [Period of our data]) with Draup's top destinations: matches and gaps per company, coverage, and which source to quote for which question.
 ```
 
 </details>
@@ -111,15 +112,8 @@ Write a short note for our CHRO on when to quote Draup and when to quote our own
 - [Ask how Draup calculates a number](../../prompts/00-start-here/how-draup-measures.md): A plain-English, shareable explanation of how Draup builds a metric such as hiring difficulty, talent size, supply growth, base pay or the employer-brand score, how far to trust it, a slide footnote and the help-centre link.
 - [Find all our company's Draup profiles](../../prompts/00-start-here/our-profiles.md): Every Draup profile that belongs to your company (parent, operating brands, subsidiaries and former names), the people Draup tracks in each, the coverage it gives (against your own HR headcount when Draup has none), one-way flows to keep out of rival rankings, and which profile to use in every talent-competitor prompt.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `get_account_details_v3`, `accounts_talent_flow_top_metrics_v3`, `accounts_talent_flow_insights_companies_v3`
-
-Status: **tested live**. Prompt id: `rivals-exit-data-check`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Talent competitors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Talent competitors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

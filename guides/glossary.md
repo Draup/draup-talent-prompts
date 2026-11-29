@@ -24,3 +24,12 @@ Plain-English definitions of the terms used in the prompts and in Draup's answer
 | **Automation label** | Draup's label for how digital a role is (for example "Digitally Influenced"). Shown as a label, never as a ranking. |
 | **Job family** | A group of related roles, such as "Artificial Intelligence & Data Science". |
 | **"Not in Draup"** | No data was found, which is not the same as "doesn't exist". |
+| **Req (requisition)** | An approved open role your team is hiring for. |
+| **Slate** | The shortlist of candidates presented to a hiring manager. |
+| **Job order** | A staffing or RPO firm's term for a client role it has been asked to fill. |
+| **Boolean search string** | A search using AND, OR and NOT to find matching profiles on job boards or professional networks. |
+| **Geo pay index** | Each city's pay shown as a percentage of a base city's pay. |
+| **Bottom line** | The two-line answer every prompt opens with: the conclusion first, then the number behind it. |
+| **Talent Opportunity Index** | Draup's 0–10 score for a company, shown in company talent profiles. Read it as a relative indicator alongside the other measures, not on its own. |
+
+[Back to the library](../README.md)

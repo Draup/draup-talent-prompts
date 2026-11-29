@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Audit our pay ranges against market
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| Annual range review, new pay-transparency rules, or a leader saying your ranges are behind. Use "Check staff pay against market" for individual employees' pay, "Is our posted pay range competitive?" for one range against rival job postings, and "Draft pay ranges for a job family" to build ranges from scratch, and "Market pay movement since our last review" to see how far the market moved against last cycle's figures. | Total Rewards & Compensation, HR Business Partner | In-house HR & TA | 4–6 min | Pay & rewards |
+| Annual range review, new pay-transparency rules, or a leader saying your ranges are behind. Use "Check staff pay against market" for individual employees' pay, "Is our posted pay range competitive?" for one range against rival job postings, "Draft pay ranges for a job family" to build ranges from scratch, and "Market pay movement since our last review" to see how far the market moved against last cycle's figures. | Total Rewards & Compensation, HR Business Partner | In-house HR & TA | 4–6 min | Pay & rewards |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -15,13 +15,13 @@
 | Placeholder | Example |
 |---|---|
 | `[Ranges]` | R1, Data Analyst, Chicago, USD 75,000–105,000, 12; R3, Supply Chain Analyst, United Kingdom, GBP 32,000–44,000, 9 |
-| `[Levels (optional)]` | R1 and R2 = 4–7 years |
-| `[Thresholds (optional)]` | midpoint under 95% of market = lag; over 105% = lead |
-| `[Context (optional)]` | new pay-transparency rules start next quarter |
+| `[Levels]` | Optional: R1 and R2 = 4–7 years |
+| `[Thresholds]` | Optional: midpoint under 95% of market = lag; over 105% = lead |
+| `[Context]` | Optional: new pay-transparency rules start next quarter |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my compensation analyst. Use Draup for Talent for every fact.
@@ -109,15 +109,8 @@ Draft a short pay-committee note on the ranges to move this cycle, with the cost
 - [Pay brief for the remuneration committee](../../prompts/17-executive-briefings/remco-pay-brief.md): A committee-ready brief on base pay for up to 5 critical roles in 1–2 locations: where your pay or range midpoints sit against Draup's market median and 10th–90th percentile, which hard-to-hire roles lag, the annual cost to close those gaps and the decision to ask for.
 - [Brand problem or pay problem?](../../prompts/10-employer-brand/pay-or-brand.md): For one role and the rival you lose people to in one metro, a clear call on whether the gap looks like pay (Draup base pay by employer against the market) or brand (themes where the rival's employees rate it higher), so you know whether to fund a pay review or a brand campaign.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_base_pay_compare_roles_v3`
-
-Status: **tested live**. Prompt id: `pay-range-audit`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Pay benchmarks](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Pay benchmarks](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

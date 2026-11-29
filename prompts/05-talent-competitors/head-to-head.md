@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Head-to-head with one rival
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| When one company keeps coming up in exit interviews or offer declines. Use "Who we lose to and hire from" first if you don't yet know which rival to pick, "Where a rival's leavers go" to see everyone who recruits from them, and "Which career stage we lose to rivals" to compare career stages across your top 5 rivals at once. | Talent Acquisition Leader, HR Business Partner, CHRO & HR Leadership | In-house HR & TA | 4–6 min | Talent flow, Company workforce |
+| One company keeps coming up in exit interviews or offer declines. Use "Who we lose to and hire from" first if you don't yet know which rival to pick, "Where a rival's leavers go" to see everyone who recruits from them, and "Which career stage we lose to rivals" to compare career stages across your top 5 rivals at once. | Talent Acquisition Leader, HR Business Partner, CHRO & HR Leadership | In-house HR & TA | 4–6 min | Talent flow, Company workforce |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -16,12 +16,13 @@
 |---|---|
 | `[Our company]` | contosoretail.com |
 | `[Rival]` | walmart.com |
-| `[Experience bands (optional)]` | 0–4, 5–10, 11+ years |
-| `[Job families (optional)]` | Software Developers, Business Intelligence & Analytics |
+| `[Experience bands]` | Optional: 0–4, 5–10, 11+ years |
+| `[Job families]` | Optional: Software Developers, Business Intelligence & Analytics |
+| `[Context]` | Optional: we keep losing offer finalists to them |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my talent-competition analyst. Use Draup for Talent for every fact.
@@ -111,15 +112,8 @@ Run "Does brand explain losing people to rivals?" for this rival to test whether
 - [Does brand explain losing people to rivals?](../../prompts/10-employer-brand/attrition-rival.md): Whether employer brand plausibly explains the people you lose to your top destination employers: the moves in and out, the themes where each destination outscores you, and the retention fix those themes point to.
 - [Brand problem or pay problem?](../../prompts/10-employer-brand/pay-or-brand.md): For one role and the rival you lose people to in one metro, a clear call on whether the gap looks like pay (Draup base pay by employer against the market) or brand (themes where the rival's employees rate it higher), so you know whether to fund a pay review or a brand campaign.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `get_account_details_v3`, `get_talent_flow_job_family_suggestions`, `accounts_talent_flow_workforce_trends_v3`, `accounts_talent_flow_insights_companies_v3`, `accounts_talent_flow_insights_locations_v3`
-
-Status: **tested live**. Prompt id: `rivals-head-to-head`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Talent competitors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Talent competitors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

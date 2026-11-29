@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Is a client bringing recruiting in-house?
 
@@ -8,19 +8,19 @@
 |---|---|---|---|---|
 | Before a renewal or business review, when an account's volume drops, or before bidding to replace a client's recruiting partner. Use "Client hiring brief for a staffing pitch" to win a new account, "Grow an existing client account" to expand a healthy one, "Compare HR teams across peers" for an employer's HR benchmark, and "Leader moves in my function at rivals" to track leadership changes. | Talent Acquisition Leader, Recruiter & Sourcer, Staffing & RPO Firms | Staffing & RPO firms | 4–6 min | Company workforce, Hiring demand, Talent flow, Vendors & contingent, Business context, News signals |
 
-**Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
+**Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Set up your staffing or RPO desk](../../prompts/00-start-here/agency-desk.md) once in the chat so your desks, the roles you place, your clients and your markets fill in automatically.
 
 ## 1. Fill in
 
 | Placeholder | Example |
 |---|---|
 | `[Client]` | contosoretail.com |
-| `[Roles we recruit for them (optional)]` | store leaders and supply-chain supervisors (illustrative) |
-| `[Context (optional)]` | their renewal is due next quarter |
+| `[Roles we recruit for them]` | Optional: store leaders and supply-chain supervisors (illustrative) |
+| `[Context]` | Optional: their renewal is due next quarter |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my account-risk analyst at an RPO firm. Use Draup for Talent for every fact.
@@ -115,15 +115,8 @@ Draft three talking points for our renewal meeting that answer the strongest ins
 - [Leader moves in my function at rivals](../../prompts/05-talent-competitors/function-leader-moves.md): Counts of leadership hires, exits and promotions in one function (HR and talent acquisition, engineering, product or any other) at up to 3 rivals over the last year, where departing leaders went, whether their teams followed, and what the pattern may signal. No names.
 - [Client market pack for a business review](../../prompts/17-executive-briefings/client-qbr-pack.md): A client-ready one-pager for a staffing or RPO account lead: the client's hiring momentum this quarter vs last quarter and a year ago, its postings for the roles you place, who it loses talent to, and pay and hiring difficulty for those roles in its main location, with three talking points and one proposal.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `talent_demand_top_companies_v3`, `talent_demand_visualize_job_title_v3`, `get_talent_flow_job_family_suggestions`, `accounts_talent_flow_top_metrics_v3`, `get_globalization_summary`, `get_account_key_locations`, `get_account_priorities_v3`, `get_outsourcing_engagement_details`, `get_signal_news_v3`
-
-Status: **tested live**. Prompt id: `company-recruiting-insourcing`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Company workforce](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Company workforce](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

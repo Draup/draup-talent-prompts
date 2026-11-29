@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Retention brief for a team's manager
 
@@ -17,11 +17,12 @@
 | `[Our company]` | fabrikam.com |
 | `[Team's main role]` | Embedded Software Engineer |
 | `[Team's city]` | Detroit |
-| `[Team's median base pay (optional)]` | USD 132,000 |
+| `[Team's median base pay]` | Optional: USD 132,000 |
+| `[Context]` | Optional: two resignations to carmakers |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my HR business partner preparing a manager for retention conversations. Use Draup for Talent for every fact.
@@ -34,7 +35,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "two resignations to carmakers"]
 
 STEPS
-1. Find our company by website; if the match is another organisation, a subsidiary or fuzzy, retry by name, show both and ask me. Resolve the role (nearest Draup role if needed; say so) and the city.
+1. Find our company by website; if the match is another organisation, a subsidiary or a loose name match, retry by name, show both and ask me. Resolve the role (nearest Draup role if needed; say so) and the city.
 2. Market heat: hiring difficulty for the role in the city, with drivers; monthly city postings for the last 24 complete months, last 12 vs previous 12.
 3. Who could recruit the team: the 20 employers posting most for the role in the city, last 12 months, job boards excluded (also drop any job board that still appears by name). Flag staffing, engineering-services and IT-services firms and mis-matched names ("check postings"); keep the top 8 hiring for themselves.
 4. Pay: median base pay for the role in the city; a team median I gave as % of it.
@@ -76,7 +77,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-Retention brief for my [role] team in [city] at [company]: hiring difficulty, postings trend, top local employers, market pay vs team median [pay], where our people go, brand vs top rival, pressure call, five talking points.
+Retention brief for my [Team's main role] team in [Team's city] at [Our company]: hiring difficulty, postings trend, top local employers, market pay vs team median [Team's median base pay], where our people go, brand vs top rival, pressure call, five talking points.
 ```
 
 </details>
@@ -119,15 +120,8 @@ Turn this brief into one slide for the division head.
 - [Does brand explain losing people to rivals?](../../prompts/10-employer-brand/attrition-rival.md): Whether employer brand plausibly explains the people you lose to your top destination employers: the moves in and out, the themes where each destination outscores you, and the retention fix those themes point to.
 - [Check staff pay against market](../../prompts/03-pay-benchmarks/staff-market-check.md): For up to 10 employees (code, role, city, years, base pay), each person's pay as a percentage of Draup's experience-band median, flagged below or above market, with hiring difficulty to rank retention fixes and the cost to fix.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `search_talent_entities_v3`, `extract_entities`, `talent_dashboard_talent_hdi_analyze_roles`, `talent_demand_visualize_job_post_ym`, `talent_demand_top_companies_v3`, `get_base_pay_compare_roles_v3`, `get_talent_flow_job_family_suggestions`, `accounts_talent_flow_insights_companies_v3`, `Account_Candidate_Attraction`
-
-Status: **tested live**. Prompt id: `rivals-team-retention-brief`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Talent competitors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Talent competitors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

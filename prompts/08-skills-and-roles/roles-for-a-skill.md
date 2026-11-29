@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Which roles need this skill
 
@@ -16,11 +16,11 @@
 |---|---|
 | `[Skill]` | SAP S/4HANA |
 | `[Location]` | Germany |
-| `[Industry (optional)]` | Industrial |
+| `[Industry]` | Optional: Industrial |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my skills-intelligence analyst. Use Draup for Talent for every fact.
@@ -33,7 +33,7 @@ INPUTS (edit these)
 
 STEPS
 1. Resolve the skill to Draup's skill name(s). A product can map to several Draup skills (e.g. cloud and on-premise editions): list them and use all of them unless I say otherwise. Resolve the location. Say which names were used.
-2. Pull job postings asking for the skill in the location (and industry, if given), last 12 months, job boards left out: total postings (the sum of every industry bucket), the top 12 job titles, the top business functions and the top 6 kinds of work.
+2. Pull job postings asking for the skill in the location (and industry, if given), last 12 months, job boards left out: total postings (the total across all industries), the top 12 job titles, the top business functions and the top 6 kinds of work.
 3. Pull the top 15 skills in the same postings. The skill itself and its variants usually come first: use them to confirm the match, then treat the next 12 as "paired skills" (the top 10 up front, the rest under Detail).
 4. Group the titles into 4–6 role clusters (e.g. consultants, data-migration specialists, finance users, sales roles) and give each cluster's postings.
 5. Split builders from users: clusters where the skill is the core of the job (consultants, architects, developers) vs clusters that use it as a tool (analysts, planners, managers).
@@ -104,15 +104,8 @@ Compare [Location] with [Second location] for this skill.
 - [How hard is this skill to hire?](../../prompts/02-hiring-difficulty/skill-hard.md): For one skill in one place (often a new AI skill), how many people in the roles that hold it list it, what share of those pools that is, how fast postings asking for it are growing, and a plain verdict with the best role to hire from or build on.
 - [Where a skill clusters in a country](../../prompts/01-talent-supply/skill-hotspots.md): For one role and one scarce skill, the metros in a country where people in that role most often list the skill: the skill-filtered pool with its range, its share of each metro's role pool against the national share, and median base pay, so you find skill clusters rather than just big cities.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `talent_demand_visualize_verticals_v3`, `talent_demand_visualize_job_title_v3`, `talent_demand_top_business_function_v3`, `talent_demand_visualize_workloads_v3`, `talent_demand_visualize_core_skills_v3`
-
-Status: **tested live**. Prompt id: `skills-roles-for-a-skill`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Skills and job architecture](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Skills and job architecture](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

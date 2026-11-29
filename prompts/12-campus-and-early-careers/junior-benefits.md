@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Benefits offered to juniors
 
@@ -16,12 +16,12 @@
 |---|---|
 | `[Role]` | Software Development Engineer |
 | `[Place]` | Bengaluru |
-| `[Entry-level band (optional)]` | 0–2 years required |
-| `[Our current graduate benefits (optional)]` | health insurance, learning budget, relocation support |
+| `[Entry-level band]` | Optional: 0–2 years required |
+| `[Our current graduate benefits]` | Optional: health insurance, learning budget, relocation support |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my total-rewards analyst for early careers. Use Draup for Talent for every fact.
@@ -29,7 +29,7 @@ Act as my total-rewards analyst for early careers. Use Draup for Talent for ever
 INPUTS (edit these)
 - Role: [the job you hire graduates into, e.g. Software Development Engineer]
 - Place: [a metro area or country, e.g. Bengaluru]
-- Entry-level band (optional): [years a posting asks for; default 0–2 years (editable default)]
+- Entry-level band (optional): [years a posting asks for; default 0–2 years]
 - Our current graduate benefits (optional): [e.g. health insurance, learning budget, relocation support]
 
 STEPS
@@ -108,15 +108,8 @@ Draft the benefits section of our graduate advert from the table-stakes and stan
 - [Benefits rivals advertise for a role](../../prompts/03-pay-benchmarks/benefits-advertised.md): The top benefits employers advertise in job postings for a role and place, up to 3 competitors' benefits banded as standard, frequent or targeted, and a gap, match or lead call on each benefit, checked against how employees rate your benefits, flexibility, pay and learning when you add your company.
 - [Benefits norms across countries for a role](../../prompts/03-pay-benchmarks/benefits-by-country.md): The benefits employers name most in job postings for one role in 2–4 countries side by side, banded as norm, common or niche within each country, sorted into global and local norms, with your own gaps per country.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `talent_demand_visualize_verticals_v3`, `talent_demand_top_benefits`
-
-Status: **tested live**. Prompt id: `campus-junior-benefits`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Campus and early careers](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Campus and early careers](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

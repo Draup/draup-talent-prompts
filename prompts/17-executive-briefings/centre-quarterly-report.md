@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Quarterly centre report for leadership
 
@@ -17,12 +17,12 @@
 | `[Our company]` | northwindhealth.com |
 | `[Centre city]` | Bengaluru |
 | `[Centre roles]` | Data Engineer, Software Development Engineer, Business Analyst, Cyber Security Analyst |
-| `[Last quarter's page (optional)]` | paste last quarter's scorecard |
-| `[Context (optional)]` | 2,400 staff; target 3,000 by June |
+| `[Last quarter's page]` | Optional: paste last quarter's scorecard |
+| `[Context]` | Optional: 2,400 staff; target 3,000 by June |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my centre-performance analyst. Use Draup for Talent for every fact.
@@ -35,7 +35,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "2,400 staff; target 3,000 by June"]
 
 STEPS
-1. Find our company by website; if the name returned is a subsidiary, brand, fuzzy match or different organisation, retry once by name, show both and ask me. Resolve the city and roles.
+1. Find our company by website; if the name returned is a subsidiary, brand, loose name match or different organisation, retry once by name, show both and ask me. Resolve the city and roles.
 2. Our monthly talent flow in the city, default window: hires, exits, net, tracked workforce. Sum the window's last 3 months and the same months a year earlier. Then our Draup-tracked site workforce there (centre's main function).
 3. Our postings for the centre roles in the city: last 3 complete months and the same months a year ago.
 4. Market postings for those roles there, same windows, job boards excluded, with the IT-services and professional-services share.
@@ -114,15 +114,8 @@ Turn this page into one slide for the steering committee. Check your Draup licen
 - [Is our current site getting harder?](../../prompts/04-location-strategy/site-health.md): A red/amber/green health check on a city where you already have a team: talent pool growth, hiring difficulty, local pay versus the national median, the postings trend from other employers, your share of the pool, top local hirers, and recent layoffs or openings nearby.
 - [Can this city staff our new centre?](../../prompts/04-location-strategy/centre-staffing.md): A role-by-role staffing check for a planned centre in one city: planned hires against the local talent pool and competing postings, hiring difficulty, a Staffable / Stretch / Place elsewhere verdict per role, the bottleneck role, a hiring-wave plan and fallback metros.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `extract_entities`, `search_talent_entities_v3`, `accounts_talent_flow_workforce_trends_v3`, `get_account_key_locations`, `talent_demand_visualize_verticals_v3`, `talent_dashboard_talent_hdi_analyze_roles`, `get_base_pay_compare_roles_v3`, `get_signal_news_v3`
-
-Status: **tested live**. Prompt id: `exec-centre-quarterly-report`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Executive briefings](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Executive briefings](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

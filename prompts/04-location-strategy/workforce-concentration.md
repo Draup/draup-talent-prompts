@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # How concentrated is our workforce?
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| When a risk committee, regulator or board asks how exposed the workforce is to one site, storm zone or offshore country, or before adding more roles to an existing hub. Use "Where a company's people are, by country" for any company's country footprint, "Supply risk at our existing sites" to rate the talent market around each site, and "Grow or shrink each of our sites" for a Grow, Hold or Reshape call per site. | CHRO & HR Leadership, Location Strategy & GCC, Workforce Planner & People Analytics, HR Business Partner | In-house HR & TA | 2–4 min | Talent flow, Company workforce, Talent supply |
+| A risk committee, regulator or board asks how exposed the workforce is to one site, storm zone or offshore country, or before adding more roles to an existing hub. Use "Where a company's people are, by country" for any company's country footprint, "Supply risk at our existing sites" to rate the talent market around each site, and "Grow or shrink each of our sites" for a Grow, Hold or Reshape call per site. | CHRO & HR Leadership, Location Strategy & GCC, Workforce Planner & People Analytics, HR Business Partner | In-house HR & TA | 2–4 min | Talent flow, Company workforce, Talent supply |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -15,12 +15,12 @@
 | Placeholder | Example |
 |---|---|
 | `[Our company]` | northwindhealth.com |
-| `[Critical role (optional)]` | Claims Adjuster |
-| `[Context (optional)]` | the risk committee asked about storm-zone and offshore exposure |
+| `[Critical role]` | Optional: Claims Adjuster |
+| `[Context]` | Optional: the risk committee asked about storm-zone and offshore exposure |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my workforce-resilience analyst preparing a risk-committee page. Use Draup for Talent for every fact.
@@ -105,15 +105,8 @@ Turn this into one board slide with a conclusion title, three bullets and a sour
 - [Where a company's people are, by country](../../prompts/13-company-workforce/country-footprint.md): A company's top countries by the people Draup tracks: each country's share now vs 24 months ago, growth, hires and exits, and whether the company is building, holding or shrinking there.
 - [Supply risk at our existing sites](../../prompts/01-talent-supply/site-risk.md): A Red/Amber/Green supply-risk read for 3–4 critical roles at each site you already run: pool size, projected yearly growth against the national trend, your headcount's share of each pool, and pools Draup can't size, with the site and role to act on first.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `get_account_details_v3`, `accounts_talent_flow_workforce_trends_v3`, `accounts_talent_flow_insights_locations_v3`, `search_talent_entities_v3`, `get_talent_size_compare_roles_v3`
-
-Status: **tested live**. Prompt id: `location-workforce-concentration`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Location and GCC strategy](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Location and GCC strategy](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

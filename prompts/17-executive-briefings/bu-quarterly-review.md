@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Quarterly talent review for my business unit
 
@@ -18,12 +18,13 @@
 | `[Business unit]` | Quality and Regulatory |
 | `[Critical roles]` | Quality Engineer, Regulatory Affairs Specialist, Validation Engineer |
 | `[Main country]` | United States of America |
-| `[Industry peers (optional)]` | Boston Scientific, Stryker, Abbott Laboratories |
-| `[Our pay (optional)]` | Quality Engineer USD 101,000 |
+| `[Industry peers]` | Optional: Boston Scientific, Stryker, Abbott Laboratories |
+| `[Our pay]` | Optional: Quality Engineer USD 101,000 |
+| `[Context]` | Optional: reorganised in March |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my HR business partner preparing a business unit's quarterly talent review. Use Draup for Talent for every fact.
@@ -117,15 +118,8 @@ Turn the scorecard and the three asks into one slide for the BU leader's quarter
 - [Talent flow for one function](../../prompts/05-talent-competitors/function-flow.md): Who one function (for example engineering, or AI and data) leaves for and comes from, with that function's hiring and attrition rates against the company-wide rates.
 - [Critical-role risk register](../../prompts/09-workforce-planning/critical-role-risk.md): A scored risk register for up to 6 critical roles in one location: hiring difficulty, pool depth, supply growth, pay and which employers post for them, combined with your own bench and attrition (if you paste them) into Red/Amber/Green with one mitigation per role.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `get_talent_flow_job_family_suggestions`, `accounts_talent_flow_workforce_trends_v3`, `get_account_details_v3`, `accounts_talent_flow_insights_companies_v3`, `search_talent_entities_v3`, `talent_dashboard_talent_hdi_analyze_roles`, `get_base_pay_compare_roles_v3`, `talent_demand_top_companies_v3`
-
-Status: **tested live**. Prompt id: `exec-bu-quarterly-review`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Executive briefings](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Executive briefings](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

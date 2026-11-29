@@ -77,7 +77,7 @@ I'm [My job] ([Team type]) and want to [What I want done in the next month]. Fro
 
 - Say what you want done, not just your job title: "win two hospital clients" gets a sharper path than "recruiter".
 - Run the setup prompt first even if it feels slow; later prompts reuse your names and start faster.
-- The index is a starting set, not the whole library; browse the folders when you need something specific.
+- The index is a starting set, not the whole library; browse the full catalogue or the interactive library when you need something specific.
 
 ## Tell your AI your hiring context
 
@@ -108,8 +108,8 @@ ABOUT ME (edit these; optional lines can stay blank)
 STEPS (now)
 1. Roles and skills: exact Draup names; search the core job without levels (Senior, II); judge hits by the job, not the words (a specialty isn't the general job); no hit: try the plain occupation; one name covering several roles (e.g. "SAP consultant"): list them and ask; confirm suggested names by searching them alone; ignore place names in role results.
 2. Places: Draup metro names; check each against the state and country I meant. Country, wider region or wrong place (London → UK): retry it alone with province or state, then Draup's place list; still wrong: say so.
-3. Companies: by website (score under 1 or a different organisation: retry by name, show both); confirm the parent; flag subsidiaries, brands and AI-suggested matches. Industry: Draup's name.
-4. Pay policy: Draup gives only the 10th, median and 90th percentiles; a 75th is "between median and 90th", never estimated.
+3. Companies: by website (score under 1 or a different organisation: retry by name, show both); confirm the parent; flag subsidiaries, brands and suggested near matches. Industry: Draup's name.
+4. Pay policy: Draup gives only the 10th, median and 90th percentiles. Read a 75th-percentile policy as "between median and 90th"; prompts that need a figure estimate it and label it "estimated", never as a Draup figure.
 
 OUTPUT (now)
 - "Needs your call": What I wrote | Options in Draup | Why it's unclear.
@@ -125,7 +125,7 @@ Data rules (leave as is)
 - Talent size: a modelled estimate with its 95% range and projected supply growth (yearly average, next 3 years); filters shrink it and drop growth. Gender, seniority and employer splits are Draup-profile shares, never mixed with talent size.
 - Hiring difficulty: Draup's relative 0–10 score, higher = harder (Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+); one location at a time, with its drivers; within 0.3 is a tie.
 - Postings: last 12 months unless I give dates; drop job boards, flag staffing firms, merge duplicates, separate IT-services firms from direct employers; growth = two explicit 12-month windows; postings carry no pay.
-- Talent flow: job moves, not people, in the 12 months ending about 3 months ago (print the window); drop its own parent and subsidiaries; show coverage; no percentages under 30 moves.
+- Talent flow: job moves, not people, in the 12 months ending about 3 months ago (print the window); drop the company's own parent and subsidiaries; show coverage; no percentages under 30 moves.
 - Employer brand: Draup's 0–10 index with its review count, directional under about 300 reviews; scores only, never quote reviews.
 - Places: label figures city or country; they describe the place, not the talent pool. News: 90 days unless I say (max 365), company as actor, job cuts "as reported".
 - Company headcount: reported or Draup-tracked (say which); never compare them.
@@ -163,7 +163,7 @@ Remember for this chat: I'm [My role] at [Organisation and industry] ([Team type
 - **Use it when:** Recommended path: do it once when you set up a Claude Project for your team, business unit or client. Use "Tell your AI your hiring context" instead for a one-off chat or in a tool without Projects, and "Set up your staffing or RPO desk" for an agency Project covering several clients.
 - **Best for:** Talent Acquisition Leader, Workforce Planner & People Analytics, Location Strategy & GCC, CHRO & HR Leadership
 - **Time:** 4–6 min
-- **Inputs:** ABOUT ME (e.g. the same fields as "Tell your AI your hiring context": the first seven are needed; Pay policy, How we hire and Key skills are optional); MY DRAUP NAMES (optional) (e.g. the block that "recheck my setup" returns, or the one from "Match your watch-list to Draup's names")
+- **Inputs:** My role (e.g. Head of Talent Acquisition · agency: delivery lead at a staffing firm); Team type (e.g. in-house employer, or staffing / RPO / search firm); Organisation and industry (e.g. Northwind Health, 12 US hospitals); Critical roles (e.g. Registered Nurse, Medical Coder, Pharmacist); Locations (e.g. Phoenix, Dallas, Tucson); Talent competitors (e.g. hcahealthcare.com, bannerhealth.com · agency (companies you recruit from): accenture.com, infosys.com); Currency (e.g. USD); Pay policy (optional) (e.g. median for nurses, above median for data roles); How we hire (optional) (e.g. in-house recruiters plus travel-nurse agencies · agency: contract and permanent placements); Key skills (optional) (e.g. Epic EHR · agency: SAP S/4HANA, Kubernetes); MY DRAUP NAMES (optional) (e.g. the block that "recheck my setup" returns, or the one from "Match your watch-list to Draup's names")
 
 ### Detailed prompt
 
@@ -189,8 +189,8 @@ Every chat: use ABOUT ME and MY DRAUP NAMES as saved; look up only missing names
 STEPS (only when I say "recheck my setup")
 1. Roles and skills: exact Draup names; search the core job without levels (Senior, II); judge hits by the job, not the words (a specialty isn't the general job); no hit: try the plain occupation; one name covering several roles (e.g. "SAP consultant"): list them and ask; confirm suggested names by searching them alone; ignore place names in role results.
 2. Places: Draup metro names; check each against the state and country I meant. Country, wider region or wrong place (London → UK): retry it alone with province or state, then Draup's place list; still wrong: say so.
-3. Companies: by website (score under 1 or a different organisation: retry by name, show both); confirm the parent; flag subsidiaries, brands and AI-suggested matches. Industry: Draup's name.
-4. Pay policy: Draup gives only the 10th, median and 90th percentiles; a 75th is "between median and 90th", never estimated.
+3. Companies: by website (score under 1 or a different organisation: retry by name, show both); confirm the parent; flag subsidiaries, brands and suggested near matches. Industry: Draup's name.
+4. Pay policy: Draup gives only the 10th, median and 90th percentiles. Read a 75th-percentile policy as "between median and 90th"; prompts that need a figure estimate it and label it "estimated", never as a Draup figure.
 
 OUTPUT (after a recheck, instead of Bottom line)
 - "Draup names": What I wrote | Draup name | Type | Note (exact, closest match, wider area, subsidiary of…, not found); my decisions first; none dropped.
@@ -204,7 +204,7 @@ Data rules (leave as is)
 - Talent size: a modelled estimate with its 95% range and projected supply growth (yearly average, next 3 years); filters shrink it and drop growth. Gender, seniority and employer splits are Draup-profile shares, never mixed with talent size.
 - Hiring difficulty: Draup's relative 0–10 score, higher = harder (Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+); one location at a time, with its drivers; within 0.3 is a tie.
 - Postings: last 12 months unless I give dates; drop job boards, flag staffing firms, merge duplicates, separate IT-services firms from direct employers; growth = two explicit 12-month windows; postings carry no pay.
-- Talent flow: job moves, not people, in the 12 months ending about 3 months ago (print the window); drop its own parent and subsidiaries; show coverage; no percentages under 30 moves.
+- Talent flow: job moves, not people, in the 12 months ending about 3 months ago (print the window); drop the company's own parent and subsidiaries; show coverage; no percentages under 30 moves.
 - Employer brand: Draup's 0–10 index with its review count, directional under about 300 reviews; scores only, never quote reviews.
 - Places: label figures city or country; they describe the place, not the talent pool. News: 90 days unless I say (max 365), company as actor, job cuts "as reported".
 - Company headcount: reported or Draup-tracked (say which); never compare them.
@@ -224,7 +224,7 @@ Project instructions: I'm [My role] at [Organisation and industry]; critical rol
 - Recheck my setup: which roles, places and companies resolve in Draup, and under what names?
 - Run "Match your watch-list to Draup's names" for our full job catalogue: [titles].
 - Run "Check Draup's coverage of your markets" for my top 3 critical roles and my 3 main locations.
-- Run "Check Draup's coverage of your markets" for my top critical role in each of my locations and lead with the Detail table: base pay, talent size and hiring difficulty side by side.
+- Recheck my setup and list only the names that changed since my saved MY DRAUP NAMES block.
 
 ### Tips
 
@@ -260,7 +260,7 @@ STEPS
 2. Judge each hit by the job, not the words. Reject a hit that shares words but describes a different job (e.g. a staff-nurse title landing on a nurse-consultant role). No good hit: search the occupation in plain words (e.g. "registered nurse", "medical biller"). Use a suggested name only after searching it on its own returns it as an exact match. If only skills come back, say so and offer the closest role. If one title spans several Draup roles (e.g. "SAP consultant"), list up to 5 and ask.
 3. Skills: find exact Draup skill names. Where Draup splits a product into modules or editions (e.g. Workday, SAP S/4HANA), list the main options and ask which matter.
 4. Places: find each Draup metro name (e.g. "Bengaluru Area, India"). Resolve cities together and check each against the state and country I meant; retry alone, with province or state, any that came back as a country, wider region or wrong place (London → UK), then search Draup's place list; still wrong: mark it "country only", "wider area" or "not found".
-5. Companies: look up by website first, by name if no website, and show the match. A website match scores 1; lower, or a different organisation, means it wasn't recognised: retry by name. Show scores; mark AI-suggested matches. Check parent versus subsidiary or brand and ask which to keep.
+5. Companies: look up by website first, by name if no website, and show the match. A website match scores 1; lower, or a different organisation, means it wasn't recognised: retry by name. Show scores; mark suggested near matches. Check parent versus subsidiary or brand and ask which to keep.
 6. Industries: map each to Draup's industry or sub-industry name (e.g. hospitals → Hospitals & Healthcare Services).
 
 OUTPUT
@@ -288,7 +288,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-Match these to Draup's exact names: roles or job titles [Roles], skills [Skills], places [Places], companies [Companies]. Set levels aside, list what needs my decision with options, then give one paste-ready MY DRAUP NAMES block.
+Match these to Draup's exact names: roles or job titles [Roles or internal job titles], skills [Skills], places [Places], companies [Companies]. Set levels aside, list what needs my decision with options, then give one paste-ready MY DRAUP NAMES block.
 ```
 
 ### Follow-ups
@@ -381,7 +381,7 @@ Which Draup role matches our title [Our job title] in [Place]? Compare up to 3 c
 ## Stand-in roles for titles Draup doesn't name
 
 - **id:** `setup-stand-ins`
-- **What you get:** For each specialty, contract or local title Draup doesn't list (an ICU nurse, a travel nurse, a unit secretary), the nearest Draup role, how much of the title's own postings it holds, a narrower from posting titles or a Draup skill with its real share, what the stand-in misses, and a paste-ready STAND-INS block for later chats.
+- **What you get:** For each specialty, contract or local title Draup doesn't list (an ICU nurse, a travel nurse, a unit secretary), the nearest Draup role, how much of the title's own postings it holds, a narrower cut from posting titles or a Draup skill with its real share, what the stand-in misses, and a paste-ready STAND-INS block for later chats.
 - **Use it when:** Your roles carry specialty, contract or local titles that Draup doesn't list and you want every later answer to use a clear stand-in and say what it misses. Use "Match your watch-list to Draup's names" first for a long list of titles, and "Score a niche role Draup doesn't name" for a hiring-difficulty read on one niche title.
 - **Best for:** Recruiter & Sourcer, Talent Acquisition Leader, Workforce Planner & People Analytics, L&D & Skills
 - **Time:** 4–6 min
@@ -394,7 +394,7 @@ Act as my talent-data librarian. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
 - Titles Draup may not name (up to 2 on a first pass): [e.g. travel ICU nurse, unit secretary]
-- Place (one city or country): [e.g. Houston — skip if you ran the start-here prompt]
+- Place (one city or country): [e.g. Houston — skip if you ran "Tell your AI your hiring context"]
 - What the titles mean here (optional): [e.g. "ICU = adult critical care"]
 - Context (optional): [e.g. "we pay travel staff a premium"]
 
@@ -402,7 +402,7 @@ STEPS
 1. Split each title into the job and its qualifiers. Contract and shift words (travel, per diem, locum, nights) describe how I hire, not the job: set them aside as "contract type". Specialty and local licence words stay with the job.
 2. Search the job with its specialty, then without. Judge hits by the job, not the words; ignore place names; confirm a suggested name by searching it alone. An exact role (e.g. a cath-lab nurse role) is a match, not a stand-in.
 3. No exact role: search the plain occupation (e.g. "registered nurse", "home health aide") as the stand-in. If in doubt, read its peer roles once and offer a closer one.
-4. Count postings in the place with my title words in the posting title and no role filter (last 12 months, all industry buckets summed). If steps 2–3 gave no plausible stand-in, list the Draup roles the top employer files those postings under and judge them by the job.
+4. Count postings in the place with my title words in the posting title and no role filter (last 12 months, total across all industries). If steps 2–3 gave no plausible stand-in, list the Draup roles the top employer files those postings under and judge them by the job.
 5. Narrow: the stand-in's postings in the place (same window, all buckets, unclassified included), then those with my title words in the posting title. Check the top 5 matching titles are the job; drop words catching other jobs (e.g. fellowship) and say so. Give two shares: of the stand-in's postings, and of my title's postings from step 4.
 6. Only if step 2 returned a Draup skill named for the specialty: talent size with that skill against the full pool. It counts profiles listing the skill: a floor, not the specialty's size.
 7. Pay stays the stand-in's: Draup has no specialty, shift or contract premium.
@@ -434,13 +434,13 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-For [Titles Draup may not name] in [Place]: each title's nearest Draup role, how much of the title's postings it holds, a narrower from posting-title words or a Draup skill, what it misses, and a STAND-INS block.
+For [Titles Draup may not name] in [Place]: each title's nearest Draup role, how much of the title's postings it holds, a narrower cut from posting-title words or a Draup skill, what it misses, and a STAND-INS block.
 ```
 
 ### Follow-ups
 
 - Add the STAND-INS block to my ABOUT ME and label every later figure "via" its stand-in.
-- Which employers posted [stand-in] jobs with [title words] in [Place] in the last 12 months? List other staffing firms separately.
+- Which employers posted [stand-in] jobs with [title words] in [Place] in the last 12 months? List staffing firms separately.
 - Run "Score a niche role Draup doesn't name" for [title] in [Place].
 - Map the next 2 titles: [titles].
 
@@ -458,7 +458,7 @@ For [Titles Draup may not name] in [Place]: each title's nearest Draup role, how
 - **Use it when:** Run it once before the talent-competitor prompts if your company is a group with several brands, recently merged or renamed, or if a rival prompt warned that your coverage is under 30%. Use "Match your watch-list to Draup's names" to match roles, places and rival companies, and "Who we lose to and hire from" once you know which profile to use.
 - **Best for:** Talent Acquisition Leader, HR Business Partner, Workforce Planner & People Analytics
 - **Time:** 2–4 min
-- **Inputs:** Company (e.g. northwindhealth.com); Other websites (optional) (e.g. northwindpharmacy.com); Brands and former names (optional) (e.g. Northwind Care; Northwind Medical Group (former name)); Our headcount (optional) (e.g. about 20,000 employees, whole group, from our HR system)
+- **Inputs:** Company (e.g. northwindhealth.com); Other websites (optional) (e.g. northwindpharmacy.com); Brands and former names (optional) (e.g. Northwind Care; Northwind Medical Group (former name)); Our headcount (optional) (e.g. about 20,000 employees, whole group, from our HR system); Context (optional) (e.g. we merged with another hospital group in 2024)
 
 ### Detailed prompt
 
@@ -470,11 +470,11 @@ INPUTS (edit these)
 - Other websites (optional): [brand or business-unit sites, e.g. northwindpharmacy.com]
 - Brands and former names (optional): [e.g. Northwind Care; Northwind Medical Group (former name)]
 - Our headcount (optional): [whole group, from our HR system, e.g. about 20,000 employees; used only if Draup has none]
-- Context (optional): [e.g. "we merged with another insurer in 2024"]
+- Context (optional): [e.g. "we merged with another hospital group in 2024"]
 
 STEPS
 1. Find the company by each website. A website can land on a brand or one site, not the group: open each match's profile (reported headcount, industry, named parent) and the parent's.
-2. Look up each brand and former name by name; fuzzy or AI-suggested matches go under "to confirm".
+2. Look up each brand and former name by name; loose or suggested near matches go under "to confirm".
 3. For the top-level profile, pull its top 15 talent-flow companies by total movement (default window). Rows flagged as subsidiaries are ours; so are unflagged rows with our brand or a former name. Subsidiaries with few moves may fall outside it: say so; keep any found in steps 1–2.
 4. For each profile that is ours (largest 6 first, editable default), pull exits and attrition rate for the window. People tracked (average) = exits ÷ attrition rate × 100. With 0 exits or a 0% or missing rate, write "can't calculate: no moves in the window"; never divide.
 5. Headcount: Draup's reported group headcount; if none, Our headcount, labelled "your HR figure"; if neither, coverage is "unknown". Coverage per profile = people tracked ÷ that whole-group headcount. Summed coverage is an upper bound (moves between our profiles count twice).
@@ -540,8 +540,8 @@ Find every Draup profile that is ours for [Company] and [Brands and former names
 Act as my talent-data analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Roles (up to 3): [e.g. Java Developer, DevOps Engineer, Data Analyst — skip if you ran the start-here prompt]
-- Places (up to 3 cities or countries): [e.g. Dublin, Guadalajara, Pune — skip if you ran the start-here prompt]
+- Roles (up to 3): [e.g. Java Developer, DevOps Engineer, Data Analyst — skip if you ran "Tell your AI your hiring context"]
+- Places (up to 3 cities or countries): [e.g. Dublin, Guadalajara, Pune — skip if you ran "Tell your AI your hiring context"]
 - Decision it supports (optional): [e.g. choosing a second engineering hub for 2027]
 - Context (optional): [e.g. "we already have 40 engineers in Pune"]
 
@@ -687,14 +687,14 @@ Bottom line first: in plain words for [Audience], explain how Draup calculates [
 Act as my job-architecture analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Roles (up to 3): [e.g. Data Engineer, Data Scientist — skip if you ran the start-here prompt]
-- Place (one city or country): [e.g. Bengaluru — skip if you ran the start-here prompt]
+- Roles (up to 3): [e.g. Data Engineer, Data Scientist — skip if you ran "Tell your AI your hiring context"]
+- Place (one city or country): [e.g. Bengaluru — skip if you ran "Tell your AI your hiring context"]
 - Our levels, with typical years if you have them (up to 5): [e.g. Engineer I: 0–2 yrs, II: 2–5, III: 5–8, Senior: 8+]
 - Context (optional): [e.g. "offers are made at a level"]
 
 STEPS
 1. Resolve inputs to Draup's exact names and say which names were used.
-2. For each role, pull Draup's experience spread in the place: the years at which a third and two-thirds of Draup profiles are reached. These marks split Draup's early, middle and experienced bands (to 20+ years): thirds of profiles, not seniority, so several levels can share a band. Counts are profiles, not talent size.
+2. For each role, pull Draup's experience spread in the place: the years at which a third and two-thirds of Draup profiles are reached. These marks split Draup's junior, mid and senior bands (to 20+ years): thirds of profiles, not seniority, so several levels can share a band. Counts are profiles, not talent size.
 3. Give each of my levels a years range. Use my typical years where I gave them; otherwise spread my levels across Draup's bands, lowest level from 0 years and top level ending at 20+ (editable default), and mark those ranges "proposed". Touching ends (0–2, 2–5) are fine; flag gaps or real overlaps (2–5, 4–8) in my years.
 4. For each level, pull talent size (experience filter) and modelled median base pay, all roles in one lookup each. Pull the all-experience pay once, for its 10th percentile.
 5. Sense-check the ladder: median pay should rise level by level. Flag a level whose pay falls or stays flat. A role missing from an experience-filtered pull has no experience curve here: show its all-experience median, labelled.
@@ -729,7 +729,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-Map our levels [Our levels] for [Roles] in [Place] to years-of-experience ranges using Draup's experience bands; show talent size and modelled median base pay per level, flag levels out of line, and give a paste-ready MY LEVEL BANDS block.
+Map our levels [Our levels, with typical years if you have them] for [Roles] in [Place] to years-of-experience ranges using Draup's experience bands; show talent size and modelled median base pay per level, flag levels out of line, and give a paste-ready MY LEVEL BANDS block.
 ```
 
 ### Follow-ups
@@ -782,7 +782,7 @@ OUTPUT (now)
 - Recommended next step: decisions first (e.g. a client also on my recruit-from list), then where to paste MY DESK.
 - "Needs your call": What I wrote | Options in Draup | Why it's unclear.
 - "Desk map" (up to 10 rows): Client (Draup name) | Roles I place (Draup names) | Locations | Note (subsidiary of…, wider area, conflict with recruit-from list).
-- "MY DESK": one plain-text block grouped as Clients (website → Draup name: roles), Locations, Recruit-from companies, Prospects, ready to paste as MY DRAUP NAMES into "Set up a Claude Project once" or at the top of any chat.
+- "MY DESK": one plain-text block grouped as Clients (website → Draup name: roles), Locations, Recruit-from companies, Prospects, ready to paste under MY DRAUP NAMES in "Set up a Claude Project once" or at the top of any chat.
 - Gaps: roles Draup doesn't name (e.g. specialty or travel titles), to track from my placements.
 - "Ready." plus 3 first questions for my desk, e.g. what base pay to quote a candidate.
 
@@ -843,7 +843,7 @@ STEPS
 3. Pay stamp: pull base pay for the saved roles in the main place in one lookup; note each role's pay update date, confidence and salary count. A role with talent size but no pay: "no pay in this place".
 4. Skills: search each saved skill name alone; an exact match is Same.
 5. Places: resolve the saved names together. Any that comes back different (a country, wider region or another place): check it alone in Draup's place list before marking it Changed.
-6. Companies: look up each by its saved website. Same needs the identical name from an exact website match, not a fuzzy or AI-suggested one; a fuzzy or AI-suggested hit, even with the same name, is "Changed: confirm". A different name, or none: retry by name, show both, mark it Changed.
+6. Companies: look up each by its saved website. Same needs the identical name from an exact website match, not a loose or suggested near match; a loose or suggested near-match hit, even with the same name, is "Changed: confirm". A different name, or none: retry by name, show both, mark it Changed.
 7. Level bands and stand-ins: keep the text; recheck only the roles inside them, as in step 2.
 
 OUTPUT
@@ -906,9 +906,9 @@ Act as my HR-technology enablement lead. Use Draup's help centre, through the Dr
 INPUTS (edit these)
 - Audience: [e.g. 25 recruiters and 6 HRBPs across our hospitals]
 - Their most common questions (optional): [e.g. "what should we pay a travel-nurse conversion?", "who else is hiring surgical techs here?"]
-- Starter prompts (optional; blank = the defaults in RULES): [e.g. "Pay range for one role and city", "Why is this role hard to hire?"]
+- Starter prompts (optional; blank = the defaults in RULES): [e.g. "Tell your AI your hiring context", "Pay range for one role and city", "Why is this role hard to hire?"]
 - Our own rules (optional): [e.g. "no Draup figures in candidate-facing material without TA operations sign-off"]
-- Setup route (optional): [e.g. "a shared Claude Project for TA" or "each person runs the start-here prompt"]
+- Setup route (optional): [e.g. "a shared Claude Project for TA" or "each person runs "Tell your AI your hiring context""]
 
 STEPS
 1. Ask Draup's help centre what Draup for Talent has and doesn't have, and where its data comes from. Keep the article titles and links.

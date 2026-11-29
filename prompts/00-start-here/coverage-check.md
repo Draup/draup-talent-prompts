@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Check Draup's coverage of your markets
 
@@ -8,25 +8,27 @@
 |---|---|---|---|---|
 | Before you build a hiring plan, location case or pay review on Draup data, to see which roles and places have solid data and which need a fallback; its Detail table also gives a first one-screen view of pay, talent size and difficulty. Run "Match your watch-list to Draup's names" first if your names aren't matched yet; use "Ask how Draup calculates a number" to explain one metric's method. | Workforce Planner & People Analytics, Location Strategy & GCC, Total Rewards & Compensation, Talent Acquisition Leader | Everyone | 4–6 min | Pay & rewards, Talent supply, Hiring difficulty, Hiring demand |
 
+**Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot.
+
 ## 1. Fill in
 
 | Placeholder | Example |
 |---|---|
 | `[Roles]` | Java Developer, DevOps Engineer, Data Analyst |
 | `[Places]` | Dublin, Guadalajara, Pune |
-| `[Decision it supports (optional)]` | choosing a second engineering hub for 2027 |
-| `[Context (optional)]` | we already have 40 engineers in Pune |
+| `[Decision it supports]` | Optional: choosing a second engineering hub for 2027 |
+| `[Context]` | Optional: we already have 40 engineers in Pune |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my talent-data analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Roles (up to 3): [e.g. Java Developer, DevOps Engineer, Data Analyst — skip if you ran the start-here prompt]
-- Places (up to 3 cities or countries): [e.g. Dublin, Guadalajara, Pune — skip if you ran the start-here prompt]
+- Roles (up to 3): [e.g. Java Developer, DevOps Engineer, Data Analyst — skip if you ran "Tell your AI your hiring context"]
+- Places (up to 3 cities or countries): [e.g. Dublin, Guadalajara, Pune — skip if you ran "Tell your AI your hiring context"]
 - Decision it supports (optional): [e.g. choosing a second engineering hub for 2027]
 - Context (optional): [e.g. "we already have 40 engineers in Pune"]
 
@@ -110,15 +112,8 @@ Run "Ask how Draup calculates a number" on the 95% range for talent size so I ca
 - [Difficulty heatmap: roles by places](../../prompts/02-hiring-difficulty/heatmap.md): A grid of up to 4 roles × 4 places with Draup's 0–10 hiring-difficulty score and band in every cell, the easiest place for each role, a place summary and the drivers behind the hardest cells.
 - [Size several roles across several places](../../prompts/01-talent-supply/role-city-grid.md): One grid of Draup's talent estimates for up to 5 roles across up to 5 places, with ranges and projected yearly growth, the deepest and thinnest place for each role, and an optional fit check for your hiring plan.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_base_pay_compare_roles_v3`, `get_talent_size_compare_roles_v3`, `talent_dashboard_talent_hdi_analyze_roles`, `get_talent_demand_across_locations`
-
-Status: **tested live**. Prompt id: `setup-coverage-check`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Start here](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Start here](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

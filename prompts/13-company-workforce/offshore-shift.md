@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Is a company moving work offshore?
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| When a bank, insurer or other peer is rumoured to be moving roles to India, Poland or Mexico, or before a location or retention review. Use "Map a company's sites and new locations" for the metro-level footprint of up to 3 companies against your cities, "Where a company's people are, by country" if you don't yet know which countries to test, and "Nearshore options for a high-cost home team" to choose where your own team should go. | HR Business Partner, Location Strategy & GCC, Workforce Planner & People Analytics, CHRO & HR Leadership | Everyone | 4–6 min | Talent flow, Company workforce, Hiring demand, News signals, Location ecosystem |
+| A bank, insurer or other peer is rumoured to be moving roles to India, Poland or Mexico, or before a location or retention review. Use "Map a company's sites and new locations" for the metro-level footprint of up to 3 companies against your cities, "Where a company's people are, by country" if you don't yet know which countries to test, and "Nearshore options for a high-cost home team" to choose where your own team should go. | HR Business Partner, Location Strategy & GCC, Workforce Planner & People Analytics, CHRO & HR Leadership | Everyone | 4–6 min | Talent flow, Company workforce, Hiring demand, News signals, Location ecosystem |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -17,12 +17,12 @@
 | `[Company]` | barclays.com |
 | `[Home country]` | United Kingdom |
 | `[Offshore countries]` | India, Poland |
-| `[News window (optional)]` | 12 months |
-| `[Context (optional)]` | our operations analysts keep getting offers from their India centres |
+| `[News window]` | Optional: 12 months |
+| `[Context]` | Optional: our operations analysts keep getting offers from their India centres |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my workforce-location analyst. Use Draup for Talent for every fact.
@@ -114,15 +114,8 @@ Write a 120-word note for our location-strategy team on what this means for our 
 - [Nearshore options for a high-cost home team](../../prompts/04-location-strategy/nearshore.md): For one role, 3–4 nearshore countries compared with your home city on talent pool, base pay and saving per head, hiring difficulty, governance and time zone, plus the best metros inside the top country.
 - [Talent brief for entering a new country](../../prompts/17-executive-briefings/country-entry-brief.md): A one-page brief on whether you can staff up to 4 roles in a new country: pool, hiring difficulty and base pay per role with a rating, where in the country the people are, who you would compete with, labour-market basics, 90 days of layoff and centre news, and an overall verdict.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `extract_entities`, `accounts_talent_flow_workforce_trends_v3`, `accounts_hiring_timeline_v3`, `get_signal_news_v3`
-
-Status: **tested live**. Prompt id: `company-offshore-shift`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Company workforce](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Company workforce](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

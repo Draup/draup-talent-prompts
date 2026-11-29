@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Relocation offer for an international hire
 
@@ -18,12 +18,12 @@
 | `[Origin]` | Manila |
 | `[Destination]` | Toronto |
 | `[Candidate experience]` | 5 years |
-| `[Candidate's current base (optional)]` | PHP 420,000 |
-| `[Internal band at destination (optional)]` | CAD 82,000–102,000 |
+| `[Candidate's current base]` | Optional: PHP 420,000 |
+| `[Internal band at destination]` | Optional: CAD 82,000–102,000 |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my international mobility and offers advisor. Use Draup for Talent for every fact.
@@ -80,7 +80,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-Destination offer for a [Role] with [years] moving from [Origin] to [Destination]: origin and destination experience medians, the USD gap, offer points priced to the destination market, and the change against [current base]. Base pay only.
+Destination offer for a [Role] with [Candidate experience] moving from [Origin] to [Destination]: origin and destination experience medians, the USD gap, offer points priced to the destination market, and the change against [Candidate's current base]. Base pay only.
 ```
 
 </details>
@@ -118,15 +118,8 @@ Show the same comparison for [8] years of experience.
 - [Source countries for international recruitment](../../prompts/07-recruiting-and-sourcing/source-countries.md): For one role, up to 3 source countries per pass compared on talent pool and projected growth, base pay in USD against your destination market, how hard the role is to hire at home, and labour-market basics, with a verdict per country and the ethical-recruitment checks to run first.
 - [Country risk screen](../../prompts/04-location-strategy/country-risk.md): A red/amber/green risk table for 2–4 countries across governance, political stability, labour-market flexibility, civil liberties, fragility and inflation, plus a recent-news check on centre openings and layoffs and an overall rating per country.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_base_pay_compare_roles_v3`, `get_base_pay_by_role_locations`, `talent_dashboard_talent_hdi_analyze_roles`
-
-Status: **tested live**. Prompt id: `pay-international-move`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Pay benchmarks](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Pay benchmarks](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Check staff pay against market
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| Pay review season, a retention scare or an equity check on a team. Use "Recommend an offer range for a req" for new hires, "Audit our pay ranges against market" to test the ranges themselves rather than people, and "Pay by years of experience" for the full ladder of one role, and "Will this offer compress our team?" to test one new-hire offer against the current team. | Total Rewards & Compensation, HR Business Partner | In-house HR & TA | 4–6 min | Pay & rewards, Hiring difficulty |
+| Pay review season, a retention scare or an equity check on a team. Use "Recommend an offer range for a req" for new hires, "Audit our pay ranges against market" to test the ranges themselves rather than people, "Pay by years of experience" for the full ladder of one role, and "Will this offer compress our team?" to test one new-hire offer against the current team. | Total Rewards & Compensation, HR Business Partner | In-house HR & TA | 4–6 min | Pay & rewards, Hiring difficulty |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -15,12 +15,12 @@
 | Placeholder | Example |
 |---|---|
 | `[Employees]` | E1, Data Analyst, Atlanta, 6, USD 82,000; E2, Data Analyst, Atlanta, 2, USD 70,000; E3, Human Resources Business Partner, Chicago, 10, USD 105,000 |
-| `[Market thresholds (optional)]` | below 90% = below market; above 110% = above market |
-| `[Context (optional)]` | two resignations on this team last quarter |
+| `[Market thresholds]` | Optional: below 90% = below market; above 110% = above market |
+| `[Context]` | Optional: two resignations on this team last quarter |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my pay-review analyst. Use Draup for Talent for every fact.
@@ -109,15 +109,8 @@ Add these employees and re-run the full table: [Employees].
 - [Pay brief for the remuneration committee](../../prompts/17-executive-briefings/remco-pay-brief.md): A committee-ready brief on base pay for up to 5 critical roles in 1–2 locations: where your pay or range midpoints sit against Draup's market median and 10th–90th percentile, which hard-to-hire roles lag, the annual cost to close those gaps and the decision to ask for.
 - [Keep an employee leaving for a rival](../../prompts/05-talent-competitors/keep-a-leaver.md): A Counter, Retain without a counter or Let go call for one resigning employee, backed by where their base sits against the experience-band market median, what the destination is known to pay, how many people have moved between you, and the employer-brand themes where each side wins, plus three talking points.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_base_pay_compare_roles_v3`, `talent_dashboard_talent_hdi_analyze_roles`
-
-Status: **tested live**. Prompt id: `pay-staff-market-check`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Pay benchmarks](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Pay benchmarks](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

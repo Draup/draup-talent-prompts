@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Talent flow for one function
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| When one function has an attrition problem that the company-wide picture hides. Use "Who we lose to and hire from" for the whole company, "Build our talent-competitor list" for a tiered watch-list to reuse, "Head-to-head with one rival" when the function keeps losing to one company, and "Is it rivals or the whole market?" when the flow is spread thinly. | HR Business Partner, Talent Acquisition Leader, Workforce Planner & People Analytics | In-house HR & TA | 2–4 min | Talent flow, Company workforce |
+| One function has an attrition problem that the company-wide picture hides. Use "Who we lose to and hire from" for the whole company, "Build our talent-competitor list" for a tiered watch-list to reuse, "Head-to-head with one rival" when the function keeps losing to one company, and "Is it rivals or the whole market?" when the flow is spread thinly. | HR Business Partner, Talent Acquisition Leader, Workforce Planner & People Analytics | In-house HR & TA | 2–4 min | Talent flow, Company workforce |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -16,11 +16,12 @@
 |---|---|
 | `[Company]` | fabrikam.com |
 | `[Function]` | engineering, or AI and data |
-| `[Location (optional)]` | India |
+| `[Location]` | Optional: India |
+| `[Context]` | Optional: engineering attrition doubled this year |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my HR business partner's analyst. Use Draup for Talent for every fact.
@@ -104,15 +105,8 @@ Summarise this as five bullets for the function's leadership team. Check your Dr
 - [How fast are peers growing this function?](../../prompts/09-workforce-planning/peer-function-growth.md): A benchmark of how fast up to 4 companies (yours included) grew one job family over the latest 12 months of job moves Draup has complete: hires, exits, net change and growth rate, next to each company's overall growth and the function's share of the workforce, so you can tell whether your build-out is ahead of or behind peers.
 - [Where a company's function team sits](../../prompts/13-company-workforce/function-footprint.md): How one function (finance, HR, IT, R&D and others) is spread across a company's sites: tracked headcount, top sites with ranges and tags, concentration, operating model, growing and quiet sites, what it is hiring for and which vendors do the work.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `get_account_details_v3`, `get_talent_flow_job_family_suggestions`, `accounts_talent_flow_top_metrics_v3`, `accounts_talent_flow_insights_companies_v3`
-
-Status: **tested live**. Prompt id: `rivals-function-flow`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Talent competitors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Talent competitors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

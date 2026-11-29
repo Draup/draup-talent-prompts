@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Map our skills list to the market
 
@@ -19,7 +19,7 @@
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my skills-taxonomy analyst. Use Draup for Talent for every fact.
@@ -33,7 +33,7 @@ STEPS
 1. Resolve the location to Draup's exact name and say which was used.
 2. For each item, search Draup's skill names. Take the exact match if there is one; otherwise up to 2 of the closest Draup skills, with one line on how each differs in meaning. Mark the match: Exact; Close (same meaning, different wording); Partial (narrower or broader); or None (nothing close, or only role names come back).
 3. For each matched Draup skill, pull job postings asking for it in the location (last 12 months, job boards left out) with the top 4 skills in those postings. The first row should be the skill itself: its count is the skill's postings and confirms the match. The next 3 rows are the skills employers most often pair it with. If the first row is a different skill, the match failed: say so and try the next candidate once.
-4. Pull total postings in the location once (the sum of every industry bucket, job boards left out), then band each skill by its share of them (editable defaults): High = 0.1%+; Medium = 0.01–0.099%; Low = 0.002–0.0099%; Thin = under 0.002%.
+4. Pull total postings in the location once (the total across all industries, job boards left out), then band each skill by its share of them (editable defaults): High = 0.1%+; Medium = 0.01–0.099%; Low = 0.002–0.0099%; Thin = under 0.002%.
 5. Spot behaviours and values (e.g. "customer empathy", "ownership"): job-posting skill lists often don't carry them. Mark them "behaviour: not a posted skill" instead of forcing a match.
 6. Build the rename-or-retire list: items with a Close match whose Draup wording is clearer, items marked None, and items with Thin demand.
 
@@ -105,15 +105,8 @@ Compare postings for our High-demand skills last 12 months vs the previous 12 to
 - [Match your watch-list to Draup's names](../../prompts/00-start-here/watch-list.md): Every role, internal job title, skill, place, company and industry on your list matched to Draup's exact name, the ones needing your decision flagged with options, and one paste-ready block for every later prompt.
 - [Skills employers ask for in postings](../../prompts/06-hiring-demand/top-skills.md): The skills that appear most in postings for one role in one market, tiered into must-haves, common asks and differentiators by share of postings, with a junior-versus-senior comparison and a check of your hiring manager's wish-list.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `talent_demand_visualize_core_skills_v3`, `talent_demand_visualize_verticals_v3`
-
-Status: **tested live**. Prompt id: `skills-taxonomy-map`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Skills and job architecture](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Skills and job architecture](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

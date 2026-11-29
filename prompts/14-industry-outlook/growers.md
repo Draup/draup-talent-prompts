@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Fastest-growing companies in an industry
 
@@ -15,13 +15,13 @@
 | Placeholder | Example |
 |---|---|
 | `[Industry]` | Aerospace & Defense |
-| `[Role focus (optional)]` | Electrical Engineer |
-| `[Country for postings (optional)]` | United States of America |
-| `[Context (optional)]` | we are Fabrikam Manufacturing, losing engineers to defence-tech firms |
+| `[Role focus]` | Optional: Electrical Engineer |
+| `[Country for postings]` | Optional: United States of America |
+| `[Context]` | Optional: we are Fabrikam Manufacturing, losing engineers to defence-tech firms |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my talent-competition analyst. Use Draup for Talent for every fact.
@@ -72,7 +72,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-Fastest-growing companies in [Industry], artefacts removed: people added, postings last 12 months, roles they hire most, and who posts for [Role focus]. Flag in-house rivals versus agency prospects.
+Fastest-growing companies in [Industry], artefacts removed: people added, postings last 12 months, roles they hire most, and who posts for [Role focus]. Tag each as in-house employer, supplier or staffing firm.
 ```
 
 </details>
@@ -110,15 +110,8 @@ Agencies: write a 90-word introduction email to the fastest-growing in-house emp
 - [Who is hiring this role most](../../prompts/06-hiring-demand/top-hirers.md): A ranked list of the employers posting most for one role in one market, split into companies hiring for themselves, IT-services and consulting firms, and staffing firms, with each one's share of postings, change on the previous window and a New / Ramping / Steady / Slowing label.
 - [Target companies to source from](../../prompts/07-recruiting-and-sourcing/target-companies.md): The 15 employers where people in your role and city work today, split into in-house employers and IT-services or consulting firms, each flagged if it is also advertising the same role, plus five companies to search first.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`extract_entities`, `search_talent_entities_v3`, `ecosystem_get_organization_increasing_workforce`, `talent_demand_top_companies_v3`, `talent_demand_visualize_job_title_v3`
-
-Status: **tested live**. Prompt id: `industry-growers`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Industry talent outlook](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Industry talent outlook](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

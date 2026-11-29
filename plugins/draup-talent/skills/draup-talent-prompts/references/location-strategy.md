@@ -5,11 +5,11 @@ City shortlists and profiles, country risk, competitors' footprints and centre o
 ## Shortlist cities for a new hub
 
 - **id:** `location-hub-shortlist`
-- **What you get:** A ranked shortlist of up to 4 candidate cities (3 when you give 3 roles) for a team of up to 3 roles, scored on talent supply, base pay, hiring difficulty and cost of living with weights you can change, and the one city to visit first.
+- **What you get:** A ranked shortlist of up to 4 candidate cities (3 per pass if you give 3 roles) for a team of up to 3 roles, scored on talent supply, base pay, hiring difficulty and cost of living with weights you can change, and the one city to visit first.
 - **Use it when:** You're choosing where to put a new team or hub and have 3–4 candidate cities (more on request). Use "Two cities head to head" once you're down to two finalists, "Which cities can absorb our hiring?" or "Cheaper second-tier cities in a country" when you don't have a candidate list yet, and "Can this city staff our new centre?" once a city is picked.
 - **Best for:** Location Strategy & GCC, Workforce Planner & People Analytics, CHRO & HR Leadership, Total Rewards & Compensation
 - **Time:** 4–6 min
-- **Inputs:** Roles (e.g. Data Engineer, Financial Analyst); Headcount mix (optional) (e.g. 30 Data Engineers, 20 Financial Analysts); Candidate cities (e.g. Kraków, Lisbon, Bucharest, Budapest); Weights (optional) (e.g. supply 35, pay 25, difficulty 25, cost of living 15); Context (optional) (e.g. must overlap UK working hours; we already have 40 people in Lisbon)
+- **Inputs:** Roles (e.g. Data Engineer, Financial Analyst); Headcount mix (optional) (e.g. 30 Data Engineers, 20 Financial Analysts); Candidate cities (e.g. Kraków, Lisbon, Bucharest, Budapest); Weights (optional) (e.g. supply 35, pay 25, difficulty 25, cost of living 15); Context (optional) (e.g. must overlap UK working hours; we already have 40 people in Lisbon); Industry (optional) (e.g. Insurance (adds a peer-centre count))
 
 ### Detailed prompt
 
@@ -110,7 +110,7 @@ STEPS
 OUTPUT
 - Bottom line: 2 sentences: what kind of talent market this is and the main reason for or against it.
 - Recommended next step: one concrete action (who, what, by when) and the data point behind it.
-- "The place": Measure | Value | Level (city/country) | As of. Up to 10 rows: cost of living (index, band), meal for two, commute, crime, unemployment, inflation, corporate tax, rule of law, political stability, time zone.
+- "The place": Measure | Value | Level (city/country) | As of. Up to 13 rows: cost of living (index, band), meal for two, commute, crime, population, median age, female workforce share, unemployment, inflation, corporate tax, rule of law, political stability, time zone.
 - "Who employs people here": Employer | Tracked workforce in city | Likely type (in-house, IT services/outsourcing, staffing, public sector; by name). Top 10 (in Detail if roles are given).
 - "Your roles here" (if given): Role | Talent pool (range; growth/yr, projected) | Median base pay (local; USD; confidence) | vs national median | Difficulty (band).
 - Gaps: what Draup doesn't cover (rents, incentives, visas).
@@ -634,7 +634,7 @@ INPUTS (edit these)
 - News window (optional): [default 12 months, as announcements are rare; up to 365 days]
 
 STEPS
-1. Find each competitor by website; check the name is the parent company I meant. If it is another organisation, a subsidiary or a fuzzy match, retry once by name, show both and ask me.
+1. Find each competitor by website; check the name is the parent company I meant. If it is another organisation, a subsidiary or a loose name match, retry once by name, show both and ask me.
 2. Sites: per competitor, its top 25 sites for the Function (so My cities appear): metro, tracked site workforce, postings (12 months), tags (HQ, capability centre, new site) and hiring intensity (postings per site employee) vs its own normal range. All sites at 0 postings: say so; skip intensity.
 3. Movement: per competitor, the 8 metros with the most hires and exits (with net).
 4. Announcements: one news search for all competitors over the News window (centre setups and expansions). Keep new or expanded offices, tech hubs and engineering, delivery, operations and capability centres; drop analyst forecasts, client or charity facilities and education programmes. Date items by capture date.
@@ -690,7 +690,7 @@ For [Competitors]: top sites for [Function], cities with the most hires and exit
 
 - **id:** `location-build-partners`
 - **What you get:** A shortlist of IT-services, engineering-services and outsourcing firms that could build or run a centre for you in one city: each firm's local workforce, its footprint serving your industry, whether it is hiring your main role there now, and its delivery cities, customer industries and workloads.
-- **Use it when:** You're weighing a build-operate-transfer deal, a managed centre or a partner-run start in a city instead of building it yourself. For engineering, R&D or embedded centres it also checks engineering-services firms. Use "Vet a staffing, RPO or IT vendor" for a full due-diligence scorecard on one firm, and "Can a vendor staff this role?" to test named vendors' bench for one role.
+- **Use it when:** You're weighing a build-operate-transfer arrangement, a managed centre or a partner-run start in a city instead of building it yourself. For engineering, R&D or embedded centres it also checks engineering-services firms. Use "Vet a staffing, RPO or IT vendor" for a full due-diligence scorecard on one firm, and "Can a vendor staff this role?" to test named vendors' bench for one role.
 - **Best for:** Location Strategy & GCC, CHRO & HR Leadership, Workforce Planner & People Analytics
 - **Time:** 4–6 min
 - **Inputs:** City (e.g. Hyderabad); Industry (e.g. Insurance); Main role (e.g. Business Analyst); Context (optional) (e.g. 300-person tech and claims centre; open to build-operate-transfer)
@@ -1051,7 +1051,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-Best alternatives to [Main hub to beat] in [Country] for [Role]: metros with [Minimum pool]+ people and comparable lower pay, checked for difficulty, projected growth, postings per 100 people and cost of living. Mode: [Full, Quick supply or Quick pay].
+Best alternatives to [Main hub to beat] in [Country] for [Role]: metros with [Minimum pool]+ people and comparable lower pay, checked for difficulty, projected growth, postings per 100 people and cost of living. Mode: [Mode] (Full, Quick supply or Quick pay).
 ```
 
 ### Follow-ups
@@ -1200,7 +1200,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-Health check on our [Site city] site for [Roles]: pool growth, hiring difficulty, pay vs national median, other employers' postings trend, top local hirers, our share of the pool, layoffs and openings nearby; red/amber/green.
+Health check on our [Site city] site for [Roles at the site]: pool growth, hiring difficulty, pay vs national median, other employers' postings trend, top local hirers, our share of the pool, layoffs and openings nearby; red/amber/green.
 ```
 
 ### Follow-ups
@@ -1238,7 +1238,7 @@ INPUTS (edit these)
 - Our headcount per site (optional): [e.g. Pune 1,200; Krakow 450]
 
 STEPS
-1. Find our company by website (subsidiary or fuzzy match: retry once by name, show both, ask me). Resolve sites and roles.
+1. Find our company by website (subsidiary or loose name match: retry once by name, show both, ask me). Resolve sites and roles.
 2. Pull our sites (all functions, 40 rows). Each metro repeats per function with the same site workforce: de-duplicate by metro, summing our postings. No sites named: take the largest tracked; let me swap. First pass: 3 sites (about 15 lookups); offer the 4th.
 3. One lookup: our talent flow at the review sites (hires, exits, net); two more for coverage (reported headcount, tracked workforce).
 4. Pay: one lookup per benchmark role covering every site and its country; pay gap = site ÷ national median − 1.
@@ -1274,7 +1274,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-Grow, Hold, Reshape or Exit-watch for each of [Our company]'s sites [Sites] using [Benchmark role]: pool growth, hiring difficulty, pay vs national median, our net hiring in the metro and competing postings trend; ranked.
+Grow, Hold, Reshape or Exit-watch for each of [Our company]'s sites [Sites to review] using [Benchmark role]: pool growth, hiring difficulty, pay vs national median, our net hiring in the metro and competing postings trend; ranked.
 ```
 
 ### Follow-ups
@@ -1460,7 +1460,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "we open a 300-person centre here next year"]
 
 STEPS
-1. Resolve the city to Draup's metro name. Find each peer by website; a different organisation, subsidiary or fuzzy match: retry once by name, show both, ask me. Check a job family against those Draup tracks.
+1. Resolve the city to Draup's metro name. Find each peer by website; a different organisation, subsidiary or loose name match: retry once by name, show both, ask me. Check a job family against those Draup tracks.
 2. Per peer, filtered to the city (and job family): exits and exit rate, default window (one lookup each).
 3. Per peer, same filters: top 15 destinations by exits, with moves back (one lookup each).
 4. Clean each list: drop the peer's parent, subsidiaries and same-brand units, "Self Employed" and unnamed rows; merge one group's entries. A destination taking 15+ of a peer's leavers with no moves back, or over 10% of its exits with under a tenth as many back, is a likely transfer, divestiture or outsourcing move: "set aside", out of the ranking (editable defaults; ask me if unsure).
@@ -1687,7 +1687,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "board wants peer evidence before approving our charter"]
 
 STEPS
-1. Resolve the city and say which name was used. Find each peer by website; if the name returned is a different organisation, a subsidiary or a fuzzy match, retry once by name, show both and ask me. First pass: 3 peers.
+1. Resolve the city and say which name was used. Find each peer by website; if the name returned is a different organisation, a subsidiary or a loose name match, retry once by name, show both and ask me. First pass: 3 peers.
 2. For each peer, two pulls: (a) its job postings in the city by business function, last 12 months; (b) the people Draup tracks at the peer in the city at the end of the latest complete month (about 3 months ago). Under 50 tracked people: label it "no sizeable tracked presence".
 3. For each peer, pull its top 10 posted titles in the city (last 12 months) and group them into work types (software, data and AI, testing, business analysis, industry operations such as claims, KYC or payments, risk and actuarial, finance, HR, leadership), and say what share of the peer's city postings the top 10 cover.
 4. Per peer: share of its city postings in each function, its two largest work types, and how many leadership titles appear in its top 10.
@@ -1721,7 +1721,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-For [up to 3 peers] in [City]: the people Draup tracks there, which functions and job types they posted for there in the last 12 months, a scope label each, and whether [our planned functions] are proven locally.
+For [Peers] (up to 3) in [City]: the people Draup tracks there, which functions and job types they posted for there in the last 12 months, a scope label each, and whether [Our planned scope] are proven locally.
 ```
 
 ### Follow-ups
@@ -1792,7 +1792,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-For [up to 4 roles with hires] in [up to 3 cities]: all-industry pool vs pool already in [Industry], a hire-domain-or-train call per role, and the city with the deepest domain bench.
+For [Roles and hires] (up to 4) in [Candidate cities] (up to 3): all-industry pool vs pool already in [Industry], a hire-domain-or-train call per role, and the city with the deepest domain bench.
 ```
 
 ### Follow-ups
@@ -1813,7 +1813,7 @@ For [up to 4 roles with hires] in [up to 3 cities]: all-industry pool vs pool al
 
 - **id:** `location-peer-ramp-attrition`
 - **What you get:** For up to 3 peers with a centre in your candidate cities: how fast each actually grew there, its stage, its local attrition and hiring rates, and whether your planned ramp and attrition assumption sit within peer precedent.
-- **Use it when:** When finance asks "how fast can we really get to full size, and what attrition do we budget for?" for a new or growing centre. Use "Which rivals are growing in our city" to rank who is building up and losing people in one city, "Industry peers with centres in a city" to find which peers are there first, and "One-city centre business case" to cost the centre once the ramp and attrition assumptions are set.
+- **Use it when:** Finance asks "how fast can we really get to full size, and what attrition do we budget for?" for a new or growing centre. Use "Which rivals are growing in our city" to rank who is building up and losing people in one city, "Industry peers with centres in a city" to find which peers are there first, and "One-city centre business case" to cost the centre once the ramp and attrition assumptions are set.
 - **Best for:** Location Strategy & GCC, Workforce Planner & People Analytics, CHRO & HR Leadership
 - **Time:** 4–6 min
 - **Inputs:** Cities (e.g. Hyderabad, Pune); Peers (e.g. metlife.com, chubb.com, zurich.com); Our plan (optional) (e.g. 500 people in 18 months); Context (optional) (e.g. finance wants an attrition assumption for the business case)
@@ -1830,7 +1830,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "finance needs an attrition assumption"]
 
 STEPS (first pass: up to 6 peer-city pairs, about 10 lookups; then offer more)
-1. Resolve each city to Draup's metro name. Find each peer by website; if the match is another organisation, a subsidiary or fuzzy, retry by name, show both and ask me.
+1. Resolve each city to Draup's metro name. Find each peer by website; if the match is another organisation, a subsidiary or a loose name match, retry by name, show both and ask me.
 2. Per peer and city, one monthly series, 24 months ending about 3 months ago, filtered to the city: hires, exits and people Draup tracks there at month end. Under 50 tracked throughout: "no tracked centre here".
 3. If the last 1–2 months each show hires or exits under a third of the previous 6 months' average, treat them as incomplete: leave them out and say so. "Latest 12 months" = the 12 complete months before them.
 4. Stage, first match wins (editable defaults): Small (under 100 tracked at the end: counts only); Launch ramp (up 50%+ over the series); Scaling (up 15% to under 50%); Steady (−5% to under +15%); Shrinking (below −5%).
@@ -1865,7 +1865,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-For [peers] in [cities], show how fast each centre grew over 24 months, its stage, local attrition over the latest 12 months, and whether [our plan, e.g. 500 people in 18 months] is within peer precedent.
+For [Peers] in [Cities], show how fast each centre grew over 24 months, its stage, local attrition over the latest 12 months, and whether [Our plan] is within peer precedent.
 ```
 
 ### Follow-ups
@@ -1941,7 +1941,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-For [roles and hires] moving from [home country] to [city], compare how often [industry] already hires each role offshore against its norm, check the city pool and pay saving, and assign Wave 1, 2, 3 or Hold.
+For [Roles and planned hires] moving from [Home country] to [Destination city], compare how often [Industry] already hires each role offshore against its norm, check the city pool and pay saving, and assign Wave 1, 2, 3 or Hold.
 ```
 
 ### Follow-ups
@@ -1949,7 +1949,7 @@ For [roles and hires] moving from [home country] to [city], compare how often [i
 - For the Wave 1 roles, build a quarterly hiring plan with "Can this city staff our new centre?".
 - For the roles on Hold, test a second city or a partner with "Who could build our centre for us?".
 - Show which companies in our industry post the Wave 1 roles most in the destination country.
-- Rerun with Poland as the destination so I can compare the wave plans.
+- Rerun with Kraków as the destination city so I can compare the wave plans.
 - Turn the wave plan into one slide for the steering committee. Check your Draup licence before publishing Draup data externally.
 
 ### Tips
@@ -1963,7 +1963,7 @@ For [roles and hires] moving from [home country] to [city], compare how often [i
 
 - **id:** `location-workforce-concentration`
 - **What you get:** Your own people's share by metro and by country (Draup-tracked, one month), hires and exits at each main metro, an optional local talent bench for one critical role, and a Concentrated, Offshore-concentrated, Moderate or Distributed verdict for a risk-committee or board page.
-- **Use it when:** When a risk committee, regulator or board asks how exposed the workforce is to one site, storm zone or offshore country, or before adding more roles to an existing hub. Use "Where a company's people are, by country" for any company's country footprint, "Supply risk at our existing sites" to rate the talent market around each site, and "Grow or shrink each of our sites" for a Grow, Hold or Reshape call per site.
+- **Use it when:** A risk committee, regulator or board asks how exposed the workforce is to one site, storm zone or offshore country, or before adding more roles to an existing hub. Use "Where a company's people are, by country" for any company's country footprint, "Supply risk at our existing sites" to rate the talent market around each site, and "Grow or shrink each of our sites" for a Grow, Hold or Reshape call per site.
 - **Best for:** CHRO & HR Leadership, Location Strategy & GCC, Workforce Planner & People Analytics, HR Business Partner
 - **Time:** 2–4 min
 - **Inputs:** Our company (e.g. northwindhealth.com); Critical role (optional) (e.g. Claims Adjuster); Context (optional) (e.g. the risk committee asked about storm-zone and offshore exposure)
@@ -2034,7 +2034,7 @@ For [Our company], show what share of our Draup-tracked people sit in each of ou
 
 - **id:** `location-adviser-report-check`
 - **What you get:** A claim-by-claim check of a site-selection adviser's city report against Draup (talent pools, base pay, hiring difficulty, postings, peer centres and place figures), with a Consistent / Directional / Material gap verdict on each and the questions to send back.
-- **Use it when:** When a consultant, real-estate adviser or the city's investment agency has handed you a city report and you must vouch for its numbers before a board or steering committee. Use "Check Draup against our salary survey" when the outside source is a pay survey covering many roles, and "One-page city talent profile" when you want Draup's own view of the city without an outside report.
+- **Use it when:** A consultant, real-estate adviser or the city's investment agency has handed you a city report and you must vouch for its numbers before a board or steering committee. Use "Check Draup against our salary survey" when the outside source is a pay survey covering many roles, and "One-page city talent profile" when you want Draup's own view of the city without an outside report.
 - **Best for:** Location Strategy & GCC, CHRO & HR Leadership, Workforce Planner & People Analytics
 - **Time:** 4–6 min
 - **Inputs:** City (e.g. Hyderabad); Adviser's claims (e.g. Data Analyst pool 40,000; Underwriter median base pay INR 7 lakh; 30 insurers run centres here); Industry (optional) (e.g. Insurance); Context (optional) (e.g. board meets in 3 weeks)
@@ -2087,7 +2087,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-Check [up to 8 adviser claims] for [City] against Draup's talent pools, base pay, difficulty, postings and peer-centre counts: gap and verdict per claim, and questions to send back to the adviser.
+Check [Adviser's claims] (up to 8) for [City] against Draup's talent pools, base pay, difficulty, postings and peer-centre counts: gap and verdict per claim, and questions to send back to the adviser.
 ```
 
 ### Follow-ups
@@ -2108,7 +2108,7 @@ Check [up to 8 adviser claims] for [City] against Draup's talent pools, base pay
 
 - **id:** `location-centre-next-capability`
 - **What you get:** For up to 4 higher-value roles you want to add to an existing centre: how much of the local pool your hires would take, hiring difficulty, the pay step-up over the role you hire most today, whether industry peers already hire that work in the city, and an Add here / Add with a pay plan / Stretch / Elsewhere call with a two-year sequence.
-- **Use it when:** When a centre that runs operations, testing or support is asked to take on analytics, AI, cyber or actuarial work and you need to know whether the city can supply it. Use "Can this city staff our new centre?" for a new centre's full role mix and ramp, "Is our current site getting harder?" to check the site's health for the roles it already hires, and "What peers run from their centres" to see the full scope of named peers.
+- **Use it when:** A centre that runs operations, testing or support is asked to take on analytics, AI, cyber or actuarial work and you need to know whether the city can supply it. Use "Can this city staff our new centre?" for a new centre's full role mix and ramp, "Is our current site getting harder?" to check the site's health for the roles it already hires, and "What peers run from their centres" to see the full scope of named peers.
 - **Best for:** Location Strategy & GCC, CHRO & HR Leadership, Workforce Planner & People Analytics, HR Business Partner
 - **Time:** 4–6 min
 - **Inputs:** City (e.g. Pune); Current anchor role (e.g. Software Test Engineer); New capabilities (e.g. Data Scientist 25, Machine Learning Engineer 15, Cyber Security Analyst 20, Actuarial Analyst 10); Industry (optional) (e.g. Insurance); Context (optional) (e.g. we run claims operations and testing; the business wants fraud analytics next)
@@ -2164,7 +2164,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-Our [City] centre wants to add [up to 4 roles with hires]: share of local pool, hiring difficulty, pay step-up over [anchor role], industry peers already hiring it here, and a call and two-year sequence per role.
+Our [City] centre wants to add [New capabilities] (up to 4): share of local pool, hiring difficulty, pay step-up over [Current anchor role], industry peers already hiring it here, and a call and two-year sequence per role.
 ```
 
 ### Follow-ups

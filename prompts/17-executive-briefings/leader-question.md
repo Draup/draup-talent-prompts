@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Answer a leader's talent question
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| When a senior leader asks a talent question by email or in a meeting and you need a sound answer in minutes. Use "Turn any answer into a slide" afterwards to present it, and "Why is this role hard to hire?" when you want the full diagnosis of one role. | CHRO & HR Leadership, Talent Acquisition Leader, HR Business Partner, Workforce Planner & People Analytics | Everyone | 2–4 min | Hiring difficulty, Talent supply, Pay & rewards, Hiring demand, Talent flow |
+| A senior leader asks a talent question by email or in a meeting and you need a sound answer in minutes. Use "Turn any answer into a slide" afterwards to present it, and "Why is this role hard to hire?" when you want the full diagnosis of one role. | CHRO & HR Leadership, Talent Acquisition Leader, HR Business Partner, Workforce Planner & People Analytics | Everyone | 2–4 min | Hiring difficulty, Talent supply, Pay & rewards, Hiring demand, Talent flow |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -16,12 +16,12 @@
 |---|---|
 | `[Question]` | Why is it taking us so long to hire cyber security analysts in Dallas, and should we look elsewhere? |
 | `[Who asked]` | CEO |
-| `[Our facts (optional)]` | 6 open reqs for 5 months; we offer USD 95K base |
-| `[Reply format (optional)]` | short email |
+| `[Our facts]` | Optional: 6 open reqs for 5 months; we offer USD 95K base |
+| `[Reply format]` | Optional: short email |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my chief of staff for talent questions, giving a senior leader a straight, evidence-based answer fast. Use Draup for Talent for every market fact.
@@ -113,15 +113,8 @@ Draft a 3-sentence update for the hiring manager on what we will change.
 - [Why is this role hard to hire?](../../prompts/02-hiring-difficulty/why-hard.md): A diagnosis for one role in one place: Draup's score and band, each driver explained with evidence (pool, growth, posting trend, competing employers, experience profile, pay versus national) and a lever for each.
 - [Can we hire this many here?](../../prompts/09-workforce-planning/hire-feasibility.md): A Green/Amber/Red verdict on hiring a set number of people for one role in one location within your timeframe: your plan as a share of the talent pool, of yearly supply growth and of market postings, the employers you'd compete with, and fallback locations if it's a stretch.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_account_id`, `talent_dashboard_talent_hdi_analyze_roles`, `get_talent_size_compare_roles_v3`, `get_base_pay_by_role_locations`, `get_talent_size_hotspots_by_roles`, `talent_demand_top_companies_v3`, `talent_demand_visualize_job_post_ym`, `accounts_talent_flow_insights_companies_v3`
-
-Status: **tested live**. Prompt id: `exec-leader-question`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Executive briefings](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Executive briefings](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

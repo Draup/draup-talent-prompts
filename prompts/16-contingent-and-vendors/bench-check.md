@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Can a vendor staff this role?
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| When vendors propose to staff a team (e.g. 25 data engineers in Chennai) and you want evidence of real bench depth. Use "Vet a staffing, RPO or IT vendor" for a full due-diligence scorecard, and "Contract or full-time for this role?" when you have not yet decided to use a vendor at all. | Workforce Planner & People Analytics, Talent Acquisition Leader, Location Strategy & GCC | In-house HR & TA | 4–6 min | Talent pool profiles, Hiring demand, Talent supply, Vendors & contingent |
+| Vendors propose to staff a team (e.g. 25 data engineers in Chennai) and you want evidence of real bench depth. Use "Vet a staffing, RPO or IT vendor" for a full due-diligence scorecard, and "Contract or full-time for this role?" when you have not yet decided to use a vendor at all. | Workforce Planner & People Analytics, Talent Acquisition Leader, Location Strategy & GCC | In-house HR & TA | 4–6 min | Talent pool profiles, Hiring demand, Talent supply, Vendors & contingent |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -18,11 +18,11 @@
 | `[Role]` | Data Engineer |
 | `[Delivery locations]` | Chennai, Pune |
 | `[Headcount needed]` | 25 |
-| `[Context (optional)]` | start within 8 weeks |
+| `[Context]` | Optional: start within 8 weeks |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my vendor-capacity analyst. Use Draup for Talent for every fact.
@@ -35,7 +35,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "start within 8 weeks"]
 
 STEPS
-1. Find each vendor by website and use Draup's exact company name (a rebranded firm may sit under its new legal name); a wrong or fuzzy match: retry once by name, show both and ask me. Resolve the role (say if only an AI-suggested match) and each city to Draup's names; say which you used.
+1. Find each vendor by website and use Draup's exact company name (a rebranded firm may sit under its new legal name); a wrong or loose name match: retry once by name, show both and ask me. Resolve the role (say if only a suggested near match) and each city to Draup's names; say which you used.
 2. Bench: for each vendor, count Draup-tracked people whose current title contains the role name, by location: top 8 locations plus the count in my delivery locations. If a vendor returns nothing, retry once with the commonest alternative title and say so.
 3. Hiring now: pull postings for the role from all vendors in one lookup (last 12 months), then again limited to my delivery locations. Merge a vendor's name variants into it.
 4. Market context: for each delivery location, pull Draup's talent size for the role.
@@ -110,15 +110,8 @@ Draft three questions for each vendor's bench review based on these findings.
 - [Contract or full-time for this role?](../../prompts/09-workforce-planning/contract-or-fulltime.md): A recommended contract/permanent split for a fixed headcount, based on how the market posts the role (contract vs permanent), which firms supply contractors, the vendors you already use for that work, and permanent base pay as the comparison point.
 - [Can each place staff our team pyramid?](../../prompts/01-talent-supply/team-pyramid.md): For a planned team shape (roles × junior, mid and senior targets) in 2–3 places, the share of each level's local pool your targets would take, a Can staff / Staff with changes / Can't staff call per place, and the band or place swap that fixes each stretched cell.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `search_talent_entities_v3`, `extract_entities`, `visualize_locations`, `talent_demand_top_companies_v3`, `get_talent_size_compare_roles_v3`, `get_outsourcing_engagement_details`
-
-Status: **tested live**. Prompt id: `vendors-bench-check`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Contingent workforce and vendors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Contingent workforce and vendors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

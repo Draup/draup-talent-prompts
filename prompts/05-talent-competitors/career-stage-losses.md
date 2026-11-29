@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Which career stage we lose to rivals
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| When you suspect your retention problem sits at one career stage (graduates, mid-career or senior people) but don't know which rivals drive it. Use "Head-to-head with one rival" to go deep on a single rival by band, metro and family, and "Who we lose to and hire from" if you don't yet know your top destinations. | HR Business Partner, Talent Acquisition Leader, CHRO & HR Leadership | In-house HR & TA | 4–6 min | Talent flow, Company workforce |
+| You suspect your retention problem sits at one career stage (graduates, mid-career or senior people) but don't know which rivals drive it. Use "Head-to-head with one rival" to go deep on a single rival by band, metro and family, and "Who we lose to and hire from" if you don't yet know your top destinations. | HR Business Partner, Talent Acquisition Leader, CHRO & HR Leadership | In-house HR & TA | 4–6 min | Talent flow, Company workforce |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -15,14 +15,15 @@
 | Placeholder | Example |
 |---|---|
 | `[Our company]` | fabrikam.com |
-| `[Rivals (optional)]` | siemens.com, honeywell.com, abb.com |
-| `[Experience bands (optional)]` | 0–4, 5–10, 11+ years |
-| `[Location (optional)]` | United States of America |
-| `[Job families (optional)]` | Software Developers |
+| `[Rivals]` | Optional: siemens.com, honeywell.com, abb.com |
+| `[Experience bands]` | Optional: 0–4, 5–10, 11+ years |
+| `[Location]` | Optional: United States of America |
+| `[Job families]` | Optional: Software Developers |
+| `[Context]` | Optional: graduates leave after two years |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my retention analyst. Use Draup for Talent for every fact.
@@ -108,15 +109,8 @@ Turn the pressure-band findings into three bullets for our retention working gro
 - [Does brand explain losing people to rivals?](../../prompts/10-employer-brand/attrition-rival.md): Whether employer brand plausibly explains the people you lose to your top destination employers: the moves in and out, the themes where each destination outscores you, and the retention fix those themes point to.
 - [Women's share by career stage](../../prompts/11-diverse-talent/career-stage.md): Women's share of a role at each career stage (early, mid, senior) and in its leadership title in one place, showing where representation is lowest, where it changes most, and which stage to focus hiring, promotion and retention effort on.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `extract_entities`, `get_account_details_v3`, `get_talent_flow_job_family_suggestions`, `accounts_talent_flow_workforce_trends_v3`, `accounts_talent_flow_top_metrics_v3`, `accounts_talent_flow_insights_companies_v3`
-
-Status: **tested live**. Prompt id: `rivals-career-stage-losses`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Talent competitors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Talent competitors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

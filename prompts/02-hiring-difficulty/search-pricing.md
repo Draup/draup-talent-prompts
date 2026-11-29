@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Price a hard-to-fill search
 
@@ -8,7 +8,7 @@
 |---|---|---|---|---|
 | Before you quote terms to a client for a hard role, or when a client pushes back on a retainer. Use "A client's hardest roles to fill" to find which of a client's roles to pitch, and "Why is this role hard to hire?" for an employer-side diagnosis of one role. Use "How much hiring runs through agencies" to size the rival agency desks in depth. | Recruiter & Sourcer, Talent Acquisition Leader, Staffing & RPO Firms | Staffing & RPO firms | 4–6 min | Hiring difficulty, Talent supply, Pay & rewards, Hiring demand |
 
-**Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
+**Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Set up your staffing or RPO desk](../../prompts/00-start-here/agency-desk.md) once in the chat so your desks, the roles you place, your clients and your markets fill in automatically.
 
 ## 1. Fill in
 
@@ -16,12 +16,12 @@
 |---|---|
 | `[Role]` | Actuarial Manager |
 | `[Place]` | Chicago |
-| `[Client (optional)]` | a mid-size insurer |
-| `[Our fee rate (optional)]` | 25% of first-year base |
+| `[Client]` | Optional: a mid-size insurer |
+| `[Our fee rate]` | Optional: 25% of first-year base |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my search-firm commercial lead. Use Draup for Talent for every fact.
@@ -37,7 +37,7 @@ STEPS
 2. Pull Draup's hiring-difficulty score on the 0–10 scale (×10 if given as 0–1) with its band and top 2 drivers.
 3. Pull the talent pool: size, 95% range, projected supply growth per year.
 4. Pull median annual base pay with its range, confidence and salary count. With a fee rate, compute the fee (rate × base) at the 10th percentile, median and 90th; with under 50 salaries, Low confidence or an implausible percentile, show only the median fee, labelled indicative.
-5. Pull total postings (last 12 months; sum every industry bucket, unclassified included) and postings per 100 people (indicative).
+5. Pull total postings (last 12 months; total across all industries, unclassified included) and postings per 100 people (indicative).
 6. Pull the minimum years those postings ask: median and spread (under 100 stating years: directional).
 7. Pull the top 15 posting employers (last 12 months); drop boards and non-employers. Mark recruitment and search firms (judged from the name) and their share.
 8. Recommend terms (editable defaults; first match wins; no score: judge on pool and postings):
@@ -76,7 +76,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-Should a search for [Role] in [Place] be retained, exclusive or contingent? Use Draup's 0–10 difficulty score, pool, postings per 100 people, rival recruiters posting and the base-pay range, and show our fee at [Fee rate].
+Should a search for [Role] in [Place] be retained, exclusive or contingent? Use Draup's 0–10 difficulty score, pool, postings per 100 people, rival recruiters posting and the base-pay range, and show our fee at [Our fee rate].
 ```
 
 </details>
@@ -110,20 +110,13 @@ Draft answers to the three objections clients most often raise about a retainer,
 
 ## Related prompts
 
-- [A client's hardest roles to fill](../../prompts/02-hiring-difficulty/client-hard-roles.md): For one client or prospect: what it posted most in your territory over 12 months, those roles ranked by Draup's 0–10 hiring-difficulty score, and who else competes for the hardest ones, ready to use as a staffing pitch angle.
+- [A client's hardest roles to fill](../../prompts/02-hiring-difficulty/client-hard-roles.md): For one client or prospect: what it posted most in your market over 12 months, those roles ranked by Draup's 0–10 hiring-difficulty score, and who else competes for the hardest ones, ready to use as a staffing pitch angle.
 - [Why is this role hard to hire?](../../prompts/02-hiring-difficulty/why-hard.md): A diagnosis for one role in one place: Draup's score and band, each driver explained with evidence (pool, growth, posting trend, competing employers, experience profile, pay versus national) and a lever for each.
 - [How much hiring runs through agencies](../../prompts/06-hiring-demand/agency-share.md): The share of postings placed by staffing and recruitment firms for up to 4 roles in one market (or one role in up to 4 markets), this year vs last, with the agencies behind it, untagged posters that look like agencies and, optionally, each rival agency's trend and key clients.
 - [Client hiring brief for a staffing pitch](../../prompts/13-company-workforce/client-brief.md): An account brief on a target client for a staffing, project RPO or full RPO pitch: hiring volume and the roles that match what you place, momentum and hiring metros, the recruiting vendors already there and how fragmented they are, contingent workforce, a dated why-now and a fit rating; for RPO, seasonal peaks, talent-acquisition leader changes and the pitch angle.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `talent_dashboard_talent_hdi_analyze_roles`, `get_talent_size_compare_roles_v3`, `get_base_pay_compare_roles_v3`, `talent_demand_visualize_verticals_v3`, `talent_demand_visualize_min_experience`, `talent_demand_top_companies_v3`
-
-Status: **tested live**. Prompt id: `difficulty-search-pricing`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Hiring difficulty](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Hiring difficulty](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

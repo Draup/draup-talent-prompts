@@ -1,4 +1,4 @@
-[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Glossary](../guides/glossary.md)
+[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Getting started](../guides/getting-started.md) · [Glossary](../guides/glossary.md)
 
 # Refresh our employer brand
 
@@ -6,7 +6,7 @@
 
 **For:** Talent Acquisition Leader, CHRO & HR Leadership, HR Business Partner, Recruiter & Sourcer · **Time:** About 20–30 min · **Steps:** 6
 
-**Step 0.** [Connect Draup for Talent](../guides/connect.md) and run [Tell your AI your hiring context](../prompts/00-start-here/about-me.md) so your assistant knows your hiring context. Then run the steps below in the same chat.
+**Step 0.** [Connect Draup for Talent](../guides/connect.md) and run [Tell your AI your hiring context](../prompts/00-start-here/about-me.md) so your assistant knows your hiring context. Then run the steps below in the same chat. If the work spans days or weeks, keep it in one Claude Project, or paste the answers you carry forward into the new chat.
 
 ## Step 1. Our employer-brand scorecard
 
@@ -34,7 +34,7 @@ Compare [Our company]'s Draup employer-brand scores with [Rivals] (or our top 3 
 
 ## Step 3. Brand problem or pay problem?
 
-For the role where you lose most people to that rival, calls whether the gap is pay or brand. If it is pay, a message refresh alone won't fix it: take the evidence to reward before step 5.
+For the role where you lose most people to that rival (if you don't know it, run [Head-to-head with one rival](../prompts/05-talent-competitors/head-to-head.md) first), calls whether the gap is pay or brand. If it is pay, a message refresh alone won't fix it: take the evidence to reward before step 6.
 
 Open the full prompt: [Brand problem or pay problem?](../prompts/10-employer-brand/pay-or-brand.md)
 
@@ -56,21 +56,9 @@ Quick version:
 For [Role], which benefits should [Our company] lead with? Compare what [Rivals] advertise in their postings (standard vs targeted) with how employees rate our benefits, flexibility, pay and learning in Draup.
 ```
 
-## Step 5. Turn brand strengths into recruiting messages
+## Step 5. Where to focus brand campaigns
 
-Writes three message pillars with evidence, headlines and draft copy for your channel, plus the claims to avoid. Feed it the winning themes from step 2 and the lead benefits from step 4. Check your Draup licence before publishing Draup data externally.
-
-Open the full prompt: [Turn brand strengths into recruiting messages](../prompts/10-employer-brand/messaging.md)
-
-Quick version:
-
-```text
-Turn [Our company]'s Draup employer-brand strengths into 3 message pillars for [Target role] in [Place]: evidence, headline, draft [Channel] copy, claims to avoid, and the benefits every rival already advertises there.
-```
-
-## Step 6. Where to focus brand campaigns
-
-Picks the two cities where a local brand or retention campaign is most likely to pay back. Run the new messages there first and track the scorecard each quarter with "Quarterly brand tracker snapshot".
+Picks the two cities where a local brand or retention campaign is most likely to pay back. Carry forward the first city for the messages in step 6, and track the scorecard each quarter with [Quarterly brand tracker snapshot](../prompts/10-employer-brand/tracker.md).
 
 Open the full prompt: [Where to focus brand campaigns](../prompts/10-employer-brand/campaign-cities.md)
 
@@ -80,10 +68,22 @@ Quick version:
 Where should [Our company] spend its brand budget? For our top 3 metros by people lost ([Country], [Job family]), find the local employer taking most of them and its Draup brand lead over us; pick the 2 cities to fund.
 ```
 
+## Step 6. Turn brand strengths into recruiting messages
+
+Writes three message pillars with evidence, headlines and draft copy for your channel, plus the claims to avoid. Feed it the winning themes from step 2 and the lead benefits from step 4, and write it for the first city from step 5. Check your Draup licence before publishing Draup data externally.
+
+Open the full prompt: [Turn brand strengths into recruiting messages](../prompts/10-employer-brand/messaging.md)
+
+Quick version:
+
+```text
+Turn [Our company]'s Draup employer-brand strengths into 3 message pillars for [Target role] in [Place]: evidence, headline, draft [Channel] copy, claims to avoid, and the benefits every rival already advertises there.
+```
+
 ## What you finish with
 
 A brand baseline, the themes to lead with against named rivals, a pay-or-brand verdict, a benefits line-up, three message pillars with copy and the two cities to launch in.
 
 ---
 
-[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Glossary](../guides/glossary.md)
+[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Getting started](../guides/getting-started.md) · [Glossary](../guides/glossary.md)

@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Vet a backfill or new-hire request
 
@@ -17,13 +17,13 @@
 | `[Requested role]` | Powertrain Design Engineer |
 | `[Location]` | Detroit |
 | `[Request type]` | backfill of a leaver |
-| `[Alternative roles (optional)]` | Electric Vehicle Engineer, Vehicle Integration Engineer |
-| `[Alternative site (optional)]` | Pune |
-| `[Context (optional)]` | leaver had 9 years; programme runs to 2028; team of 5 |
+| `[Alternative roles]` | Optional: Electric Vehicle Engineer, Vehicle Integration Engineer |
+| `[Alternative site]` | Optional: Pune |
+| `[Context]` | Optional: leaver had 9 years; programme runs to 2028; team of 5 |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my HR analyst for one headcount request. Use Draup for Talent for every fact.
@@ -80,7 +80,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-For a [backfill or new] [Role] request in [Location], compare it with [alternative roles] and [alternative site] on postings trend, difficulty, talent pool and base pay, and recommend Backfill, Reshape, Move, Borrow or Hold.
+For a [Request type] [Requested role] request in [Location], compare it with [Alternative roles] and [Alternative site] on postings trend, difficulty, talent pool and base pay, and recommend Backfill, Reshape, Move, Borrow or Hold.
 ```
 
 </details>
@@ -118,20 +118,13 @@ Turn this into a one-slide approval note for the division head.
 
 ## Related prompts
 
-- [Grow, hold or reshape our roles](../../prompts/09-workforce-planning/grow-hold-reshape.md): A Grow, Hold, Watch or Reshape call for up to 4 of your current roles in one location, built from 24 months of job postings, projected talent supply, Draup's digitisation label and base pay, with what to do about each role's backfills next year.
+- [Grow, hold or reshape our roles](../../prompts/09-workforce-planning/grow-hold-reshape.md): A Grow, Hold, Watch or Reshape call for up to 4 of your current roles in one location, built from 24 months of job postings, projected talent supply, Draup's automation label and base pay, with what to do about each role's backfills next year.
 - [Contract or full-time for this role?](../../prompts/09-workforce-planning/contract-or-fulltime.md): A recommended contract/permanent split for a fixed headcount, based on how the market posts the role (contract vs permanent), which firms supply contractors, the vendors you already use for that work, and permanent base pay as the comparison point.
 - [Recommend an offer range for a req](../../prompts/03-pay-benchmarks/offer-range.md): Floor, target and stretch base pay for one req or up to 5 at once, built from Draup's pay benchmark, the experience-band median and hiring difficulty, with a flag per req showing which offer needs approval first, and the risk at each point plus manager talking points when there is one req.
 - [Which roles to move offshore first](../../prompts/04-location-strategy/transition-waves.md): A wave plan for up to 6 roles you plan to move to a new centre: how much more (or less) often your industry already hires each role in the destination country than its overall norm, whether the city's pool can take your hires, the base-pay saving per head, and Wave 1, 2, 3 or Hold for each.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `role_description_v3`, `get_talent_size_compare_roles_v3`, `talent_dashboard_talent_hdi_analyze_roles`, `get_base_pay_compare_roles_v3`, `talent_demand_visualize_job_post_ym`, `talent_demand_visualize_work_type`
-
-Status: **tested live**. Prompt id: `planning-vet-headcount-request`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Workforce planning](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Workforce planning](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

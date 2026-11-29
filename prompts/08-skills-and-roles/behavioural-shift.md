@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Behavioural skills for a role move
 
@@ -17,11 +17,11 @@
 | `[From role]` | Network Operations Engineer |
 | `[To role]` | Site Reliability Engineer (SRE) |
 | `[Location]` | United Kingdom |
-| `[Our industry (optional)]` | Telecommunications |
+| `[Our industry]` | Optional: Telecommunications |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my behavioural-skills analyst. Use Draup for Talent for every fact.
@@ -36,7 +36,7 @@ INPUTS (edit these)
 STEPS
 1. Resolve both roles, the location and the industry to Draup's exact names; say which were used.
 2. Window: the last 12 full months; print it.
-3. For each role, pull the top 25 behavioural (soft) skills named in job postings in the location (job boards left out) and the role's total postings (the sum of every industry bucket). Share = postings naming the skill ÷ the role's total postings. If either role has under 100 postings, rerun that role at country level (or global) and label it.
+3. For each role, pull the top 25 behavioural (soft) skills named in job postings in the location (job boards left out) and the role's total postings (the total across all industries). Share = postings naming the skill ÷ the role's total postings. If either role has under 100 postings, rerun that role at country level (or global) and label it.
 4. Clean both lists before comparing: drop language wording (e.g. "Conversational Proficiency"), "Improvisation", items that are really technical in these roles (e.g. "Networking" in network roles) and anything that is not a behaviour; merge true synonyms only. List every drop and merge under Detail.
 5. Classify each To-role skill, first match wins (editable defaults):
    a. Thin: under 5% of To-role postings or under 30 postings: context only, never a call.
@@ -85,7 +85,7 @@ Compare the behavioural skills in job postings for [From role] and [To role] in 
 Paste these into the same chat after the first answer.
 
 ```text
-Run the same comparison for the stepping-stone role between these two roles.
+Run the same comparison for the stepping-stone role from "Reskilling path between two roles" (or name one: [Stepping-stone role]).
 ```
 
 ```text
@@ -113,15 +113,8 @@ Write three behavioural interview questions for the To role that test the New-fo
 - [Skills employers ask for in postings](../../prompts/06-hiring-demand/top-skills.md): The skills that appear most in postings for one role in one market, tiered into must-haves, common asks and differentiators by share of postings, with a junior-versus-senior comparison and a check of your hiring manager's wish-list.
 - [Phone-screen kit for one req](../../prompts/07-recruiting-and-sourcing/screen-kit.md): A one-page phone-screen kit for one role and city: the skills most job postings demand (knock-outs) and the ones that only set people apart, interchangeable skill groups, the experience employers ask for, titles that count as a match, eight screening questions, and a check of your pay range against Draup's band.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `talent_demand_visualize_soft_skills_v3`, `talent_demand_visualize_verticals_v3`
-
-Status: **tested live**. Prompt id: `skills-behavioural-shift`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Skills and job architecture](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Skills and job architecture](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

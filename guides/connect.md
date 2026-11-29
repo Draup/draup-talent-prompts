@@ -7,7 +7,7 @@ The prompts in this library need **Draup for Talent** switched on in your AI ass
 | **Claude** (claude.ai, desktop or mobile) | Add the Draup for Talent connector from Claude's directory | [Open in Claude](https://claude.ai/directory/draup-for-talent) |
 | **ChatGPT** | Add the Draup for Talent plugin | [Open in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ad0b72ec66c8191a18824950ffe0a60) |
 | **Microsoft 365 Copilot or Teams** | Get the Draup for Talent agent from the Microsoft Marketplace | [Open the listing](https://marketplace.microsoft.com/en-us/product/wa200012890) |
-| **Another MCP client** (Claude Code, Cursor, VS Code, Windsurf, Copilot Studio, your own agent) | Add Draup as a custom MCP connector | [Custom setup below](#option-3-any-mcp-client-custom-connector) |
+| **Another MCP client** (Claude Code, Cursor, VS Code, Windsurf, Copilot Studio, your own agent) | Add Draup as a custom MCP connector | [Custom setup below](#option-4-any-mcp-client-custom-connector) |
 
 > **Want your AI to choose the right prompt for you?** After connecting, add the whole library as a skill: [Use the library as a skill](use-as-a-skill.md).
 
@@ -42,7 +42,7 @@ The prompts in this library need **Draup for Talent** switched on in your AI ass
 
 > **On a ChatGPT Business or Enterprise workspace?** Your workspace admin may need to allow the plugin first.
 
-## Microsoft 365 Copilot and Teams
+## Option 3: Microsoft 365 Copilot and Teams
 
 Draup for Talent is also available as an agent for Microsoft 365 Copilot, Teams and Outlook.
 
@@ -53,7 +53,7 @@ Draup for Talent is also available as an agent for Microsoft 365 Copilot, Teams 
 
 > The Copilot and Teams agent is a separate Draup app. The prompts here were tested in Claude. In Copilot, start with the quick versions.
 
-## Option 3: Any MCP client (custom connector)
+## Option 4: Any MCP client (custom connector)
 
 Draup for Talent is a standard remote MCP server, so any client that supports MCP can connect. These steps follow [Draup's MCP documentation](https://draup.com/talent/data/model-context-protocol).
 
@@ -99,12 +99,13 @@ These tools connect with a token that Draup issues to you. Add an entry like thi
 
 Notes:
 - The settings file's exact shape varies by tool. VS Code, for example, nests servers under `"mcp": { "servers": { … } }`. Check your tool's MCP documentation and [Draup's example](https://draup.com/talent/data/model-context-protocol).
+- Coding tools that use a token connect through a different address than the sign-in address above; use exactly the one shown here (product 4 is Draup for Talent).
 - Keep tokens out of shared files and repositories. Use your tool's secret or environment-variable support where it has one.
 
 ### Your own agent, Copilot Studio or other platforms
 
 - **Your own agent:** point any MCP SDK's streamable-HTTP client at the address above. Authenticate with a Draup bearer token, or with OAuth client credentials for server-to-server agents.
-- **Microsoft Copilot Studio:** Draup's MCP server is available as a certified connector. See [Draup's MCP documentation](https://draup.com/talent/data/model-context-protocol).
+- **Microsoft Copilot Studio:** Draup's MCP server is available as a certified connector. See [Draup's connection guide](https://draup.com/talent/data/model-context-protocol).
 - **Older clients that only support local (stdio) servers:** they can connect through a bridge such as `mcp-remote`, which runs locally and forwards to the remote address.
 
 ### Getting credentials
@@ -129,7 +130,7 @@ Your assistant should look Microsoft up in Draup and answer with dated facts. If
 |---|---|
 | The assistant answers without using Draup | Check that Draup for Talent is switched on in the chat's tools menu, then add "use Draup for Talent for this". |
 | "Authentication failed", a 401 error, or the connection drops | Disconnect and reconnect Draup for Talent in your settings, then sign in again. |
-| You can't find Draup for Talent in the directory | Your organisation may need an admin to enable it. Or add it as a custom connector (Option 3). |
+| You can't find Draup for Talent in the directory | Your organisation may need an admin to enable it. Or add it as a custom connector (Option 4). |
 | Your IT team blocks external connectors | Share the one-page [brief for IT and security teams](for-it-teams.md) ([PDF](../pdf/draup-for-talent-connector-it-brief.pdf)). It covers what the connector can reach, the reviews it has passed and the controls admins keep. |
 | Some data is missing | You see only what your Draup subscription includes. Ask your Draup account team about access. |
 | A coding tool won't connect | Check the token is current and the settings file's format matches your tool. Restart the tool after editing. |

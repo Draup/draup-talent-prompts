@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Reskilling path between two roles
 
@@ -17,11 +17,11 @@
 | `[From role]` | Network Engineer |
 | `[To role]` | Cloud Engineer |
 | `[Location]` | India |
-| `[People in scope (optional)]` | 60 network engineers in Pune and Chennai |
+| `[People in scope]` | Optional: 60 network engineers in Pune and Chennai |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my internal-mobility and reskilling advisor. Use Draup for Talent for every fact.
@@ -36,7 +36,7 @@ INPUTS (edit these)
 STEPS
 1. Resolve both roles and the location to Draup's exact names; say which were used.
 2. Pull Draup's role record for both roles: family, description, automation label and peer roles. Any peer of either role whose work sits between the two is a possible stepping stone; across families, check the target's peers first.
-3. Pull the top 25 skills in job postings for each role in the location (last 12 months, job boards left out) and both roles' total postings (the sum of every industry bucket).
+3. Pull the top 25 skills in job postings for each role in the location (last 12 months, job boards left out) and both roles' total postings (the total across all industries).
 4. Classify each target-role skill: Shared (also in the current role's top 25); Adjacent (a close relative of a current skill, with a one-line reason); Gap (neither). Rank by share of target-role postings.
 5. Sequence the learning (editable defaults): wave 1 = Adjacent skills plus Gap skills in 50%+ of target postings; wave 2 = other Gap skills in 30%+; wave 3 = the rest.
 6. Pull median base pay for both roles in the location (one comparison) and both talent pools' size and projected supply growth per year.
@@ -115,15 +115,8 @@ Run "Build, buy or borrow a capability" for [To role] in [Location] to add hirin
 - [Map our shift to future roles](../../prompts/09-workforce-planning/role-transition-map.md): A reskill-or-hire call for every pairing of today's roles with the future roles you need in one location: shared skills, pay gap and the future role's talent pool and hiring difficulty, plus how many to reskill and how many to hire for each future role.
 - [Redeployment memo for roles at risk](../../prompts/17-executive-briefings/redeployment-memo.md): A leadership memo backing a redeploy-first decision for a role being automated or cut: Draup's automation label for it, 2–3 lateral destination roles with their labels, demand trend and the employers hiring them, peer layoffs in your industry, and a recommendation with the next step.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `role_description_v3`, `talent_demand_visualize_core_skills_v3`, `talent_demand_visualize_verticals_v3`, `get_base_pay_compare_roles_v3`, `get_talent_size_compare_roles_v3`
-
-Status: **tested live**. Prompt id: `skills-reskilling-path`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Skills and job architecture](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Skills and job architecture](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Where rivals are building sites
 
@@ -15,14 +15,14 @@
 | Placeholder | Example |
 |---|---|
 | `[Competitors]` | goldmansachs.com, morganstanley.com |
-| `[Function (optional)]` | IT |
-| `[My cities (optional)]` | Dallas, Bengaluru, Warsaw |
-| `[My company (optional)]` | Woodgrove Bank |
-| `[News window (optional)]` | last 12 months (up to 365 days) |
+| `[Function]` | Optional: IT |
+| `[My cities]` | Optional: Dallas, Bengaluru, Warsaw |
+| `[My company]` | Optional: Woodgrove Bank |
+| `[News window]` | Optional: last 12 months (up to 365 days) |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my competitive location analyst. Use Draup for Talent for every fact.
@@ -35,7 +35,7 @@ INPUTS (edit these)
 - News window (optional): [default 12 months, as announcements are rare; up to 365 days]
 
 STEPS
-1. Find each competitor by website; check the name is the parent company I meant. If it is another organisation, a subsidiary or a fuzzy match, retry once by name, show both and ask me.
+1. Find each competitor by website; check the name is the parent company I meant. If it is another organisation, a subsidiary or a loose name match, retry once by name, show both and ask me.
 2. Sites: per competitor, its top 25 sites for the Function (so My cities appear): metro, tracked site workforce, postings (12 months), tags (HQ, capability centre, new site) and hiring intensity (postings per site employee) vs its own normal range. All sites at 0 postings: say so; skip intensity.
 3. Movement: per competitor, the 8 metros with the most hires and exits (with net).
 4. Announcements: one news search for all competitors over the News window (centre setups and expansions). Keep new or expanded offices, tech hubs and engineering, delivery, operations and capability centres; drop analyst forecasts, client or charity facilities and education programmes. Date items by capture date.
@@ -110,15 +110,8 @@ What changed since [Date]? Re-run and show only new Building or Scaling rows.
 - [Centre openings by industry or place](../../prompts/15-talent-signals/industry-centres.md): New and expanded capability, technology, shared-services, delivery and contact centres announced over the last 6 months by companies in your industry, in a country or city you name, or both: seats or jobs as reported, a check of whether each company's hiring in that city has started, which cities are heating up, and what was filtered out as noise.
 - [Map a company's sites and new locations](../../prompts/13-company-workforce/site-map.md): The site footprint of one to three companies, inferred from people's moves, postings, site tags and news: each metro rated core hub, growing, new or emerging, shrinking or stable, the openings and expansions announced in the last 12 months, and an optional overlap with your own cities.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `get_account_key_locations`, `accounts_talent_flow_insights_locations_v3`, `get_signal_news_v3`
-
-Status: **tested live**. Prompt id: `location-rival-footprints`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Location and GCC strategy](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Location and GCC strategy](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

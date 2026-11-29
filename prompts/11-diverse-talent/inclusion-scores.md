@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Inclusion scores against peers
 
@@ -16,12 +16,12 @@
 |---|---|
 | `[Our company]` | northwindhealth.com |
 | `[Peers]` | deloitte.com, accenture.com |
-| `[Place (optional)]` | United Kingdom |
-| `[Context (optional)]` | we launched a new parental-leave policy in March |
+| `[Place]` | Optional: United Kingdom |
+| `[Context]` | Optional: we launched a new parental-leave policy in March |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my DEI and employer-brand analyst. Use Draup for Talent for every fact.
@@ -33,7 +33,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "we launched a new parental-leave policy in March"]
 
 STEPS
-1. Find each company by website and check the name returned is the company I meant; if it is a different organisation, a subsidiary or a fuzzy match, retry once by name, show both and ask me. First pass: 3 companies including mine (each pull is large). Resolve the place, if given, to Draup's exact name.
+1. Find each company by website and check the name returned is the company I meant; if it is a different organisation, a subsidiary or a loose name match, retry once by name, show both and ask me. First pass: 3 companies including mine (each pull is large). Resolve the place, if given, to Draup's exact name.
 2. For each company, one pull each and with the place if given, take the employer-brand score (0–10), the review count and six sub-pillar scores with their weights: Inclusivity & Values, Well-being & Leave, Work Design & Flexibility, Career Advancement, Recognition & Respect, Leadership & Management. Ignore the review samples entirely.
 3. Per company, total weight = the sum of all its sub-pillar weights. A sub-pillar is "thin" if its weight is under 2% of that company's total (editable default) or missing.
 4. Per sub-pillar, each peer's gap to my company in points; within 0.3 is a tie.
@@ -106,15 +106,8 @@ Draft three questions for our DEI council based on our biggest gap.
 - [Employer brand vs three rivals](../../prompts/10-employer-brand/head-to-head.md): A side-by-side of your employer-brand scores against up to three talent competitors (named by you, or the companies you swap the most people with), showing where you clearly win, where you clearly lose and which rival to position against.
 - [Does brand explain losing people to rivals?](../../prompts/10-employer-brand/attrition-rival.md): Whether employer brand plausibly explains the people you lose to your top destination employers: the moves in and out, the themes where each destination outscores you, and the retention fix those themes point to.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `extract_entities`, `Account_Candidate_Attraction`
-
-Status: **tested live**. Prompt id: `diversity-inclusion-scores`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Diverse talent pipelines](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Diverse talent pipelines](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

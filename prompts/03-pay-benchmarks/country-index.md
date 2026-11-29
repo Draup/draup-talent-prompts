@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Country pay index for a global structure
 
@@ -18,12 +18,13 @@
 | `[Countries]` | United States of America, Germany, Spain, Poland, Mexico, India, Japan |
 | `[Store roles]` | Store Manager, Cashier |
 | `[Office roles]` | Supply Chain Analyst, Category Manager |
-| `[Current country multipliers (optional)]` | Germany 1.20, Poland 0.45; reference 1.00 |
-| `[Context (optional)]` | Contoso Retail, ranges refresh in January |
+| `[Current country multipliers]` | Optional: Germany 1.20, Poland 0.45; reference 1.00 |
+| `[Statutory floors]` | Optional: Spain: EUR 16,576 a year |
+| `[Context]` | Optional: Contoso Retail, ranges refresh in January |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my global reward analyst. Use Draup for Talent for every fact.
@@ -34,7 +35,7 @@ INPUTS (edit these)
 - Store roles: [1–2 frontline benchmark roles, e.g. Store Manager, Cashier]
 - Office roles: [1–2 head-office or support benchmark roles, e.g. Supply Chain Analyst, Category Manager]
 - Current country multipliers (optional): [e.g. "Germany 1.20, Poland 0.45; reference 1.00"]
-- Statutory floors (optional): [annual full-time minimum per country, local currency, from payroll, e.g. "Spain: our payroll floor"]
+- Statutory floors (optional): [annual full-time minimum per country, local currency, from payroll, e.g. "Spain: EUR 16,576 a year"]
 - Context (optional): [e.g. "Contoso Retail, ranges refresh in January"]
 
 STEPS
@@ -75,7 +76,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-Index base pay for [Store Manager, Cashier] and [Supply Chain Analyst] in [12 countries] against [United Kingdom], store and office roles separately; suggest a multiplier per country and flag where one can't fit both.
+Index base pay for [Store roles] and [Office roles] in [Countries] against [Reference country], store and office roles separately; suggest a multiplier per country, flag where one can't fit both, and compare with [Current country multipliers].
 ```
 
 </details>
@@ -118,15 +119,8 @@ Turn this into a one-page note for the range committee with the method in two li
 - [Country risk screen](../../prompts/04-location-strategy/country-risk.md): A red/amber/green risk table for 2–4 countries across governance, political stability, labour-market flexibility, civil liberties, fragility and inflation, plus a recent-news check on centre openings and layoffs and an overall rating per country.
 - [Pay brief for the remuneration committee](../../prompts/17-executive-briefings/remco-pay-brief.md): A committee-ready brief on base pay for up to 5 critical roles in 1–2 locations: where your pay or range midpoints sit against Draup's market median and 10th–90th percentile, which hard-to-hire roles lag, the annual cost to close those gaps and the decision to ask for.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_base_pay_by_role_locations`
-
-Status: **tested live**. Prompt id: `pay-country-index`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Pay benchmarks](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Pay benchmarks](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

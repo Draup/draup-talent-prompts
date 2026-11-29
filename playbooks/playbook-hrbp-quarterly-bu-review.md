@@ -1,4 +1,4 @@
-[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Glossary](../guides/glossary.md)
+[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Getting started](../guides/getting-started.md) · [Glossary](../guides/glossary.md)
 
 # Quarterly business-unit talent review
 
@@ -6,7 +6,7 @@
 
 **For:** HR Business Partner, CHRO & HR Leadership · **Time:** About 30–40 min · **Steps:** 6
 
-**Step 0.** [Connect Draup for Talent](../guides/connect.md) and run [Tell your AI your hiring context](../prompts/00-start-here/about-me.md) so your assistant knows your hiring context. Then run the steps below in the same chat.
+**Step 0.** [Connect Draup for Talent](../guides/connect.md) and run [Tell your AI your hiring context](../prompts/00-start-here/about-me.md) so your assistant knows your hiring context. Then run the steps below in the same chat. If the work spans days or weeks, keep it in one Claude Project, or paste the answers you carry forward into the new chat.
 
 ## Step 1. Quarterly talent review for my business unit
 
@@ -22,7 +22,7 @@ Quarterly talent review for [Business unit] at [Our company]: hires, exits and n
 
 ## Step 2. Talent flow for one function
 
-Shows who the unit's function leaves for and comes from, with its hiring and attrition rates against the company. Use the same job families every quarter (save them in "Tell your AI your hiring context"). Carry forward the top destination.
+Shows who the unit's function leaves for and comes from, with its hiring and attrition rates against the company. Use the same job families every quarter (save them in [Tell your AI your hiring context](../prompts/00-start-here/about-me.md)). Carry forward the top destination.
 
 Open the full prompt: [Talent flow for one function](../prompts/05-talent-competitors/function-flow.md)
 
@@ -65,7 +65,7 @@ Open the full prompt: [Retention brief for a team's manager](../prompts/05-talen
 Quick version:
 
 ```text
-Retention brief for my [role] team in [city] at [company]: hiring difficulty, postings trend, top local employers, market pay vs team median [pay], where our people go, brand vs top rival, pressure call, five talking points.
+Retention brief for my [Team's main role] team in [Team's city] at [Our company]: hiring difficulty, postings trend, top local employers, market pay vs team median [Team's median base pay], where our people go, brand vs top rival, pressure call, five talking points.
 ```
 
 ## Step 6. Turn any answer into a slide
@@ -86,4 +86,4 @@ A consistent quarterly talent pack for the business unit, its top talent competi
 
 ---
 
-[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Glossary](../guides/glossary.md)
+[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Getting started](../guides/getting-started.md) · [Glossary](../guides/glossary.md)

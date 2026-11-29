@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Rescue a req that won't fill
 
@@ -17,16 +17,16 @@
 | `[Role]` | Data Scientist |
 | `[Place]` | Toronto |
 | `[Experience asked]` | 7 years |
-| `[Lowest experience acceptable (optional)]` | 4 years |
+| `[Lowest experience acceptable]` | Optional: 4 years |
 | `[Must-have skills]` | Python, PyTorch, Natural Language Processing |
-| `[Budget (optional)]` | CAD 130,000 base |
+| `[Budget]` | Optional: CAD 130,000 base |
 | `[Days open]` | 75 |
-| `[Can hire elsewhere? (optional)]` | yes, anywhere in Canada |
-| `[Context (optional)]` | two offers declined on pay |
+| `[Can hire elsewhere?]` | Optional: yes, anywhere in Canada |
+| `[Context]` | Optional: two offers declined on pay |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my recruiting strategist. Use Draup for Talent for every fact.
@@ -36,7 +36,7 @@ INPUTS (edit these)
 - Place: [one city, e.g. Toronto]
 - Experience asked: [minimum years, e.g. 7]
 - Lowest experience acceptable (optional): [e.g. 4; default 3 years less]
-- Must-haves: [2–4 skills, most important first, e.g. Python, PyTorch, NLP]
+- Must-have skills: [2–4 skills, most important first, e.g. Python, PyTorch, Natural Language Processing]
 - Budget (optional): [maximum annual base, e.g. CAD 130,000]
 - Days open: [e.g. 75]
 - Can hire elsewhere? (optional): [default yes]
@@ -127,15 +127,8 @@ Re-run the check with both levers pulled and tell me whether a third is still ne
 - [Intake meeting brief for a new req](../../prompts/07-recruiting-and-sourcing/intake-brief.md): A one-page intake brief, for you or ready to forward to the hiring manager: what the role is, how big the local pool is (and how much of it fits the experience ask), how hard it is to hire, the pay band against your budget, who you'll compete with, how each of the manager's asks compares with the market, and three trade-offs to agree.
 - [Outreach volume for one req](../../prompts/07-recruiting-and-sourcing/outreach-volume.md): How many people to contact each week to reach a slate of a given size by your date, built from the measured reach of your search, the share of that pool likely to move and your own response and conversion rates, with a warning when the plan would exhaust the market.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `role_description_v3`, `talent_dashboard_talent_hdi_analyze_roles`, `get_talent_size_compare_roles_v3`, `get_talent_size_hotspots_by_roles`, `get_base_pay_compare_roles_v3`, `get_base_pay_by_role_locations`
-
-Status: **tested live**. Prompt id: `difficulty-rescue-req`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Hiring difficulty](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Hiring difficulty](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Employer brand vs three rivals
 
@@ -15,13 +15,13 @@
 | Placeholder | Example |
 |---|---|
 | `[Our company]` | fabrikam.com · agency: your client's website |
-| `[Rivals (optional)]` | siemens.com, bosch.com, abb.com (blank = Draup's talent flow picks them) |
-| `[Country (optional)]` | Germany |
-| `[Context (optional)]` | we keep losing offer-stage engineers |
+| `[Rivals]` | Optional: siemens.com, bosch.com, abb.com (blank = Draup's talent flow picks them) |
+| `[Country]` | Optional: Germany |
+| `[Context]` | Optional: we keep losing offer-stage engineers |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my competitive employer-brand analyst. Use Draup for Talent for every fact.
@@ -33,7 +33,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "we keep losing offer-stage engineers"]
 
 STEPS
-1. Resolve each company by website and confirm each is the parent company I meant (different organisation, subsidiary or fuzzy match: retry by name, show both, ask me); say which names were used.
+1. Resolve each company by website and confirm each is the parent company I meant (different organisation, subsidiary or loose name match: retry by name, show both, ask me); say which names were used.
 2. If I gave no rivals, pull our talent flow by company (Country if given; 12 rows), ranked by total moves both ways; drop our own parent, subsidiaries, former units and bulk moves (see rules), merge duplicate names, and take the top 3.
 3. Pull brand scores for us and each rival, one company per request: index, reviews, pillars, and the 18 themes' scores and weights.
 4. For each theme, work out our score minus each rival's; a gap counts only if the theme is Solid on both sides, else "thin".
@@ -112,15 +112,8 @@ Is our brand the reason we lose people to [Rival]? Check the talent moves and th
 - [One-page company talent profile](../../prompts/13-company-workforce/talent-profile.md): A one-page talent profile of any employer: size and data coverage, what and where it is hiring, whether its workforce is growing, where it adds people, its HR agenda and employer-brand score, plus one action.
 - [Board workforce scorecard against peers](../../prompts/17-executive-briefings/peer-scorecard.md): A fixed-layout quarterly scorecard of you against 2–3 peers: tracked hiring rate, exit rate and workforce growth, job postings with their year-on-year change, and Draup's employer-brand score with its review count, ranked where ranking is fair, with three "so what" lines.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `accounts_talent_flow_insights_companies_v3`, `Account_Candidate_Attraction`
-
-Status: **tested live**. Prompt id: `brand-head-to-head`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Employer brand](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Employer brand](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

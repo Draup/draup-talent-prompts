@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # How fast are peers growing this function?
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| When a leader asks "are we growing our AI and data team as fast as our peers?", or you need an outside benchmark for a function's growth target or a shift in workforce mix. Use "What a company's strategy means for talent" to read one company's stated priorities and hiring mix, "Talent flow for one function" to see where one function's people come from and go, and "Hiring and attrition rates vs rivals" for exit rates to set an attrition assumption. | Workforce Planner & People Analytics, HR Business Partner, CHRO & HR Leadership | Everyone | 4–6 min | Talent flow, Company workforce |
+| A leader asks "are we growing our AI and data team as fast as our peers?", or you need an outside benchmark for a function's growth target or a shift in workforce mix. Use "What a company's strategy means for talent" to read one company's stated priorities and hiring mix, "Talent flow for one function" to see where one function's people come from and go, and "Hiring and attrition rates vs rivals" for exit rates to set an attrition assumption. | Workforce Planner & People Analytics, HR Business Partner, CHRO & HR Leadership | Everyone | 4–6 min | Talent flow, Company workforce |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -17,11 +17,11 @@
 | `[Our company website]` | northwindhealth.com |
 | `[Peers]` | pfizer.com, astrazeneca.com, novartis.com |
 | `[Function (job family)]` | Artificial Intelligence & Data Science |
-| `[Country (optional)]` | United States of America |
+| `[Country]` | Optional: United States of America |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my people-analytics benchmarker. Use Draup for Talent for every fact.
@@ -33,7 +33,7 @@ INPUTS (edit these)
 - Country (optional): [e.g. United States of America; default: global]
 
 STEPS
-1. Find each company by website and check it is the company I meant; if it is another organisation, a subsidiary or a fuzzy match, retry by name, show both and ask me. Use the parent. If our company isn't in Draup, say so and benchmark the peers only.
+1. Find each company by website and check it is the company I meant; if it is another organisation, a subsidiary or a loose name match, retry by name, show both and ask me. Use the parent. If our company isn't in Draup, say so and benchmark the peers only.
 2. Resolve the function to Draup's exact job-family names: list the job families Draup tracks at the first peer and pick the closest one, or up to three that together make up the function (e.g. Cyber Security and IT Security), and use the same set for every company; if none fits, search Draup's job-family list by keyword. Say which families were used.
 3. For each company, pull the monthly talent-flow table for that job family (and country, if given) over the default window, the 12 months ending about 3 months ago. Add up hires and exits; net = hires − exits; starting workforce = the first month's tracked workforce minus that month's net; growth % = net ÷ starting workforce.
 4. For each company, pull the same monthly table with no job-family filter, for the same window and country: company-wide growth % (same method), and the function's share of the tracked workforce at the start and end of the window.
@@ -70,7 +70,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-Benchmark how fast [Our company website] and [Peers] grew [Function] over the latest 12 months of job moves: hires, exits, net and growth %, versus overall growth and the function's share of staff. Ahead or behind?
+Benchmark how fast [Our company website] and [Peers] grew [Function (job family)] over the latest 12 months of job moves: hires, exits, net and growth %, versus overall growth and the function's share of staff. Ahead or behind?
 ```
 
 </details>
@@ -112,15 +112,8 @@ Turn the benchmark into a three-bullet note for the function head.
 - [Talent flow for one function](../../prompts/05-talent-competitors/function-flow.md): Who one function (for example engineering, or AI and data) leaves for and comes from, with that function's hiring and attrition rates against the company-wide rates.
 - [Hiring and attrition rates vs rivals](../../prompts/05-talent-competitors/rates-vs-rivals.md): A side-by-side of hiring rate, attrition rate and net workforce growth for you and up to 3 rivals over the same tracked year, corrected for internal and acquisition moves, with coverage flags and the stand-out months.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `get_talent_flow_job_family_suggestions`, `accounts_talent_flow_workforce_trends_v3`, `get_account_details_v3`
-
-Status: **tested live**. Prompt id: `planning-peer-function-growth`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Workforce planning](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Workforce planning](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

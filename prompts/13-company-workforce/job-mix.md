@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # How a company's job mix is shifting
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| When a leader asks how AI or a strategy shift is changing a company's workforce, or before planning your own shift in job mix. Use "How fast are peers growing this function?" to compare one job family across several companies, "What's on a company's HR agenda" for what the company says it is doing, and "Map our shift to future roles" to plan your own reskill-or-hire moves. | Workforce Planner & People Analytics, HR Business Partner, CHRO & HR Leadership, L&D & Skills | In-house HR & TA | 4–6 min | Talent flow, Company workforce, Hiring demand |
+| A leader asks how AI or a strategy shift is changing a company's workforce, or before planning your own shift in job mix. Use "How fast are peers growing this function?" to compare one job family across several companies, "What's on a company's HR agenda" for what the company says it is doing, and "Map our shift to future roles" to plan your own reskill-or-hire moves. | Workforce Planner & People Analytics, HR Business Partner, CHRO & HR Leadership, L&D & Skills | In-house HR & TA | 4–6 min | Talent flow, Company workforce, Hiring demand |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -15,13 +15,13 @@
 | Placeholder | Example |
 |---|---|
 | `[Company]` | barclays.com |
-| `[Job families to include (optional)]` | AI and data, operations |
+| `[Job families to include]` | Optional: AI and data, operations |
 | `[Why I'm looking]` | leadership wants to know how AI is changing a peer's workforce |
-| `[Context (optional)]` | we are planning our own operations-to-technology shift |
+| `[Context]` | Optional: we are planning our own operations-to-technology shift |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my workforce-planning analyst. Use Draup for Talent for every fact.
@@ -73,7 +73,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-How is [Company]'s job mix shifting? For 8 main job families: tracked people 24 months ago vs now, change vs company growth, a gaining or losing label, and whether postings by work area (12 months) confirm it.
+How is [Company]'s job mix shifting? For 8 main job families: tracked people 24 months ago vs now, change vs company growth, a gaining or losing label, and whether postings by work area (12 months) confirm it, for [Why I'm looking].
 ```
 
 </details>
@@ -111,15 +111,8 @@ Turn this into a one-slide summary on how the company's workforce is changing. C
 - [How fast are peers growing this function?](../../prompts/09-workforce-planning/peer-function-growth.md): A benchmark of how fast up to 4 companies (yours included) grew one job family over the latest 12 months of job moves Draup has complete: hires, exits, net change and growth rate, next to each company's overall growth and the function's share of the workforce, so you can tell whether your build-out is ahead of or behind peers.
 - [Map our shift to future roles](../../prompts/09-workforce-planning/role-transition-map.md): A reskill-or-hire call for every pairing of today's roles with the future roles you need in one location: shared skills, pay gap and the future role's talent pool and hiring difficulty, plus how many to reskill and how many to hire for each future role.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `get_account_details_v3`, `get_talent_flow_job_family_suggestions`, `accounts_talent_flow_top_metrics_v3`, `accounts_hiring_demand_category_v3`
-
-Status: **tested live**. Prompt id: `company-job-mix`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Company workforce](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Company workforce](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

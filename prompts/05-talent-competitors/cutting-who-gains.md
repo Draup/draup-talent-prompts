@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Which rivals are cutting, and who gains
 
@@ -16,12 +16,13 @@
 |---|---|
 | `[Rivals]` | centene.com, humana.com, molinahealthcare.com |
 | `[Our company]` | northwindhealth.com |
-| `[Job family (optional)]` | Business Intelligence & Analytics |
-| `[News window (optional)]` | last 90 days |
+| `[Job family]` | Optional: Business Intelligence & Analytics |
+| `[News window]` | Optional: last 90 days |
+| `[Context]` | Optional: we have 25 open claims and analytics roles |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my recruiting-intelligence analyst. Use Draup for Talent for every fact.
@@ -37,7 +38,7 @@ STEPS
 1. Find each company by website and use Draup's exact names.
 2. Pull news for all rivals in one search: layoffs, restructuring, closures and market exits in the news window. Keep items where a rival is the actor and jobs are affected; set aside plan, product or customer cuts that mention no jobs. Note dates and as-reported job numbers.
 3. For each rival, with my family filter: its total exits for the default window, then its top 12 destinations by exits.
-4. Clean each list: drop the rival's parent and subsidiaries, "Self Employed" and unnamed rows; flag a recently spun-off former unit. Keep one-way flows in: a rival cutting jobs loses people one way; label a flow of hundreds "possible deal, unconfirmed".
+4. Clean each list: drop the rival's parent and subsidiaries, "Self Employed" and unnamed rows; flag a recently spun-off former unit. Keep one-way flows in: a rival cutting jobs loses people one way; label a flow of hundreds "possible acquisition or transfer, unconfirmed".
 5. Find our row in each list; if missing, pull the rival's flow narrowed to our exact Draup name in quotes and read only our row. Record their exits to us, our moves to them, our share and rank.
 6. Name each rival's top taker (largest external destination) and say whether it "out-recruits us": at least twice our number and 30 or more (editable default).
 7. Rank the rivals, first match wins (editable defaults): "Too thin" if the rival has under 100 exits; "Recruit now" if step 2 kept a job-cut item; "Win back share" if a company out-recruits us; else "Watch". Within a group, order by total exits.
@@ -109,15 +110,8 @@ Draft a three-bullet brief for hiring managers on which rival to recruit from th
 - [Layoff tracker for an industry or region](../../prompts/15-talent-signals/layoff-tracker.md): A deduplicated ledger of layoffs in an industry, a country or both over the last 90 days, with jobs cut as reported, functions, sites and timing, whether the biggest cutters are still hiring, and the themes that matter for your workforce plan.
 - [Talent affected by recent layoffs](../../prompts/07-recruiting-and-sourcing/layoff-talent.md): Recent job cuts in your country, city or industry that touch your role, deduplicated, with jobs cut as reported, functions and sites, when the affected people are likely to be free (now, within weeks, after consultation or phased) with a recheck date, and how many people in your role work at each cutting company there, so you can time outreach without lists of individuals.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `build_news_filters_v3`, `get_signal_news_v3`, `accounts_talent_flow_top_metrics_v3`, `accounts_talent_flow_insights_companies_v3`
-
-Status: **tested live**. Prompt id: `rivals-cutting-who-gains`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Talent competitors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Talent competitors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # AI skills in non-tech job postings
 
@@ -16,12 +16,12 @@
 |---|---|
 | `[Location]` | United Kingdom |
 | `[Function to drill into]` | Human Resources |
-| `[Industry or company (optional)]` | Banking & Financial Services |
-| `[AI terms (optional)]` | Generative AI, GenAI, Artificial Intelligence, Machine Learning, LLM, Copilot, ChatGPT |
+| `[Industry or company]` | Optional: Banking & Financial Services |
+| `[AI terms]` | Optional: Generative AI, GenAI, Artificial Intelligence, Machine Learning, LLM, Copilot, ChatGPT |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my skills-intelligence analyst. Use Draup for Talent for every fact.
@@ -70,7 +70,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-In [Location], show the share of job postings mentioning AI terms by business function, last 12 months vs the previous 12, then the top titles and skills in AI-mentioning [Function] postings. Keep IT and R&D out of the headline.
+In [Location], show the share of job postings mentioning AI terms by business function, last 12 months vs the previous 12, then the top titles and skills in AI-mentioning [Function to drill into] postings. Keep IT and R&D out of the headline.
 ```
 
 </details>
@@ -108,15 +108,8 @@ Show the monthly trend of AI-mentioning postings in [Function] for the last 24 m
 - [Fast-growing tech and the skills it needs](../../prompts/14-industry-outlook/tech-skills.md): The technologies an industry is adopting fastest, grouped into capability themes with the skills and roles they imply, how often the industry's job postings already name them this year versus last, and a hire, build or watch call for each.
 - [AI hiring in my industry or company](../../prompts/06-hiring-demand/ai-hiring.md): How much of an industry's or a company's hiring asks for AI skills: AI-mentioning postings, their share of all postings, growth on last year, the departments and job titles behind them, and the top employers.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`extract_entities`, `get_account_id`, `talent_demand_top_business_function_v3`, `talent_demand_visualize_job_title_v3`, `talent_demand_visualize_core_skills_v3`
-
-Status: **tested live**. Prompt id: `skills-ai-in-non-tech`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Skills and job architecture](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Skills and job architecture](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

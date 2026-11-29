@@ -2,7 +2,7 @@
 
 > Ready-to-use prompts for Claude, ChatGPT and Microsoft Copilot that turn Draup's talent intelligence into pool sizes, pay benchmarks, hiring-difficulty briefs, location shortlists and workforce plans.
 
-Use these prompts with the Draup for Talent connector (Claude) or plugin (ChatGPT). Pick the prompt that matches the user's job, fill its inputs, and follow its steps, output format and rules exactly.
+Use these prompts with Draup for Talent connected: the Claude connector, the ChatGPT plugin, the Microsoft 365 Copilot and Teams agent, or any MCP client at https://mcp.draup.com/mcp/talent. Pick the prompt that matches the user's job, fill its inputs, and follow its steps, output format and rules exactly.
 
 ## Start here
 
@@ -25,9 +25,9 @@ Use these prompts with the Draup for Talent connector (Claude) or plugin (ChatGP
 - [Workforce planning](https://raw.githubusercontent.com/Draup/draup-talent-prompts/main/skill/draup-talent-prompts/references/workforce-planning.md): Build, buy or borrow; whether a hiring plan is feasible; scenarios, peer benchmarks and critical-role risk.
 - [Employer brand](https://raw.githubusercontent.com/Draup/draup-talent-prompts/main/skill/draup-talent-prompts/references/employer-brand.md): Employer-brand scorecards, head-to-heads with rivals, and messages that play to your strengths.
 - [Diverse talent pipelines](https://raw.githubusercontent.com/Draup/draup-talent-prompts/main/skill/draup-talent-prompts/references/diverse-talent.md): Gender mix of talent pools and cities, realistic slate goals and where to find diverse talent (aggregate data only).
-- [Campus and early careers](https://raw.githubusercontent.com/Draup/draup-talent-prompts/main/skill/draup-talent-prompts/references/campus-and-early-careers.md): Universities, graduate output, entry-level demand and pay, and campus program plans.
-- [Company workforce](https://raw.githubusercontent.com/Draup/draup-talent-prompts/main/skill/draup-talent-prompts/references/company-workforce.md): The talent profile of any company: hiring, sites, function headcount, HR priorities and HR tech.
-- [Industry talent outlook](https://raw.githubusercontent.com/Draup/draup-talent-prompts/main/skill/draup-talent-prompts/references/industry-outlook.md): Top employers, growing and shrinking companies, startups and the skills an industry's tech implies.
+- [Campus and early careers](https://raw.githubusercontent.com/Draup/draup-talent-prompts/main/skill/draup-talent-prompts/references/campus-and-early-careers.md): Universities, graduate output, entry-level demand and pay, and campus programme plans.
+- [Company workforce](https://raw.githubusercontent.com/Draup/draup-talent-prompts/main/skill/draup-talent-prompts/references/company-workforce.md): The talent profile of any company: hiring, sites, function headcount, HR priorities and HR tech, plus acquisitions and restructuring, and client briefs for staffing and RPO firms.
+- [Industry talent outlook](https://raw.githubusercontent.com/Draup/draup-talent-prompts/main/skill/draup-talent-prompts/references/industry-outlook.md): How an industry is hiring: league tables, monthly trends, hiring mix, growers and shrinkers, startups, hard-to-fill roles, pay in two countries and a board-ready outlook.
 - [Talent signals](https://raw.githubusercontent.com/Draup/draup-talent-prompts/main/skill/draup-talent-prompts/references/talent-signals.md): Layoffs, centre openings, leadership moves and M&A, with a weekly sweep and signal-to-action plans.
 - [Contingent workforce and vendors](https://raw.githubusercontent.com/Draup/draup-talent-prompts/main/skill/draup-talent-prompts/references/contingent-and-vendors.md): Staffing, RPO and IT-services vendors, outsourced work, contract mix and vendor due diligence.
 - [Executive briefings](https://raw.githubusercontent.com/Draup/draup-talent-prompts/main/skill/draup-talent-prompts/references/executive-briefings.md): Board packs, quarterly talent reports, decision memos and slide versions of any answer.
@@ -35,5 +35,5 @@ Use these prompts with the Draup for Talent connector (Claude) or plugin (ChatGP
 ## Optional
 
 - [Playbooks](https://raw.githubusercontent.com/Draup/draup-talent-prompts/main/skill/draup-talent-prompts/references/playbooks.md)
-- [All prompts in one file](https://raw.githubusercontent.com/Draup/draup-talent-prompts/main/dist/draup-talent-prompts-all.md): large (about 1 MB); for uploading to ChatGPT Projects or a knowledge store, not for browsing
+- [All prompts in one file](https://raw.githubusercontent.com/Draup/draup-talent-prompts/main/dist/draup-talent-prompts-all.md): large (about 3 MB); for uploading to ChatGPT Projects or a knowledge store, not for browsing
 - [Interactive library](https://draup.github.io/draup-talent-prompts/)

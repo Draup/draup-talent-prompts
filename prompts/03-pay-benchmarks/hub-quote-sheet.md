@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Pay quote sheet for my hubs
 
@@ -16,13 +16,13 @@
 |---|---|
 | `[Roles]` | Data Engineer, Data Scientist, Machine Learning Engineer, Backend Engineer, Site Reliability Engineer |
 | `[Hubs]` | London, Berlin, Lisbon |
-| `[Level to quote (optional)]` | 6–10 years |
-| `[Reporting currency (optional)]` | EUR |
-| `[Context (optional)]` | candidates keep asking how Berlin pay compares with London |
+| `[Level to quote]` | Optional: 6–10 years |
+| `[Reporting currency]` | Optional: EUR |
+| `[Context]` | Optional: candidates keep asking how Berlin pay compares with London |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my recruiting pay analyst. Use Draup for Talent for every fact.
@@ -32,7 +32,7 @@ INPUTS (edit these)
 - Hubs: [up to 3 cities, e.g. London, Berlin, Lisbon — skip if you ran the start-here prompt]
 - Level to quote (optional): [years of experience, e.g. 6–10; default: all experience]
 - Reporting currency (optional): [e.g. EUR; default: local currency plus USD]
-- Context (optional): [e.g. "quick reference for recruiter calls"]
+- Context (optional): [e.g. "candidates keep asking how Berlin pay compares with London"]
 
 STEPS
 1. Resolve roles and hubs (see standard rules). A common title may not be a Draup role (e.g. Software Engineer → Backend Engineer): use the nearest role and say so. First pass: 5 roles × 3 hubs.
@@ -73,7 +73,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-Draup median base pay for [Roles] in [Hubs] at [Level] years, local and [Reporting currency], with the 10th–90th range, salaries and confidence, flagging thin or placeholder figures. Base pay only.
+Draup median base pay for [Roles] in [Hubs] at [Level to quote] years, local and [Reporting currency], with the 10th–90th range, salaries and confidence, flagging thin or placeholder figures. Base pay only.
 ```
 
 </details>
@@ -110,17 +110,10 @@ For the Thin and Placeholder cells, show the country-level figure instead and la
 - [One role's pay across cities](../../prompts/03-pay-benchmarks/role-across-cities.md): A geo pay index for one role across up to 8 cities or countries: median base pay in local currency and USD, each place indexed to your base city, plus range and confidence, cheapest first.
 - [Recommend an offer range for a req](../../prompts/03-pay-benchmarks/offer-range.md): Floor, target and stretch base pay for one req or up to 5 at once, built from Draup's pay benchmark, the experience-band median and hiring difficulty, with a flag per req showing which offer needs approval first, and the risk at each point plus manager talking points when there is one req.
 - [Compare hiring difficulty across cities](../../prompts/02-hiring-difficulty/compare-places.md): One role in 2–5 places side by side: Draup's 0–10 hiring-difficulty score and band, the two drivers behind each score, talent pool, supply growth and median base pay, with the place to hire first.
-- [Shortlist cities for a new hub](../../prompts/04-location-strategy/hub-shortlist.md): A ranked shortlist of up to 4 candidate cities (3 when you give 3 roles) for a team of up to 3 roles, scored on talent supply, base pay, hiring difficulty and cost of living with weights you can change, and the one city to visit first.
+- [Shortlist cities for a new hub](../../prompts/04-location-strategy/hub-shortlist.md): A ranked shortlist of up to 4 candidate cities (3 per pass if you give 3 roles) for a team of up to 3 roles, scored on talent supply, base pay, hiring difficulty and cost of living with weights you can change, and the one city to visit first.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_base_pay_compare_roles_v3`
-
-Status: **tested live**. Prompt id: `pay-hub-quote-sheet`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Pay benchmarks](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Pay benchmarks](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

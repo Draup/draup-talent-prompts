@@ -1,46 +1,46 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # A client's hardest roles to fill
 
-> **For one client or prospect: what it posted most in your territory over 12 months, those roles ranked by Draup's 0–10 hiring-difficulty score, and who else competes for the hardest ones, ready to use as a staffing pitch angle.**
+> **For one client or prospect: what it posted most in your market over 12 months, those roles ranked by Draup's 0–10 hiring-difficulty score, and who else competes for the hardest ones, ready to use as a staffing pitch angle.**
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
 | Before a pitch, account review or account plan with a company where you place talent. Use "Rank open roles by hiring difficulty" when you already have the client's requisition list, "Why is this role hard to hire?" to build the full case for one role, "Price a hard-to-fill search" once you know the role and need to set fee terms, and "Hardest roles across a company's sites" when the client hires in two or three markets. | Recruiter & Sourcer, Talent Acquisition Leader, Staffing & RPO Firms | Staffing & RPO firms | 4–6 min | Company workforce, Hiring demand, Hiring difficulty, Talent supply |
 
-**Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
+**Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Set up your staffing or RPO desk](../../prompts/00-start-here/agency-desk.md) once in the chat so your desks, the roles you place, your clients and your markets fill in automatically.
 
 ## 1. Fill in
 
 | Placeholder | Example |
 |---|---|
 | `[Company]` | medtronic.com |
-| `[Territory]` | Minneapolis–St. Paul |
-| `[Function focus (optional)]` | R&D and engineering |
+| `[Market you serve]` | Minneapolis–St. Paul |
+| `[Function focus]` | Optional: R&D and engineering |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my staffing-firm account strategist. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
 - Company: [target company website, e.g. medtronic.com]
-- Territory: [the city or country you serve, e.g. Minneapolis–St. Paul]
+- Market you serve: [the city or country you recruit in, e.g. Minneapolis–St. Paul]
 - Function focus (optional): [e.g. R&D and engineering]
 
 STEPS
-1. Find the company by website; with no match or only fuzzy suggestions, retry once by name and ask me if they differ. Confirm it's the parent, not a subsidiary. Resolve the territory.
-2. Pull the company's postings in the territory (last 12 months).
-3. Pull its top 15 posting titles in the territory (last 12 months), within the function focus if given (matched to one of its top business functions there). Drop junk titles, merge level and specialty variants ("senior", "II", "emergency department") into title groups with summed postings, keep the top 5 and say what share of territory postings they cover.
+1. Find the company by website; with no match or only loose name matches, retry once by name and ask me if they differ. Confirm it's the parent, not a subsidiary. Resolve the market.
+2. Pull the company's postings in the market (last 12 months).
+3. Pull its top 15 posting titles in the market (last 12 months), within the function focus if given (matched to one of its top business functions there). Drop junk titles, merge level and specialty variants ("senior", "II", "emergency department") into title groups with summed postings, keep the top 5 and say what share of market postings they cover.
 4. Map each group to the closest Draup role; flag approximate matches. A pool smaller than the group's own postings means a bad match: leave it unranked.
-5. Pull Draup's hiring-difficulty score for all mapped roles in the territory in one lookup. Show it on the 0–10 scale (×10 if it comes back as 0–1) with its band and top driver. Pull their talent pools in one lookup.
-6. For the 2 hardest roles, pull the top 8 employers posting in the territory (last 12 months). Keep staffing firms, flagged: they compete with us. Note the company's own rank (role-mapped counts, so higher than the title group).
+5. Pull Draup's hiring-difficulty score for all mapped roles in the market in one lookup. Show it on the 0–10 scale (×10 if it comes back as 0–1) with its band and top driver. Pull their talent pools in one lookup.
+6. For the 2 hardest roles, pull the top 8 employers posting in the market (last 12 months). Keep staffing firms, flagged: they compete with us. Note the company's own rank (role-mapped counts, so higher than the title group).
 7. Rank groups hardest first, each with a one-line pitch angle (difficulty, postings, rivals chasing the same pool).
 
 OUTPUT (phone-first: at most 2 tables before Gaps, 5 columns and 10 rows each)
-- Bottom line: 2 sentences: the company's hardest roles in the territory, and where we can help first.
+- Bottom line: 2 sentences: the company's hardest roles in the market, and where we can help first.
 - Recommended next step: one action (who, what, by when), and the figures behind it.
 - Table "Roles ranked by difficulty": Title group (postings) | Draup role | Score and band | Talent pool (95% range) | Pitch angle.
 - Table "Who else is hiring [hardest role]": Employer | Postings (last 12 months) | Type (in-house, staffing, consulting).
@@ -69,7 +69,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-For [Company] in [Territory]: its top posting titles in the last 12 months, merged and mapped to Draup roles, ranked by 0–10 hiring-difficulty score with pool size, plus who else hires the 2 hardest roles. Give pitch angles.
+For [Company] in [Market you serve]: its top posting titles in the last 12 months, merged and mapped to Draup roles, ranked by 0–10 hiring-difficulty score with pool size, plus who else hires the 2 hardest roles. Give pitch angles.
 ```
 
 </details>
@@ -83,7 +83,7 @@ Write a 120-word outreach email to the company's hiring leader for [hardest role
 ```
 
 ```text
-Compare base pay for the 3 hardest roles in [Territory] so we can price our offer.
+Compare base pay for the 3 hardest roles in [Market you serve] so we can price our offer.
 ```
 
 ```text
@@ -107,15 +107,8 @@ Which adjacent roles could we present if the hardest role stays unfilled?
 - [Client hiring brief for a staffing pitch](../../prompts/13-company-workforce/client-brief.md): An account brief on a target client for a staffing, project RPO or full RPO pitch: hiring volume and the roles that match what you place, momentum and hiring metros, the recruiting vendors already there and how fragmented they are, contingent workforce, a dated why-now and a fit rating; for RPO, seasonal peaks, talent-acquisition leader changes and the pitch angle.
 - [Client market pack for a business review](../../prompts/17-executive-briefings/client-qbr-pack.md): A client-ready one-pager for a staffing or RPO account lead: the client's hiring momentum this quarter vs last quarter and a year ago, its postings for the roles you place, who it loses talent to, and pay and hiring difficulty for those roles in its main location, with three talking points and one proposal.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `extract_entities`, `get_account_hiring_summary`, `accounts_hiring_demand_category_v3`, `search_talent_entities_v3`, `talent_dashboard_talent_hdi_analyze_roles`, `get_talent_size_compare_roles_v3`, `talent_demand_top_companies_v3`
-
-Status: **tested live**. Prompt id: `difficulty-client-hard-roles`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Hiring difficulty](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Hiring difficulty](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

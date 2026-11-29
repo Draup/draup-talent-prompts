@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Are we promoting faster than peers?
 
@@ -18,12 +18,12 @@
 | `[Peers]` | aptiv.com, valeo.com |
 | `[Title family]` | software engineer |
 | `[Levels]` | Engineer = no level word; Senior = senior; Lead = lead or principal |
-| `[Early-promotion marks (optional)]` | Senior under 5 years, Lead under 8 years |
-| `[Place (optional)]` | United States of America |
+| `[Early-promotion marks]` | Optional: Senior under 5 years, Lead under 8 years |
+| `[Place]` | Optional: United States of America |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my job-architecture and talent-review analyst. Use Draup for Talent for every fact.
@@ -38,7 +38,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "we promote to Senior after about 4 years"]
 
 STEPS
-1. Find each company by website. If the name returned is a different organisation, a subsidiary or a fuzzy match, retry once by name, show both and ask me. Resolve the place.
+1. Find each company by website. If the name returned is a different organisation, a subsidiary or a loose name match, retry once by name, show both and ask me. Resolve the place.
 2. Build one title filter per level: the title family plus that level's word. The lowest level excludes every higher level word plus intern, trainee, manager and director. Say which title words each level used.
 3. For each company and level (at most 9 lookups), pull current profiles by total years of experience. Record profiles, median total years and the share below the level's early-promotion mark.
 4. Companies use their own level words. A level with under 30 profiles at a company (editable default) is marked "level word may not be used here" and left out of the verdict: ask me for that company's word and offer to rerun. Every company under 100 profiles at a level (editable default): call its verdict directional.
@@ -72,7 +72,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-For [title family] at [our company] vs [peers], show median total experience and early-promotion share at each level [levels and their title words], with a verdict per level for promotion calibration.
+For [Title family] at [Our company] vs [Peers], show median total experience and early-promotion share at each of [Levels], with a verdict per level for promotion calibration.
 ```
 
 </details>
@@ -110,15 +110,8 @@ Turn the calibration notes into a one-page brief for the promotion committee.
 - [Turn our job levels into experience bands](../../prompts/00-start-here/job-levels.md): Each of your internal levels (I–IV, Senior, Lead) mapped to a years-of-experience range for your critical roles in one place, sense-checked against Draup's talent size and modelled pay per band, plus a paste-ready block so later prompts filter by level.
 - [Check staff pay against market](../../prompts/03-pay-benchmarks/staff-market-check.md): For up to 10 employees (code, role, city, years, base pay), each person's pay as a percentage of Draup's experience-band median, flagged below or above market, with hiring difficulty to rank retention fixes and the cost to fix.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `extract_entities`, `visualize_work_experience`, `visualize_current_title_experience`
-
-Status: **tested live**. Prompt id: `skills-promotion-pace-peers`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Skills and job architecture](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Skills and job architecture](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

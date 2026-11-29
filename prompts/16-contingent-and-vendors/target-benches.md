@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Recruiting vendors across my target accounts
 
@@ -6,22 +6,22 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| When you have a named account list and want to know where the recruiting bench is open before you plan outreach. Use "Which prospect to pitch first" to rank 2–3 prospects on hiring demand and why-now news, "Client hiring brief for a staffing pitch" for a full evidence pack on one target, and "Staffing suppliers a company uses" for one company's whole staffing supplier base across all work. | Talent Acquisition Leader, Recruiter & Sourcer, CHRO & HR Leadership, Staffing & RPO Firms | Staffing & RPO firms | 4–6 min | Vendors & contingent, Company workforce |
+| You have a named account list and want to know where the recruiting bench is open before you plan outreach. Use "Which prospect to pitch first" to rank 2–3 prospects on hiring demand and why-now news, "Client hiring brief for a staffing pitch" for a full evidence pack on one target, and "Staffing suppliers a company uses" for one company's whole staffing supplier base across all work. | Talent Acquisition Leader, Recruiter & Sourcer, CHRO & HR Leadership, Staffing & RPO Firms | Staffing & RPO firms | 4–6 min | Vendors & contingent, Company workforce |
 
-**Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
+**Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Set up your staffing or RPO desk](../../prompts/00-start-here/agency-desk.md) once in the chat so your desks, the roles you place, your clients and your markets fill in automatically.
 
 ## 1. Fill in
 
 | Placeholder | Example |
 |---|---|
 | `[Target companies]` | amgen.com, gilead.com, biogen.com |
-| `[Our firm (optional)]` | Tailspin Talent Partners |
-| `[Rivals to watch (optional)]` | Cielo, Alexander Mann Solutions |
-| `[Context (optional)]` | we sell project RPO for clinical and manufacturing hiring |
+| `[Our firm]` | Optional: Tailspin Talent Partners |
+| `[Rivals to watch]` | Optional: Cielo, Alexander Mann Solutions |
+| `[Context]` | Optional: we sell project RPO for clinical and manufacturing hiring |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my RPO and staffing account strategist. Use Draup for Talent for every fact.
@@ -33,7 +33,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "we sell project RPO for clinical and manufacturing hiring"]
 
 STEPS (first pass: 5 companies, about 10 lookups; then offer more)
-1. Find each company by website and check it is the parent I meant, not a subsidiary or AI-suggested look-alike (if wrong, retry once by name, show both and ask me).
+1. Find each company by website and check it is the parent I meant, not a subsidiary or similar-sounding company Draup suggests (if wrong, retry once by name, show both and ask me).
 2. For each company, pull its vendors with active Talent Acquisition engagements, largest first (up to 25; if rows come back alphabetical, sort them yourself), plus the total vendor count. One lookup per company.
 3. Type each vendor from its name (inferred): RPO, recruitment or staffing firm (the "recruiting vendors" below), IT services, consulting, marketing agency, or not a vendor (own units, job boards); list non-recruiting types in Detail.
 4. For each company, from its recruiting vendors: count; engagements summed; the largest vendor with engagements, share and tier; how many have only 1–2 engagements; any RPO-scale partner (tiered Strategic Partner or 10+ engagements); any RPO provider below that scale; any recently formed partnership Draup flags.
@@ -68,7 +68,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-For [Target companies] (up to 5), from Draup's recruiting-vendor data: vendor count, largest vendor and share, RPO-scale incumbent, whether [Our firm] or [Rivals] appear, and a Consolidation, In-house, Incumbent or Mixed label; rank as a pitch list.
+For [Target companies] (up to 5), from Draup's recruiting-vendor data: vendor count, largest vendor and share, RPO-scale incumbent, whether [Our firm] or [Rivals to watch] appear, and a Consolidation, In-house, Incumbent or Mixed label; rank as a pitch list.
 ```
 
 </details>
@@ -102,19 +102,12 @@ Draft a two-line opening for each target built on its pitch line. Check your Dra
 ## Related prompts
 
 - [Staffing suppliers a company uses](../../prompts/16-contingent-and-vendors/staffing-suppliers.md): The staffing, recruitment and RPO firms one company works with across all its outsourced work, with name variants merged, engagements, tiers, delivery cities, each firm's share and how the list compares with your own supplier list.
-- [Find clients for my staffing desk](../../prompts/16-contingent-and-vendors/agency-prospects.md): A ranked prospect list for a staffing or search desk: employers posting most for the roles you place in your territory, their demand growth, how hard the roles are to fill, and which rival agencies already supply them.
+- [Find clients for my staffing desk](../../prompts/16-contingent-and-vendors/agency-prospects.md): A ranked prospect list for a staffing or search desk: employers posting most for the roles you place in your market, their demand growth, how hard the roles are to fill, and which rival agencies already supply them.
 - [Client hiring brief for a staffing pitch](../../prompts/13-company-workforce/client-brief.md): An account brief on a target client for a staffing, project RPO or full RPO pitch: hiring volume and the roles that match what you place, momentum and hiring metros, the recruiting vendors already there and how fragmented they are, contingent workforce, a dated why-now and a fit rating; for RPO, seasonal peaks, talent-acquisition leader changes and the pitch angle.
 - [Which prospect to pitch first](../../prompts/13-company-workforce/prospect-rank.md): A ranked shortlist of 2–3 named prospects for a staffing or RPO desk, scored on postings for the roles you place, recent momentum, how open the recruiting-vendor bench is, in-house build signals and a dated why-now, with the one to call first.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `get_outsourcing_engagement_details`
-
-Status: **tested live**. Prompt id: `vendors-target-benches`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Contingent workforce and vendors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Contingent workforce and vendors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

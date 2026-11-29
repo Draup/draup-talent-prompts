@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Find a specialty inside a broad role
 
@@ -17,12 +17,13 @@
 | `[Specialty]` | ICU nurse |
 | `[Specialty words]` | ICU, critical care, intensive care |
 | `[City]` | Dallas–Fort Worth |
-| `[Specialty skill (optional)]` | critical care |
-| `[Leave out (optional)]` | NICU, PICU, pediatric |
+| `[Specialty skill]` | Optional: critical care |
+| `[Leave out]` | Optional: NICU, PICU, pediatric |
+| `[Context]` | Optional: adult ICU, nights |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my sourcing researcher. Use Draup for Talent for every fact.
@@ -86,7 +87,7 @@ Build Narrow, Balanced and Broad Boolean strings for this specialty using the ti
 ```
 
 ```text
-Run the same specialty map for San Antonio and Houston and compare the specialty-titled pools.
+Run the same specialty map for [City B] and [City C] and compare the specialty-titled pools.
 ```
 
 ```text
@@ -94,7 +95,7 @@ Which of the top 5 holding employers have announced job cuts in the last 90 days
 ```
 
 ```text
-Write a two-line outreach opener for specialty nurses at the top holding employers. Check your Draup licence before publishing Draup data externally.
+Write a two-line outreach opener for these specialists at the top holding employers. Check your Draup licence before publishing Draup data externally.
 ```
 
 ## Tips for better results
@@ -108,17 +109,10 @@ Write a two-line outreach opener for specialty nurses at the top holding employe
 - [Target companies to source from](../../prompts/07-recruiting-and-sourcing/target-companies.md): The 15 employers where people in your role and city work today, split into in-house employers and IT-services or consulting firms, each flagged if it is also advertising the same role, plus five companies to search first.
 - [Build a Boolean search string](../../prompts/07-recruiting-and-sourcing/boolean-string.md): Three ready-to-paste Boolean strings (narrow, balanced, broad) built from real posting titles, profile titles, the skills employers ask for and Draup's peer roles, each with its measured reach in Draup's profiles for your city.
 - [Demand by specialty within a role](../../prompts/06-hiring-demand/specialties.md): For one role in one market: postings grouped into up to 5 specialties, units or practice areas from posted titles (e.g. ICU, emergency and operating room for nurses; audit, tax and cost for accountants), this year vs last, with the top employers in the largest and fastest-growing specialty.
-- [Stand-in roles for titles Draup doesn't name](../../prompts/00-start-here/stand-ins.md): For each specialty, contract or local title Draup doesn't list (an ICU nurse, a travel nurse, a unit secretary), the nearest Draup role, how much of the title's own postings it holds, a narrower from posting titles or a Draup skill with its real share, what the stand-in misses, and a paste-ready STAND-INS block for later chats.
+- [Stand-in roles for titles Draup doesn't name](../../prompts/00-start-here/stand-ins.md): For each specialty, contract or local title Draup doesn't list (an ICU nurse, a travel nurse, a unit secretary), the nearest Draup role, how much of the title's own postings it holds, a narrower cut from posting titles or a Draup skill with its real share, what the stand-in misses, and a paste-ready STAND-INS block for later chats.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `talent_demand_visualize_job_title_v3`, `talent_demand_top_companies_v3`, `recruitment_visualize_gender`, `visualize_job_title`, `visualize_account`, `visualize_certifications`
-
-Status: **tested live**. Prompt id: `sourcing-specialty-pool`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Recruiting and sourcing](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Recruiting and sourcing](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

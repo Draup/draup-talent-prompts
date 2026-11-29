@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Benchmark peers' hiring for a skill set
 
@@ -20,7 +20,7 @@
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my capability-benchmarking analyst. Use Draup for Talent for every fact.
@@ -29,10 +29,10 @@ INPUTS (edit these)
 - Companies: [2–3 peers by website, e.g. barclays.com, lloydsbankinggroup.com, natwestgroup.com; add your own company if Draup tracks it]
 - Skill set: [3–5 skills, e.g. SQL, Python, Machine Learning, Artificial Intelligence, Data Engineering]
 - Location: [country or city, e.g. United Kingdom; default: global]
-- Context (optional): [e.g. "Contoso Retail's board wants to know if our data-skills build is keeping pace"]
+- Context (optional): [e.g. "Woodgrove Bank's board wants to know if our data-skills build is keeping pace"]
 
 STEPS
-1. Find each company by website. If the result is a subsidiary, a brand or an AI-suggested match, try the company name once and show what matched. A group can post under several entities (e.g. a group and its main domestic bank): include the main posting entities of the same group and say which. Resolve each skill to Draup's skill name and the location to Draup's name; say which names were used.
+1. Find each company by website. If the result is a subsidiary, a brand or a suggested near match, try the company name once and show what matched. A group can post under several entities (e.g. a group and its main domestic bank): include the main posting entities of the same group and say which. Resolve each skill to Draup's skill name and the location to Draup's name; say which names were used.
 2. Set two explicit windows: Recent = the last 12 complete months; Previous = the 12 months before. Print both.
 3. For each window, pull postings per company in one comparison (all postings), then again filtered to postings naming any skill in the set. A posting counts once however many of the skills it names.
 4. Merge each group's entities, then work out Skill-set share = skill-set postings ÷ all postings, per company and window. Change = Recent share minus Previous share, in percentage points.
@@ -105,15 +105,8 @@ Turn this into a one-slide benchmark for our capability steering group. Check yo
 - [Fast-growing tech and the skills it needs](../../prompts/14-industry-outlook/tech-skills.md): The technologies an industry is adopting fastest, grouped into capability themes with the skills and roles they imply, how often the industry's job postings already name them this year versus last, and a hire, build or watch call for each.
 - [How a company's job mix is shifting](../../prompts/13-company-workforce/job-mix.md): Which job families at a company gained or lost share of its workforce over 24 months, measured against the company's own growth, with a check against what its postings say now, so you can see (for example) operations shrinking while technology and data grow.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `search_talent_entities_v3`, `extract_entities`, `talent_demand_top_companies_v3`
-
-Status: **tested live**. Prompt id: `skills-peer-skill-benchmark`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Skills and job architecture](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Skills and job architecture](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

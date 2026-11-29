@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Pitch a client on a diverse slate
 
@@ -8,7 +8,7 @@
 |---|---|---|---|---|
 | A client asks your firm for a gender-balanced shortlist and you want to set honest expectations on effort, timeline and terms before signing the brief. In-house teams checking their own requisition should use "Is a balanced shortlist realistic here?" instead. | Recruiter & Sourcer, Talent Acquisition Leader, DEI & Early Careers, Staffing & RPO Firms | Staffing & RPO firms | 2–4 min | Talent pool profiles |
 
-**Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
+**Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Set up your staffing or RPO desk](../../prompts/00-start-here/agency-desk.md) once in the chat so your desks, the roles you place, your clients and your markets fill in automatically.
 
 ## 1. Fill in
 
@@ -18,11 +18,11 @@
 | `[Role and job titles]` | Finance Director: finance director, director of finance |
 | `[Place]` | London |
 | `[Experience band]` | 12–25 years |
-| `[Context (optional)]` | the client's last two searches ran over time |
+| `[Context]` | Optional: the client's last two searches ran over time |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my search-firm market analyst. Use Draup for Talent for every fact; show the arithmetic.
@@ -70,7 +70,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-A client wants [Client brief] for [Role] in [Place] at [Experience band]. From Draup's inferred gender counts, show if it's deliverable, the longlist needed, and client talking points that commit to process, not outcomes.
+A client wants [Client brief] for [Role and job titles] in [Place] at [Experience band]. From Draup's inferred gender counts, show if it's deliverable, the longlist needed, and client talking points that commit to process, not outcomes.
 ```
 
 </details>
@@ -108,15 +108,8 @@ Re-run with the band widened to [new band] and show how the verdict changes.
 - [Client hiring brief for a staffing pitch](../../prompts/13-company-workforce/client-brief.md): An account brief on a target client for a staffing, project RPO or full RPO pitch: hiring volume and the roles that match what you place, momentum and hiring metros, the recruiting vendors already there and how fragmented they are, contingent workforce, a dated why-now and a fit rating; for RPO, seasonal peaks, talent-acquisition leader changes and the pitch angle.
 - [Client and candidate map for one role](../../prompts/07-recruiting-and-sourcing/client-candidate-map.md): One page for a staffing or RPO firm: the employers posting most for a role in a city (client leads) next to the employers holding the most people (candidate sources), with overlaps, your own clients and staffing competitors flagged.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`extract_entities`, `search_talent_entities_v3`, `recruitment_visualize_gender`, `get_talent_size_breakup_gender`
-
-Status: **tested live**. Prompt id: `diversity-slate-pitch`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Diverse talent pipelines](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Diverse talent pipelines](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

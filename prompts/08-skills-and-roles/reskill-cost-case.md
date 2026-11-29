@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Reskilling cost case for one role
 
@@ -15,16 +15,16 @@
 | Placeholder | Example |
 |---|---|
 | `[Target role]` | Data Analyst |
-| `[Feeder role (optional)]` | Accounts Payable Specialist |
+| `[Feeder role]` | Optional: Accounts Payable Specialist |
 | `[Location]` | Poland |
 | `[Seats to fill]` | 12 in the next 12 months |
 | `[Training cost per person]` | PLN 18,000 |
 | `[Months to proficiency]` | 6 |
-| `[Cost per external hire (optional)]` | 20% of first-year base |
+| `[Cost per external hire]` | Optional: 20% of first-year base |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my workforce-finance analyst. Use Draup for Talent for every fact.
@@ -43,7 +43,7 @@ STEPS
 1. Resolve the roles and location; say which names were used.
 2. Pull base pay for both roles in one lookup: median, 10th–90th percentile, confidence, salaries.
 3. Pull the target's hiring difficulty (with drivers) and talent size in the location.
-4. Pull the target's total postings, last 12 full months and the 12 before (sum of every industry bucket, job boards left out); growth in %.
+4. Pull the target's total postings, last 12 full months and the 12 before (total across all industries, job boards left out); growth in %.
 5. First-year cost per filled seat, local currency (editable model; show each line):
    - Build = training cost + lost output (months to proficiency ÷ 12 × feeder median × 50%) + pay step-up (target median minus feeder median, if positive; 0 without a feeder).
    - Buy = cost per external hire + ramp-up (3 months ÷ 12 × target median × 50%) + market premium (difficulty 5+: half the gap between the target's median and 90th percentile; else 0).
@@ -84,7 +84,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-For [Seats to fill] [Target role] seats in [Location], compare first-year cost per seat of reskilling [Feeder role] (training [Training cost], [Months to proficiency] months) with hiring, using Draup's pay, hiring difficulty, pool size and posting trend.
+For [Seats to fill] [Target role] seats in [Location], compare first-year cost per seat of reskilling [Feeder role] (training [Training cost per person], [Months to proficiency] months) with hiring, using Draup's pay, hiring difficulty, pool size and posting trend.
 ```
 
 </details>
@@ -123,15 +123,8 @@ Draft a one-page memo for finance from this cost case. Check your Draup licence 
 - [Build, buy or borrow a capability](../../prompts/09-workforce-planning/build-buy-borrow.md): A recommended build/buy/borrow mix for one capability in one location, scored on market supply, hiring difficulty and pay, the adjacent roles you could reskill (with their skill overlap), and the vendors you already use for that work.
 - [Redeployment memo for roles at risk](../../prompts/17-executive-briefings/redeployment-memo.md): A leadership memo backing a redeploy-first decision for a role being automated or cut: Draup's automation label for it, 2–3 lateral destination roles with their labels, demand trend and the employers hiring them, peer layoffs in your industry, and a recommendation with the next step.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_base_pay_compare_roles_v3`, `talent_dashboard_talent_hdi_analyze_roles`, `get_talent_size_compare_roles_v3`, `talent_demand_visualize_verticals_v3`
-
-Status: **tested live**. Prompt id: `skills-reskill-cost-case`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Skills and job architecture](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Skills and job architecture](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Is a rival targeting our team?
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| When a rival's ads for your roles start appearing in your cities, or staff mention recruiter approaches, and you want to act before resignations show up. Use "Head-to-head with one rival" for the full 12-month exchange by band and metro, "What's behind a rival's hiring surge" for everything the rival is hiring, and "Who is hiring this role most" to rank every company posting your role in your city. | Talent Acquisition Leader, HR Business Partner, Recruiter & Sourcer | In-house HR & TA | 4–6 min | Hiring demand, Talent flow |
+| A rival's ads for your roles start appearing in your cities, or staff mention recruiter approaches, and you want to act before resignations show up. Use "Head-to-head with one rival" for the full 12-month exchange by band and metro, "What's behind a rival's hiring surge" for everything the rival is hiring, and "Who is hiring this role most" to rank every company posting your role in your city. | Talent Acquisition Leader, HR Business Partner, Recruiter & Sourcer | In-house HR & TA | 4–6 min | Hiring demand, Talent flow |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -18,10 +18,11 @@
 | `[Rival]` | honeywell.com |
 | `[Our key titles]` | controls engineer, embedded software engineer |
 | `[Our metros]` | Atlanta, Phoenix |
+| `[Context]` | Optional: two firmware leads resigned last month |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my competitive recruiting analyst. Use Draup for Talent for every fact.
@@ -109,15 +110,8 @@ Draft a short alert for the hiring managers in the affected metro with two reten
 - [Rival hiring for my roles](../../prompts/06-hiring-demand/rival-roles.md): For up to 3 named competitors and up to 3 of your roles in one market: each rival's postings per role this year vs last, a New / Ramping / Steady / Slowing / Not posting label per cell, a recent-quarter turn flag and where your company ranks among them.
 - [Who is hiring this role most](../../prompts/06-hiring-demand/top-hirers.md): A ranked list of the employers posting most for one role in one market, split into companies hiring for themselves, IT-services and consulting firms, and staffing firms, with each one's share of postings, change on the previous window and a New / Ramping / Steady / Slowing label.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `extract_entities`, `talent_demand_top_companies_v3`, `talent_demand_visualize_job_title_v3`, `accounts_talent_flow_insights_companies_v3`, `accounts_talent_flow_insights_locations_v3`
-
-Status: **tested live**. Prompt id: `rivals-targeting-our-team`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Talent competitors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Talent competitors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

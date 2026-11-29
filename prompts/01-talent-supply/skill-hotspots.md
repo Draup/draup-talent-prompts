@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Where a skill clusters in a country
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| When a skill, not the title, defines the hire (e.g. AUTOSAR for embedded engineers, a specific control platform for controls engineers) and you need to know which cities to source from or site in. Use "Where the talent sits in a country" for the role without a skill filter, and "Size a niche skill combination" to test several must-have skills in one place. | Talent Acquisition Leader, Recruiter & Sourcer, Location Strategy & GCC, Workforce Planner & People Analytics | Everyone | 4–6 min | Talent supply, Roles & skills, Pay & rewards |
+| A skill, not the title, defines the hire (e.g. AUTOSAR for embedded engineers, a specific control platform for controls engineers) and you need to know which cities to source from or site in. Use "Where the talent sits in a country" for the role without a skill filter, and "Size a niche skill combination" to test several must-have skills in one place. | Talent Acquisition Leader, Recruiter & Sourcer, Location Strategy & GCC, Workforce Planner & People Analytics | Everyone | 4–6 min | Talent supply, Roles & skills, Pay & rewards |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -17,12 +17,12 @@
 | `[Role]` | Embedded Software Engineer |
 | `[Skill]` | AUTOSAR |
 | `[Country]` | United States |
-| `[Cities to check (optional)]` | Greenville (South Carolina) |
-| `[Context (optional)]` | Fabrikam Manufacturing needs 8 AUTOSAR engineers for a vehicle-controls programme |
+| `[Cities to check]` | Optional: Greenville (South Carolina) |
+| `[Context]` | Optional: Fabrikam Manufacturing needs 8 AUTOSAR engineers for a vehicle-controls programme |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my talent-market analyst. Use Draup for Talent for every fact.
@@ -113,15 +113,8 @@ Compare the top cluster with our current site for this role: pool, pay and how c
 - [Cheaper second-tier cities in a country](../../prompts/04-location-strategy/second-tier-cities.md): The best alternatives to a country's main hub for one role: metros with enough talent and lower median pay, checked for pay confidence, hiring difficulty, projected supply growth, competition for the talent and cost of living, with a quick supply-only or pay-only mode for a first screen.
 - [How hard is this skill to hire?](../../prompts/02-hiring-difficulty/skill-hard.md): For one skill in one place (often a new AI skill), how many people in the roles that hold it list it, what share of those pools that is, how fast postings asking for it are growing, and a plain verdict with the best role to hire from or build on.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_talent_size_hotspots_by_roles`, `get_talent_size_compare_roles_v3`, `get_base_pay_by_role_locations`
-
-Status: **tested live**. Prompt id: `supply-skill-hotspots`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Talent supply](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Talent supply](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

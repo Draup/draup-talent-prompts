@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Build a Boolean search string
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| You're starting a search in LinkedIn Recruiter, a job board or your ATS. Use "Adjacent titles to widen the search" first if you're unsure which titles count as the same job, and "Sourcing plan for one req" when you want one string inside a full day-one plan. If the job is a specialty inside a broader role (e.g. ICU nurse), run "Find a specialty inside a broad role" first for the titles and credential in use. | Recruiter & Sourcer | Everyone | 4–6 min | Roles & skills, Hiring demand, Talent pool profiles |
+| You're starting a search in LinkedIn Recruiter, a job board or your ATS. Use "Adjacent titles to widen the search" first if you're unsure which titles count as the same job, and "Sourcing plan for one req" when you want one string inside a full day-one plan. If the job is a specialty inside a broader role (e.g. ICU nurse), run "Find a specialty inside a broad role" first for the titles and credential in use. | Recruiter & Sourcer, Staffing & RPO Firms | Everyone | 4–6 min | Roles & skills, Hiring demand, Talent pool profiles |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -16,13 +16,14 @@
 |---|---|
 | `[Role]` | Salesforce Developer |
 | `[City]` | Pune |
-| `[Must-have skills (optional)]` | Apex, Lightning Web Components |
-| `[Exclude (optional)]` | intern, trainee, sales executive |
-| `[Search tool (optional)]` | LinkedIn Recruiter |
+| `[Must-have skills]` | Optional: Apex, Lightning Web Components |
+| `[Exclude]` | Optional: intern, trainee, sales executive |
+| `[Search tool]` | Optional: LinkedIn Recruiter |
+| `[Context]` | Optional: product companies only |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my sourcing specialist. Use Draup for Talent for every fact.
@@ -111,15 +112,8 @@ Drop any must-have that cuts reach by more than half and show the new Narrow str
 - [Are my must-have skills too narrow?](../../prompts/02-hiring-difficulty/must-have-skills.md): How far each must-have skill shrinks the talent pool for a role in one place, the pool if candidates need all of them, how often local postings ask for each, and the largest must-have set that still leaves a workable pool.
 - [Job titles employers use for a role](../../prompts/06-hiring-demand/job-titles.md): The posted titles behind one role in one market, merged and grouped into core titles, seniority levels and specialisms, with each title's share of postings and the titles that probably belong to a different role.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `talent_demand_visualize_job_title_v3`, `visualize_job_title`, `talent_demand_visualize_core_skills_v3`, `role_description_v3`, `recruitment_visualize_gender`
-
-Status: **tested live**. Prompt id: `sourcing-boolean-string`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Recruiting and sourcing](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Recruiting and sourcing](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

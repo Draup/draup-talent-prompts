@@ -1,6 +1,6 @@
 # Industry talent outlook
 
-Top employers, growing and shrinking companies, startups and the skills an industry's tech implies.
+How an industry is hiring: league tables, monthly trends, hiring mix, growers and shrinkers, startups, hard-to-fill roles, pay in two countries and a board-ready outlook.
 
 ## Industry talent snapshot
 
@@ -80,7 +80,7 @@ Talent snapshot of [Industry]: postings this year vs last against the industry-t
 - **Use it when:** Annual planning, choosing which sectors to recruit from or build desks for (agencies), or showing leadership whether a slowdown is your industry or the whole market. Use "Which industries hire for a skill" when you start from one skill or role, "Industry talent snapshot" for a deep look at one industry, and "Industry hiring month by month" when you need one industry's monthly slope.
 - **Best for:** CHRO & HR Leadership, Workforce Planner & People Analytics, Location Strategy & GCC, Talent Acquisition Leader
 - **Time:** 2–4 min
-- **Inputs:** Market (e.g. India); Our industry (optional) (e.g. Insurance); Context (optional) (e.g. we are Tailspin Talent Partners deciding which two sector desks to grow next year)
+- **Inputs:** Market (e.g. India); Our industry (optional) (e.g. Insurance); Context (optional) (e.g. we are Northwind Health and want to know which sectors our engineers are being pulled into)
 
 ### Detailed prompt
 
@@ -90,7 +90,7 @@ Act as my labour-market analyst. Use Draup for Talent for every fact.
 INPUTS (edit these)
 - Market: [a full country name or a metro, e.g. India; or "worldwide"]
 - Our industry (optional): [e.g. Insurance]
-- Context (optional): [e.g. "we are Tailspin Talent Partners choosing two sector desks to grow"]
+- Context (optional): [e.g. "we are Northwind Health and want to know which sectors our engineers are being pulled into"]
 
 STEPS
 1. Resolve [Market] and [Our industry] to Draup's exact names and say which were used.
@@ -202,7 +202,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-Fastest-growing companies in [Industry], artefacts removed: people added, postings last 12 months, roles they hire most, and who posts for [Role focus]. Flag in-house rivals versus agency prospects.
+Fastest-growing companies in [Industry], artefacts removed: people added, postings last 12 months, roles they hire most, and who posts for [Role focus]. Tag each as in-house employer, supplier or staffing firm.
 ```
 
 ### Follow-ups
@@ -736,7 +736,7 @@ STEPS
 1. Resolve [Industry] and the country to Draup's exact names and say which were used. Use a top-level industry (e.g. Life Sciences); a sub-industry such as Biotechnology returns empty lists, so use its parent and say so.
 2. League position: job postings by industry, 12 most recent full months and the 12 before (job portals excluded; country if given). In each window, the market baseline sums industry-tagged rows, excluding unassigned postings and Professional Services (mostly recruiters and job boards). Give the industry's postings, change, change against the market (points), share and rank by size.
 3. Biggest employers: Draup's list for the industry; top 5 in-house, flagging service providers and implausible names.
-4. Growers: Draup's fastest-growing list; drop previous headcount under 100 or growth above 150% (editable defaults); top 5 by people added, tagged by segment where clear (e.g. broker, health plan).
+4. Growers: Draup's fastest-growing list; drop previous headcount under 100 or growth above 150% (editable defaults); top 5 by people added, tagged by segment where clear (e.g. biotech, medtech, contract research).
 5. Shrinkers and cuts: Draup's fastest-shrinking list (top 5 by people lost) and the industry's layoff news, last 90 days (country if given). Tag each: layoffs, sale or merger, or unexplained.
 6. Priorities: Draup's industry priorities for Human Resources. If none, say so and pull the Human Resources priorities of the 2 biggest in-house employers (newest first, dated), labelled company priorities.
 
@@ -806,7 +806,7 @@ INPUTS (edit these)
 
 STEPS
 1. Resolve [Industry] to Draup's exact name and say which was used. Use a top-level industry from Draup's postings-by-industry list (e.g. Life Sciences); a sub-industry such as Biotechnology returns empty lists, so use its parent and say so.
-2. If [Peers] are given, find each by website and check the name returned is the company I meant; if it is a different organisation, a subsidiary or a fuzzy match, retry once by name, show both and ask me. If no peers are given, pull Draup's list of the industry's biggest employers and take the top 3 in-house employers, skipping service providers (contract research, contract manufacturing, IT services, staffing), companies mainly in another industry and implausible names; say which you skipped.
+2. If [Peers] are given, find each by website and check the name returned is the company I meant; if it is a different organisation, a subsidiary or a loose name match, retry once by name, show both and ask me. If no peers are given, pull Draup's list of the industry's biggest employers and take the top 3 in-house employers, skipping service providers (contract research, contract manufacturing, IT services, staffing), companies mainly in another industry and implausible names; say which you skipped.
 3. For each company, pull up to 8 of its Human Resources priorities and keep the 4 newest. Keep the priority name, a one-line summary in your own words, the HR work areas it names (e.g. Talent Acquisition, Learning & Development), the source (earnings call or news) and its month or quarter. Draup lists earnings-call priorities before newer news ones, so sort by date yourself; translate fiscal quarters to calendar months (e.g. April–March FY2027-Q2 = Jul–Sep 2026). Drop priorities older than 18 months (editable default) and say how many.
 4. Group the kept priorities into up to 5 themes (e.g. AI upskilling; leadership succession; launch or growth hiring; workforce transitions and redeployment; retention). Status, checked in this order: "Shared" if 2 or more companies have it; "Fading" if its newest evidence is over 12 months old; "Single" otherwise.
 5. For each Shared theme, give its workforce implication for us and one question it raises for our own plan.

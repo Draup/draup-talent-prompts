@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Industry talent outlook for the board
 
@@ -15,13 +15,13 @@
 | Placeholder | Example |
 |---|---|
 | `[Industry]` | Life Sciences |
-| `[Country for hiring figures (optional)]` | Germany |
-| `[Decision the board faces (optional)]` | approve 120 new R&D hires next year |
-| `[Context (optional)]` | we are Northwind Health, a hospital group with a growing diagnostics arm |
+| `[Country for hiring figures]` | Optional: Germany |
+| `[Decision the board faces]` | Optional: approve 120 new R&D hires next year |
+| `[Context]` | Optional: we are Northwind Health, a hospital group with a growing diagnostics arm |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my people-strategy adviser preparing a board paper. Use Draup for Talent for every fact.
@@ -36,7 +36,7 @@ STEPS
 1. Resolve [Industry] and the country to Draup's exact names and say which were used. Use a top-level industry (e.g. Life Sciences); a sub-industry such as Biotechnology returns empty lists, so use its parent and say so.
 2. League position: job postings by industry, 12 most recent full months and the 12 before (job portals excluded; country if given). In each window, the market baseline sums industry-tagged rows, excluding unassigned postings and Professional Services (mostly recruiters and job boards). Give the industry's postings, change, change against the market (points), share and rank by size.
 3. Biggest employers: Draup's list for the industry; top 5 in-house, flagging service providers and implausible names.
-4. Growers: Draup's fastest-growing list; drop previous headcount under 100 or growth above 150% (editable defaults); top 5 by people added, tagged by segment where clear (e.g. broker, health plan).
+4. Growers: Draup's fastest-growing list; drop previous headcount under 100 or growth above 150% (editable defaults); top 5 by people added, tagged by segment where clear (e.g. biotech, medtech, contract research).
 5. Shrinkers and cuts: Draup's fastest-shrinking list (top 5 by people lost) and the industry's layoff news, last 90 days (country if given). Tag each: layoffs, sale or merger, or unexplained.
 6. Priorities: Draup's industry priorities for Human Resources. If none, say so and pull the Human Resources priorities of the 2 biggest in-house employers (newest first, dated), labelled company priorities.
 
@@ -108,15 +108,8 @@ Draft a 150-word cover note to the board chair summarising the outlook. Check yo
 - [Board brief on a talent market](../../prompts/17-executive-briefings/board-market-brief.md): A one-page board brief on 2–4 roles across up to 3 markets: three headline messages, one exhibit (talent pool, projected growth, hiring difficulty, base pay, demand trend), the risks, and the decision you want the board to take.
 - [Industry shifts that change our plan](../../prompts/09-workforce-planning/industry-shifts.md): The headwinds and tailwinds in your industry for up to 3 critical roles: which industries are taking a bigger share of job postings for those roles, which companies in your industry are growing or shrinking, and recent layoffs that release talent, each turned into a plan adjustment.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`extract_entities`, `talent_demand_visualize_verticals_v3`, `ecosystem_get_vertical_organization_top_employers`, `ecosystem_get_organization_increasing_workforce`, `ecosystem_get_organization_decreasing_workforce`, `get_signal_news_v3`, `ecosystem_get_vertical_key_priorities`, `get_account_priorities_v3`
-
-Status: **tested live**. Prompt id: `industry-board-outlook`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Industry talent outlook](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Industry talent outlook](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Vet a staffing, RPO or IT vendor
 
@@ -17,13 +17,13 @@
 | `[Vendor]` | allegisglobalsolutions.com |
 | `[Our industry]` | Banking & Financial Services |
 | `[Work we'd give them]` | Talent Acquisition from India |
-| `[Competitors (optional)]` | hsbc.com, standardchartered.com |
-| `[News window (optional)]` | 180 days |
-| `[Context (optional)]` | renewal decision due next quarter |
+| `[Competitors]` | Optional: hsbc.com, standardchartered.com |
+| `[News window]` | Optional: 180 days |
+| `[Context]` | Optional: renewal decision due next quarter |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my vendor due-diligence analyst. Use Draup for Talent for every fact.
@@ -34,7 +34,7 @@ INPUTS (edit these)
 - Work we'd give them: [workload and place, e.g. Talent Acquisition from India]
 - Competitors (optional): [up to 2 websites, e.g. hsbc.com, standardchartered.com]
 - News window (optional): [default 180 days for vendor checks; up to 365]
-- Context (optional): [e.g. "renewal due next quarter"]
+- Context (optional): [e.g. "renewal decision due next quarter"]
 
 STEPS
 1. Find the vendor by website: the operating company, not its parent group or sister brand (if wrong, retry by name, show both and ask me). Resolve our industry, workload and place (no look-alikes).
@@ -114,17 +114,10 @@ Draft five reference-check questions based on the Amber and Red rows.
 - [Can a vendor staff this role?](../../prompts/16-contingent-and-vendors/bench-check.md): A comparison of up to 3 vendors on one role: how many of their tracked people hold that title and where, whether they are hiring for it now, and how big the local talent pool is, so you can test a vendor's staffing claims before signing.
 - [Shortlist vendors for an RFP](../../prompts/16-contingent-and-vendors/rfp-shortlist.md): A longlist of up to 10 vendors that already deliver one workload from one city to companies in your industry, rated by how proven they are, with the 4 strongest profiled and a question for each to put in the RFP.
 - [Who could build our centre for us?](../../prompts/04-location-strategy/build-partners.md): A shortlist of IT-services, engineering-services and outsourcing firms that could build or run a centre for you in one city: each firm's local workforce, its footprint serving your industry, whether it is hiring your main role there now, and its delivery cities, customer industries and workloads.
-- [People due diligence for a deal](../../prompts/13-company-workforce/deal-diligence.md): An integration-risk scorecard for a buyer and a target: momentum, capability overlap, location overlap, culture gap, HR systems and the employers already recruiting the target's people, rated Low, Medium or High with the evidence.
+- [People due diligence for a deal](../../prompts/13-company-workforce/deal-diligence.md): An integration-risk scorecard for an acquirer and a target: momentum, capability overlap, location overlap, culture gap, HR systems and the employers already recruiting the target's people, rated Low, Medium or High with the evidence.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `get_universe_companies_v3`, `accounts_customers_summary_v3`, `customers_deals_v3`, `get_outsourcing_engagement_details`, `accounts_talent_flow_top_metrics_v3`, `get_signal_news_v3`, `extract_entities`, `Account_Candidate_Attraction`
-
-Status: **tested live**. Prompt id: `vendors-due-diligence`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Contingent workforce and vendors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Contingent workforce and vendors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

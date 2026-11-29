@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Why is this role hard to hire?
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| A requisition has stalled, offers are being declined, or a leader asks why candidates are thin. Use "Market problem or our process?" when you have your own funnel numbers and need to know whether the market or your process is the cause, "Intake meeting brief for a new req" for a one-page version to hand the manager, "Rescue a req that won't fill" to size every lever on a stalled req at once, "Easier roles to hire instead" once you suspect the role itself is the problem, and "Is this role getting harder to hire?" when the question is whether the market is getting worse over time. | Talent Acquisition Leader, Recruiter & Sourcer, HR Business Partner | Everyone | 4–6 min | Hiring difficulty, Talent supply, Hiring demand, Pay & rewards |
+| A requisition has stalled, offers are being declined, or a leader asks why candidates are thin. Use "Market problem or our process?" when you have your own funnel numbers and need to know whether the market or your process is the cause, "Intake meeting brief for a new req" for a one-page version to hand the manager, "Rescue a req that won't fill" to size every lever on a stalled req at once, "Easier roles to hire instead" once you suspect the role itself is the problem, and "Is this role getting harder to hire?" when the question is whether the market is getting worse over time. | Talent Acquisition Leader, Recruiter & Sourcer, HR Business Partner, Staffing & RPO Firms | Everyone | 4–6 min | Hiring difficulty, Talent supply, Hiring demand, Pay & rewards |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -16,12 +16,12 @@
 |---|---|
 | `[Role]` | Cloud Architect |
 | `[Place]` | Chicago |
-| `[Our situation (optional)]` | open 95 days, two offers declined on pay |
-| `[Pay budget (optional)]` | USD 150,000 base |
+| `[Our situation]` | Optional: open 95 days, two offers declined on pay |
+| `[Pay budget]` | Optional: USD 150,000 base |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my talent-market analyst. Use Draup for Talent for every fact.
@@ -116,15 +116,8 @@ How many people in this role here already work in [Our industry], and what share
 - [Intake meeting brief for a new req](../../prompts/07-recruiting-and-sourcing/intake-brief.md): A one-page intake brief, for you or ready to forward to the hiring manager: what the role is, how big the local pool is (and how much of it fits the experience ask), how hard it is to hire, the pay band against your budget, who you'll compete with, how each of the manager's asks compares with the market, and three trade-offs to agree.
 - [Recommend an offer range for a req](../../prompts/03-pay-benchmarks/offer-range.md): Floor, target and stretch base pay for one req or up to 5 at once, built from Draup's pay benchmark, the experience-band median and hiring difficulty, with a flag per req showing which offer needs approval first, and the risk at each point plus manager talking points when there is one req.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `talent_dashboard_talent_hdi_analyze_roles`, `get_talent_size_compare_roles_v3`, `get_talent_size_breakup_seniority_roles_v3`, `talent_demand_visualize_verticals_v3`, `talent_demand_top_companies_v3`, `get_base_pay`
-
-Status: **tested live**. Prompt id: `difficulty-why-hard`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Hiring difficulty](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Hiring difficulty](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

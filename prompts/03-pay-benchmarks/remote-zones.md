@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Remote and relocation pay zones
 
@@ -17,12 +17,12 @@
 | `[Benchmark roles]` | Data Analyst, Product Manager, Java Developer |
 | `[Base]` | San Francisco (or a country for a national base, e.g. United States) |
 | `[Cities]` | New York, Austin, Denver, Raleigh, Phoenix, Atlanta |
-| `[Zone cut-offs (optional)]` | Zone 1 = 95+, Zone 2 = 85–94, Zone 3 = 75–84, Zone 4 = under 75 |
-| `[Relocation (optional)]` | USD 140,000, Product Manager, San Francisco to Denver |
+| `[Zone cut-offs]` | Optional: Zone 1 = 95+, Zone 2 = 85–94, Zone 3 = 75–84, Zone 4 = under 75 |
+| `[Relocation]` | Optional: USD 140,000, Product Manager, San Francisco to Denver |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my total-rewards policy analyst. Use Draup for Talent for every fact.
@@ -112,15 +112,8 @@ Draft a one-page remote pay policy summary from these zones for the HR leadershi
 - [Hybrid and remote evidence for leadership](../../prompts/17-executive-briefings/flex-policy-evidence.md): An evidence page for a hybrid or remote policy decision: the explicitly remote share of job ads at you and up to 3 peers, the market floor for your key roles, and Draup's Work Design & Flexibility employee score for each company, with a read-out and three implications.
 - [Other cities to source from](../../prompts/07-recruiting-and-sourcing/other-cities.md): A ranked list of other cities in the country where people in your role live, with Draup profile counts and local base pay against your home city, so you can open remote or relocation searches where the pool is deep and pay expectations fit.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_base_pay_by_role_locations`
-
-Status: **tested live**. Prompt id: `pay-remote-zones`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Pay benchmarks](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Pay benchmarks](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

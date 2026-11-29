@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Market assumptions for our workforce model
 
@@ -16,13 +16,13 @@
 |---|---|
 | `[Role-location lines]` | Data Engineer \| London; Cyber Security Analyst \| Krakow |
 | `[Our company website]` | woodgrovebank.com — skip if you ran the start-here prompt |
-| `[Peer website (optional)]` | natwestgroup.com |
-| `[Function for exit rates (optional)]` | Cyber Security, IT Security |
-| `[Context (optional)]` | feeds our 2027–2029 plan model |
+| `[Peer website]` | Optional: natwestgroup.com |
+| `[Function for exit rates]` | Optional: Cyber Security, IT Security |
+| `[Context]` | Optional: feeds our 2027–2029 plan model |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my workforce-planning analyst. Use Draup for Talent for every fact.
@@ -36,7 +36,7 @@ INPUTS (edit these)
 
 STEPS
 1. Resolve roles and locations to Draup's names (nearest role for a common title; say so). First pass: up to 3 lines in up to 2 locations; offer the rest.
-2. Find each company by website; if the match is another organisation, a subsidiary or fuzzy, retry once by name, show both and ask me.
+2. Find each company by website; if the match is another organisation, a subsidiary or a loose name match, retry once by name, show both and ask me.
 3. Per location, one lookup for all its roles: talent size (95% range, projected growth per year). Per location, one lookup for all its roles: base pay (median, 10th–90th percentile, confidence, salaries).
 4. Per line, monthly postings in its location for the 24 most recent complete months; re-sort by date; a missing month is zero. Window A = latest 12 months, B = the 12 before; change in %.
 5. Exit rates: if I named a function, list the job families Draup tracks at our company and pick the matching ones; say which. For our company, pull Draup's exit rate over the 12 months ending about 3 months ago, once for the function (all its families together) and once company-wide; for the peer, pull the company-wide rate and offer its function rate as a follow-up. Tracked base = exits ÷ exit rate × 100.
@@ -72,7 +72,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-For [Role | Location lines], give model-ready assumptions: talent pool and projected growth, postings this 12 months vs last, median base pay with range, and exit rates at [our company] (for [Function] and company-wide) and [peer].
+For [Role-location lines], give model-ready assumptions: talent pool and projected growth, postings this 12 months vs last, median base pay with range, and exit rates at [Our company website] (for [Function for exit rates] and company-wide) and [Peer website].
 ```
 
 </details>
@@ -110,15 +110,8 @@ Turn the assumptions sheet into a one-page appendix for the finance review.
 - [Turn a headcount target into hires](../../prompts/09-workforce-planning/headcount-to-hires.md): From today's and target headcount per role, the hires you actually need (growth plus backfill for attrition), a first Green/Amber/Red check of each line against its talent pool and hiring difficulty, the base-pay cost at market median, and plan lines ready to paste into a stress test.
 - [Three-year talent gap for critical roles](../../prompts/09-workforce-planning/three-year-gap.md): For up to 8 role-location lines of a multi-year plan, each line's planned hires against today's talent pool and against the new talent Draup projects the pool will add each year, with hiring difficulty, a Red/Amber/Green gap rating and one lever per stretched line.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_account_id`, `get_talent_size_compare_roles_v3`, `get_base_pay_compare_roles_v3`, `talent_demand_visualize_job_post_ym`, `get_talent_flow_job_family_suggestions`, `accounts_talent_flow_top_metrics_v3`
-
-Status: **tested live**. Prompt id: `planning-model-assumptions`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Workforce planning](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Workforce planning](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

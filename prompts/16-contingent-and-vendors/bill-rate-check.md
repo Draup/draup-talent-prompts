@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Bill rate versus market pay
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| When you review a staffing supplier's rate card, approve an out-of-band rate, or (for agencies) price a new role. Use "Pay range for one role and city" for a full pay benchmark for one role, and "Contract or full-time for this role?" when the question is whether to use contractors at all. | Workforce Planner & People Analytics, Total Rewards & Compensation, Talent Acquisition Leader | Everyone | 2–4 min | Pay & rewards |
+| You review a staffing supplier's rate card, approve an out-of-band rate, or (for agencies) price a new role. Use "Pay range for one role and city" for a full pay benchmark for one role, and "Contract or full-time for this role?" when the question is whether to use contractors at all. | Workforce Planner & People Analytics, Total Rewards & Compensation, Talent Acquisition Leader | Everyone | 2–4 min | Pay & rewards |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -16,12 +16,12 @@
 |---|---|
 | `[Roles and bill rates]` | Java Developer USD 95/hour; Business Analyst USD 78/hour |
 | `[Location]` | Charlotte |
-| `[Hours per year (optional)]` | 2,080 |
-| `[Context (optional)]` | renewing our IT staffing rate card in January |
+| `[Hours per year]` | Optional: 2,080 |
+| `[Context]` | Optional: renewing our IT staffing rate card in January |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my contingent-workforce pricing analyst. Use Draup for Talent for every fact.
@@ -33,7 +33,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "renewing our IT staffing rate card in January"]
 
 STEPS
-1. Resolve each role to Draup's role name (if a title isn't a Draup role, use the nearest role and say so; say if a match is only AI-suggested) and the location to Draup's location name.
+1. Resolve each role to Draup's role name (if a title isn't a Draup role, use the nearest role and say so; say if a match is only a suggested near match) and the location to Draup's location name.
 2. Pull base pay for all roles in the location in one lookup: median, 10th and 90th percentiles, currency, Draup's exchange rate, confidence, number of salaries and date updated.
 3. Turn each bill rate into an annual figure: hourly × hours per year, daily × days, monthly × 12. If the bill currency differs from the pay currency, convert with Draup's exchange rate and say so.
 4. Bill-to-pay ratio = annual bill ÷ median base pay. Also work out annual bill ÷ 90th-percentile base pay.
@@ -105,15 +105,8 @@ Run "Pay range for one role and city" for the role with the highest ratio.
 - [Pay range for one role and city](../../prompts/03-pay-benchmarks/range-one-city.md): A defensible base-pay benchmark for one role in one city: median, 10th–90th percentile range, confidence, the salaries behind it and how the city compares with the national median, in local currency and USD.
 - [Contract or full-time for this role?](../../prompts/09-workforce-planning/contract-or-fulltime.md): A recommended contract/permanent split for a fixed headcount, based on how the market posts the role (contract vs permanent), which firms supply contractors, the vendors you already use for that work, and permanent base pay as the comparison point.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_base_pay_compare_roles_v3`
-
-Status: **tested live**. Prompt id: `vendors-bill-rate-check`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Contingent workforce and vendors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Contingent workforce and vendors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

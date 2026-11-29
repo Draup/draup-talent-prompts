@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Vendor dependency and exit risk
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| When a board, regulator or risk team asks about third-party concentration, before renewing a dominant vendor, or when a vendor shows signs of trouble. Use "Vet a staffing, RPO or IT vendor" for a full scorecard on one vendor, "Shortlist vendors for an RFP" to build a longlist from scratch, and "Which vendors a company uses" for the whole vendor map. | Workforce Planner & People Analytics, CHRO & HR Leadership, Talent Acquisition Leader | In-house HR & TA | 4–6 min | Vendors & contingent, Talent flow, News signals |
+| A board, regulator or risk team asks about third-party concentration, before renewing a dominant vendor, or when a vendor shows signs of trouble. Use "Vet a staffing, RPO or IT vendor" for a full scorecard on one vendor, "Shortlist vendors for an RFP" to build a longlist from scratch, and "Which vendors a company uses" for the whole vendor map. | Workforce Planner & People Analytics, CHRO & HR Leadership, Talent Acquisition Leader | In-house HR & TA | 4–6 min | Vendors & contingent, Talent flow, News signals |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -16,13 +16,13 @@
 |---|---|
 | `[Our company]` | northwindhealth.com |
 | `[Workload]` | Software Testing |
-| `[Delivery city (optional)]` | Hyderabad |
+| `[Delivery city]` | Optional: Hyderabad |
 | `[Peers]` | pfizer.com, merck.com |
-| `[Context (optional)]` | regulator asked about concentration risk |
+| `[Context]` | Optional: regulator asked about concentration risk |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my third-party risk analyst. Use Draup for Talent for every fact.
@@ -35,7 +35,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "regulator asked about concentration risk"]
 
 STEPS
-1. Find our company and each peer by website and check each match is the company I meant (a different organisation, subsidiary or AI-suggested match: retry once by name, show both and ask me). Resolve the workload (no look-alikes) and the city; say which names you used.
+1. Find our company and each peer by website and check each match is the company I meant (a different organisation, subsidiary or suggested near match: retry once by name, show both and ask me). Resolve the workload (no look-alikes) and the city; say which names you used.
 2. Our dependency: pull our vendors in the workload (from the city, if given) ranked by engagements, largest first (up to 25), merging name variants: total vendor count, engagements summed, each vendor's share and tier. If the city returns nothing, say so and retry without it.
 3. Main vendor (largest share): its tracked-workforce growth and leavers as a share of tracked workforce, in the delivery city (else company-wide), over the 12 months ending about 3 months ago; then its news in the last 90 days: layoffs, mergers or unit sales, delivery-centre changes, leadership changes (by role only).
 4. Replacement options: for each peer, pull its vendors in the same workload from the same city (up to 10). List vendors we don't use ("new options") and vendors we use with a smaller share ("scale-up options").
@@ -109,15 +109,8 @@ Turn this into a one-paragraph note for our third-party risk committee.
 - [Enterprise talent risk register](../../prompts/17-executive-briefings/talent-risk-register.md): A board-style talent risk register for your company: six standard risks (critical-skill scarcity, talent drain to competitors, exit trend, competing demand for your critical roles, labour-market exposure, market shocks), each rated by likelihood and trend with evidence, a mitigation and an owner.
 - [Country risk screen](../../prompts/04-location-strategy/country-risk.md): A red/amber/green risk table for 2–4 countries across governance, political stability, labour-market flexibility, civil liberties, fragility and inflation, plus a recent-news check on centre openings and layoffs and an overall rating per country.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `extract_entities`, `get_outsourcing_engagement_details`, `accounts_talent_flow_top_metrics_v3`, `get_signal_news_v3`
-
-Status: **tested live**. Prompt id: `vendors-dependency-risk`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Contingent workforce and vendors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Contingent workforce and vendors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

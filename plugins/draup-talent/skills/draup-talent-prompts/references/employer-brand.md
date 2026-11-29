@@ -23,7 +23,7 @@ INPUTS (edit these)
 - Context (optional): [anything else, e.g. "we relaunched our careers site in March"]
 
 STEPS
-1. Resolve Our company by website and check the name returned is the parent company I meant (different organisation, subsidiary or fuzzy match: retry by name, show both, ask me). Resolve the place to Draup's exact name. Say which names were used.
+1. Resolve Our company by website and check the name returned is the parent company I meant (different organisation, subsidiary or loose name match: retry by name, show both, ask me). Resolve the place to Draup's exact name. Say which names were used.
 2. Pull the company's brand scores: 0–10 index, review count, the five pillars (Basic, Safety, Social, Self-Esteem, Self-Actualization) and the 18 themes' scores and weights.
 3. If I gave a place, pull the same scores for that place only, and work out its share of the company's reviews.
 4. Mark every theme Solid (weight 30+ and at least 0.5% of the view's total theme weight) or Thin (below either, or missing). Using Solid themes only, pick the 3 highest and 3 lowest scores, and the 3 themes with the most weight (what employees talk about most).
@@ -96,7 +96,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "for the Q1 people report"]
 
 STEPS
-1. Resolve each company by website and check each is the parent company I meant (different organisation, subsidiary or fuzzy match: retry by name, show both, ask me); say which names were used. If the pasted snapshot uses a different name for a company, say so before comparing.
+1. Resolve each company by website and check each is the parent company I meant (different organisation, subsidiary or loose name match: retry by name, show both, ask me); say which names were used. If the pasted snapshot uses a different name for a company, say so before comparing.
 2. Pull company-level brand scores for us and the first 3 peers, one company per request: index, reviews, the five pillars (Basic, Safety, Social, Self-Esteem, Self-Actualization) and the 18 themes' scores and weights. Offer to run the remaining peers next.
 3. Fix-first theme per company: among its Solid themes scoring 0.3+ below its own index with weight at or above its median Solid weight, the one with the most weight; none qualifies: write "none".
 4. If I pasted a last snapshot, compare each company with it. Change label, first match wins: "Not comparable" = company missing from the snapshot, or its review count fell by 10%+ (the data was rebuilt); "Up" = index +0.3 or more; "Down" = index −0.3 or more; else "No meaningful change" (show the raw difference). Apply the same 0.3 test to each pillar.
@@ -167,7 +167,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "we keep losing offer-stage engineers"]
 
 STEPS
-1. Resolve each company by website and confirm each is the parent company I meant (different organisation, subsidiary or fuzzy match: retry by name, show both, ask me); say which names were used.
+1. Resolve each company by website and confirm each is the parent company I meant (different organisation, subsidiary or loose name match: retry by name, show both, ask me); say which names were used.
 2. If I gave no rivals, pull our talent flow by company (Country if given; 12 rows), ranked by total moves both ways; drop our own parent, subsidiaries, former units and bulk moves (see rules), merge duplicate names, and take the top 3.
 3. Pull brand scores for us and each rival, one company per request: index, reviews, pillars, and the 18 themes' scores and weights.
 4. For each theme, work out our score minus each rival's; a gap counts only if the theme is Solid on both sides, else "thin".
@@ -531,7 +531,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "one regional campaign budget"]
 
 STEPS
-1. Resolve the company by website (wrong organisation, subsidiary or fuzzy match: retry by name, show both, ask me), cities to Draup metro names, Job family to our Draup job-family name; say which were used.
+1. Resolve the company by website (wrong organisation, subsidiary or loose name match: retry by name, show both, ask me), cities to Draup metro names, Job family to our Draup job-family name; say which were used.
 2. Pull our talent flow by metro (Country and Job family if given; 10 rows). No cities given: take the 3 with the most moves out, skipping country or "remote" rows.
 3. Per city, pull our talent flow by company in that metro (8 rows, by moves out); drop our own units (parent, subsidiaries, same brand), job boards and bulk moves; merge duplicates. Top destination = the local rival; note its share of our moves out there.
 4. Pull our and the rival's brand scores for the city, one company per request (index, reviews, pillars, 18 themes); count each view's Solid themes; list themes the rival leads by 0.3+, Solid in both.
@@ -756,7 +756,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "exits to the rival doubled"]
 
 STEPS
-1. Resolve the companies by website (wrong organisation, subsidiary or fuzzy match: retry by name, show both, ask me), the role and the metro; say which were used.
+1. Resolve the companies by website (wrong organisation, subsidiary or loose name match: retry by name, show both, ask me), the role and the metro; say which were used.
 2. Pull our talent flow by company in the metro (12 rows, by moves out); drop our own units and bulk moves; merge duplicates. No Rival given: take the top destination. Record moves with the Rival.
 3. Pull market base pay for the role in the metro (median, 10th–90th, confidence, salaries), then base pay by employer, keeping only our row and the Rival's.
 4. Pay gap = Rival's median minus ours, as % of ours. Pay signal, first match wins: "Unknown" = a row missing, under 30 salaries, or equal to the market median; "Behind" = Rival 5%+ higher; "Ahead" = we are 5%+ higher; else "Level".
@@ -1105,10 +1105,10 @@ Diagnose [Client]'s employer brand against its top 3 talent-flow rivals ([Job fa
 
 - **id:** `brand-survey-vs-market`
 - **What you get:** Your engagement survey themes set beside Draup's employer-brand scores for you and 2–3 peers, each placed as a Confirmed gap, Hidden risk, Inside-only issue, Confirmed or Untold strength, or At parity, so the readout says where the outside view agrees with your staff and where it doesn't.
-- **Use it when:** When you present engagement-survey results to the executive committee or board and someone asks "how does this compare outside?". Use "Our employer-brand scorecard" for the brand view alone without survey data, and "Employer brand vs three rivals" for a full head-to-head on every theme.
+- **Use it when:** You present engagement-survey results to the executive committee or board and someone asks "how does this compare outside?". Use "Our employer-brand scorecard" for the brand view alone without survey data, and "Employer brand vs three rivals" for a full head-to-head on every theme.
 - **Best for:** CHRO & HR Leadership, HR Business Partner, Talent Acquisition Leader
 - **Time:** 2–4 min
-- **Inputs:** Our company (e.g. contoso.com); Peers (e.g. travelers.com, allstate.com, thehartford.com); Survey results (e.g. Career growth 58% favourable (norm 66%); Pay fairness 52% (60%); Job security 61% (65%)); Scale (optional) (e.g. % favourable); Context (optional) (e.g. the board asks how we compare outside)
+- **Inputs:** Our company (e.g. woodgrovebank.com); Peers (e.g. travelers.com, allstate.com, thehartford.com); Survey results (e.g. Career growth 58% favourable (norm 66%); Pay fairness 52% (60%); Job security 61% (65%)); Scale (optional) (e.g. % favourable); Context (optional) (e.g. the board asks how we compare outside)
 
 ### Detailed prompt
 
@@ -1116,14 +1116,14 @@ Diagnose [Client]'s employer brand against its top 3 talent-flow rivals ([Job fa
 Act as my people-insights lead preparing our engagement survey readout. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Our company: [website, e.g. contoso.com — skip if you ran the start-here prompt]
+- Our company: [website, e.g. woodgrovebank.com — skip if you ran the start-here prompt]
 - Peers: [2–3 websites, e.g. travelers.com, allstate.com, thehartford.com — skip if you ran the start-here prompt]
 - Survey results: [up to 8 themes, each with our score and our benchmark, e.g. "Career growth 58% favourable (norm 66%); Pay fairness 52% (60%); Job security 61% (65%)"]
 - Scale (optional): ["% favourable" (default) or "1–5 mean"]
 - Context (optional): [e.g. "the board asks how we compare outside"]
 
 STEPS
-1. Find each company by website; if the name returned is a subsidiary, venture arm or fuzzy match, retry by name, show both and ask me. First pass: us and 2 peers; offer the third.
+1. Find each company by website; if the name returned is a subsidiary, venture arm or loose name match, retry by name, show both and ask me. First pass: us and 2 peers; offer the third.
 2. Per company, one lookup: brand index, review count, the 18 theme scores and weights. Thin = weight under 30 or under 0.5% of that company's total.
 3. Map each survey theme to the closest Draup theme (e.g. career growth → Career Advancement; pay fairness → Compensation; managers → Leadership & Management; job security → Work Environment & Safety, approximate). Mark weak matches "approximate"; no sensible match = "No market equivalent", left out of the grid.
 4. Inside view per theme: Above if our score beats our benchmark by 5% of the scale or more (5 points favourable, 0.2 on a 1–5 mean), Below if as far under, else In line (editable).
@@ -1186,7 +1186,7 @@ Map my engagement survey themes [Survey results] to Draup's employer-brand theme
 - **Use it when:** Before an academy or L&D strategy review, when leadership asks whether learning is a reason people join or stay, or when you want an outside measure next to your engagement survey. Use "Employer brand vs three rivals" for the full brand comparison across all themes, and "Learning priorities for a job family" to decide what the academy should teach.
 - **Best for:** L&D & Skills, CHRO & HR Leadership, HR Business Partner, Talent Acquisition Leader
 - **Time:** 2–4 min
-- **Inputs:** Our company (e.g. fabrikam.com); Peers (e.g. vodafone.com, bt.com, telekom.com); Country or city (optional) (e.g. United Kingdom); Context (optional) (e.g. our cloud academy launched last year)
+- **Inputs:** Our company (e.g. northwindtelecom.com); Peers (e.g. vodafone.com, bt.com, telekom.com); Country or city (optional) (e.g. United Kingdom); Context (optional) (e.g. our cloud academy launched last year)
 
 ### Detailed prompt
 
@@ -1194,13 +1194,13 @@ Map my engagement survey themes [Survey results] to Draup's employer-brand theme
 Act as my learning-culture analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Our company: [website, e.g. fabrikam.com — skip if you ran the start-here prompt]
+- Our company: [website, e.g. northwindtelecom.com — skip if you ran the start-here prompt]
 - Peers: [up to 3 websites, e.g. vodafone.com, bt.com, telekom.com — skip if you ran the start-here prompt]
 - Country or city (optional): [one academy location, e.g. United Kingdom]
 - Context (optional): [e.g. "our cloud academy launched last year"]
 
 STEPS
-1. Find each company by website; if the name returned is a different organisation, a subsidiary or a fuzzy match, retry once by name, show both and ask me. Resolve the place.
+1. Find each company by website; if the name returned is a different organisation, a subsidiary or a loose name match, retry once by name, show both and ask me. Resolve the place.
 2. Pull each company's company-level brand scores, one request each: index, review count, every theme's score and weight. Keep four themes: Learning & Skill Development, Career Advancement, Leadership & Management and Innovation Culture & Projects.
 3. Share of talk = theme weight ÷ the company's total weight. Solid = weight 30+ and 0.5%+ of the total; otherwise Thin (editable defaults).
 4. Per company: Learning vs index = Learning − index; Learning-to-career gap = Learning − Career Advancement.

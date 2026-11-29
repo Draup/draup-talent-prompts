@@ -1,14 +1,14 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
-# Scope an RPO deal for a prospect
+# Scope an RPO bid for a prospect
 
 > **An evidence-based scope for an RPO bid: the prospect's postings by function, monthly peaks, main hiring metros and hiring difficulty, turned into estimated hires, average and peak recruiter headcount and, if you give a price, a low, expected and high annual value.**
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| When a prospect invites an RPO proposal or you are sizing a full or project RPO pitch before pricing it. Use "Client hiring brief for a staffing pitch" first to judge fit, incumbents and the pitch angle, "When a client's hiring peaks" for a 24-month calendar of a few roles, and "Recruiter capacity for our hiring plan" when the client has given you its own hiring plan. | Talent Acquisition Leader, Workforce Planner & People Analytics, Staffing & RPO Firms | Staffing & RPO firms | 4–6 min | Company workforce, Hiring demand, Hiring difficulty |
+| A prospect invites an RPO proposal or you are sizing a full or project RPO pitch before pricing it. Use "Client hiring brief for a staffing pitch" first to judge fit, incumbents and the pitch angle, "When a client's hiring peaks" for a 24-month calendar of a few roles, and "Recruiter capacity for our hiring plan" when the client has given you its own hiring plan. | Talent Acquisition Leader, Workforce Planner & People Analytics, Staffing & RPO Firms | Staffing & RPO firms | 4–6 min | Company workforce, Hiring demand, Hiring difficulty |
 
-**Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
+**Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Set up your staffing or RPO desk](../../prompts/00-start-here/agency-desk.md) once in the chat so your desks, the roles you place, your clients and your markets fill in automatically.
 
 ## 1. Fill in
 
@@ -16,15 +16,15 @@
 |---|---|
 | `[Prospect]` | novanthealth.org |
 | `[Scope]` | full RPO, or project RPO for Healthcare Operations and IT |
-| `[Territory (optional)]` | United States of America |
+| `[Market]` | Optional: United States of America |
 | `[Hires per posting]` | 0.8 (editable default) |
 | `[Hires per recruiter per year]` | Low 150, Moderate 100, High 70, Very High 40 |
-| `[Pricing model (optional)]` | USD 4,000 per hire |
-| `[Context (optional)]` | RFP due in 3 weeks |
+| `[Pricing model]` | Optional: USD 4,000 per hire |
+| `[Context]` | Optional: RFP due in 3 weeks |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my RPO solutions analyst. Use Draup for Talent for every fact.
@@ -32,19 +32,19 @@ Act as my RPO solutions analyst. Use Draup for Talent for every fact.
 INPUTS (edit these)
 - Prospect: [website, e.g. novanthealth.org]
 - Scope: [full RPO (all hiring) or project RPO for named functions, e.g. "Healthcare Operations and IT"]
-- Territory (optional): [a country or metro, e.g. United States of America; default all; states are not supported]
+- Market (optional): [a country or metro, e.g. United States of America; default all; states are not supported]
 - Hires per posting: [default 0.8 (editable default), or your own ratio]
 - Hires per recruiter per year: [Low 150, Moderate 100, High 70, Very High 40 by difficulty band (editable defaults)]
 - Pricing model (optional): [e.g. "USD 4,000 per hire"]
 - Context (optional): [e.g. "RFP due in 3 weeks"]
 
 STEPS (about 12 lookups)
-1. Find the prospect by website. If it returns a subsidiary, another organisation or a fuzzy match, retry once by name, show both and ask me.
-2. Volume: postings, last 12 months, and metro count in my territory.
+1. Find the prospect by website. If it returns a subsidiary, another organisation or a loose name match, retry once by name, show both and ask me.
+2. Volume: postings, last 12 months, and metro count in my market.
 3. Monthly postings, the complete months Draup returns (usually 11) in date order (drop partial edge months): average, busiest and quietest month, peak-to-average ratio.
 4. Mix: postings by business function, top 6, with shares and monthly counts. Postings outside the top 6 (smaller functions or no tag) are one remainder; never spread them across functions. Project RPO: keep my named functions only.
 5. In the largest in-scope function, the 12 most-posted titles: merge grade variants (I, II, senior), map each to the nearest Draup role; say which had none.
-6. Where: the prospect's key locations, all functions, up to 80 rows; keep that function's rows in my territory and re-rank them by postings (the list sorts by site workforce, so busy New Site metros come last); top 5 with tags.
+6. Where: the prospect's key locations, all functions, up to 80 rows; keep that function's rows in my market and re-rank them by postings (the list sorts by site workforce, so busy metros with newly opened sites come last); top 5 with tags.
 7. Difficulty: in the top 2 metros, one lookup per metro for up to 5 mapped roles: score and band; no score = "unknown".
 8. Estimated hires per function = postings × Hires per posting.
 9. Recruiters per function = estimated hires ÷ the yearly throughput for the band of its most-posted mapped role in its top metro (no score: High, marked "assumed"). Peak recruiters = recruiters × peak-to-average ratio. Round up to the nearest 0.5.
@@ -79,7 +79,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-Scope an RPO bid for [prospect website], [full or project RPO]: postings by function, monthly peak, top metros and difficulty, turned into estimated hires and recruiters (average and peak) at [hires per posting], priced at [pricing model].
+Scope an RPO bid for [Prospect], [Scope]: postings by function, monthly peak, top metros and difficulty, turned into estimated hires and recruiters (average and peak) at [Hires per posting], priced at [Pricing model].
 ```
 
 </details>
@@ -118,19 +118,12 @@ Price the same volume at a management fee plus a lower per-hire fee and compare 
 ## Related prompts
 
 - [Recruiting vendors across my target accounts](../../prompts/16-contingent-and-vendors/target-benches.md): For up to 5 target companies, who holds their recruiting work today: recruiting-vendor counts, the largest vendor and its share, any RPO-scale incumbent, whether your firm or named rivals appear, and a Consolidation, In-house, Incumbent or Mixed label, ranked as a pitch list.
-- [Find clients for my staffing desk](../../prompts/16-contingent-and-vendors/agency-prospects.md): A ranked prospect list for a staffing or search desk: employers posting most for the roles you place in your territory, their demand growth, how hard the roles are to fill, and which rival agencies already supply them.
+- [Find clients for my staffing desk](../../prompts/16-contingent-and-vendors/agency-prospects.md): A ranked prospect list for a staffing or search desk: employers posting most for the roles you place in your market, their demand growth, how hard the roles are to fill, and which rival agencies already supply them.
 - [Client hiring brief for a staffing pitch](../../prompts/13-company-workforce/client-brief.md): An account brief on a target client for a staffing, project RPO or full RPO pitch: hiring volume and the roles that match what you place, momentum and hiring metros, the recruiting vendors already there and how fragmented they are, contingent workforce, a dated why-now and a fit rating; for RPO, seasonal peaks, talent-acquisition leader changes and the pitch angle.
 - [When a client's hiring peaks](../../prompts/13-company-workforce/hiring-peaks.md): A 24-month posting calendar for up to 4 roles you fill at one client: repeating peak months, one-off bursts with their likely cause, quiet months and a surge factor, so you can time a pitch and plan recruiter capacity.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `get_account_hiring_summary`, `accounts_hiring_timeline_v3`, `accounts_hiring_demand_category_v3`, `get_account_key_locations`, `search_talent_entities_v3`, `talent_dashboard_talent_hdi_analyze_roles`
-
-Status: **tested live**. Prompt id: `vendors-rpo-scope`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Contingent workforce and vendors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Contingent workforce and vendors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

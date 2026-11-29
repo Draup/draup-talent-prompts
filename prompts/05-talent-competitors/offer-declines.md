@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Why candidates turn down our offers
 
@@ -18,13 +18,13 @@
 | `[City]` | Nashville |
 | `[Our offer]` | USD 84,000 |
 | `[Where decliners went]` | vumc.org, hcahealthcare.com |
-| `[Our company]` | northwindhealth.example |
-| `[Decline reasons logged (optional)]` | pay 40%, schedule 25%, other offer 20% |
-| `[Beyond base (optional)]` | USD 10,000 night sign-on bonus, tuition support |
+| `[Our company]` | northwindhealth.com |
+| `[Decline reasons logged]` | Optional: pay 40%, schedule 25%, other offer 20% |
+| `[Beyond base]` | Optional: USD 10,000 night sign-on bonus, tuition support |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my talent-acquisition analyst. Use Draup for Talent for every fact.
@@ -34,7 +34,7 @@ INPUTS (edit these)
 - City: [metro area, e.g. Nashville]
 - Our offer: [typical annual base offered, e.g. USD 84,000]
 - Where decliners went: [up to 3 employers' websites from your decline notes, e.g. vumc.org, hcahealthcare.com; or "unknown"]
-- Our company: [your website, e.g. northwindhealth.example — skip if you ran the start-here prompt]
+- Our company: [your website, e.g. northwindhealth.com — skip if you ran the start-here prompt]
 - Decline reasons logged (optional): [e.g. "pay 40%, schedule 25%, other offer 20%"]
 - Beyond base (optional): [what we offer, e.g. "USD 10,000 night sign-on bonus, tuition support"]
 
@@ -79,7 +79,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-Candidates for [Role] in [City] decline our [Our offer] offers for [employers]. Compare our offer with market and their pay, the benefits they advertise and their brand scores: is pay, terms or brand the main reason?
+Candidates for [Role] in [City] decline our [Our offer] offers for [Where decliners went]. Compare our offer with market and their pay, the benefits they advertise and their brand scores: is pay, terms or brand the main reason?
 ```
 
 </details>
@@ -105,7 +105,7 @@ Run the same check for our next most-declined role in this city.
 ```
 
 ```text
-Turn this into a three-bullet update for the CNO and CHRO.
+Turn this into a three-bullet update for our TA leader and CHRO.
 ```
 
 ## Tips for better results
@@ -122,15 +122,8 @@ Turn this into a three-bullet update for the CNO and CHRO.
 - [Counter a competing offer](../../prompts/03-pay-benchmarks/counter-offer.md): A clear match, beat, escalate or hold recommendation when a candidate names a rival offer, placing the rival's figure against Draup's experience-band median, that employer's reported pay for the role (with salary count), hiring difficulty and your band.
 - [Brand problem or pay problem?](../../prompts/10-employer-brand/pay-or-brand.md): For one role and the rival you lose people to in one metro, a clear call on whether the gap looks like pay (Draup base pay by employer against the market) or brand (themes where the rival's employees rate it higher), so you know whether to fund a pay review or a brand campaign.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_account_id`, `get_base_pay_compare_roles_v3`, `get_talent_base_pay_by_companies_roles`, `talent_demand_top_companies_v3`, `talent_demand_top_benefits`, `Account_Candidate_Attraction`
-
-Status: **tested live**. Prompt id: `rivals-offer-declines`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Talent competitors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Talent competitors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

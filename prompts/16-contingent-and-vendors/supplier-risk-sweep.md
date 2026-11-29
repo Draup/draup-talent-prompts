@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Risk sweep across my suppliers
 
@@ -15,15 +15,15 @@
 | Placeholder | Example |
 |---|---|
 | `[Suppliers]` | randstad.com, kforce.com, roberthalf.com, teksystems.com, accenture.com |
-| `[Our company (optional)]` | northwindhealth.com |
-| `[Delivery city (optional)]` | Hyderabad |
-| `[News window (optional)]` | 90 days |
-| `[Last sweep (optional)]` | last month's supplier risk table |
-| `[Context (optional)]` | monthly report to the third-party risk committee |
+| `[Our company]` | Optional: northwindhealth.com |
+| `[Delivery city]` | Optional: Hyderabad |
+| `[News window]` | Optional: 90 days |
+| `[Last sweep]` | Optional: last month's supplier risk table |
+| `[Context]` | Optional: monthly report to the third-party risk committee |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my third-party risk monitor. Use Draup for Talent for every fact.
@@ -34,10 +34,10 @@ INPUTS (edit these)
 - Delivery city (optional): [e.g. Hyderabad; narrows the workforce check]
 - News window (optional): [default 90 days; up to 365]
 - Last sweep (optional): [paste last month's table to show only what changed]
-- Context (optional): [e.g. "monthly risk committee"]
+- Context (optional): [e.g. "monthly report to the third-party risk committee"]
 
 STEPS
-1. Find each supplier by website or name: the operating firm, not its parent group, a sister brand or a client. Flag AI-suggested matches and ask me if unsure. Find our company the same way and resolve the city.
+1. Find each supplier by website or name: the operating firm, not its parent group, a sister brand or a client. Flag suggested near matches and ask me if unsure. Find our company the same way and resolve the city.
 2. News, all suppliers in one lookup, in my window: a short, general question about workforce changes, layoffs, acquisitions and leadership, limited to these firms. Empty: retry once with a shorter question. If one firm fills over half of the 20 items, run once more without it.
 3. Keep only items where the supplier is the actor and sort them: layoffs or exit programmes; mergers, acquisitions or unit sales; leadership changes (by role only); delivery-centre openings or closures; client wins or losses that move work. Drop surveys, awards and the firm's own market reports, whatever their tag.
 4. Workforce trend per supplier: tracked-workforce change over the 12 months ending about 3 months ago, in the delivery city if given (else company-wide; say so).
@@ -112,15 +112,8 @@ Turn this into a one-paragraph update for our third-party risk committee.
 - [Talent news on one company](../../prompts/15-talent-signals/company-news.md): A cleaned 90-day digest of one company's talent news (hiring plans, new sites, cuts, leadership changes, deals), set against its current hiring pace, with three talking points for a candidate conversation or a leadership update.
 - [Enterprise talent risk register](../../prompts/17-executive-briefings/talent-risk-register.md): A board-style talent risk register for your company: six standard risks (critical-skill scarcity, talent drain to competitors, exit trend, competing demand for your critical roles, labour-market exposure, market shocks), each rated by likelihood and trend with evidence, a mitigation and an owner.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `extract_entities`, `get_signal_news_v3`, `accounts_talent_flow_top_metrics_v3`, `get_outsourcing_engagement_details`
-
-Status: **tested live**. Prompt id: `vendors-supplier-risk-sweep`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Contingent workforce and vendors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Contingent workforce and vendors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

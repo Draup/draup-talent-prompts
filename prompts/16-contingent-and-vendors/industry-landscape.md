@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Outsourcing landscape in an industry
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| When you set a sourcing strategy, prepare a CHRO or board view on how the industry staffs work, or (for agencies) size a vertical. Use "Compare how peers use vendors" for named peers side by side, "Which vendors a company uses" for one company in depth, and "Shortlist vendors for an RFP" to turn the industry's vendors into a longlist for one workload and city. | CHRO & HR Leadership, Workforce Planner & People Analytics, Talent Acquisition Leader | Everyone | 2–4 min | Industry ecosystem, Vendors & contingent |
+| You set a sourcing strategy, prepare a CHRO or board view on how the industry staffs work, or (for agencies) size a vertical. Use "Compare how peers use vendors" for named peers side by side, "Which vendors a company uses" for one company in depth, and "Shortlist vendors for an RFP" to turn the industry's vendors into a longlist for one workload and city. | CHRO & HR Leadership, Workforce Planner & People Analytics, Talent Acquisition Leader | Everyone | 2–4 min | Industry ecosystem, Vendors & contingent |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -15,13 +15,13 @@
 | Placeholder | Example |
 |---|---|
 | `[Industry]` | Life Sciences |
-| `[Workload focus (optional)]` | Talent Acquisition |
-| `[Our company (optional)]` | northwindhealth.com |
-| `[Context (optional)]` | board asked whether peers outsource recruiting |
+| `[Workload focus]` | Optional: Talent Acquisition |
+| `[Our company]` | Optional: northwindhealth.com |
+| `[Context]` | Optional: board asked whether peers outsource recruiting |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my industry sourcing analyst. Use Draup for Talent for every fact.
@@ -108,15 +108,8 @@ Turn this into a five-bullet briefing for our CHRO. Check your Draup licence bef
 - [Industry talent snapshot](../../prompts/14-industry-outlook/snapshot.md): A one-page view of an industry's talent market: hiring volume and its change against the whole market, the biggest employers and biggest posters, the growers and shrinkers adding or losing the most people, the startups to watch and the departments hiring most.
 - [People priorities of our industry's biggest employers](../../prompts/14-industry-outlook/peer-priorities.md): The dated HR priorities of your industry's three biggest employers (or three peers you name), grouped into shared themes such as AI upskilling, succession or launch hiring, each with its source month or quarter, what it means for your workforce and the questions it raises for your plan.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`extract_entities`, `ecosystem_get_vertical_outsourcing_workloads`, `ecosystem_get_vertical_outsourcing_vendors`, `ecosystem_get_vertical_outsourcing_customers`, `get_account_id`, `get_outsourcing_engagement_details`, `get_universe_companies_v3`
-
-Status: **tested live**. Prompt id: `vendors-industry-landscape`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Contingent workforce and vendors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Contingent workforce and vendors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

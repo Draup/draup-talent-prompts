@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Where a company's people are, by country
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| When you need to know where a peer or client's workforce sits and which countries it is building in, before a location review or a GCC benchmark. Use "Is a company moving work offshore?" once you know which home and offshore countries to test, "Map a company's sites and new locations" for metro-level sites against your cities, and "Where a company's function team sits" for one function's sites. | Location Strategy & GCC, HR Business Partner, Workforce Planner & People Analytics, CHRO & HR Leadership | Everyone | 2–4 min | Talent flow, Company workforce, Location ecosystem |
+| You need to know where a peer or client's workforce sits and which countries it is building in, before a location review or a GCC benchmark. Use "Is a company moving work offshore?" once you know which home and offshore countries to test, "Map a company's sites and new locations" for metro-level sites against your cities, and "Where a company's function team sits" for one function's sites. | Location Strategy & GCC, HR Business Partner, Workforce Planner & People Analytics, CHRO & HR Leadership | Everyone | 2–4 min | Talent flow, Company workforce, Location ecosystem |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -15,12 +15,12 @@
 | Placeholder | Example |
 |---|---|
 | `[Company]` | unilever.com |
-| `[Countries to watch (optional)]` | India, Poland |
-| `[Context (optional)]` | we are choosing a second hub and want to see where peers are building |
+| `[Countries to watch]` | Optional: India, Poland |
+| `[Context]` | Optional: we are choosing a second hub and want to see where peers are building |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my workforce-location analyst. Use Draup for Talent for every fact.
@@ -109,15 +109,8 @@ Write a 120-word note for our location-strategy team on where [Company] is build
 - [Where rivals are building sites](../../prompts/04-location-strategy/rival-footprints.md): For 2–3 named competitors: where their sites and capability centres are, which cities they're gaining people in, what they've announced in the last 12 months, and a Building / Scaling / Stable / Shrinking status per city set against your own cities.
 - [Compare an industry in two countries](../../prompts/14-industry-outlook/two-countries.md): One industry side by side in two countries: job postings and their change against each country's market, the departments hiring most, the biggest posters and employers in each, and the companies present in both, so you can see where the industry's talent market is deeper or moving faster.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `get_account_details_v3`, `accounts_talent_flow_insights_locations_v3`, `accounts_talent_flow_workforce_trends_v3`
-
-Status: **tested live**. Prompt id: `company-country-footprint`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Company workforce](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Company workforce](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

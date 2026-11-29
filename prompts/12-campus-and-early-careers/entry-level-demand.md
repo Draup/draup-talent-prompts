@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Who is hiring entry-level talent
 
@@ -16,12 +16,12 @@
 |---|---|
 | `[Role]` | Data Analyst |
 | `[Place]` | Manila |
-| `[Entry-level band (optional)]` | 0–2 years required |
-| `[Context (optional)]` | we plan 25 graduate analysts next year |
+| `[Entry-level band]` | Optional: 0–2 years required |
+| `[Context]` | Optional: we plan 25 graduate analysts next year |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my talent-market analyst for early careers. Use Draup for Talent for every fact.
@@ -29,7 +29,7 @@ Act as my talent-market analyst for early careers. Use Draup for Talent for ever
 INPUTS (edit these)
 - Role: [the job you hire juniors into, e.g. Data Analyst]
 - Place: [a metro area or country, e.g. Manila]
-- Entry-level band (optional): [years of experience a posting asks for; default 0–2 years (editable default)]
+- Entry-level band (optional): [years of experience a posting asks for; default 0–2 years]
 - Context (optional): [e.g. "we plan 25 graduate analysts next year"]
 
 STEPS
@@ -38,7 +38,7 @@ STEPS
 3. Entry-level postings: the same total, limited to postings asking for the entry-level band.
 4. Experience profile, same window: the distribution of years required, with its median. Note how many postings state no requirement (step 2 total minus the sum of this distribution).
 5. Trend: repeat steps 2 and 3 for the 12 months before. Work out growth for both.
-6. Top 15 employers of entry-level postings, leaving out job portals. Merge a company's local legal-entity or development-centre names into its brand where the name makes it plain, and say which. Label each: in-house employer; IT services or consulting; engineering services or EPC; outsourcing or BPO; staffing or recruitment firm; job board (drop job boards); "unclear" if Draup doesn't say.
+6. Top 15 employers of entry-level postings, leaving out job portals. Merge a company's local legal-entity or development-centre names into its brand where the name makes it plain, and say which. Label each: in-house employer; IT services or consulting; engineering services or engineering-and-construction contractors; outsourcing or BPO; staffing or recruitment firm; job board (drop job boards); "unclear" if Draup doesn't say.
 7. Top 10 entry-level job titles and the top 5 industries for entry-level postings.
 
 OUTPUT
@@ -109,15 +109,8 @@ Turn this into three bullet points for our graduate programme budget case.
 - [Junior vs senior demand for my roles](../../prompts/06-hiring-demand/junior-senior.md): For up to 4 roles in one market: the share of postings open to 0–2 years and the share asking 5+ years, this year vs last, with junior postings' own growth and a signal per role, so you can see whether entry-level demand is shrinking before you set graduate intake.
 - [How much experience postings ask for](../../prompts/06-hiring-demand/experience-bar.md): The experience bar for one role in up to 3 markets: median years required, the share of postings open to 0–2 years, the 3–5 and 6+ year shares, how many postings state a requirement, and how your hiring manager's ask compares.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `talent_demand_visualize_verticals_v3`, `talent_demand_visualize_min_experience`, `talent_demand_top_companies_v3`, `talent_demand_visualize_job_title_v3`
-
-Status: **tested live**. Prompt id: `campus-entry-level-demand`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Campus and early careers](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Campus and early careers](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Turn our job levels into experience bands
 
@@ -8,6 +8,8 @@
 |---|---|---|---|---|
 | After "Match your watch-list to Draup's names", when your roles carry levels and you want later answers to say "a level III Data Engineer" instead of "a Data Engineer". Use "Pay by years of experience" instead for a full pay ladder by years, and "Junior, mid and senior availability" for the seniority mix of a pool. | Total Rewards & Compensation, Workforce Planner & People Analytics, HR Business Partner, Recruiter & Sourcer | Everyone | 4–6 min | Talent supply, Pay & rewards |
 
+**Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot.
+
 ## 1. Fill in
 
 | Placeholder | Example |
@@ -15,24 +17,24 @@
 | `[Roles]` | Data Engineer, Data Scientist |
 | `[Place]` | Bengaluru |
 | `[Our levels, with typical years if you have them]` | Engineer I: 0–2 yrs, II: 2–5, III: 5–8, Senior: 8+ |
-| `[Context (optional)]` | offers are made at a level |
+| `[Context]` | Optional: offers are made at a level |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my job-architecture analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Roles (up to 3): [e.g. Data Engineer, Data Scientist — skip if you ran the start-here prompt]
-- Place (one city or country): [e.g. Bengaluru — skip if you ran the start-here prompt]
+- Roles (up to 3): [e.g. Data Engineer, Data Scientist — skip if you ran "Tell your AI your hiring context"]
+- Place (one city or country): [e.g. Bengaluru — skip if you ran "Tell your AI your hiring context"]
 - Our levels, with typical years if you have them (up to 5): [e.g. Engineer I: 0–2 yrs, II: 2–5, III: 5–8, Senior: 8+]
 - Context (optional): [e.g. "offers are made at a level"]
 
 STEPS
 1. Resolve inputs to Draup's exact names and say which names were used.
-2. For each role, pull Draup's experience spread in the place: the years at which a third and two-thirds of Draup profiles are reached. These marks split Draup's early, middle and experienced bands (to 20+ years): thirds of profiles, not seniority, so several levels can share a band. Counts are profiles, not talent size.
+2. For each role, pull Draup's experience spread in the place: the years at which a third and two-thirds of Draup profiles are reached. These marks split Draup's junior, mid and senior bands (to 20+ years): thirds of profiles, not seniority, so several levels can share a band. Counts are profiles, not talent size.
 3. Give each of my levels a years range. Use my typical years where I gave them; otherwise spread my levels across Draup's bands, lowest level from 0 years and top level ending at 20+ (editable default), and mark those ranges "proposed". Touching ends (0–2, 2–5) are fine; flag gaps or real overlaps (2–5, 4–8) in my years.
 4. For each level, pull talent size (experience filter) and modelled median base pay, all roles in one lookup each. Pull the all-experience pay once, for its 10th percentile.
 5. Sense-check the ladder: median pay should rise level by level. Flag a level whose pay falls or stays flat. A role missing from an experience-filtered pull has no experience curve here: show its all-experience median, labelled.
@@ -68,7 +70,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-Map our levels [Our levels] for [Roles] in [Place] to years-of-experience ranges using Draup's experience bands; show talent size and modelled median base pay per level, flag levels out of line, and give a paste-ready MY LEVEL BANDS block.
+Map our levels [Our levels, with typical years if you have them] for [Roles] in [Place] to years-of-experience ranges using Draup's experience bands; show talent size and modelled median base pay per level, flag levels out of line, and give a paste-ready MY LEVEL BANDS block.
 ```
 
 </details>
@@ -107,15 +109,8 @@ Run "Pay by years of experience" for [Role] in [Place] so I can see the full lad
 - [Pay by years of experience](../../prompts/03-pay-benchmarks/experience-ladder.md): A junior-to-senior base-pay ladder for one role in one place: Draup's experience bands for that market, the modelled median for each band and the step between bands, with the all-experience range kept separate.
 - [Junior, mid and senior availability](../../prompts/01-talent-supply/seniority-mix.md): How a role's pool splits into Draup's junior, mid and senior experience bands (people and share in each), plus your own target level, with tenure and a clear call on which level is scarce.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_yoe_filter_options_v3`, `get_talent_size_compare_roles_v3`, `get_base_pay_compare_roles_v3`
-
-Status: **tested live**. Prompt id: `setup-job-levels`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Start here](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Start here](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

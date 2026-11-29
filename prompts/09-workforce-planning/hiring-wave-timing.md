@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # When to time our hiring waves
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| When a hiring plan is approved and you need to phase it across quarters, or your drives keep colliding with competitors' peaks. Use "Is demand rising or falling?" for the overall market trend, and "Best, base and worst hiring cases" to settle the plan's size first. For a seasonal peak of frontline roles, use "Plan a seasonal frontline hiring peak". | Workforce Planner & People Analytics, Talent Acquisition Leader, HR Business Partner | Everyone | 2–4 min | Hiring demand |
+| A hiring plan is approved and you need to phase it across quarters, or your drives keep colliding with competitors' peaks. Use "Is demand rising or falling?" for the overall market trend, and "Best, base and worst hiring cases" to settle the plan's size first. For a seasonal peak of frontline roles, use "Plan a seasonal frontline hiring peak". | Workforce Planner & People Analytics, Talent Acquisition Leader, HR Business Partner | Everyone | 2–4 min | Hiring demand |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -17,12 +17,12 @@
 | `[Role]` | Embedded Software Engineer |
 | `[Location]` | Pune |
 | `[Planned hires]` | 40 over the next 4 quarters |
-| `[Peers (optional)]` | bosch.com, kpit.com |
-| `[Context (optional)]` | our financial year starts in April; notice periods are 90 days |
+| `[Peers]` | Optional: bosch.com, kpit.com |
+| `[Context]` | Optional: our financial year starts in April; notice periods are 90 days |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my recruitment-planning analyst. Use Draup for Talent for every fact.
@@ -35,7 +35,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "our financial year starts in April; notice periods are 90 days"]
 
 STEPS
-1. Resolve the role and location to Draup's exact names and say which were used. Find each peer by website and check it is the company I meant; if it is another organisation, a subsidiary or a fuzzy match, retry by name, show both and ask me.
+1. Resolve the role and location to Draup's exact names and say which were used. Find each peer by website and check it is the company I meant; if it is another organisation, a subsidiary or a loose name match, retry by name, show both and ask me.
 2. Pull monthly job postings for the role in the location for the 24 most recent complete months (leave out the current part-month). Months arrive sorted by count: re-sort them by date, and treat a missing month as zero.
 3. Split the series into two 12-month windows. In each, month index = the month's postings ÷ that window's monthly average × 100; a calendar quarter's index = the average of its three months' indices. A quarter is a repeat peak if its index is 110 or more in both windows and a repeat lull if it is 90 or less in both (editable defaults); otherwise "no clear pattern".
 4. Trend: postings in the last 12 months vs the 12 before, to show whether the whole market is heating or cooling.
@@ -107,15 +107,8 @@ Turn the phased plan into a short note for recruiting operations with the offer 
 - [Is demand rising or falling?](../../prompts/06-hiring-demand/trend.md): A 24-month view of postings for one role or skill in one market: this 12 months vs the previous 12, the latest quarter vs a year earlier, peak and low months, the industries driving the change, and a plain verdict.
 - [When a client's hiring peaks](../../prompts/13-company-workforce/hiring-peaks.md): A 24-month posting calendar for up to 4 roles you fill at one client: repeating peak months, one-off bursts with their likely cause, quiet months and a surge factor, so you can time a pitch and plan recruiter capacity.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_account_id`, `talent_demand_visualize_job_post_ym`
-
-Status: **tested live**. Prompt id: `planning-hiring-wave-timing`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Workforce planning](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Workforce planning](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

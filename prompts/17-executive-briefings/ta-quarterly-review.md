@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Quarterly TA review with market context
 
@@ -17,11 +17,11 @@
 | `[Place]` | Denver, Colorado |
 | `[Quarter]` | July–September 2026 |
 | `[Our results]` | Registered Nurse: 210 hires, 47 days, 18% agency (last year 240, 41 days, 22%) |
-| `[Context (optional)]` | nurse pay up 4% in April; a new hospital opened nearby in June |
+| `[Context]` | Optional: nurse pay up 4% in April; a new hospital opened nearby in June |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my TA analyst preparing the quarterly review for the CHRO and finance. Use Draup for Talent for every market fact; the TA results are mine.
@@ -35,7 +35,7 @@ INPUTS (edit these)
 STEPS
 1. Resolve the place and roles; map job families to the nearest Draup role, flagging approximate matches. Over 4 roles: take the 4 with most hires and offer to continue.
 2. Per role, one lookup: monthly postings in the place from the start of the same quarter last year to the end of this quarter, re-sorted by month. Market change = this quarter vs the same quarter last year; also vs the previous quarter. Print windows.
-3. Hiring difficulty for all roles in one lookup (0–10; ×10 if it comes back as 0–1), band and top driver.
+3. Hiring difficulty for all roles in one lookup (on Draup's 0–10 scale), band and top driver.
 4. For the 2 roles with the highest agency share: the quarter's postings, job portals excluded, all industries summed (unassigned included), and the same for Draup's "Recruitment & Staffing Services" sub-industry. Market staffing share = staffing ÷ all, shown as "at least X% of postings, not hires": staffing firms without an industry tag sit in the unassigned bucket, so print that bucket's share too.
 5. Our change vs the same quarter last year; under 10% (3 points for shares) = "steady" (editable defaults).
 6. Days-to-fill read (first match wins; editable defaults):
@@ -119,15 +119,8 @@ Write a 120-word note to the CHRO summarising which results we can claim and whi
 - [Monthly scorecard for my critical roles](../../prompts/06-hiring-demand/critical-roles-scorecard.md): One monthly page for up to 4 critical roles in one market: posting momentum against a year ago, hiring difficulty, your pay against the median, who is hiring now and an Act now / Watch / Hold priority for each role.
 - [Market problem or our process?](../../prompts/02-hiring-difficulty/market-or-process.md): A clear verdict on whether a slow req is held back by the market (difficulty, pool, demand, pay) or by your own hiring process, with the one funnel stage to fix and the number behind it.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `talent_demand_visualize_job_post_ym`, `talent_dashboard_talent_hdi_analyze_roles`, `talent_demand_visualize_verticals_v3`
-
-Status: **tested live**. Prompt id: `exec-ta-quarterly-review`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Executive briefings](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Executive briefings](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

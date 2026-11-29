@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Recommend an offer range for a req
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| A req is open and you need an offer range before the first candidate conversation, a candidate has named a number, or you carry up to 5 open reqs before a pipeline review or client call. Use "Counter a competing offer" when the candidate holds a rival offer, "Pay range for one role and city" for a benchmark without offer advice, "Set pay positioning by hiring difficulty" to set lead or match policy across several roles, and "Check staff pay against market" for people already on the payroll, and "Will this offer compress our team?" before an offer lands above current staff. | Talent Acquisition Leader, Recruiter & Sourcer, Total Rewards & Compensation | Everyone | 2–4 min | Pay & rewards, Hiring difficulty |
+| A req is open and you need an offer range before the first candidate conversation, a candidate has named a number, or you carry up to 5 open reqs before a pipeline review or client call. Use "Counter a competing offer" when the candidate holds a rival offer, "Pay range for one role and city" for a benchmark without offer advice, "Set pay positioning by hiring difficulty" to set lead or match policy across several roles, "Check staff pay against market" for people already on the payroll, and "Will this offer compress our team?" before an offer lands above current staff. | Talent Acquisition Leader, Recruiter & Sourcer, Total Rewards & Compensation | Everyone | 2–4 min | Pay & rewards, Hiring difficulty |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -15,12 +15,12 @@
 | Placeholder | Example |
 |---|---|
 | `[Reqs]` | Product Manager \| Seattle \| 6 \| USD 158,000 (one req); or up to 5 lines, e.g. Data Engineer \| Austin \| 3; Financial Analyst \| Dallas \| 8 \| USD 115,000 |
-| `[Pay policy (optional)]` | target the market median; up to the 75th percentile for hard-to-hire roles |
-| `[Internal bands (optional)]` | Product Manager USD 135,000–175,000 |
+| `[Pay policy]` | Optional: target the market median; up to the 75th percentile for hard-to-hire roles |
+| `[Internal bands]` | Optional: Product Manager USD 135,000–175,000 |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my recruiting compensation advisor. Use Draup for Talent for every fact.
@@ -71,7 +71,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-Offer points for 1–5 reqs [role | place | years | ask, optional]: floor, target and stretch base pay from Draup's benchmark, experience median and hiring difficulty, a flag per req, talking points for one req. Base pay only.
+Offer points for 1–5 reqs [Reqs] (role | place | years | ask, optional): floor, target and stretch base pay from Draup's benchmark, experience median and hiring difficulty, a flag per req, talking points for one req. Base pay only.
 ```
 
 </details>
@@ -114,15 +114,8 @@ Add these reqs and run them the same way: [role | place | years | ask].
 - [Intake meeting brief for a new req](../../prompts/07-recruiting-and-sourcing/intake-brief.md): A one-page intake brief, for you or ready to forward to the hiring manager: what the role is, how big the local pool is (and how much of it fits the experience ask), how hard it is to hire, the pay band against your budget, who you'll compete with, how each of the manager's asks compares with the market, and three trade-offs to agree.
 - [Why is this role hard to hire?](../../prompts/02-hiring-difficulty/why-hard.md): A diagnosis for one role in one place: Draup's score and band, each driver explained with evidence (pool, growth, posting trend, competing employers, experience profile, pay versus national) and a lever for each.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_base_pay_compare_roles_v3`, `talent_dashboard_talent_hdi_analyze_roles`
-
-Status: **tested live**. Prompt id: `pay-offer-range`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Pay benchmarks](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Pay benchmarks](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

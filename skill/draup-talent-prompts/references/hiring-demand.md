@@ -80,7 +80,7 @@ Draup demand snapshot for [Role] in [Market]: 12-month postings and growth, late
 - **id:** `demand-top-hirers`
 - **What you get:** A ranked list of the employers posting most for one role in one market, split into companies hiring for themselves, IT-services and consulting firms, and staffing firms, with each one's share of postings, change on the previous window and a New / Ramping / Steady / Slowing label.
 - **Use it when:** Building a target-company list, sizing the competition for a role, or (for agencies) choosing which employers to approach; run it on the last 90 days vs the 90 before for a monthly sweep of new and ramping hirers. Use "Hiring demand snapshot for one role" for the wider picture, "Which industries hire for a skill" when you start from a skill, "What a company is hiring for now" when you start from one company, "How much hiring runs through agencies" for the agency share and the agencies behind it, and "Target companies to source from" for where the talent works now rather than who is posting; use "Rival hiring for my roles" to track named competitors across your roles.
-- **Best for:** Talent Acquisition Leader, Recruiter & Sourcer, Workforce Planner & People Analytics
+- **Best for:** Talent Acquisition Leader, Recruiter & Sourcer, Workforce Planner & People Analytics, Staffing & RPO Firms
 - **Time:** 2–4 min
 - **Inputs:** Role (e.g. Data Engineer); Market (e.g. Kraków); Windows (optional) (e.g. last 90 days vs the 90 before); My company (optional) (e.g. Northwind Health); Context (optional) (e.g. we lose data engineers to consultancies)
 
@@ -97,7 +97,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "we lose data engineers to consultancies"]
 
 STEPS
-1. Resolve [Role], [Market] (a metro such as "Krakow, Poland", or a full country name) and my company (by website; reject AI-suggested look-alikes; a subsidiary or other organisation: retry once by name, show both, ask me). Name what you used; print both windows.
+1. Resolve [Role], [Market] (a metro such as "Krakow, Poland", or a full country name) and my company (by website; reject similar-sounding companies Draup suggests; a subsidiary or other organisation: retry once by name, show both, ask me). Name what you used; print both windows.
 2. Current window, job portals excluded: the top 25 employers; the top 10 whose main industry is IT Services, Professional Services or Product Engineering Services; the top 15 excluding those industries. If job boards or staffing firms lead with huge counts, recheck names and rerun once.
 3. Industry breakdown, both windows: sum every row (unassigned included) for total postings and growth.
 4. The previous window's top 25: match across windows, merging name variants; an absent employer shows "below N" (the 25th employer's count).
@@ -105,7 +105,7 @@ STEPS
 6. Label each employer, first match wins (editable defaults): New = not in the previous top 25 and now at or above its 25th count; Ramping = up 50%+ with 20+ postings now (5+ in windows of 90 days or less); Slowing = down 30%+; Steady = the rest.
 
 OUTPUT
-- Bottom line: 2 sentences: who dominates, who is new or ramping, and what it means for me (rivals or prospects).
+- Bottom line: 2 sentences: who dominates, who is new or ramping, and what it means for me (rivals, or for agencies, client leads).
 - Recommended next step: one action (who, by when) and the data point behind it.
 - "Companies hiring for themselves": Rank | Employer | Postings (current window) | Share of all postings | Change and label. Top 10.
 - "IT services, consulting and staffing": Employer | Type | Postings (current window) | Change and label. Top 8.
@@ -147,7 +147,7 @@ Rank the employers posting most for [Role] in [Market] (default: last 12 months 
 - Give your company's website rather than its name; it is the surest way to land on the right company record.
 - In markets dominated by IT-services firms, the in-house list is often the more useful target list: those teams hire for themselves and tend to keep people longer.
 - Keep the same windows when you re-run, so changes and labels stay comparable from month to month.
-- Agencies: ramping in-house employers that also appear next to staffing firms are often warm prospects.
+- Agencies: ramping in-house employers that also appear next to staffing firms are often warm client leads.
 
 ## Is demand rising or falling?
 
@@ -629,7 +629,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-Which industries post most for [Skill] in [Market]? Postings by industry, last 12 months vs prior 12, with share and change; the departments asking for it; top employers in the 3 industries that matter most.
+Which industries post most for [Skill (or role)] in [Market]? Postings by industry, last 12 months vs prior 12, with share and change; the departments asking for it; top employers in the 3 industries that matter most.
 ```
 
 ### Follow-ups
@@ -797,11 +797,11 @@ Agency share of postings for [Roles] in [Markets] (up to 4 pairs), last 12 month
 ## Which roles should our desk specialise in?
 
 - **id:** `demand-desk-niche`
-- **What you get:** An Enter / Defend / Avoid call for up to 4 candidate roles in one territory, scored on posting volume and growth, how much of the market already runs through agencies, hiring difficulty (fee potential) and median base pay (fee size), with the rival agencies already working each Enter role.
+- **What you get:** An Enter / Defend / Avoid call for up to 4 candidate roles in one market, scored on posting volume and growth, how much of the market already runs through agencies, hiring difficulty (fee potential) and median base pay (fee size), with the rival agencies already working each Enter role.
 - **Use it when:** Choosing a niche for a new desk, deciding where to add recruiters, or checking whether a desk you run is still worth defending. Use "Most in-demand roles in a market" when you don't have candidate roles yet, "How much hiring runs through agencies" for agency share and rival agencies in depth, and "Who is hiring this role most" to turn the winning role into a client list.
 - **Best for:** Talent Acquisition Leader, Recruiter & Sourcer, Staffing & RPO Firms
 - **Time:** 4–6 min
-- **Inputs:** Candidate roles (e.g. Business Analyst, Data Engineer, Financial Analyst, Cyber Security Analyst); Territory (e.g. Charlotte); Roles we place now (optional) (e.g. Business Analyst); Our fee (optional) (e.g. 20% of first-year base); Context (optional) (e.g. Tailspin Talent Partners has two recruiters free for a new desk next quarter)
+- **Inputs:** Candidate roles (e.g. Business Analyst, Data Engineer, Financial Analyst, Cyber Security Analyst); Market (e.g. Charlotte); Roles we place now (optional) (e.g. Business Analyst); Our fee (optional) (e.g. 20% of first-year base); Context (optional) (e.g. Tailspin Talent Partners has two recruiters free for a new desk next quarter)
 
 ### Detailed prompt
 
@@ -810,13 +810,13 @@ Act as my staffing-market strategist. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
 - Candidate roles: [up to 4, e.g. Business Analyst, Data Engineer, Cyber Security Analyst]
-- Territory: [one metro or country, e.g. Charlotte]
+- Market: [one metro or country, e.g. Charlotte]
 - Roles we place now (optional): [e.g. Business Analyst]
-- Our fee (optional): [e.g. 20% of base]
+- Our fee (optional): [e.g. 20% of first-year base]
 - Context (optional): [e.g. "two free recruiters"]
 
 STEPS
-1. Resolve the roles and territory (a metro or a country). First pass: 4 roles. Windows: 12 complete months vs the 12 before.
+1. Resolve the roles and market (a metro or a country). First pass: 4 roles. Windows: 12 complete months vs the 12 before.
 2. Per role: monthly postings for those 24 months, re-sorted by date (both 12-month totals, growth %), and latest-window postings from Draup's "Recruitment & Staffing Services" sub-industry ÷ the latest-12 total = agency share. For healthcare roles, also check the top 25 posters: travel-nurse firms and job marketplaces may be tagged as software or left untagged; add clearly agency names to the agency count and say so.
 3. One lookup each, all roles: hiring difficulty (band, top two drivers) and pay (median base, 10th–90th percentile, confidence, salary count). Fee = fee % × median base (estimate).
 4. Score each measure +1 / 0 / −1 (editable defaults): Volume 1.25× the roles' average or more / under half; Growth +5% or more / −5% or worse; Agency share 15%+ / under 5%; Difficulty 0.5+ above / below average; Fee size: median base 10%+ above / below average. Missing = 0, shown "unknown"; 2+ unknowns rule out Enter.
@@ -852,14 +852,14 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-Score [Candidate roles] (up to 4) in [Territory] on postings and growth, agency share, hiring difficulty and median base pay, then call each Enter, Defend or Avoid, naming the rival agencies in each Enter role.
+Score [Candidate roles] (up to 4) in [Market] on postings and growth, agency share, hiring difficulty and median base pay, then call each Enter, Defend or Avoid, naming the rival agencies in each Enter role.
 ```
 
 ### Follow-ups
 
 - For the Enter role, run "Who is hiring this role most" and list the in-house employers that also appear next to staffing firms.
-- Score three more candidate roles in the same territory and merge them into one scorecard.
-- Run the same four roles in a second territory: is the best niche the same in both?
+- Score three more candidate roles in the same market and merge them into one scorecard.
+- Run the same four roles in a second market: is the best niche the same in both?
 - Show the agency share for the Enter role for postings asking 0–2 years versus 5+ years: which end do agencies fill?
 - Draft a one-page desk proposal for our leadership using only these figures. Check your Draup licence before publishing Draup data externally.
 
@@ -1185,7 +1185,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "the board wants our AI hiring vs peers"]
 
 STEPS
-1. Resolve [Industry], [Market] (a metro or full country name) and, by website, [Company] to Draup's exact names; say which you used. For the company, use the parent, reject AI-suggested look-alikes, and if a different organisation comes back, retry once by name, show both and ask me.
+1. Resolve [Industry], [Market] (a metro or full country name) and, by website, [Company] to Draup's exact names; say which you used. For the company, use the parent, reject similar-sounding companies Draup suggests, and if a different organisation comes back, retry once by name, show both and ask me.
 2. AI postings: count postings mentioning any AI term at employers whose main industry is [Industry], in [Market], for the 12 most recent complete months and the 12 before, job portals excluded. Never add bare "AI" or "ML": they match unrelated text.
 3. All postings: the same count without the AI terms, for both windows. AI share = AI postings ÷ all postings; report its change in percentage points.
 4. Departments and roles (latest 12 months of AI postings): the departments and top 12 job titles. Group titles (data science, ML or AI engineering, data engineering, software engineering, product, other); flag an oddly specific title far above its neighbours as a possible repeated posting.
@@ -1260,7 +1260,7 @@ INPUTS (edit these)
 STEPS
 1. Resolve [Role] to Draup's exact role name and [Market] to Draup's exact location (a metro such as "Bengaluru Area, India", or a full country name). Say which names you used.
 2. If I named no employers: pull the top 15 employers for [Role] in [Market] (last 12 months, job portals excluded, leaving out employers whose main industry is IT Services, Professional Services or Product Engineering Services). Merge legal-entity variants of one company, drop untagged staffing or consulting firms, and pick the top 3.
-3. Find each employer by website in Draup and confirm it is the parent company, not a subsidiary or brand. Reject AI-suggested look-alikes; if the name returned is a different organisation, retry once by name and ask me.
+3. Find each employer by website in Draup and confirm it is the parent company, not a subsidiary or brand. Reject similar-sounding companies Draup suggests; if the name returned is a different organisation, retry once by name and ask me.
 4. For each employer separately, pull its single newest job description for [Role] in [Market] (one pull per employer: a combined pull returns only the newest employer's ads). Note the posting date, the title and how many postings that employer has for the role in the window. If an employer has none in [Market], try the country once, then say so.
 5. Pull the top 15 skills in postings for [Role] in [Market] for comparison.
 6. Read each description and extract: title and level; years required; must-have skills; nice-to-haves; tools named; scope (what they own, team, stakeholders); selling points (mission, growth, flexibility); and anything unusual (very long wish-lists, seniority that doesn't match the years asked). Skip company boilerplate and any benefits text that looks written for another country.
@@ -1550,7 +1550,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "losing data finalists to retailers"]
 
 STEPS
-1. Resolve the roles, [Market] and each company. Find companies by website and check the name returned: if it is AI-suggested, a subsidiary or a different organisation, retry once by name, show both and ask me. Add a rival's separately listed tech or digital arm, reported inside the parent. First pass: 3 rivals × 3 roles (10–13 lookups); say what was left out.
+1. Resolve the roles, [Market] and each company. Find companies by website and check the name returned: if it is a suggested near match, a subsidiary or a different organisation, retry once by name, show both and ask me. Add a rival's separately listed tech or digital arm, reported inside the parent. First pass: 3 rivals × 3 roles (10–13 lookups); say what was left out.
 2. Per role: postings by employer for all rivals (and my company) together, filtered to that role and market, for the 12 most recent complete months and the 12 before (two lookups per role).
 3. Recent read, all my roles together: the same companies, last 3 complete months vs the same 3 a year earlier (two lookups).
 4. Label each rival × role cell, first match wins (editable defaults): Not posting = 0 in the latest 12 months; Thin = under 20 in both windows (counts only); New = under 5 before and 10+ now; Ramping = up 50%+ with 20+ now; Slowing = down 30%+; Steady = the rest.
@@ -1698,7 +1698,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "two of our last five analyst offers went to remote roles"]
 
 STEPS
-1. Resolve [Role] and [Country] to Draup's exact names (full country names such as "United States of America"; short forms can return nothing), using the nearest role where a title isn't a Draup role; resolve my company by website (reject AI-suggested look-alikes; a subsidiary or other organisation: retry once by name, show both, ask me). Say which names you used. First pass: 6–8 lookups.
+1. Resolve [Role] and [Country] to Draup's exact names (full country names such as "United States of America"; short forms can return nothing), using the nearest role where a title isn't a Draup role; resolve my company by website (reject similar-sounding companies Draup suggests; a subsidiary or other organisation: retry once by name, show both, ask me). Say which names you used. First pass: 6–8 lookups.
 2. Remote share: the location-type split for the 12 most recent complete months and the 12 before. Explicitly remote ÷ all postings in each window, written "at least X%", with the change in points.
 3. Remote employers: the top 30 employers posting explicitly remote roles for [Role] in [Country], both windows, job portals excluded. (Remote lists carry many boards.)
 4. Clean: drop job boards, aggregators and remote-job sites still listed; merge group brands (a parent and its units) and name variants; tag in-house, IT services or consulting, or staffing. Match across windows; an employer absent before shows "below N" (the previous list's 30th count).
@@ -1744,7 +1744,7 @@ Employers posting explicitly remote [Role] roles in [Country], last 12 months vs
 - For the top 3 in-house remote employers, read their newest job ads with "What top employers' job ads ask for".
 - Run the remote share for two related roles: is remote hiring specific to this role?
 - Draft a short note for our leadership on remote competition for this role, using only these figures.
-- Agencies: turn the ramping in-house remote employers into a prospect list with their volumes.
+- Agencies: turn the ramping in-house remote employers into a client-lead list with their volumes.
 
 ### Tips
 

@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Nearshore options for a high-cost home team
 
@@ -17,12 +17,12 @@
 | `[Role]` | Java Developer |
 | `[Home city]` | Dallas |
 | `[Countries]` | Mexico, Colombia, Costa Rica, Brazil (for a UK or German team: Poland, Portugal, Romania, South Africa) |
-| `[Team size (optional)]` | 20 |
-| `[Context (optional)]` | needs at least 4 hours' overlap with US Central time |
+| `[Team size]` | Optional: 20 |
+| `[Context]` | Optional: needs at least 4 hours' overlap with US Central time |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my nearshoring analyst. Use Draup for Talent for every fact.
@@ -113,15 +113,8 @@ Write a one-page nearshoring business case for finance. Check your Draup licence
 - [Source countries for international recruitment](../../prompts/07-recruiting-and-sourcing/source-countries.md): For one role, up to 3 source countries per pass compared on talent pool and projected growth, base pay in USD against your destination market, how hard the role is to hire at home, and labour-market basics, with a verdict per country and the ethical-recruitment checks to run first.
 - [Offshoring savings on base pay](../../prompts/03-pay-benchmarks/offshoring-savings.md): A base-pay savings case for moving or building a team of up to 5 roles in up to 3 destinations: per-head and team saving in USD, talent depth at each destination, data confidence and country inflation, plus what the case leaves out.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`extract_entities`, `search_talent_entities_v3`, `get_base_pay_by_role_locations`, `talent_size_compare_locations`, `talent_dashboard_talent_hdi_analyze_roles`, `demographics_data`, `get_location_ecosystem_analyze_locations_v3`, `get_talent_size_hotspots_by_roles`
-
-Status: **tested live**. Prompt id: `location-nearshore`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Location and GCC strategy](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Location and GCC strategy](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

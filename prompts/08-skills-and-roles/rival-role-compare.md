@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Compare our role with rivals' postings
 
@@ -17,11 +17,11 @@
 | `[Role]` | Brand Manager |
 | `[Our spec]` | brand strategy, consumer insight, P&L ownership, media planning, agency management |
 | `[Rivals]` | pg.com, loreal.com, unilever.com |
-| `[Location (optional)]` | global |
+| `[Location]` | Optional: global |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my talent-intelligence analyst. Use Draup for Talent for every fact.
@@ -36,7 +36,7 @@ INPUTS (edit these)
 STEPS
 1. Resolve the role, the location and each rival (by website; check the name returned is the company I meant, retry once by name if not, and merge its recruiting entities). Say which names were used.
 2. Pull postings for the role at all rivals in one view: postings per rival, last 12 months. A rival with fewer than 20 postings is "thin": keep it, but don't describe its focus (editable default). If every rival is thin, widen to the country, then global, and say so; if still thin, say rivals may use another Draup role.
-3. For each rival, pull the top 20 skills in its postings for the role, with counts. Then pull the market's top 20 (job boards left out) and the market's total postings for the role (the sum of every industry bucket).
+3. For each rival, pull the top 20 skills in its postings for the role, with counts. Then pull the market's top 20 (job boards left out) and the market's total postings for the role (the total across all industries).
 4. Map each item in our spec to the closest Draup skill name; mark items with no close match "no Draup equivalent".
 5. Work out shares: postings naming the skill ÷ that rival's (or the market's) postings for the role.
 6. Sort skills, first match wins (editable defaults): Keep = in our spec and in 20%+ of postings at 2+ rivals or the market; Add = not in ours and in 20%+ at 2+ rivals or the market; Distinctive = 20%+ at one rival only; Rethink = in ours and under 5% or below every top 20; Check = other spec items. A market skill that replaces one of ours is an alternative, not an Add.
@@ -108,15 +108,8 @@ Repeat the comparison for [Location] only.
 - [Decode a company's job ads](../../prompts/13-company-workforce/job-ads.md): How one company writes one role: posting volume, titles and levels, team names, minimum experience, tool stack and the skills it stresses more or less than its industry, with three pitch angles drawn from its real ads.
 - [Skills employers ask for in postings](../../prompts/06-hiring-demand/top-skills.md): The skills that appear most in postings for one role in one market, tiered into must-haves, common asks and differentiators by share of postings, with a junior-versus-senior comparison and a check of your hiring manager's wish-list.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_account_id`, `talent_demand_top_companies_v3`, `talent_demand_visualize_core_skills_v3`, `talent_demand_visualize_verticals_v3`
-
-Status: **tested live**. Prompt id: `skills-rival-role-compare`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Skills and job architecture](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Skills and job architecture](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

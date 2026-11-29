@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Explain our gender figures to a manager
 
@@ -16,13 +16,13 @@
 |---|---|
 | `[Figures to explain]` | Data Engineer in Toronto |
 | `[Audience]` | a hiring manager for a 6-person data team |
-| `[Our figure (optional)]` | our data team is 18% women |
-| `[Hires or team size (optional)]` | 6 hires next year |
-| `[Question to answer (optional)]` | why can't we promise 40% women on this team? |
+| `[Our figure]` | Optional: our data team is 18% women |
+| `[Hires or team size]` | Optional: 6 hires next year |
+| `[Question to answer]` | Optional: why can't we promise 40% women on this team? |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my DEI communications partner. Use Draup for Talent for every fact and its help centre for methods.
@@ -108,15 +108,8 @@ Suggest two sourcing actions the manager can take this month, each tied to a num
 - [Gender balance brief for the board](../../prompts/17-executive-briefings/gender-balance-brief.md): A board page on gender balance in up to 3 key roles: women's share of the market against our own profiles, a read-out per role, peers and the senior pipeline for the headline role, an optional goal check and what it means for sourcing and retention.
 - [Profile the talent pool](../../prompts/07-recruiting-and-sourcing/pool-profile.md): An aggregate profile of the people doing a role in one place: where they work now and how concentrated that is, where they studied, the credentials they hold, and how long they stay, ready to turn into a target list.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_knowledge_base_data`, `extract_entities`, `search_talent_entities_v3`, `get_talent_size_breakup_gender`, `get_talent_size_compare_roles_v3`
-
-Status: **tested live**. Prompt id: `diversity-explain-figures`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Diverse talent pipelines](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Diverse talent pipelines](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

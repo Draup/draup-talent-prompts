@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Experience mix of a role at peers
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| When you design or defend the target seniority mix for a critical role (for example whether your data engineering population is too junior or too senior) and want evidence from named peers, not just the market. Use "Junior, mid and senior availability" for the market's mix alone, "Career stages peers hire into a function" to see how peers hire rather than how they are shaped today, and "Hire junior and train, or experienced?" to cost a mix for one location. | Workforce Planner & People Analytics, HR Business Partner, CHRO & HR Leadership | In-house HR & TA | 4–6 min | Talent pool profiles, Company workforce |
+| You design or defend the target seniority mix for a critical role (for example whether your data engineering population is too junior or too senior) and want evidence from named peers, not just the market. Use "Junior, mid and senior availability" for the market's mix alone, "Career stages peers hire into a function" to see how peers hire rather than how they are shaped today, and "Hire junior and train, or experienced?" to cost a mix for one location. | Workforce Planner & People Analytics, HR Business Partner, CHRO & HR Leadership | In-house HR & TA | 4–6 min | Talent pool profiles, Company workforce |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -16,14 +16,14 @@
 |---|---|
 | `[Role]` | Data Engineer |
 | `[Peers]` | bankofamerica.com, wellsfargo.com |
-| `[Our company (optional)]` | woodgrovebank.com — skip if you ran the start-here prompt |
+| `[Our company]` | Optional: woodgrovebank.com — skip if you ran the start-here prompt |
 | `[Market baseline]` | United States of America |
-| `[Our own mix (optional)]` | 0–5 yrs 30%, 6–14 yrs 50%, 15+ yrs 20%; median tenure 4 yrs |
-| `[Context (optional)]` | redesigning our data engineering pyramid |
+| `[Our own mix]` | Optional: 0–5 yrs 30%, 6–14 yrs 50%, 15+ yrs 20%; median tenure 4 yrs |
+| `[Context]` | Optional: redesigning our data engineering pyramid |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my workforce-planning analyst. Use Draup for Talent for every fact.
@@ -37,7 +37,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "redesigning our data engineering pyramid"]
 
 STEPS
-1. Find each company by website; if the name returned is a different organisation, a subsidiary or a fuzzy match, retry once by name, show both and ask me. First pass: 3 companies; offer the rest. Resolve the country.
+1. Find each company by website; if the name returned is a different organisation, a subsidiary or a loose name match, retry once by name, show both and ask me. First pass: 3 companies; offer the rest. Resolve the country.
 2. Title check: pull the current job titles that match the role at the first company. Titles match on words, not the exact phrase: list any of the top 30 that are clearly a different job (e.g. "data protection engineer", "data center engineer"). If they add up to more than 5% of the count (editable default), exclude those phrases in every later lookup and say which.
 3. For each company and for the market (the role in the country): the spread of total years of experience with its median, and the spread of years at the current employer with its median.
 4. Group experience into 0–5, 6–14 and 15+ years (Draup's top value means 20 or more). Group tenure into under 3 years, 3–4 and 5+. Shares use each lookup's own total; the Profiles column shows the experience lookup's total.
@@ -73,7 +73,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-For [Role] at [Peers] versus the [Country] market: share of people with 0–5, 6–14 and 15+ years' experience, median experience and time at current employer, and a shape verdict per company.
+For [Role] at [Peers] versus the [Market baseline] market: share of people with 0–5, 6–14 and 15+ years' experience, median experience and time at current employer, and a shape verdict per company.
 ```
 
 </details>
@@ -111,15 +111,8 @@ Turn this into one slide for the workforce planning committee with the pyramid w
 - [Hire junior and train, or experienced?](../../prompts/09-workforce-planning/junior-or-experienced.md): An experience-mix recommendation for one role in one location: how the talent pool splits by years of experience, the pool size and modelled base pay for junior, mid and senior bands, what experience job postings ask for, and the annual base cost of the mix.
 - [Can each place staff our team pyramid?](../../prompts/01-talent-supply/team-pyramid.md): For a planned team shape (roles × junior, mid and senior targets) in 2–3 places, the share of each level's local pool your targets would take, a Can staff / Staff with changes / Can't staff call per place, and the band or place swap that fixes each stretched cell.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `extract_entities`, `visualize_job_title`, `visualize_work_experience`, `visualize_current_org_experience`
-
-Status: **tested live**. Prompt id: `planning-peer-experience-mix`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Workforce planning](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Workforce planning](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

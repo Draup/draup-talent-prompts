@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Monthly talent market pulse for the CHRO
 
@@ -17,12 +17,13 @@
 | `[Industry]` | Automotive |
 | `[Main country]` | Germany |
 | `[Key roles]` | Embedded Software Engineer, Electrical Engineer, Supply Chain Analyst |
-| `[Peers to watch (optional)]` | Bosch, Continental, ZF |
-| `[Window (optional)]` | last 30 days |
+| `[Peers to watch]` | Optional: Bosch, Continental, ZF |
+| `[Window]` | Optional: last 30 days |
+| `[Context]` | Optional: we are opening a plant in Saxony |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my talent-market editor writing the CHRO's monthly pulse. Use Draup for Talent for every fact.
@@ -39,7 +40,7 @@ STEPS
 1. Resolve the industry, country and roles to Draup's exact names and say which were used.
 2. News in the window for the industry and country: layoffs, and centre setups or expansions (add both categories yourself). Merge stories about the same company and event into one row, keeping the earliest date and the most specific number; drop rows where the tagged company is not the actor (e.g. a dealer or supplier story tagged to a carmaker).
 3. For each key role: monthly job postings in the country for the last 15 complete months (re-sort by date). Compare the latest month with the same month a year ago, and the latest 3 months with the same 3 months a year ago.
-4. If I named peers to watch, add one news lookup for them by name (any category, same window) and mark their rows; put stories from other parts of the industry (e.g. health insurers when we are a property insurer, or one-person broker offices) after the peer rows, and leave them out of the month's call unless I say they compete with us for talent.
+4. If I named peers to watch, add one news lookup for them by name (any category, same window) and mark their rows; put stories from other parts of the industry (e.g. dealer or parts-supplier stories when we are a carmaker) after the peer rows, and leave them out of the month's call unless I say they compete with us for talent.
 5. Call the month (editable defaults), checking in this order: Loosening if industry companies announced cuts and demand for most key roles is down more than 10% on the 3-month comparison; Tightening if centre openings outnumber cuts or demand for most key roles is up more than 10%; otherwise Mixed. A role with no postings in either window doesn't count towards "most".
 6. Write three implications: hiring (where freed-up talent may come from), retention (who is opening sites near our people), pay (pressure up or down).
 
@@ -114,15 +115,8 @@ Turn the pulse into a 5-bullet update for the HR leadership team. Check your Dra
 - [Layoff tracker for an industry or region](../../prompts/15-talent-signals/layoff-tracker.md): A deduplicated ledger of layoffs in an industry, a country or both over the last 90 days, with jobs cut as reported, functions, sites and timing, whether the biggest cutters are still hiring, and the themes that matter for your workforce plan.
 - [Monthly watch on our candidate cities](../../prompts/04-location-strategy/city-watch.md): A monthly update on 2–4 cities you are deciding between: last month's postings for your roles against each city's monthly average, 3-month momentum, new centre openings and layoffs in the last 45 days, a flag per city and whether anything should change the shortlist.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`extract_entities`, `search_talent_entities_v3`, `build_news_filters_v3`, `get_signal_news_v3`, `talent_demand_visualize_job_post_ym`
-
-Status: **tested live**. Prompt id: `exec-monthly-pulse`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Executive briefings](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Executive briefings](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

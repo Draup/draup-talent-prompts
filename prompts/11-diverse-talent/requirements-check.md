@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Requirements that narrow the women's pool
 
@@ -18,11 +18,11 @@
 | `[Place]` | Chicago |
 | `[Experience must-have]` | 7+ years |
 | `[Skill must-haves]` | Apache Spark, Apache Kafka, Snowflake or BigQuery, Python |
-| `[Context (optional)]` | the last ad drew few women applicants |
+| `[Context]` | Optional: the last ad drew few women applicants |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my inclusive-hiring analyst. Use Draup for Talent for every fact; show the arithmetic.
@@ -76,7 +76,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-Test [Job titles] in [Place]: women's share (inferred, among known) with each must-have ([Experience], up to 4 [Skills]) alone and all together, against the whole pool; show which requirement narrows the women's pool or everyone.
+Test [Job titles] in [Place]: women's share (inferred, among known) with each must-have ([Experience must-have], up to 4 [Skill must-haves]) alone and all together, against the whole pool; show which requirement narrows the women's pool or everyone.
 ```
 
 </details>
@@ -114,15 +114,8 @@ Run the same check for [Second place] and say whether the pattern holds there.
 - [Are my must-have skills too narrow?](../../prompts/02-hiring-difficulty/must-have-skills.md): How far each must-have skill shrinks the talent pool for a role in one place, the pool if candidates need all of them, how often local postings ask for each, and the largest must-have set that still leaves a workable pool.
 - [Where people with a skill stack work](../../prompts/07-recruiting-and-sourcing/skill-stack-employers.md): Where people who list your must-have skill combination work today, the job titles they actually use, and (for a country) the cities they live in, so you can search on skills when the job title is too generic to find them.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`extract_entities`, `search_talent_entities_v3`, `recruitment_visualize_gender`
-
-Status: **tested live**. Prompt id: `diversity-requirements-check`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Diverse talent pipelines](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Diverse talent pipelines](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

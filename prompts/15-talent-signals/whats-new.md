@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # What's new since last week
 
@@ -15,14 +15,14 @@
 | Placeholder | Example |
 |---|---|
 | `[Last week's sweep]` | the signals table from last Monday's sweep, pasted |
-| `[Competitors (optional)]` | microsoft.com, google.com, amazon.com, salesforce.com |
-| `[Since (optional)]` | the date of last week's sweep |
-| `[Our locations (optional)]` | Seattle, Dublin, Bengaluru |
-| `[Context (optional)]` | we compete for cloud engineers and enterprise sellers |
+| `[Competitors]` | Optional: microsoft.com, google.com, amazon.com, salesforce.com |
+| `[Since]` | Optional: the date of last week's sweep |
+| `[Our locations]` | Optional: Seattle, Dublin, Bengaluru |
+| `[Context]` | Optional: we compete for cloud engineers and enterprise sellers |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my talent-market intelligence analyst. Use Draup for Talent for every fact.
@@ -74,7 +74,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-Here is last week's talent sweep: [paste]. Using Draup news since then, show only new items, updates to open items (rumours confirmed or denied, cuts sized, deals closed) and items to retire.
+Here is last week's talent sweep: [Last week's sweep]. Using Draup news since then, show only new items, updates to open items (rumours confirmed or denied, cuts sized, deals closed) and items to retire.
 ```
 
 </details>
@@ -112,15 +112,8 @@ Write three bullets on this week's changes for our TA leadership channel. Check 
 - [Which rivals are cutting, and who gains](../../prompts/05-talent-competitors/cutting-who-gains.md): One ranked list of up to 3 rivals by recruiting opportunity: job-cut or restructuring news from the last 90 days, where each rival's leavers have been going, your share and rank, and who is beating you to that talent.
 - [News that could hurt our employer brand](../../prompts/10-employer-brand/news.md): A 90-day read of layoffs, restructuring, centre openings, hiring plans and HR leadership news about you and up to two talent rivals, with the stories candidates are most likely to raise and an honest recruiter answer for each.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `get_signal_news_v3`
-
-Status: **tested live**. Prompt id: `signals-whats-new`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Talent signals](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Talent signals](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

@@ -1,4 +1,4 @@
-[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Glossary](../guides/glossary.md)
+[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Getting started](../guides/getting-started.md) · [Glossary](../guides/glossary.md)
 
 # Annual review of our sites
 
@@ -6,7 +6,7 @@
 
 **For:** Location Strategy & GCC, Workforce Planner & People Analytics, CHRO & HR Leadership, HR Business Partner · **Time:** About 30–40 min · **Steps:** 7
 
-**Step 0.** [Connect Draup for Talent](../guides/connect.md) and run [Tell your AI your hiring context](../prompts/00-start-here/about-me.md) so your assistant knows your hiring context. Then run the steps below in the same chat.
+**Step 0.** [Connect Draup for Talent](../guides/connect.md) and run [Tell your AI your hiring context](../prompts/00-start-here/about-me.md) so your assistant knows your hiring context. Then run the steps below in the same chat. If the work spans days or weeks, keep it in one Claude Project, or paste the answers you carry forward into the new chat.
 
 ## Step 1. How concentrated is our workforce?
 
@@ -29,22 +29,10 @@ Open the full prompt: [Grow or shrink each of our sites](../prompts/04-location-
 Quick version:
 
 ```text
-Grow, Hold, Reshape or Exit-watch for each of [Our company]'s sites [Sites] using [Benchmark role]: pool growth, hiring difficulty, pay vs national median, our net hiring in the metro and competing postings trend; ranked.
+Grow, Hold, Reshape or Exit-watch for each of [Our company]'s sites [Sites to review] using [Benchmark role]: pool growth, hiring difficulty, pay vs national median, our net hiring in the metro and competing postings trend; ranked.
 ```
 
-## Step 3. Can our centre take on higher-value work?
-
-Run it for any centre you mark Grow; skip it for the rest. It tests up to 4 higher-value roles you could add there (local pool share, difficulty, pay step-up, peers already hiring that work) and gives a two-year sequence. Carry forward the roles marked Add here into next year's site plan.
-
-Open the full prompt: [Can our centre take on higher-value work?](../prompts/04-location-strategy/centre-next-capability.md)
-
-Quick version:
-
-```text
-Our [City] centre wants to add [up to 4 roles with hires]: share of local pool, hiring difficulty, pay step-up over [anchor role], industry peers already hiring it here, and a call and two-year sequence per role.
-```
-
-## Step 4. Supply risk at our existing sites
+## Step 3. Supply risk at our existing sites
 
 Reads supply risk for 3–4 critical roles at each site: pool size, projected growth against the national trend and your share of each pool. Carry forward the site and role to act on first.
 
@@ -56,7 +44,7 @@ Quick version:
 For [Critical roles] at our sites [Sites], rate supply risk Red/Amber/Green: pool size, projected yearly growth versus national, our [Our headcount] as a share of each pool, and pools Draup can't size. Name the site to act on first.
 ```
 
-## Step 5. Where we lose people, site by site
+## Step 4. Where we lose people, site by site
 
 Ranks your sites by attrition rate against the company rate and names who takes the most leavers at the two hottest. Carry forward any site that is both a supply risk and an attrition hot spot.
 
@@ -68,7 +56,7 @@ Quick version:
 Rank our sites at [Our company] (optional [Sites], [Job families]) by attrition rate against our company rate from Draup talent flow, with the top destinations at the two hottest sites and a Hot spot / Watch / Normal call.
 ```
 
-## Step 6. Is our current site getting harder?
+## Step 5. Is our current site getting harder?
 
 Goes deep on the one site flagged in the earlier steps: pool growth, difficulty, local pay, other employers' postings, your share of the pool, top local hirers and recent layoffs or openings nearby. Use it to agree the action for that site.
 
@@ -77,7 +65,19 @@ Open the full prompt: [Is our current site getting harder?](../prompts/04-locati
 Quick version:
 
 ```text
-Health check on our [Site city] site for [Roles]: pool growth, hiring difficulty, pay vs national median, other employers' postings trend, top local hirers, our share of the pool, layoffs and openings nearby; red/amber/green.
+Health check on our [Site city] site for [Roles at the site]: pool growth, hiring difficulty, pay vs national median, other employers' postings trend, top local hirers, our share of the pool, layoffs and openings nearby; red/amber/green.
+```
+
+## Step 6. Can our centre take on higher-value work?
+
+Run it for any centre still marked Grow after the supply, attrition and health checks; skip it for the rest. It tests up to 4 higher-value roles you could add there (local pool share, difficulty, pay step-up, peers already hiring that work) and gives a two-year sequence. Carry forward the roles marked Add here into next year's site plan.
+
+Open the full prompt: [Can our centre take on higher-value work?](../prompts/04-location-strategy/centre-next-capability.md)
+
+Quick version:
+
+```text
+Our [City] centre wants to add [New capabilities] (up to 4): share of local pool, hiring difficulty, pay step-up over [Current anchor role], industry peers already hiring it here, and a call and two-year sequence per role.
 ```
 
 ## Step 7. Quarterly centre report for leadership
@@ -98,4 +98,4 @@ A Grow, Hold, Reshape or Exit-watch call per site, the site and role to act on f
 
 ---
 
-[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Glossary](../guides/glossary.md)
+[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Getting started](../guides/getting-started.md) · [Glossary](../guides/glossary.md)

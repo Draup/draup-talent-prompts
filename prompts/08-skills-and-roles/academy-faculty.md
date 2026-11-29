@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Staff our academy's trainers and designers
 
@@ -18,11 +18,11 @@
 | `[Subject skills]` | Kubernetes, Amazon Web Services (AWS), Microsoft Azure |
 | `[Practitioner role]` | Site Reliability Engineer (SRE) |
 | `[Delivery roles]` | Technical Instructor, Instructional Designer |
-| `[Seats needed (optional)]` | 3 subject trainers, 2 designers |
+| `[Seats needed]` | Optional: 3 subject trainers, 2 designers |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my academy capability planner. Use Draup for Talent for every fact.
@@ -92,7 +92,7 @@ Run the same check for a second delivery city and tell me where trainers are eas
 ```
 
 ```text
-Profile the top two training providers from the list with "Vet a staffing, RPO or IT vendor".
+Profile the top two training providers from the list (who they are, size and hiring trend), using "Vet a staffing, RPO or IT vendor" as the template.
 ```
 
 ```text
@@ -116,15 +116,8 @@ Which certifications do postings for the practitioner role ask for most? I want 
 - [Vet a staffing, RPO or IT vendor](../../prompts/16-contingent-and-vendors/due-diligence.md): A one-page due-diligence scorecard on one vendor: scale and key clients, clients in your industry, delivery hubs and workloads, its own workforce stability and employer brand, conflicts with your competitors and recent risk news, each rated Green, Amber or Red.
 - [Reskilling cost case for one role](../../prompts/08-skills-and-roles/reskill-cost-case.md): A first-year cost per filled seat for reskilling versus hiring into one role, built from your training cost and time to proficiency plus Draup's pay, hiring difficulty, talent pool and posting trend, ready to take to finance.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `talent_demand_visualize_verticals_v3`, `get_talent_size_compare_roles_v3`, `get_base_pay_compare_roles_v3`, `talent_demand_top_companies_v3`
-
-Status: **tested live**. Prompt id: `skills-academy-faculty`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Skills and job architecture](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Skills and job architecture](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

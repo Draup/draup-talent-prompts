@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # What's behind a rival's hiring surge
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| When a rival suddenly floods the market with job ads, or before you plan a counter-campaign. Use "Is a rival growing or shrinking?" to see whether the postings turned into actual hires. | Talent Acquisition Leader, Recruiter & Sourcer, CHRO & HR Leadership | Everyone | 4–6 min | Company workforce, Hiring demand |
+| A rival suddenly floods the market with job ads, or before you plan a counter-campaign. Use "Is a rival growing or shrinking?" to see whether the postings turned into actual hires. | Talent Acquisition Leader, Recruiter & Sourcer, CHRO & HR Leadership | Everyone | 4–6 min | Company workforce, Hiring demand |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -15,12 +15,13 @@
 | Placeholder | Example |
 |---|---|
 | `[Rival]` | mastercard.com |
-| `[Location (optional)]` | India |
-| `[Function (optional)]` | ER&D |
+| `[Location]` | Optional: India |
+| `[Function]` | Optional: ER&D |
+| `[Context]` | Optional: their ads are everywhere in our city this month |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my competitive recruiting analyst. Use Draup for Talent for every fact.
@@ -105,15 +106,8 @@ Draft a two-paragraph competitor alert for our recruiting team. Check your Draup
 - [Spot a hiring freeze or spike](../../prompts/13-company-workforce/freeze-or-spike.md): A verdict on whether a company is freezing, spiking, recovering or cutting while it hires, backed by monthly postings, year-on-year change, the functions moving, hires and exits against a year ago, and dated layoff news.
 - [What a company is hiring for now](../../prompts/13-company-workforce/hiring-now.md): The roles a company is hiring for right now, cleaned and merged, with 12-month and last-3-month postings, a burst-or-steady pattern per role, the metros and sites behind them and the skills its ads ask for.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `accounts_hiring_timeline_v3`, `accounts_hiring_demand_category_v3`, `talent_demand_visualize_job_title_v3`, `talent_demand_visualize_core_skills_v3`, `talent_demand_top_business_function_v3`
-
-Status: **tested live**. Prompt id: `rivals-hiring-surge`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Talent competitors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Talent competitors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

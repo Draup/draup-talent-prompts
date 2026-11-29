@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Find all our company's Draup profiles
 
@@ -8,18 +8,21 @@
 |---|---|---|---|---|
 | Run it once before the talent-competitor prompts if your company is a group with several brands, recently merged or renamed, or if a rival prompt warned that your coverage is under 30%. Use "Match your watch-list to Draup's names" to match roles, places and rival companies, and "Who we lose to and hire from" once you know which profile to use. | Talent Acquisition Leader, HR Business Partner, Workforce Planner & People Analytics | In-house HR & TA | 2–4 min | Talent flow, Company workforce |
 
+**Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot.
+
 ## 1. Fill in
 
 | Placeholder | Example |
 |---|---|
 | `[Company]` | northwindhealth.com |
-| `[Other websites (optional)]` | northwindpharmacy.com |
-| `[Brands and former names (optional)]` | Northwind Care; Northwind Medical Group (former name) |
-| `[Our headcount (optional)]` | about 20,000 employees, whole group, from our HR system |
+| `[Other websites]` | Optional: northwindpharmacy.com |
+| `[Brands and former names]` | Optional: Northwind Care; Northwind Medical Group (former name) |
+| `[Our headcount]` | Optional: about 20,000 employees, whole group, from our HR system |
+| `[Context]` | Optional: we merged with another hospital group in 2024 |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my people-analytics data steward. Use Draup for Talent for every fact.
@@ -29,11 +32,11 @@ INPUTS (edit these)
 - Other websites (optional): [brand or business-unit sites, e.g. northwindpharmacy.com]
 - Brands and former names (optional): [e.g. Northwind Care; Northwind Medical Group (former name)]
 - Our headcount (optional): [whole group, from our HR system, e.g. about 20,000 employees; used only if Draup has none]
-- Context (optional): [e.g. "we merged with another insurer in 2024"]
+- Context (optional): [e.g. "we merged with another hospital group in 2024"]
 
 STEPS
 1. Find the company by each website. A website can land on a brand or one site, not the group: open each match's profile (reported headcount, industry, named parent) and the parent's.
-2. Look up each brand and former name by name; fuzzy or AI-suggested matches go under "to confirm".
+2. Look up each brand and former name by name; loose or suggested near matches go under "to confirm".
 3. For the top-level profile, pull its top 15 talent-flow companies by total movement (default window). Rows flagged as subsidiaries are ours; so are unflagged rows with our brand or a former name. Subsidiaries with few moves may fall outside it: say so; keep any found in steps 1–2.
 4. For each profile that is ours (largest 6 first, editable default), pull exits and attrition rate for the window. People tracked (average) = exits ÷ attrition rate × 100. With 0 exits or a 0% or missing rate, write "can't calculate: no moves in the window"; never divide.
 5. Headcount: Draup's reported group headcount; if none, Our headcount, labelled "your HR figure"; if neither, coverage is "unknown". Coverage per profile = people tracked ÷ that whole-group headcount. Summed coverage is an upper bound (moves between our profiles count twice).
@@ -110,15 +113,8 @@ Our whole-group headcount is [number] from our HR system: finish the coverage ch
 - [Who we lose to and hire from](../../prompts/05-talent-competitors/lose-to-hire-from.md): Your top 10 talent destinations and top 10 talent sources by job moves over the latest tracked year, with your own subsidiaries and acquisitions taken out, the net balance against each company and a coverage check.
 - [Hiring and attrition rates vs rivals](../../prompts/05-talent-competitors/rates-vs-rivals.md): A side-by-side of hiring rate, attrition rate and net workforce growth for you and up to 3 rivals over the same tracked year, corrected for internal and acquisition moves, with coverage flags and the stand-out months.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `get_account_details_v3`, `accounts_talent_flow_insights_companies_v3`, `accounts_talent_flow_top_metrics_v3`
-
-Status: **tested live**. Prompt id: `setup-our-profiles`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Start here](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Start here](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

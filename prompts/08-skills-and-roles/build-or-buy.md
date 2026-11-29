@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Build or buy each skill
 
@@ -20,7 +20,7 @@
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my skills-investment advisor. Use Draup for Talent for every fact.
@@ -34,7 +34,7 @@ INPUTS (edit these)
 STEPS
 1. Resolve the role and location. Match each skill to Draup's skill list for the role, searching skill names only for misses (if several fit, show them and ask); show each Draup name. Never size an unrecognised skill: mark it "Not in Draup".
 2. Pool: pull the role's talent size in the location with no skills, then the estimate requiring each skill on its own (one lookup per skill). Pool share = skill estimate ÷ base estimate.
-3. Demand: Recent = the last 12 full months, Previous = the 12 before; print both. Per window, pull the top 100 skills in the role's postings in the location (job boards left out) and total postings (the sum of every industry bucket). Posting share = Recent skill postings ÷ Recent total. Momentum = the skill's share of top-100 skill mentions, Recent ÷ Previous.
+3. Demand: Recent = the last 12 full months, Previous = the 12 before; print both. Per window, pull the top 100 skills in the role's postings in the location (job boards left out) and total postings (the total across all industries). Posting share = Recent skill postings ÷ Recent total. Momentum = the skill's share of top-100 skill mentions, Recent ÷ Previous.
 4. Pressure = posting share ÷ pool share.
 5. Verdict, first match wins (editable defaults). Scarce = pool share under 10% or pressure 1.5+. Abundant = pool share 20%+ and pressure under 1.0. Rising = momentum 1.25+, or new to the Recent top 100.
    a. Not enough data: Not in Draup, profile count masked or under 30, or under 30 Recent postings.
@@ -118,15 +118,8 @@ Draft a one-page build-versus-buy summary for the hiring manager. Check your Dra
 - [Build, buy or borrow a capability](../../prompts/09-workforce-planning/build-buy-borrow.md): A recommended build/buy/borrow mix for one capability in one location, scored on market supply, hiring difficulty and pay, the adjacent roles you could reskill (with their skill overlap), and the vendors you already use for that work.
 - [Size a niche skill combination](../../prompts/01-talent-supply/skill-combo.md): How many people in a role and place have your exact must-have skill combination, a step-by-step view of how each skill shrinks the pool, the bottleneck skill, and what relaxing it would open up.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_core_skill_filter_options_v3`, `get_talent_size_compare_roles_v3`, `talent_demand_visualize_core_skills_v3`, `talent_demand_visualize_verticals_v3`
-
-Status: **tested live**. Prompt id: `skills-build-or-buy`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Skills and job architecture](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Skills and job architecture](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

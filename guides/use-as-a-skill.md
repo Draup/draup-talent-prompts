@@ -82,7 +82,7 @@ Draup also offers **Draup for Talent** as an agent for Microsoft 365 Copilot, Te
 
 ## Any other AI
 
-**Give it the link.** If your assistant can browse the web, paste this:
+**Give it the link** (available once the interactive library is live). If your assistant can browse the web, paste this:
 
 ```text
 Use the Draup Talent Prompt Library at https://draup.github.io/draup-talent-prompts/llms.txt. For my request, pick the matching prompt, fill in its inputs, and follow its steps, output format and rules exactly, using Draup for Talent data.
@@ -90,7 +90,7 @@ Use the Draup Talent Prompt Library at https://draup.github.io/draup-talent-prom
 
 **Or give it the file.** Upload [draup-talent-prompts-all.md](../dist/draup-talent-prompts-all.md) as knowledge (a Gemini Gem, a Copilot Studio agent, or your own agent's retrieval store) and use the instructions from the ChatGPT section above.
 
-**Building your own agent?** Connect it to Draup for Talent over MCP ([connection guide](connect.md#option-3-any-mcp-client-custom-connector)) and load the [`skill/draup-talent-prompts`](../skill/draup-talent-prompts) folder as its instructions.
+**Building your own agent?** Connect it to Draup for Talent over MCP ([connection guide](connect.md#option-4-any-mcp-client-custom-connector)) and load the [`skill/draup-talent-prompts`](../skill/draup-talent-prompts) folder as its instructions.
 
 ---
 

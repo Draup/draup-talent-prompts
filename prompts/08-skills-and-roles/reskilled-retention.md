@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Keep the people we reskill
 
@@ -18,12 +18,12 @@
 | `[Feeder role]` | Network Operations Engineer |
 | `[Location]` | United Kingdom |
 | `[Our company]` | northwindhealth.com |
-| `[Planned pay after reskilling (optional)]` | GBP 52,000 |
-| `[Cohort (optional)]` | 25 people finishing in June |
+| `[Planned pay after reskilling]` | Optional: GBP 52,000 |
+| `[Cohort]` | Optional: 25 people finishing in June |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my reskilling-retention advisor. Use Draup for Talent for every fact.
@@ -37,7 +37,7 @@ INPUTS (edit these)
 - Cohort (optional): [e.g. 25 people finishing in June]
 
 STEPS
-1. Resolve both roles and the location; say which names were used. Find our company by website; if the match is a different organisation, a subsidiary or fuzzy, retry once by name, show both and ask me.
+1. Resolve both roles and the location; say which names were used. Find our company by website; if the match is a different organisation, a subsidiary or a loose name match, retry once by name, show both and ask me.
 2. Pay: base pay for both roles in one comparison (median, 10th–90th percentile, confidence, salaries). Step-up = destination median ÷ feeder median − 1. If I gave planned pay, Gap = planned pay ÷ destination median − 1, and versus the destination's 10th percentile (new joiners start low).
 3. Destination role: hiring difficulty in the location (with drivers), talent size and growth/yr (projected).
 4. Likely hirers: the top 20 companies posting for the destination role in the location (last 12 months, job boards left out). Drop boards still listed, merge name variants, tag each in-house, IT services or consulting, or staffing; keep the top 8 non-staffing employers (IT services and consulting stay in); if fewer than 8 remain, say so.
@@ -119,15 +119,8 @@ Draft a one-page note to the programme sponsor with the three levers and the num
 - [Talent flow for one function](../../prompts/05-talent-competitors/function-flow.md): Who one function (for example engineering, or AI and data) leaves for and comes from, with that function's hiring and attrition rates against the company-wide rates.
 - [Will this offer compress our team?](../../prompts/03-pay-benchmarks/offer-compression.md): For one new-hire offer, which current employees in the same role and place would earn less than the newcomer despite equal or more experience, where each stands against Draup's experience-band median, and what each fix would cost.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_account_id`, `get_base_pay_compare_roles_v3`, `talent_dashboard_talent_hdi_analyze_roles`, `get_talent_size_compare_roles_v3`, `talent_demand_top_companies_v3`, `role_description_v3`, `accounts_talent_flow_insights_companies_v3`
-
-Status: **tested live**. Prompt id: `skills-reskilled-retention`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Skills and job architecture](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Skills and job architecture](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

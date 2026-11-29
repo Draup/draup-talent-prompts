@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Top universities for a field
 
@@ -16,12 +16,12 @@
 |---|---|
 | `[Field or role]` | computer science, or Software Development Engineer |
 | `[Place]` | Mexico City |
-| `[How many universities (optional)]` | 10 |
-| `[Context (optional)]` | we hire 40 graduate engineers a year and visit 3 campuses today |
+| `[How many universities]` | Optional: 10 |
+| `[Context]` | Optional: we hire 40 graduate engineers a year and visit 3 campuses today |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my campus-recruiting analyst. Use Draup for Talent for every fact.
@@ -67,7 +67,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-Which universities in [Place] produce the most graduates in [Field or role]? Rank the top [How many] by field graduates, with STEM graduates, research index and type, plus 3 campuses worth a second look.
+Which universities in [Place] produce the most graduates in [Field or role]? Rank the top [How many universities] by field graduates, with STEM graduates, research index and type, plus 3 campuses worth a second look.
 ```
 
 </details>
@@ -109,15 +109,8 @@ Turn this into a one-page campus shortlist for my campus team. Check your Draup 
 - [Big STEM campuses with gender balance](../../prompts/11-diverse-talent/campus-women.md): A shortlist of universities and colleges in a place that combine large STEM graduate output with a high share of women graduates (Draup's 0–10 gender diversity index), optionally narrowed to the field you hire into, plus women-only colleges worth adding and a check of whether early-career people in the role are more gender-balanced than experienced ones.
 - [Where the talent sits in a country](../../prompts/01-talent-supply/country-hotspots.md): A ranked list of the metros holding a role's talent in one country, with each metro's share of the national pool, median base pay, how concentrated the market is, and growth in the top hubs.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`extract_entities`, `search_talent_entities_v3`, `role_description_v3`, `get_academia_visualize_top_fields_of_study`, `get_academia_visualize_top_universities`, `university_hiring_universities`
-
-Status: **tested live**. Prompt id: `campus-top-universities`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Campus and early careers](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Campus and early careers](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

@@ -9,7 +9,7 @@ Who you lose people to and hire from, rival hiring and attrition, and where riva
 - **Use it when:** For a quarterly retention review, or before an attrition conversation with a business leader. Use "Build our talent-competitor list" instead when you want a tiered watch-list to reuse in other prompts, "Head-to-head with one rival" when one company already worries you, "Talent flow for one function" to compare one function's rates with the whole company, "Which career stage we lose to rivals" to see whether you lose juniors or senior people to them, and "Is it rivals or the whole market?" for an industry-level verdict.
 - **Best for:** Talent Acquisition Leader, HR Business Partner, CHRO & HR Leadership
 - **Time:** 2–4 min
-- **Inputs:** Company (e.g. contosoretail.com); Location (optional) (e.g. India); Job families (optional) (e.g. Software Developers); Experience band (optional) (e.g. 5–10 years)
+- **Inputs:** Company (e.g. contosoretail.com); Location (optional) (e.g. India); Job families (optional) (e.g. Software Developers); Experience band (optional) (e.g. 5–10 years); Context (optional) (e.g. exit interviews keep naming big tech)
 
 ### Detailed prompt
 
@@ -58,7 +58,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-From Draup talent flow for [Company] (optional [Location], [Job family]): top 10 companies we lose people to and top 10 we hire from, latest tracked 12 months, own subsidiaries removed, net per company, coverage check, one retention action.
+From Draup talent flow for [Company] (optional [Location], [Job families]): top 10 companies we lose people to and top 10 we hire from, latest tracked 12 months, own subsidiaries removed, net per company, coverage check, one retention action.
 ```
 
 ### Follow-ups
@@ -83,7 +83,7 @@ From Draup talent flow for [Company] (optional [Location], [Job family]): top 10
 - **Use it when:** Before a board slide or business review on attrition, or when a leader asks whether your attrition is high for your industry. Use "Is a rival growing or shrinking?" for one rival's month-by-month story, "Which rivals are growing in our city" for one location, "Quarterly talent report on rivals" for a recurring quarter-close one-pager, and "Board workforce scorecard against peers" for a fixed board layout.
 - **Best for:** CHRO & HR Leadership, HR Business Partner, Workforce Planner & People Analytics
 - **Time:** 6–10 min
-- **Inputs:** Our company (e.g. northwindhealth.com); Rivals (e.g. cvshealth.com, elevancehealth.com, humana.com); Job family (optional) (e.g. Software Developers); Location (optional) (e.g. United States of America)
+- **Inputs:** Our company (e.g. northwindhealth.com); Rivals (e.g. cvshealth.com, elevancehealth.com, humana.com); Job family (optional) (e.g. Software Developers); Location (optional) (e.g. United States of America); Context (optional) (e.g. our HR system shows 14% voluntary attrition)
 
 ### Detailed prompt
 
@@ -101,7 +101,7 @@ STEPS
 1. Find each company by website; pick the parent if a brand or subsidiary also matches. More than 3 rivals: do 3 and offer the rest.
 2. For each company, pull the profile (reported headcount).
 3. For each company, pull the month-by-month talent flow for the default window with my filters. Sum hires and exits. Starting workforce = the first month's tracked workforce minus that month's net change; ending workforce = the last month's tracked workforce.
-4. For each company, pull its top 10 companies by total moves. Rows flagged as its parent or subsidiaries are internal moves: subtract them from the totals and say how many. Keep an unflagged one-way inflow (hundreds of hires, almost no exits) in, labelled "possible deal, unconfirmed": a rival cutting jobs looks the same. Flag a recently spun-off former unit.
+4. For each company, pull its top 10 companies by total moves. Rows flagged as its parent or subsidiaries are internal moves: subtract them from the totals and say how many. Keep an unflagged one-way inflow (hundreds of hires, almost no exits) in, labelled "possible acquisition or transfer, unconfirmed": a rival cutting jobs looks the same. Flag a recently spun-off former unit.
 5. Compute for each company, on external moves: hiring rate = hires ÷ average of starting and ending workforce × 100; attrition rate = exits ÷ the same base × 100; net growth = (ending − starting − net internal moves) ÷ starting × 100; coverage = whole-company tracked workforce in the last month ÷ reported headcount (with filters, pull that unfiltered figure once per company); 100–150% = "about full"; above 150% = "reported headcount looks wrong, often a local unit's figure: check it", and leave that company unranked until I confirm.
 6. Note each company's peak exit and hiring months, with counts.
 
@@ -144,7 +144,7 @@ Compare [Our company] with [Rivals] on Draup talent flow, latest tracked 12 mont
 ### Tips
 
 - Compare rates between companies, not with your own HR-system attrition: Draup's base is the profiled workforce, which is defined differently.
-- Acquisitions inflate hiring rates; the internal-moves step is what keeps a buyer from looking like a hiring machine.
+- Acquisitions inflate hiring rates; the internal-moves step is what keeps an acquirer from looking like a hiring machine.
 - A June or July hiring peak is often a graduate or analyst intake rather than a growth push.
 - Each company's figures come from its own side, so one pair of companies can show slightly different counts in each view; compare rates, not individual exchanges.
 
@@ -152,10 +152,10 @@ Compare [Our company] with [Rivals] on Draup talent flow, latest tracked 12 mont
 
 - **id:** `rivals-workforce-trend`
 - **What you get:** A 24-month view of one rival's hires, exits and tracked workforce, with spike and freeze months flagged, matched against layoff and restructuring news, and what it means for recruiting from them.
-- **Use it when:** When you hear a rival is cutting or on a hiring spree and want to see it in the numbers. Use "Which cities a rival is growing in" for the split by metro, and "Hiring and attrition rates vs rivals" to compare several companies on one line.
+- **Use it when:** You hear a rival is cutting or on a hiring spree and want to see it in the numbers. Use "Which cities a rival is growing in" for the split by metro, and "Hiring and attrition rates vs rivals" to compare several companies on one line.
 - **Best for:** Talent Acquisition Leader, HR Business Partner, CHRO & HR Leadership
 - **Time:** 2–4 min
-- **Inputs:** Rival (e.g. astrazeneca.com); Location (optional) (e.g. United States of America); Job family (optional) (e.g. Software Developers); Months (optional) (e.g. 24)
+- **Inputs:** Rival (e.g. astrazeneca.com); Location (optional) (e.g. United States of America); Job family (optional) (e.g. Software Developers); Months (optional) (e.g. 24); Context (optional) (e.g. we heard they cut field sales)
 
 ### Detailed prompt
 
@@ -227,10 +227,10 @@ Is [Rival] growing or shrinking? Draup monthly hires, exits and tracked workforc
 
 - **id:** `rivals-growth-by-city`
 - **What you get:** The metros where a rival added or lost the most people over the latest tracked year (hires, exits, net), the shrinking metros that open a recruiting window, and any overlap with your own sites.
-- **Use it when:** When planning sourcing campaigns or site decisions around a competitor's footprint. Use "Which rivals are growing in our city" to compare several rivals in one city, and "Is a rival growing or shrinking?" for the month-by-month story.
+- **Use it when:** Planning sourcing campaigns or site decisions around a competitor's footprint. Use "Which rivals are growing in our city" to compare several rivals in one city, and "Is a rival growing or shrinking?" for the month-by-month story.
 - **Best for:** Talent Acquisition Leader, Location Strategy & GCC, CHRO & HR Leadership
 - **Time:** 2–4 min
-- **Inputs:** Rival (e.g. intel.com); Our sites (optional) (e.g. Portland, Bengaluru, Kraków); Job family (optional) (e.g. Computer Hardware Engineering); Country (optional) (e.g. India)
+- **Inputs:** Rival (e.g. intel.com); Our sites (optional) (e.g. Portland, Bengaluru, Kraków); Job family (optional) (e.g. Computer Hardware Engineering); Country (optional) (e.g. India); Context (optional) (e.g. we're opening a design centre in Penang)
 
 ### Detailed prompt
 
@@ -300,10 +300,10 @@ Where is [Rival] growing and shrinking? Draup talent flow by metro, latest track
 
 - **id:** `rivals-function-flow`
 - **What you get:** Who one function (for example engineering, or AI and data) leaves for and comes from, with that function's hiring and attrition rates against the company-wide rates.
-- **Use it when:** When one function has an attrition problem that the company-wide picture hides. Use "Who we lose to and hire from" for the whole company, "Build our talent-competitor list" for a tiered watch-list to reuse, "Head-to-head with one rival" when the function keeps losing to one company, and "Is it rivals or the whole market?" when the flow is spread thinly.
+- **Use it when:** One function has an attrition problem that the company-wide picture hides. Use "Who we lose to and hire from" for the whole company, "Build our talent-competitor list" for a tiered watch-list to reuse, "Head-to-head with one rival" when the function keeps losing to one company, and "Is it rivals or the whole market?" when the flow is spread thinly.
 - **Best for:** HR Business Partner, Talent Acquisition Leader, Workforce Planner & People Analytics
 - **Time:** 2–4 min
-- **Inputs:** Company (e.g. fabrikam.com); Function (e.g. engineering, or AI and data); Location (optional) (e.g. India)
+- **Inputs:** Company (e.g. fabrikam.com); Function (e.g. engineering, or AI and data); Location (optional) (e.g. India); Context (optional) (e.g. engineering attrition doubled this year)
 
 ### Detailed prompt
 
@@ -370,10 +370,10 @@ Draup talent flow for [Function] at [Company] ([Location] optional), latest trac
 
 - **id:** `rivals-hiring-surge`
 - **What you get:** Which months a rival's job postings spiked, which functions, work areas, titles and skills drove it, and whether it is real growth against the same months last year or a seasonal peak.
-- **Use it when:** When a rival suddenly floods the market with job ads, or before you plan a counter-campaign. Use "Is a rival growing or shrinking?" to see whether the postings turned into actual hires.
+- **Use it when:** A rival suddenly floods the market with job ads, or before you plan a counter-campaign. Use "Is a rival growing or shrinking?" to see whether the postings turned into actual hires.
 - **Best for:** Talent Acquisition Leader, Recruiter & Sourcer, CHRO & HR Leadership
 - **Time:** 4–6 min
-- **Inputs:** Rival (e.g. mastercard.com); Location (optional) (e.g. India); Function (optional) (e.g. ER&D)
+- **Inputs:** Rival (e.g. mastercard.com); Location (optional) (e.g. India); Function (optional) (e.g. ER&D); Context (optional) (e.g. their ads are everywhere in our city this month)
 
 ### Detailed prompt
 
@@ -444,7 +444,7 @@ Explain [Rival]'s hiring surge from Draup job postings, last 12 months: surge mo
 - **Use it when:** At setup or once a year, before running other talent-competitor prompts (run "Find all our company's Draup profiles" first if you are a group with several brands), or when leadership's competitor list reflects the product market rather than the talent market. Use "Who we lose to and hire from" for a quick retention view instead, and "Talent flow for one function" when one function matters more than the whole company.
 - **Best for:** Talent Acquisition Leader, CHRO & HR Leadership, Workforce Planner & People Analytics
 - **Time:** 4–6 min
-- **Inputs:** Company (e.g. contosoretail.com); Rivals we already watch (optional) (e.g. walmart.com, amazon.com, kroger.com); Job family (optional) (e.g. Software Developers); Location (optional) (e.g. United States of America)
+- **Inputs:** Company (e.g. contosoretail.com); Rivals we already watch (optional) (e.g. walmart.com, amazon.com, kroger.com); Job family (optional) (e.g. Software Developers); Location (optional) (e.g. United States of America); Context (optional) (e.g. leadership benchmarks us against grocery chains only)
 
 ### Detailed prompt
 
@@ -514,10 +514,10 @@ Build [Company]'s talent-competitor list from Draup job moves, latest tracked 12
 
 - **id:** `rivals-leaver-destinations`
 - **What you get:** The companies a rival's people moved to over the latest tracked year, how many came to you and your rank, who is out-recruiting you for them, and any layoff news that widens the pool.
-- **Use it when:** When a rival is restructuring or losing people and you want to recruit from it, or as a staffing or search firm sizing a candidate pool. Use "Head-to-head with one rival" when you only care about the flow between you two, "Talent risk after a rival's acquisition" after a deal, and "Which rivals are cutting, and who gains" to sweep up to 3 rivals at once.
+- **Use it when:** A rival is restructuring or losing people and you want to recruit from it, or as a staffing or search firm sizing a candidate pool. Use "Head-to-head with one rival" when you only care about the flow between you two, "Talent risk after a rival's acquisition" after an acquisition, and "Which rivals are cutting, and who gains" to sweep up to 3 rivals at once.
 - **Best for:** Talent Acquisition Leader, Recruiter & Sourcer, CHRO & HR Leadership
 - **Time:** 2–4 min
-- **Inputs:** Rival (e.g. intel.com); Our company (optional) (e.g. fabrikam.com); Job family (optional) (e.g. Computer Hardware Engineering); Location (optional) (e.g. United States of America)
+- **Inputs:** Rival (e.g. intel.com); Our company (optional) (e.g. fabrikam.com); Job family (optional) (e.g. Computer Hardware Engineering); Location (optional) (e.g. United States of America); Context (optional) (e.g. we need 40 verification engineers this year)
 
 ### Detailed prompt
 
@@ -588,11 +588,11 @@ Where do [Rival]'s leavers go? Draup talent flow, latest tracked 12 months: top 
 ## Talent risk after a rival's acquisition
 
 - **id:** `rivals-acquisition-talent`
-- **What you get:** For a deal a rival closed in the last 3 years: whether the acquired company's people are leaving faster than before (integration transfers excluded), where they go, and whether there is a recruiting window for you.
-- **Use it when:** 6–24 months after a competitor buys a company whose talent you want, or to check retention after your own deal (run it with your company as the buyer). Use "Where a rival's leavers go" when no deal is involved.
+- **What you get:** For an acquisition a rival completed in the last 3 years: whether the acquired company's people are leaving faster than before (integration transfers excluded), where they go, and whether there is a recruiting window for you.
+- **Use it when:** 6–24 months after a competitor buys a company whose talent you want, or to check retention after your own acquisition (run it with your company as the acquirer). Use "Where a rival's leavers go" when no acquisition is involved.
 - **Best for:** Talent Acquisition Leader, CHRO & HR Leadership, HR Business Partner
 - **Time:** 4–6 min
-- **Inputs:** Buyer (e.g. salesforce.com); Acquired company (optional) (e.g. Informatica); Job family (optional) (e.g. Software Developers)
+- **Inputs:** Acquirer (e.g. salesforce.com); Acquired company (optional) (e.g. Informatica); Job family (optional) (e.g. Software Developers); Context (optional) (e.g. we want their data-integration engineers)
 
 ### Detailed prompt
 
@@ -600,32 +600,32 @@ Where do [Rival]'s leavers go? Draup talent flow, latest tracked 12 months: top 
 Act as my M&A talent analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Buyer: [website of the acquiring company, e.g. salesforce.com]
-- Acquired company (optional): [name, e.g. Informatica; default: the largest deal in the last 3 years with a Draup company profile]
+- Acquirer: [website of the acquiring company, e.g. salesforce.com]
+- Acquired company (optional): [name, e.g. Informatica; default: the largest acquisition in the last 3 years with a Draup company profile]
 - Job family (optional): [e.g. Software Developers; default: all]
 - Context (optional): [e.g. "we want their data-integration engineers"]
 
 STEPS
-1. Find the buyer by website; pick the parent; use Draup's exact name.
-2. Pull the buyer's acquisitions from the last 3 years: date, company, size, stated intent. Rows can have missing fields: read by content. Show the 5 largest (newest first where size is missing).
-3. Pick the acquired company I named, else the largest deal with a Draup company profile that closed at least 6 months before the end of the talent-flow window (about 3 months ago). Find its profile; if it has none, say so and offer the next deal.
-4. Pull the acquired company's month-by-month talent flow from 12 months before the deal month to the end of the latest window (at most 36 months), with my filters.
-5. Pull its destinations twice: for the 12 months before the deal, and for the months after it. In each, the buyer's row (flagged as its parent) is integration transfer, not attrition: external exits = total exits − transfers to the buyer.
-6. Compute monthly averages before and after: external exits, hires under its own name, transfers to the buyer; plus tracked workforce at the deal month and at the end. A one-month drop that matches a large transfer is an entity change, not a walk-out.
-7. List the top 8 external destinations after the deal.
+1. Find the acquirer by website; pick the parent; use Draup's exact name.
+2. Pull the acquirer's acquisitions from the last 3 years: date, company, size, stated intent. Some acquisitions are missing details; read each one in full. Show the 5 largest (newest first where size is missing).
+3. Pick the acquired company I named, else the largest acquisition with a Draup company profile that closed at least 6 months before the end of the talent-flow window (about 3 months ago). Find its profile; if it has none, say so and offer the next acquisition.
+4. Pull the acquired company's month-by-month talent flow from 12 months before the acquisition month to the end of the latest window (at most 36 months), with my filters.
+5. Pull its destinations twice: for the 12 months before the acquisition, and for the months after it. In each, the acquirer's row (flagged as its parent) is integration transfer, not attrition: external exits = total exits − transfers to the acquirer.
+6. Compute monthly averages before and after: external exits, hires under its own name, transfers to the acquirer; plus tracked workforce at the acquisition month and at the end. A one-month drop that matches a large transfer is an entity change, not a walk-out.
+7. List the top 8 external destinations after the acquisition.
 
 OUTPUT
-- Bottom line: 2 sentences: are the acquired company's people leaving faster than before the deal, and is there a recruiting window for us.
+- Bottom line: 2 sentences: are the acquired company's people leaving faster than before the acquisition, and is there a recruiting window for us.
 - Recommended next step: one action with an owner and a date and the number behind it.
-- "Before vs after the deal": Measure | Before (monthly average) | After (monthly average). Rows: external exits, hires under its own name, transfers to the buyer, tracked workforce (start → end).
+- "Before vs after the acquisition": Measure | Before (monthly average) | After (monthly average). Rows: external exits, hires under its own name, transfers to the acquirer, tracked workforce (start → end).
 - "Where external leavers go": Company | Exits | Net. Top 8.
-- Gaps: Draup can't see retention bonuses or which teams were integrated. After integration, hiring often moves to the buyer's name, so fewer hires under its own name is not a freeze.
-- Detail: deal list; full monthly series; windows used; coverage of the acquired company (unfiltered tracked vs reported headcount; "not available" if no reported headcount, common after a deal).
+- Gaps: Draup can't see retention bonuses or which teams were integrated. After integration, hiring often moves to the acquirer's name, so fewer hires under its own name is not a freeze.
+- Detail: acquisition list; full monthly series; windows used; coverage of the acquired company (unfiltered tracked vs reported headcount; "not available" if no reported headcount, common after an acquisition).
 
 RULES
-- Call it a talent exodus when average monthly external exits after the deal are at least 1.5× the pre-deal average; 1.0–1.5× is "elevated"; below 1.0× is "stable" (editable defaults).
-- If fewer than 6 months of post-deal data sit inside the window, say it is too early to judge.
-- Deal sizes are as reported, in USD; leave missing sizes blank rather than estimating.
+- Call it a talent exodus when average monthly external exits after the acquisition are at least 1.5× the pre-acquisition average; 1.0–1.5× is "elevated"; below 1.0× is "stable" (editable defaults).
+- If fewer than 6 months of post-acquisition data sit inside the window, say it is too early to judge.
+- Acquisition prices are as reported, in USD; leave missing sizes blank rather than estimating.
 
 STANDARD RULES (leave as is)
 - If an input still shows its bracketed example, use my saved context or ask me first.
@@ -640,30 +640,30 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-After [Buyer] acquired [Acquired company]: Draup external exits before vs after the deal (transfers into the buyer removed), hires, tracked workforce, top external destinations, and whether there's a recruiting window.
+After [Acquirer] acquired [Acquired company]: Draup external exits before vs after the acquisition (transfers into the acquirer removed), hires, tracked workforce, top external destinations, and whether there's a recruiting window.
 ```
 
 ### Follow-ups
 
-- Run the same check for the buyer's second-largest deal.
+- Run the same check for the acquirer's second-largest acquisition.
 - Narrow it to Software Developers and show whether engineers leave faster than everyone else.
 - For the top external destination, run "Where a rival's leavers go" to see who else recruits this talent.
-- Draft a one-paragraph brief for our hiring managers on the window this deal opens. Check your Draup licence before publishing Draup data externally.
+- Draft a one-paragraph brief for our hiring managers on the window this acquisition opens. Check your Draup licence before publishing Draup data externally.
 
 ### Tips
 
 - Attrition at acquired companies often rises once retention packages vest, commonly 12–24 months after close; re-run at intervals.
-- A sharp drop in the acquired company's headcount right after integration usually means people moved to the buyer's payroll, not that they quit.
+- A sharp drop in the acquired company's headcount right after integration usually means people moved to the acquirer's payroll, not that they quit.
 - Run it on your own acquisitions too: the external-exit trend is an early retention warning.
 
 ## Head-to-head with one rival
 
 - **id:** `rivals-head-to-head`
 - **What you get:** Every job move between you and one rival over the latest tracked year (hires from them, exits to them, net), split by experience band, metro and up to 3 job families, with a verdict on where you win or lose the exchange.
-- **Use it when:** When one company keeps coming up in exit interviews or offer declines. Use "Who we lose to and hire from" first if you don't yet know which rival to pick, "Where a rival's leavers go" to see everyone who recruits from them, and "Which career stage we lose to rivals" to compare career stages across your top 5 rivals at once.
+- **Use it when:** One company keeps coming up in exit interviews or offer declines. Use "Who we lose to and hire from" first if you don't yet know which rival to pick, "Where a rival's leavers go" to see everyone who recruits from them, and "Which career stage we lose to rivals" to compare career stages across your top 5 rivals at once.
 - **Best for:** Talent Acquisition Leader, HR Business Partner, CHRO & HR Leadership
 - **Time:** 4–6 min
-- **Inputs:** Our company (e.g. contosoretail.com); Rival (e.g. walmart.com); Experience bands (optional) (e.g. 0–4, 5–10, 11+ years); Job families (optional) (e.g. Software Developers, Business Intelligence & Analytics)
+- **Inputs:** Our company (e.g. contosoretail.com); Rival (e.g. walmart.com); Experience bands (optional) (e.g. 0–4, 5–10, 11+ years); Job families (optional) (e.g. Software Developers, Business Intelligence & Analytics); Context (optional) (e.g. we keep losing offer finalists to them)
 
 ### Detailed prompt
 
@@ -736,7 +736,7 @@ Head-to-head talent flow between [Our company] and [Rival] in Draup, latest trac
 - **Use it when:** Before a local hiring push or site expansion in a city you share with competitors. Use "Which cities a rival is growing in" to see one rival across all its cities.
 - **Best for:** Talent Acquisition Leader, Location Strategy & GCC, HR Business Partner
 - **Time:** 4–6 min
-- **Inputs:** City (e.g. Bengaluru); Rivals (e.g. jpmorganchase.com, target.com, mastercard.com, walmart.com); Our company (optional) (e.g. contosoretail.com); Job family (optional) (e.g. Software Developers)
+- **Inputs:** City (e.g. Bengaluru); Rivals (e.g. jpmorganchase.com, target.com, mastercard.com, walmart.com); Our company (optional) (e.g. contosoretail.com); Job family (optional) (e.g. Software Developers); Context (optional) (e.g. we plan to add 200 engineers here next year)
 
 ### Detailed prompt
 
@@ -803,10 +803,10 @@ In [City], rank [Rivals] and us by net talent gain from Draup talent flow, lates
 
 - **id:** `rivals-targeting-our-team`
 - **What you get:** An early warning on one rival: its job postings for your key titles in your metros (last 3 months vs before, against yours), the job moves between you over the last two half-years, and an Act now / Watch / Low risk verdict.
-- **Use it when:** When a rival's ads for your roles start appearing in your cities, or staff mention recruiter approaches, and you want to act before resignations show up. Use "Head-to-head with one rival" for the full 12-month exchange by band and metro, "What's behind a rival's hiring surge" for everything the rival is hiring, and "Who is hiring this role most" to rank every company posting your role in your city.
+- **Use it when:** A rival's ads for your roles start appearing in your cities, or staff mention recruiter approaches, and you want to act before resignations show up. Use "Head-to-head with one rival" for the full 12-month exchange by band and metro, "What's behind a rival's hiring surge" for everything the rival is hiring, and "Who is hiring this role most" to rank every company posting your role in your city.
 - **Best for:** Talent Acquisition Leader, HR Business Partner, Recruiter & Sourcer
 - **Time:** 4–6 min
-- **Inputs:** Our company (e.g. fabrikam.com); Rival (e.g. honeywell.com); Our key titles (e.g. controls engineer, embedded software engineer); Our metros (e.g. Atlanta, Phoenix)
+- **Inputs:** Our company (e.g. fabrikam.com); Rival (e.g. honeywell.com); Our key titles (e.g. controls engineer, embedded software engineer); Our metros (e.g. Atlanta, Phoenix); Context (optional) (e.g. two firmware leads resigned last month)
 
 ### Detailed prompt
 
@@ -877,10 +877,10 @@ Is [Rival] going after our [Our key titles] in [Our metros]? Compare its Draup p
 
 - **id:** `rivals-career-stage-losses`
 - **What you get:** Your exits to your top 5 talent destinations split by experience band in one view, with each rival's pressure band, its net balance per band and the career stage where rivals take the biggest share of your leavers.
-- **Use it when:** When you suspect your retention problem sits at one career stage (graduates, mid-career or senior people) but don't know which rivals drive it. Use "Head-to-head with one rival" to go deep on a single rival by band, metro and family, and "Who we lose to and hire from" if you don't yet know your top destinations.
+- **Use it when:** You suspect your retention problem sits at one career stage (graduates, mid-career or senior people) but don't know which rivals drive it. Use "Head-to-head with one rival" to go deep on a single rival by band, metro and family, and "Who we lose to and hire from" if you don't yet know your top destinations.
 - **Best for:** HR Business Partner, Talent Acquisition Leader, CHRO & HR Leadership
 - **Time:** 4–6 min
-- **Inputs:** Our company (e.g. fabrikam.com); Rivals (optional) (e.g. siemens.com, honeywell.com, abb.com); Experience bands (optional) (e.g. 0–4, 5–10, 11+ years); Location (optional) (e.g. United States of America); Job families (optional) (e.g. Software Developers)
+- **Inputs:** Our company (e.g. fabrikam.com); Rivals (optional) (e.g. siemens.com, honeywell.com, abb.com); Experience bands (optional) (e.g. 0–4, 5–10, 11+ years); Location (optional) (e.g. United States of America); Job families (optional) (e.g. Software Developers); Context (optional) (e.g. graduates leave after two years)
 
 ### Detailed prompt
 
@@ -949,10 +949,10 @@ Split [Our company]'s exits to our top 5 talent destinations (or [Rivals]) by ex
 
 - **id:** `rivals-function-leader-moves`
 - **What you get:** Counts of leadership hires, exits and promotions in one function (HR and talent acquisition, engineering, product or any other) at up to 3 rivals over the last year, where departing leaders went, whether their teams followed, and what the pattern may signal. No names.
-- **Use it when:** When you want to know whether rivals' leadership in a function is stable, rebuilding or losing people to someone else. Pick HR and talent acquisition to read a rival's recruiting machine: a new or departing head of talent acquisition often comes before a change in how much it hires. Use "What's behind a rival's hiring surge" to check whether postings followed, "Where a rival's leavers go" for all of a rival's leavers rather than leaders, and "Leadership shake-ups at my watch-list" for announced senior changes in the news.
+- **Use it when:** You want to know whether rivals' leadership in a function is stable, rebuilding or losing people to someone else. Pick HR and talent acquisition to read a rival's recruiting machine: a new or departing head of talent acquisition often comes before a change in how much it hires. Use "What's behind a rival's hiring surge" to check whether postings followed, "Where a rival's leavers go" for all of a rival's leavers rather than leaders, and "Leadership shake-ups at my watch-list" for announced senior changes in the news.
 - **Best for:** HR Business Partner, Talent Acquisition Leader, CHRO & HR Leadership
 - **Time:** 4–6 min
-- **Inputs:** Rivals (e.g. mastercard.com, visa.com, americanexpress.com); Function (e.g. HR and talent acquisition, or product management); Our company (optional) (e.g. contosoretail.com); Period (optional) (e.g. last 12 months)
+- **Inputs:** Rivals (e.g. mastercard.com, visa.com, americanexpress.com); Function (e.g. HR and talent acquisition, or product management); Our company (optional) (e.g. contosoretail.com); Period (optional) (e.g. last 12 months); Context (optional) (e.g. we need two TA directors)
 
 ### Detailed prompt
 
@@ -1002,7 +1002,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-Count leadership hires, exits and promotions in [Function, e.g. HR and talent acquisition] at [Rivals] in Draup, last 12 months by half-year and level: where leavers went by company, whether teams followed, and what it may signal. No names.
+Count leadership hires, exits and promotions in [Function] at [Rivals] in Draup, last 12 months by half-year and level: where leavers went by company, whether teams followed, and what it may signal. No names.
 ```
 
 ### Follow-ups
@@ -1024,10 +1024,10 @@ Count leadership hires, exits and promotions in [Function, e.g. HR and talent ac
 
 - **id:** `rivals-rival-or-market`
 - **What you get:** A verdict on whether your leavers go mainly to same-industry rivals, to one other industry, or thinly across the whole market, with the industry mix of your main destinations, the shift on the year before, and the retention response that fits.
-- **Use it when:** When leaders ask whether attrition is a competitor problem or a market-wide pull, before you fund a rival-specific counter-offer or retention plan. Use "Who we lose to and hire from" for the company-by-company list, "Talent flow for one function" for one function's top destinations, and "Which career stage we lose to rivals" when the rivals are already known.
+- **Use it when:** Leaders ask whether attrition is a competitor problem or a market-wide pull, before you fund a rival-specific counter-offer or retention plan. Use "Who we lose to and hire from" for the company-by-company list, "Talent flow for one function" for one function's top destinations, and "Which career stage we lose to rivals" when the rivals are already known.
 - **Best for:** HR Business Partner, CHRO & HR Leadership, Talent Acquisition Leader
 - **Time:** 4–6 min
-- **Inputs:** Company (e.g. northwindhealth.com); Job families (optional) (e.g. Business Intelligence & Analytics); Location (optional) (e.g. United States of America)
+- **Inputs:** Company (e.g. northwindhealth.com); Job families (optional) (e.g. Business Intelligence & Analytics); Location (optional) (e.g. United States of America); Context (optional) (e.g. leaders think two rivals take our analysts)
 
 ### Detailed prompt
 
@@ -1088,7 +1088,7 @@ Do [Company]'s leavers go to same-industry rivals or across the market? Draup ta
 ### Tips
 
 - A thin spread across hundreds of companies usually calls for broad levers (pay review, career paths, manager quality) rather than counter-offers aimed at one rival.
-- Confirm big one-way flows before setting them aside: an outsourcing deal or divestiture can look like a rival taking your people, but so can a real rival push.
+- Confirm big one-way flows before setting them aside: an outsourcing contract or divestiture can look like a rival taking your people, but so can a real rival push.
 - Run it with and without a job-family filter; specialists often go to a narrower set of employers than the company as a whole.
 - If coverage is low, the destinations still show direction, but treat the shares as indicative.
 
@@ -1099,7 +1099,7 @@ Do [Company]'s leavers go to same-industry rivals or across the market? Draup ta
 - **Use it when:** As a monthly sweep of your watch-list when you want one answer to "where should we recruit this month?". Use "Where a rival's leavers go" to go deep on one rival, "Is a rival growing or shrinking?" for one rival's month-by-month trend, "Layoff tracker for an industry or region" when you only need the headlines, and "Talent affected by recent layoffs" to size the people affected by one cut.
 - **Best for:** Talent Acquisition Leader, Recruiter & Sourcer, CHRO & HR Leadership
 - **Time:** 4–6 min
-- **Inputs:** Rivals (e.g. centene.com, humana.com, molinahealthcare.com); Our company (e.g. northwindhealth.com); Job family (optional) (e.g. Business Intelligence & Analytics); News window (optional) (e.g. last 90 days)
+- **Inputs:** Rivals (e.g. centene.com, humana.com, molinahealthcare.com); Our company (e.g. northwindhealth.com); Job family (optional) (e.g. Business Intelligence & Analytics); News window (optional) (e.g. last 90 days); Context (optional) (e.g. we have 25 open claims and analytics roles)
 
 ### Detailed prompt
 
@@ -1117,7 +1117,7 @@ STEPS
 1. Find each company by website and use Draup's exact names.
 2. Pull news for all rivals in one search: layoffs, restructuring, closures and market exits in the news window. Keep items where a rival is the actor and jobs are affected; set aside plan, product or customer cuts that mention no jobs. Note dates and as-reported job numbers.
 3. For each rival, with my family filter: its total exits for the default window, then its top 12 destinations by exits.
-4. Clean each list: drop the rival's parent and subsidiaries, "Self Employed" and unnamed rows; flag a recently spun-off former unit. Keep one-way flows in: a rival cutting jobs loses people one way; label a flow of hundreds "possible deal, unconfirmed".
+4. Clean each list: drop the rival's parent and subsidiaries, "Self Employed" and unnamed rows; flag a recently spun-off former unit. Keep one-way flows in: a rival cutting jobs loses people one way; label a flow of hundreds "possible acquisition or transfer, unconfirmed".
 5. Find our row in each list; if missing, pull the rival's flow narrowed to our exact Draup name in quotes and read only our row. Record their exits to us, our moves to them, our share and rank.
 6. Name each rival's top taker (largest external destination) and say whether it "out-recruits us": at least twice our number and 30 or more (editable default).
 7. Rank the rivals, first match wins (editable defaults): "Too thin" if the rival has under 100 exits; "Recruit now" if step 2 kept a job-cut item; "Win back share" if a company out-recruits us; else "Watch". Within a group, order by total exits.
@@ -1173,7 +1173,7 @@ Which of [Rivals] are cutting jobs (news, last 90 days), where have their leaver
 - **Use it when:** For a quarterly retention review across the teams you support, when you need to decide where stay conversations and retention budget go first. Use "Talent flow for one function" to go deep on a single function, "Who we lose to and hire from" for the whole company, "Is a rival targeting our team?" when one named rival is the worry, "Is it rivals or the whole market?" when a team's leavers are spread thinly, and "Where we lose people, site by site" to rank your sites instead of teams.
 - **Best for:** HR Business Partner, Talent Acquisition Leader, CHRO & HR Leadership
 - **Time:** 6–10 min
-- **Inputs:** Our company (e.g. fabrikam.com); Teams (e.g. Platform engineering: Software Development Engineer; Data science: Data Scientist; Inside sales: Sales Development Representative); Location (optional) (e.g. India); Job families (optional) (e.g. Software Developers)
+- **Inputs:** Our company (e.g. fabrikam.com); Teams (e.g. Platform engineering: Software Development Engineer; Data science: Data Scientist; Inside sales: Sales Development Representative); Location (optional) (e.g. India); Job families (optional) (e.g. Software Developers); Context (optional) (e.g. Q3 retention review)
 
 ### Detailed prompt
 
@@ -1248,7 +1248,7 @@ Rank [Teams] at [Our company] (optional [Location]) by attrition pressure from D
 - **Use it when:** Before a manager's stay conversations, a talent review for one critical team, or after a couple of resignations in the same team. Use "Rank our teams by attrition pressure" to decide which of several teams needs this first, "Keep an employee leaving for a rival" when one person has already resigned, and "Is a rival targeting our team?" when one named rival is the worry.
 - **Best for:** HR Business Partner, Talent Acquisition Leader, Total Rewards & Compensation
 - **Time:** 4–6 min
-- **Inputs:** Our company (e.g. fabrikam.com); Team's main role (e.g. Embedded Software Engineer); Team's city (e.g. Detroit); Team's median base pay (optional) (e.g. USD 132,000)
+- **Inputs:** Our company (e.g. fabrikam.com); Team's main role (e.g. Embedded Software Engineer); Team's city (e.g. Detroit); Team's median base pay (optional) (e.g. USD 132,000); Context (optional) (e.g. two resignations to carmakers)
 
 ### Detailed prompt
 
@@ -1263,7 +1263,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "two resignations to carmakers"]
 
 STEPS
-1. Find our company by website; if the match is another organisation, a subsidiary or fuzzy, retry by name, show both and ask me. Resolve the role (nearest Draup role if needed; say so) and the city.
+1. Find our company by website; if the match is another organisation, a subsidiary or a loose name match, retry by name, show both and ask me. Resolve the role (nearest Draup role if needed; say so) and the city.
 2. Market heat: hiring difficulty for the role in the city, with drivers; monthly city postings for the last 24 complete months, last 12 vs previous 12.
 3. Who could recruit the team: the 20 employers posting most for the role in the city, last 12 months, job boards excluded (also drop any job board that still appears by name). Flag staffing, engineering-services and IT-services firms and mis-matched names ("check postings"); keep the top 8 hiring for themselves.
 4. Pay: median base pay for the role in the city; a team median I gave as % of it.
@@ -1304,7 +1304,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-Retention brief for my [role] team in [city] at [company]: hiring difficulty, postings trend, top local employers, market pay vs team median [pay], where our people go, brand vs top rival, pressure call, five talking points.
+Retention brief for my [Team's main role] team in [Team's city] at [Our company]: hiring difficulty, postings trend, top local employers, market pay vs team median [Team's median base pay], where our people go, brand vs top rival, pressure call, five talking points.
 ```
 
 ### Follow-ups
@@ -1326,7 +1326,7 @@ Retention brief for my [role] team in [city] at [company]: hiring difficulty, po
 
 - **id:** `rivals-keep-a-leaver`
 - **What you get:** A Counter, Retain without a counter or Let go call for one resigning employee, backed by where their base sits against the experience-band market median, what the destination is known to pay, how many people have moved between you, and the employer-brand themes where each side wins, plus three talking points.
-- **Use it when:** When an employee (or their manager) tells you they plan to leave for a named employer, and you have a day or two to decide what to do. Use "Counter a competing offer" for a candidate who has not joined yet, "Is a rival targeting our team?" if several people are leaving for the same company, and "Does brand explain losing people to rivals?" for the brand picture across all your leavers.
+- **Use it when:** An employee (or their manager) tells you they plan to leave for a named employer, and you have a day or two to decide what to do. Use "Counter a competing offer" for a candidate who has not joined yet, "Is a rival targeting our team?" if several people are leaving for the same company, and "Does brand explain losing people to rivals?" for the brand picture across all your leavers.
 - **Best for:** HR Business Partner, Total Rewards & Compensation
 - **Time:** 4–6 min
 - **Inputs:** Our company (e.g. fabrikam.com); Employee code (e.g. EMP-1042); Role (e.g. Software Development Engineer); City (e.g. Hyderabad); Years of experience (e.g. 6); Current base (e.g. INR 2,600,000); Destination employer (e.g. microsoft.com); Their offer (optional) (e.g. INR 3,300,000); Criticality (e.g. High: leads the payments platform rewrite); Our band maximum (optional) (e.g. INR 3,200,000)
@@ -1392,7 +1392,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-[Employee code], a [Role] in [City] with [Years] years on [Current base], is leaving for [Destination]. From Draup pay, job moves and brand scores, should we counter, retain without a counter or let go? Give three talking points.
+[Employee code], a [Role] in [City] with [Years of experience] years on [Current base], is leaving for [Destination employer]. From Draup pay, job moves and brand scores, should we counter, retain without a counter or let go? Give three talking points.
 ```
 
 ### Follow-ups
@@ -1416,7 +1416,7 @@ STANDARD RULES (leave as is)
 - **Use it when:** For a multi-site retention review, when you need to know which of your own sites loses people fastest and to whom. Use "Rank our teams by attrition pressure" to rank teams rather than sites, "Who we lose to and hire from" for the company-wide list, "Which cities a rival is growing in" for a rival's sites, and "Grow or shrink each of our sites" for a footprint decision.
 - **Best for:** HR Business Partner, Talent Acquisition Leader, CHRO & HR Leadership, Location Strategy & GCC
 - **Time:** 4–6 min
-- **Inputs:** Our company (e.g. northwindhealth.com); Sites (optional) (e.g. Bengaluru, Hyderabad, Dallas); Job families (optional) (e.g. Software Developers)
+- **Inputs:** Our company (e.g. northwindhealth.com); Sites (optional) (e.g. Bengaluru, Hyderabad, Dallas); Job families (optional) (e.g. Software Developers); Context (optional) (e.g. site leaders say attrition is worst in Hyderabad)
 
 ### Detailed prompt
 
@@ -1430,7 +1430,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "site leaders say attrition is worst in Hyderabad"]
 
 STEPS
-1. Find our company by website; if the match is a subsidiary, another organisation or a fuzzy match, retry by name, show both and ask me. Resolve named sites to Draup's metro names.
+1. Find our company by website; if the match is a subsidiary, another organisation or a loose name match, retry by name, show both and ask me. Resolve named sites to Draup's metro names.
 2. Latest tracked 12 months, with my family filter: our total exits and attrition rate (the company baseline). Reported headcount; coverage = (unfiltered exits ÷ unfiltered rate × 100) ÷ reported headcount.
 3. Our top 10 metros by exits, same window and filter, with hires and net. Keep the sites I named, or the top 5 by exits. Say what share of our total exits the top 10 metros hold.
 4. For each kept site (first pass 5): its exits and attrition rate with the same filter; ratio = site rate ÷ company baseline.
@@ -1488,7 +1488,7 @@ Rank our sites at [Our company] (optional [Sites], [Job families]) by attrition 
 - **Use it when:** Before you quote Draup's talent-flow numbers to leadership for the first time, or when exit interviews and Draup seem to disagree. Use "Who we lose to and hire from" for the Draup view on its own, "Is it rivals or the whole market?" to read what the destinations mean, and "Ask how Draup calculates a number" for how a figure is built.
 - **Best for:** HR Business Partner, CHRO & HR Leadership, Workforce Planner & People Analytics
 - **Time:** 2–4 min
-- **Inputs:** Our company (e.g. contosoretail.com); Our leaver destinations (e.g. Microsoft 22; Accenture 15; Amazon 12; a startup 14; unknown 60); Our leavers in that period (e.g. 480); Period of our data (e.g. Sep 2025 – Aug 2026); Scope (optional) (e.g. India)
+- **Inputs:** Our company (e.g. contosoretail.com); Our leaver destinations (e.g. Microsoft 22; Accenture 15; Amazon 12; a startup 14; unknown 60); Our leavers in that period (e.g. 480); Period of our data (e.g. Sep 2025 – Aug 2026); Scope (optional) (e.g. India); Context (optional) (e.g. voluntary leavers only)
 
 ### Detailed prompt
 
@@ -1504,7 +1504,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "voluntary leavers only"]
 
 STEPS
-1. Find our company by website; if the match is a subsidiary, another organisation or a fuzzy match, retry by name, show both and ask me. Resolve any scope.
+1. Find our company by website; if the match is a subsidiary, another organisation or a loose name match, retry by name, show both and ask me. Resolve any scope.
 2. Window: use our period if it ends no later than Draup's latest tracked month (about 3 months ago); otherwise use Draup's latest tracked 12 months and say the periods differ.
 3. With my scope: Draup's exits and attrition rate for the window. Reported headcount; coverage = (unfiltered exits ÷ unfiltered rate × 100) ÷ reported headcount.
 4. Draup's top 15 destinations by exits, same window and scope. Drop our parent, subsidiaries, rows with our brand or a former name, "Self Employed" and unnamed rows.
@@ -1539,7 +1539,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-Compare our HR system's leaver destinations for [Our company] ([pasted company counts], [period]) with Draup's top destinations: matches and gaps per company, coverage, and which source to quote for which question.
+Compare our HR system's leaver destinations for [Our company] ([Our leaver destinations], [Period of our data]) with Draup's top destinations: matches and gaps per company, coverage, and which source to quote for which question.
 ```
 
 ### Follow-ups
@@ -1563,7 +1563,7 @@ Compare our HR system's leaver destinations for [Our company] ([pasted company c
 - **Use it when:** The week a rival announces a new or bigger site in a metro where you employ people, or when its local hiring jumps. Use "Turn a news item into actions" for any headline and a 30-day plan, "Is a rival targeting our team?" when people from one team are already leaving for it, and "Which rivals are growing in our city" to compare every rival growing in that metro.
 - **Best for:** HR Business Partner, Talent Acquisition Leader, Location Strategy & GCC
 - **Time:** 4–6 min
-- **Inputs:** Rival (e.g. nvidia.com); Our site (e.g. Bengaluru); Our company (e.g. fabrikam.com); Headline (optional) (e.g. Rival opens a 2,000-seat engineering centre in Bengaluru); Job families (optional) (e.g. Software Developers); News window (optional) (e.g. last 180 days)
+- **Inputs:** Rival (e.g. nvidia.com); Our site (e.g. Bengaluru); Our company (e.g. fabrikam.com); Headline (optional) (e.g. Rival opens a 2,000-seat engineering centre in Bengaluru); Job families (optional) (e.g. Software Developers); News window (optional) (e.g. last 180 days); Context (optional) (e.g. our site has 1,200 engineers)
 
 ### Detailed prompt
 
@@ -1580,7 +1580,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "our site has 1,200 engineers"]
 
 STEPS
-1. Find both companies by website; if a match is a subsidiary, another organisation or a fuzzy match, retry by name, show both and ask me. Resolve the site to Draup's metro name.
+1. Find both companies by website; if a match is a subsidiary, another organisation or a loose name match, retry by name, show both and ask me. Resolve the site to Draup's metro name.
 2. News for the rival in the news window: centre setups and expansions. Keep items where the rival itself opens or grows a staffed office or centre in our metro; read the text, as location tags can be wrong. Drop partner facilities, unstaffed data centres, university labs and "considering" stories. Note the date, stated seats or hires (as reported) and functions. Nothing kept: carry on, labelled "no confirmed announcement".
 3. The rival's postings in the metro, month by month for the last 13 months, partial months dropped: last 3 complete months vs the 3 before, and vs the same 3 months a year earlier.
 4. Our site, latest tracked 12 months, my family filter: exits and attrition rate, beside the company rate; the site's share of our total exits.
@@ -1640,7 +1640,7 @@ STANDARD RULES (leave as is)
 - **Use it when:** At annual talent review, when a leader asks whether your engineers leave sooner than peers', or before a retention budget decision. Use "Hiring and attrition rates vs rivals" for hires and exits per year from job moves, "Rank our teams by attrition pressure" to compare your own teams, and "Retention brief for a team's manager" for one team's stay conversations.
 - **Best for:** HR Business Partner, Workforce Planner & People Analytics, CHRO & HR Leadership
 - **Time:** 2–4 min
-- **Inputs:** Our company (e.g. fabrikam.com); Peers (e.g. aptiv.com, magna.com, valeo.com); Job titles (e.g. embedded software engineer, validation engineer); Leave out (optional) (e.g. intern, manager, director); Place (optional) (e.g. United States of America)
+- **Inputs:** Our company (e.g. fabrikam.com); Peers (e.g. aptiv.com, magna.com, valeo.com); Job titles (e.g. embedded software engineer, validation engineer); Leave out (optional) (e.g. intern, manager, director); Place (optional) (e.g. United States of America); Context (optional) (e.g. our HR median tenure is 3.5 years)
 
 ### Detailed prompt
 
@@ -1656,7 +1656,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "our HR median tenure is 3.5 years"]
 
 STEPS
-1. Find each company by website. If the name returned is a different organisation, a subsidiary or a fuzzy match, retry once by name, show both and ask me. If a peer turns out to be part of our own company (for example after a merger), leave it out and say so. Resolve the place to Draup's name. Say once that titles match by their words as written on profiles ("software engineer" also matches "senior embedded software engineer"); Leave out removes titles with those words.
+1. Find each company by website. If the name returned is a different organisation, a subsidiary or a loose name match, retry once by name, show both and ask me. If a peer turns out to be part of our own company (for example after a merger), leave it out and say so. Resolve the place to Draup's name. Say once that titles match by their words as written on profiles ("software engineer" also matches "senior embedded software engineer"); Leave out removes titles with those words.
 2. For each company, pull Draup's count of current profiles by years at their current employer for my titles (and place). Pull the same once for the market: my titles and place, no company filter.
 3. For each company and the market: profiles; median years at the employer; share under 2 years (0 and 1 complete years); share 5 years or more (20 = 20+).
 4. Gaps against the market, in percentage points: under-2 share and 5+ share. Then the same gaps between us and each peer.
@@ -1688,7 +1688,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-For [job titles] in [place], compare how long people have been at [our company] vs [peers] and the market: median years, share under 2 years, share 5+ years, with a growth check, and a verdict per company.
+For [Job titles] in [Place], compare how long people have been at [Our company] vs [Peers] and the market: median years, share under 2 years, share 5+ years, with a growth check, and a verdict per company.
 ```
 
 ### Follow-ups
@@ -1713,7 +1713,7 @@ For [job titles] in [place], compare how long people have been at [our company] 
 - **Use it when:** Offer acceptance for one role is slipping, or decline notes keep naming the same two or three local employers. Use "Counter a competing offer" for a single candidate with an offer in hand, "Brand problem or pay problem?" when the issue is employees leaving for one rival rather than candidates declining, and "Market problem or our process?" when declines are only one of several slow funnel stages.
 - **Best for:** Talent Acquisition Leader, Recruiter & Sourcer, Total Rewards & Compensation
 - **Time:** 4–6 min
-- **Inputs:** Role (e.g. Registered Nurse); City (e.g. Nashville); Our offer (e.g. USD 84,000); Where decliners went (e.g. vumc.org, hcahealthcare.com); Our company (e.g. northwindhealth.example); Decline reasons logged (optional) (e.g. pay 40%, schedule 25%, other offer 20%); Beyond base (optional) (e.g. USD 10,000 night sign-on bonus, tuition support)
+- **Inputs:** Role (e.g. Registered Nurse); City (e.g. Nashville); Our offer (e.g. USD 84,000); Where decliners went (e.g. vumc.org, hcahealthcare.com); Our company (e.g. northwindhealth.com); Decline reasons logged (optional) (e.g. pay 40%, schedule 25%, other offer 20%); Beyond base (optional) (e.g. USD 10,000 night sign-on bonus, tuition support)
 
 ### Detailed prompt
 
@@ -1725,7 +1725,7 @@ INPUTS (edit these)
 - City: [metro area, e.g. Nashville]
 - Our offer: [typical annual base offered, e.g. USD 84,000]
 - Where decliners went: [up to 3 employers' websites from your decline notes, e.g. vumc.org, hcahealthcare.com; or "unknown"]
-- Our company: [your website, e.g. northwindhealth.example — skip if you ran the start-here prompt]
+- Our company: [your website, e.g. northwindhealth.com — skip if you ran the start-here prompt]
 - Decline reasons logged (optional): [e.g. "pay 40%, schedule 25%, other offer 20%"]
 - Beyond base (optional): [what we offer, e.g. "USD 10,000 night sign-on bonus, tuition support"]
 
@@ -1769,7 +1769,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-Candidates for [Role] in [City] decline our [Our offer] offers for [employers]. Compare our offer with market and their pay, the benefits they advertise and their brand scores: is pay, terms or brand the main reason?
+Candidates for [Role] in [City] decline our [Our offer] offers for [Where decliners went]. Compare our offer with market and their pay, the benefits they advertise and their brand scores: is pay, terms or brand the main reason?
 ```
 
 ### Follow-ups
@@ -1778,7 +1778,7 @@ Candidates for [Role] in [City] decline our [Our offer] offers for [employers]. 
 - Rewrite our job-ad benefits section to lead with the terms where we match or beat these employers. Check your Draup licence before publishing Draup data externally.
 - Run "Recommend an offer range for a req" for this role at 2, 5 and 8 years so offers follow experience rather than one flat figure.
 - Run the same check for our next most-declined role in this city.
-- Turn this into a three-bullet update for the CNO and CHRO.
+- Turn this into a three-bullet update for our TA leader and CHRO.
 
 ### Tips
 

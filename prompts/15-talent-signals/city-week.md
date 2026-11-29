@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # This week's talent moves in my city
 
@@ -15,14 +15,14 @@
 | Placeholder | Example |
 |---|---|
 | `[City]` | Bengaluru |
-| `[Functions we hire (optional)]` | ER&D, IT |
-| `[Window (optional)]` | last 7 days |
-| `[Our company (optional)]` | Contoso Retail |
-| `[Context (optional)]` | we run a 900-person technology centre in Bengaluru |
+| `[Functions we hire]` | Optional: ER&D, IT |
+| `[Window]` | Optional: last 7 days |
+| `[Our company]` | Optional: Contoso Retail |
+| `[Context]` | Optional: we run a 900-person technology centre in Bengaluru |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my local talent-market watch analyst. Use Draup for Talent for every fact.
@@ -32,7 +32,7 @@ INPUTS (edit these)
 - Functions we hire (optional): [e.g. ER&D (engineering and research), IT; default all]
 - Window (optional): [default the last 7 days; up to 14]
 - Our company (optional): [e.g. Contoso Retail; its own news is left out]
-- Context (optional): [e.g. "we run a 900-person tech centre here"]
+- Context (optional): [e.g. "we run a 900-person technology centre in Bengaluru"]
 
 STEPS
 1. Resolve City (and Functions) to Draup's exact names. If a search returns nothing for City, rerun it once for the country, keeping City items, and say so.
@@ -74,7 +74,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-Draup weekly sweep of [City], last [7] days: layoffs, new or expanded centres and funding rounds, each tagged release, demand or capacity, with recent postings for the top movers and what matters for our [Functions] hiring.
+Draup weekly sweep of [City], last [7] days: layoffs, new or expanded centres and funding rounds, each tagged release, demand or capacity, with recent postings for the top movers and what matters for our [Functions we hire] hiring.
 ```
 
 </details>
@@ -112,15 +112,8 @@ Write a short weekly note for our site leadership from this sweep. Check your Dr
 - [Talent affected by recent layoffs](../../prompts/07-recruiting-and-sourcing/layoff-talent.md): Recent job cuts in your country, city or industry that touch your role, deduplicated, with jobs cut as reported, functions and sites, when the affected people are likely to be free (now, within weeks, after consultation or phased) with a recheck date, and how many people in your role work at each cutting company there, so you can time outreach without lists of individuals.
 - [Which rivals are cutting, and who gains](../../prompts/05-talent-competitors/cutting-who-gains.md): One ranked list of up to 3 rivals by recruiting opportunity: job-cut or restructuring news from the last 90 days, where each rival's leavers have been going, your share and rank, and who is beating you to that talent.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`extract_entities`, `get_signal_news_v3`, `get_account_id`, `accounts_hiring_timeline_v3`
-
-Status: **tested live**. Prompt id: `signals-city-week`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Talent signals](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Talent signals](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

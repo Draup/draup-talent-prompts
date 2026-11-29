@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Adjacent roles with more women
 
@@ -16,12 +16,12 @@
 |---|---|
 | `[Role]` | Data Engineer |
 | `[Place]` | Toronto |
-| `[Extra roles to test (optional)]` | Data Analyst |
-| `[Context (optional)]` | we can fund a 12-week bridge programme for internal movers |
+| `[Extra roles to test]` | Optional: Data Analyst |
+| `[Context]` | Optional: we can fund a 12-week bridge programme for internal movers |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my diversity sourcing and internal-mobility analyst. Use Draup for Talent for every fact.
@@ -72,7 +72,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-For [Role] in [Place], compare women's share (inferred) in the closest Draup peer roles and [Extra roles], with pool size, and flag which adjacent roles offer a wider, more balanced route into the role.
+For [Role] in [Place], compare women's share (inferred) in the closest Draup peer roles and [Extra roles to test], with pool size, and flag which adjacent roles offer a wider, more balanced route into the role.
 ```
 
 </details>
@@ -110,15 +110,8 @@ Draft a one-paragraph proposal for a bridge programme from the top adjacent role
 - [Adjacent titles to widen the search](../../prompts/07-recruiting-and-sourcing/adjacent-titles.md): The titles employers post and the titles people actually use for your role, the gap between the two, and up to four peer roles sized in your city, each marked add, add with a screen, or leave out.
 - [Reskilling path between two roles](../../prompts/08-skills-and-roles/reskilling-path.md): The skill gap from a current role to a target role, built from job postings: the shared foundation, the skills to learn in waves, possible stepping-stone roles, and pay and talent-pool context for build vs buy.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`extract_entities`, `search_talent_entities_v3`, `role_description_v3`, `get_talent_size_breakup_gender`, `get_talent_size_compare_roles_v3`
-
-Status: **tested live**. Prompt id: `diversity-adjacent-roles`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Diverse talent pipelines](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Diverse talent pipelines](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

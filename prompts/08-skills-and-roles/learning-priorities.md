@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Learning priorities for a job family
 
@@ -16,12 +16,12 @@
 |---|---|
 | `[Roles in the job family]` | Accountant, Financial Analyst, Payroll Analyst |
 | `[Location]` | Canada |
-| `[Certification role (optional)]` | Accountant |
-| `[Team skill counts (optional)]` | Accountant 40 people: Payroll Processing 12, Enterprise Resource Planning 18, Variance Analysis 25 |
+| `[Certification role]` | Optional: Accountant |
+| `[Team skill counts]` | Optional: Accountant 40 people: Payroll Processing 12, Enterprise Resource Planning 18, Variance Analysis 25 |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my learning-strategy advisor. Use Draup for Talent for every fact.
@@ -77,7 +77,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-For [Roles] in [Location], compare skills in job postings, last 12 months vs the previous 12, add each role's automation label and top certifications, and give me a ranked teach-now, teach-next and stop list.
+For [Roles in the job family] in [Location], compare skills in job postings, last 12 months vs the previous 12, add each role's automation label and top certifications, and give me a ranked teach-now, teach-next and stop list.
 ```
 
 </details>
@@ -120,15 +120,8 @@ Re-run the classification with these updated team skill counts: [counts].
 - [Most requested certifications for a role](../../prompts/06-hiring-demand/certifications.md): The top 10 certifications named in postings for one role in one market, with spelling variants merged, a floor-to-ceiling share of postings for each, and a must-ask, common or niche verdict.
 - [Map our shift to future roles](../../prompts/09-workforce-planning/role-transition-map.md): A reskill-or-hire call for every pairing of today's roles with the future roles you need in one location: shared skills, pay gap and the future role's talent pool and hiring difficulty, plus how many to reskill and how many to hire for each future role.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `talent_demand_visualize_core_skills_v3`, `role_description_v3`, `talent_demand_top_certifications`
-
-Status: **tested live**. Prompt id: `skills-learning-priorities`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Skills and job architecture](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Skills and job architecture](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

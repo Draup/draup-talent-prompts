@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Who we lose to and hire from
 
@@ -15,13 +15,14 @@
 | Placeholder | Example |
 |---|---|
 | `[Company]` | contosoretail.com |
-| `[Location (optional)]` | India |
-| `[Job families (optional)]` | Software Developers |
-| `[Experience band (optional)]` | 5–10 years |
+| `[Location]` | Optional: India |
+| `[Job families]` | Optional: Software Developers |
+| `[Experience band]` | Optional: 5–10 years |
+| `[Context]` | Optional: exit interviews keep naming big tech |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my talent-intelligence analyst. Use Draup for Talent for every fact.
@@ -69,7 +70,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-From Draup talent flow for [Company] (optional [Location], [Job family]): top 10 companies we lose people to and top 10 we hire from, latest tracked 12 months, own subsidiaries removed, net per company, coverage check, one retention action.
+From Draup talent flow for [Company] (optional [Location], [Job families]): top 10 companies we lose people to and top 10 we hire from, latest tracked 12 months, own subsidiaries removed, net per company, coverage check, one retention action.
 ```
 
 </details>
@@ -112,15 +113,8 @@ Run "Which career stage we lose to rivals" for our top 5 destinations to see whi
 - [Brand problem or pay problem?](../../prompts/10-employer-brand/pay-or-brand.md): For one role and the rival you lose people to in one metro, a clear call on whether the gap looks like pay (Draup base pay by employer against the market) or brand (themes where the rival's employees rate it higher), so you know whether to fund a pay review or a brand campaign.
 - [One-page company talent profile](../../prompts/13-company-workforce/talent-profile.md): A one-page talent profile of any employer: size and data coverage, what and where it is hiring, whether its workforce is growing, where it adds people, its HR agenda and employer-brand score, plus one action.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `extract_entities`, `get_account_details_v3`, `get_talent_flow_job_family_suggestions`, `accounts_talent_flow_workforce_trends_v3`, `accounts_talent_flow_insights_companies_v3`
-
-Status: **tested live**. Prompt id: `rivals-lose-to-hire-from`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Talent competitors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Talent competitors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

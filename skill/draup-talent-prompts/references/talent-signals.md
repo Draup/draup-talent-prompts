@@ -178,7 +178,8 @@ STEPS
    - Stepped up: earlier titles exist, but the 30-day count is at least double the earlier monthly average (90-day count ÷ 3).
    - Otherwise routine: drop it.
    Themes past the first 10 are "not checked"; say so.
-5. One news search over the last 90 days for the rivals with at least one New theme (centre setups, acquisitions, new units), to find a likely reason. 6. Read across rivals: any theme New or Stepped up at 2 or more rivals is a market move, not one company's plan.
+5. One news search over the last 90 days for the rivals with at least one New theme (centre setups, acquisitions, new units), to find a likely reason.
+6. Read across rivals: any theme New or Stepped up at 2 or more rivals is a market move, not one company's plan.
 
 OUTPUT
 - Bottom line: 2 sentences: what our rivals started hiring for and what it means for our hiring plan.
@@ -318,6 +319,7 @@ INPUTS (edit these)
 - Centre types (optional): [default capability, technology, engineering, delivery, shared-services and contact centres, and hiring regional headquarters]
 - Our cities (optional): [e.g. Hyderabad, Manila]
 - Our company (optional): [e.g. Contoso Retail; left out]
+- Context (optional): [e.g. "we plan a second centre in 2027"]
 
 STEPS
 1. Resolve Industry and Place to Draup's exact names and say which were used.
@@ -452,7 +454,7 @@ Draup 90-day talent news digest for [Company] (focus: [Focus]): hiring plans, ne
 - **Use it when:** The day a headline lands that could help or hurt your hiring. Use "Is this layoff rumour real?" first when the item is a forum or social post, "Talent affected by recent layoffs" when you start from a role and want every recent cut, and "Talent news on one company" for the full picture before deciding what to act on.
 - **Best for:** Talent Acquisition Leader, Recruiter & Sourcer, CHRO & HR Leadership
 - **Time:** 4–6 min
-- **Inputs:** News item (e.g. AstraZeneca cuts US commercial roles in respiratory and immunology); Our roles (e.g. pharmaceutical sales representative, sales specialist, key account manager); Place (optional) (e.g. United States of America); Our position (optional) (e.g. we recruit from them); Context (optional) (e.g. we are Northwind Health, hiring 40 field sales staff)
+- **Inputs:** News item (e.g. A large pharma rival cuts 300 US field sales roles in respiratory and immunology); Our roles (e.g. pharmaceutical sales representative, sales specialist, key account manager); Place (optional) (e.g. United States of America); Our position (optional) (e.g. we recruit from them); Context (optional) (e.g. we are Northwind Health, hiring 40 field sales staff)
 
 ### Detailed prompt
 
@@ -460,7 +462,7 @@ Draup 90-day talent news digest for [Company] (focus: [Focus]): hiring plans, ne
 Act as my talent-strategy adviser. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- News item: [paste the headline, e.g. "AstraZeneca cuts US commercial roles in respiratory and immunology"]
+- News item: [paste the headline, e.g. "A large pharma rival cuts 300 US field sales roles in respiratory and immunology"]
 - Our roles: [up to 3 roles, written as the job titles people hold, with variants, e.g. pharmaceutical sales representative, sales specialist, key account manager]
 - Place (optional): [default the place named in the news]
 - Our position (optional): [we recruit from them / we compete with them / both; default both]
@@ -873,7 +875,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-Here is last week's talent sweep: [paste]. Using Draup news since then, show only new items, updates to open items (rumours confirmed or denied, cuts sized, deals closed) and items to retire.
+Here is last week's talent sweep: [Last week's sweep]. Using Draup news since then, show only new items, updates to open items (rumours confirmed or denied, cuts sized, deals closed) and items to retire.
 ```
 
 ### Follow-ups
@@ -893,10 +895,10 @@ Here is last week's talent sweep: [paste]. Using Draup news since then, show onl
 
 - **id:** `signals-rumour-check`
 - **What you get:** For one layoff claim from a forum, a social post or the grapevine: a Confirmed, Partly confirmed, Disputed or Unverified verdict from Draup news and any company statement, the company's hiring trend in that team and place, and what would settle it.
-- **Use it when:** When a forum post, social claim or candidate rumour about cuts at a rival lands and someone asks whether to act. Use "Turn a news item into actions" instead once the news is confirmed, and "Talent news on one company" for the full 90-day picture of the company.
+- **Use it when:** A forum post, social claim or candidate rumour about cuts at a rival lands and someone asks whether to act. Use "Turn a news item into actions" instead once the news is confirmed, and "Talent news on one company" for the full 90-day picture of the company.
 - **Best for:** Talent Acquisition Leader, Recruiter & Sourcer, CHRO & HR Leadership
 - **Time:** 2–4 min
-- **Inputs:** Claim (e.g. Anonymous post claims deep cuts in a rival's platform engineering teams early next year); Company (e.g. microsoft.com); Function or team (optional) (e.g. ER&D); Place (optional) (e.g. Seattle); Window (optional) (e.g. last 30 days); Context (optional) (e.g. we hire platform engineers in Seattle)
+- **Inputs:** Claim (e.g. Anonymous post claims cuts in a rival's platform engineering teams); Company (e.g. microsoft.com); Function or team (optional) (e.g. ER&D); Place (optional) (e.g. Seattle); Window (optional) (e.g. last 30 days); Context (optional) (e.g. we hire platform engineers in Seattle)
 
 ### Detailed prompt
 
@@ -904,7 +906,7 @@ Here is last week's talent sweep: [paste]. Using Draup news since then, show onl
 Act as my talent-intelligence fact-checker. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Claim: [paste it, e.g. "Anonymous post claims deep cuts in a rival's platform engineering teams early next year"]
+- Claim: [paste it, e.g. "Anonymous post claims cuts in a rival's platform engineering teams"]
 - Company: [website, e.g. microsoft.com]
 - Function or team (optional): [e.g. ER&D (engineering and research), Sales & Marketing; default all]
 - Place (optional): [a metro or country, e.g. Seattle; default all locations]
@@ -951,7 +953,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-Check this layoff claim with Draup: [Claim] at [Company]. Sort the evidence by source, check for a company statement and the hiring trend in [Function] in [Place], give a verdict and what would settle it.
+Check this layoff claim with Draup: [Claim] at [Company]. Sort the evidence by source, check for a company statement and the hiring trend in [Function or team] in [Place], give a verdict and what would settle it.
 ```
 
 ### Follow-ups
@@ -1127,7 +1129,7 @@ INPUTS (edit these)
 - Functions we hire (optional): [e.g. ER&D (engineering and research), IT; default all]
 - Window (optional): [default the last 7 days; up to 14]
 - Our company (optional): [e.g. Contoso Retail; its own news is left out]
-- Context (optional): [e.g. "we run a 900-person tech centre here"]
+- Context (optional): [e.g. "we run a 900-person technology centre in Bengaluru"]
 
 STEPS
 1. Resolve City (and Functions) to Draup's exact names. If a search returns nothing for City, rerun it once for the country, keeping City items, and say so.
@@ -1168,7 +1170,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-Draup weekly sweep of [City], last [7] days: layoffs, new or expanded centres and funding rounds, each tagged release, demand or capacity, with recent postings for the top movers and what matters for our [Functions] hiring.
+Draup weekly sweep of [City], last [7] days: layoffs, new or expanded centres and funding rounds, each tagged release, demand or capacity, with recent postings for the top movers and what matters for our [Functions we hire] hiring.
 ```
 
 ### Follow-ups
@@ -1187,11 +1189,11 @@ Draup weekly sweep of [City], last [7] days: layoffs, new or expanded centres an
 ## Strike and contract talks to watch
 
 - **id:** `signals-labour-watch`
-- **What you get:** A dated watch-list of strike votes, strike notices, lockouts and new contracts at employers in your territory for a unionised role you place, each with its status, the employer's recent postings and an opening, plus any new contract that limits agency or travel staff and so puts your volume at risk.
+- **What you get:** A dated watch-list of strike votes, strike notices, lockouts and new contracts at employers in your market for a unionised role you place, each with its status, the employer's recent postings and an opening, plus any new contract that limits agency or travel staff and so puts your volume at risk.
 - **Use it when:** Weekly or monthly on a nursing, allied-health or other unionised desk, and before a client review at a unionised employer. Use "Trigger events that create staffing demand" for growth triggers such as funding and new sites, and "Which of my clients are slowing?" for a postings-based health check of your book.
 - **Best for:** Recruiter & Sourcer, Talent Acquisition Leader, Staffing & RPO Firms
 - **Time:** 4–6 min
-- **Inputs:** Territory (e.g. California, Massachusetts, Ontario); Role (e.g. Registered Nurse); Industry (e.g. hospitals and health systems); News window (optional) (e.g. 90 days (up to 365)); Our clients (optional) (e.g. northwindhealth.com)
+- **Inputs:** Market (states, provinces or country) (e.g. California, Massachusetts, Ontario); Role (e.g. Registered Nurse); Industry (e.g. hospitals and health systems); News window (optional) (e.g. 90 days (up to 365)); Our clients (optional) (e.g. northwindhealth.com); Context (optional) (e.g. we supply travel and per-diem nurses)
 
 ### Detailed prompt
 
@@ -1199,7 +1201,7 @@ Draup weekly sweep of [City], last [7] days: layoffs, new or expanded centres an
 Act as my business-development analyst at a staffing firm. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Territory: [states, provinces or a country, e.g. California, Massachusetts, Ontario]
+- Market (states, provinces or country): [states, provinces or a country, e.g. California, Massachusetts, Ontario]
 - Role: [the unionised role we place, e.g. Registered Nurse]
 - Industry: [e.g. hospitals and health systems]
 - News window (optional): [default 90 days; up to 365, as bargaining often runs for a year]
@@ -1207,12 +1209,12 @@ INPUTS (edit these)
 - Context (optional): [e.g. "we supply travel and per-diem nurses"]
 
 STEPS (about 12 lookups)
-1. Resolve Role to Draup's exact role name and say which was used. For news, use each state, province or country in Territory as its plain full name (e.g. "New York", "Oregon", "British Columbia", "United States of America"). Don't swap a state for its largest metro or widen it to the whole country. For postings, use the employer's metro area or country. Say which place names were used.
-2. News, two searches over the window, each up to 20 items, limited to the Territory places from step 1: (a) strike votes, strike notices, walkouts and lockouts at Industry employers involving Role; (b) tentative agreements and ratified contracts at the same employers, including limits on temporary, agency or travel staff. If both together return fewer than 3 relevant items, run search (a) once more across the whole country and keep only the Territory items.
-3. Read each item. Keep it only if a named employer in Territory is a party. Judge the place from the headline and text, not the location tags, which can be wrong; drop other countries. News categories are unreliable here (a strike can be tagged as a deal or a layoff): classify from the text. Merge items about one employer, or its hospitals, into one timeline.
+1. Resolve Role to Draup's exact role name and say which was used. For news, use each state, province or country in Market as its plain full name (e.g. "New York", "Oregon", "British Columbia", "United States of America"). Don't swap a state for its largest metro or widen it to the whole country. For postings, use the employer's metro area or country. Say which place names were used.
+2. News, two searches over the window, each up to 20 items, limited to the Market places from step 1: (a) strike votes, strike notices, walkouts and lockouts at Industry employers involving Role; (b) tentative agreements and ratified contracts at the same employers, including limits on temporary, agency or travel staff. If both together return fewer than 3 relevant items, run search (a) once more across the whole country and keep only the Market items.
+3. Read each item. Keep it only if a named employer in Market is a party. Judge the place from the headline and text, not the location tags, which can be wrong; drop other countries. News categories are unreliable here (a strike can be tagged as a deal or a layoff): classify from the text. Merge items about one employer, or its hospitals, into one timeline.
 4. Status per employer from its latest dated item, first match wins: Live = strike or lockout under way, or notice served with a start date still ahead; Notice passed = notice served, start date passed, outcome not reported; Building = strike vote, authorisation, pickets, stalled talks without notice, or a strike that has ended with no agreement reported; Settled = tentative or ratified agreement in the window; Background = anything else (commentary, staffing-law disputes, union drives).
 5. Agency-limit flag: any Settled item that mentions limits on temporary, agency or travel staff, or targets to reduce them = "Agency-limit clause".
-6. For up to 3 employers (Our clients first), from Live, Notice passed or Building, or Settled with an Agency-limit clause if it is one of Our clients: find each by website or name. If the name returned is a different organisation, a sister hospital or a fuzzy match, retry once the other way. If it is still not the employer meant, show both names, ask me which to use, and meanwhile write "Not in Draup" for its postings; never use a sister hospital's postings or the parent's postings across all sites. If only the parent system matches, use the parent's postings for Role limited to the employer's metro area and say so. Count postings for Role in the last 90 days and the 90 before.
+6. For up to 3 employers (Our clients first), from Live, Notice passed or Building, or Settled with an Agency-limit clause if it is one of Our clients: find each by website or name. If the name returned is a different organisation, a sister hospital or a loose name match, retry once the other way. If it is still not the employer meant, show both names, ask me which to use, and meanwhile write "Not in Draup" for its postings; never use a sister hospital's postings or the parent's postings across all sites. If only the parent system matches, use the parent's postings for Role limited to the employer's metro area and say so. Count postings for Role in the last 90 days and the 90 before.
 7. Opening per employer, first match wins: Agency-limit clause and one of Our clients = "Protect volume"; Live or Notice passed = "Contingency talk, existing clients only, after a legal check"; Building = "Offer a contingency plan"; Agency-limit clause, not one of Our clients = "Watch: less agency demand here; target nearby employers"; Settled without a clause = "Watch: wage rises can lift local pay"; Background = "No action".
 
 OUTPUT
@@ -1242,7 +1244,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-In [Territory], list strike votes, notices, lockouts and new contracts for [Role] at [Industry] employers in the last [90] days: status, recent postings, an opening for each, and any contract that limits agency staff.
+In [Market (states, provinces or country)], list strike votes, notices, lockouts and new contracts for [Role] at [Industry] employers in the last [90] days: status, recent postings, an opening for each, and any contract that limits agency staff.
 ```
 
 ### Follow-ups

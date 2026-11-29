@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Best, base and worst hiring cases
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| When leaders debate how big or how fast a hiring plan should be, or finance wants a range rather than one number. Use "Can we hire this many here?" for a deep check of one fixed number with rival hirers and fallback cities, and "Stress-test our hiring plan" to test budgets across many lines. | Workforce Planner & People Analytics, CHRO & HR Leadership, HR Business Partner | Everyone | 2–4 min | Talent supply, Hiring difficulty, Hiring demand |
+| Leaders debate how big or how fast a hiring plan should be, or finance wants a range rather than one number. Use "Can we hire this many here?" for a deep check of one fixed number with rival hirers and fallback cities, and "Stress-test our hiring plan" to test budgets across many lines. | Workforce Planner & People Analytics, CHRO & HR Leadership, HR Business Partner | Everyone | 2–4 min | Talent supply, Hiring difficulty, Hiring demand |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -16,13 +16,13 @@
 |---|---|
 | `[Hiring lines]` | Embedded Software Engineer 40; Functional Safety Engineer 12 |
 | `[Location]` | Pune |
-| `[Scenarios (optional)]` | best 70%, base 100%, worst 150% of plan |
-| `[Timeframes (optional)]` | 12 months and 6 months |
-| `[Context (optional)]` | worst case = a second vehicle programme is approved |
+| `[Scenarios]` | Optional: best 70%, base 100%, worst 150% of plan |
+| `[Timeframes]` | Optional: 12 months and 6 months |
+| `[Context]` | Optional: worst case = a second vehicle programme is approved |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my workforce-scenario planner. Use Draup for Talent for every fact.
@@ -37,7 +37,7 @@ INPUTS (edit these)
 STEPS
 1. Resolve the roles and location.
 2. For all roles in the location, one lookup per measure: talent size (95% range, projected growth per year, profile count) and hiring difficulty with drivers. If a size is masked (e.g. "< 50") or implausibly small, say so and use the area holding the pool.
-3. For each role, total job postings in the location over the last 12 months (add every industry bucket, including unclassified). If postings are under 5% of talent size, retry once by common job titles; say which count you used.
+3. For each role, total job postings in the location over the last 12 months (add up all industries, including unclassified). If postings are under 5% of talent size, retry once by common job titles; say which count you used.
 4. For each line, scenario and timeframe, with yearly rate = hires × 12 ÷ months: share of pool = hires ÷ talent size; share of yearly growth = yearly rate ÷ (talent size × projected growth per year); share of postings = yearly rate ÷ 12-month postings.
 5. Rate each case (editable defaults; check in this order, first match wins):
    - Red: share of pool over 5% (2.5% under 12 months), share of postings over 25%, share of yearly growth over 100% or zero/negative growth, or Very High difficulty.
@@ -112,15 +112,8 @@ Turn the scenario grid into a one-slide range for the planning committee: best, 
 - [Workforce plan memo for a new capability](../../prompts/17-executive-briefings/new-capability-memo.md): A leadership memo for standing up a new capability in one location: the role mix, how big and how contested each pool is, a build-buy-borrow route per role, the annual base-pay budget (median and a 90th-percentile case for contested roles), a quarter-by-quarter hiring plan and the headcount ask.
 - [Is demand rising or falling?](../../prompts/06-hiring-demand/trend.md): A 24-month view of postings for one role or skill in one market: this 12 months vs the previous 12, the latest quarter vs a year earlier, peak and low months, the industries driving the change, and a plain verdict.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_talent_size_compare_roles_v3`, `talent_dashboard_talent_hdi_analyze_roles`, `talent_demand_visualize_verticals_v3`, `get_talent_size_hotspots_by_roles`
-
-Status: **tested live**. Prompt id: `planning-plan-scenarios`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Workforce planning](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Workforce planning](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

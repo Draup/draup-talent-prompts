@@ -1,23 +1,23 @@
-[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Glossary](../guides/glossary.md)
+[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Getting started](../guides/getting-started.md) · [Glossary](../guides/glossary.md)
 
 # Win a new client account
 
-> **Goal:** For a staffing, RPO or search firm: find the best prospect in your territory, build the account brief, lead with its hardest roles and price the work.
+> **Goal:** For a staffing, RPO or search firm: find the best prospective client in your market, build the account brief, lead with its hardest roles and price the work.
 
 **For:** Staffing & RPO Firms, Recruiter & Sourcer, Talent Acquisition Leader · **Time:** About 20–30 min · **Steps:** 5
 
-**Step 0.** [Connect Draup for Talent](../guides/connect.md) and run [Tell your AI your hiring context](../prompts/00-start-here/about-me.md) so your assistant knows your hiring context. Then run the steps below in the same chat.
+**Step 0.** [Connect Draup for Talent](../guides/connect.md) and run [Set up your staffing or RPO desk](../prompts/00-start-here/agency-desk.md) so your assistant knows your hiring context. Then run the steps below in the same chat. If the work spans days or weeks, keep it in one Claude Project, or paste the answers you carry forward into the new chat.
 
 ## Step 1. Find clients for my staffing desk
 
-Ranks employers in your territory by postings for the roles you place, demand growth, how hard the roles are and which rival agencies already supply them. Carry forward the top 3 prospects' websites.
+Ranks employers in your market by postings for the roles you place, demand growth, how hard the roles are and which rival agencies already supply them. Carry forward the top 3 prospects' websites.
 
 Open the full prompt: [Find clients for my staffing desk](../prompts/16-contingent-and-vendors/agency-prospects.md)
 
 Quick version:
 
 ```text
-Prospect list for [Roles I place] in [Territory]: top 10 direct employers by postings with growth, Draup difficulty per role, and for the top 3 which of [Rival agencies] already supply them; rank Hot, Warm or Watch.
+Prospect list for [Roles I place] in [Market]: top 10 direct employers by postings with growth, Draup difficulty per role, and for the top 3 which of [Rival agencies] already supply them; rank Hot, Warm or Watch.
 ```
 
 ## Step 2. Which prospect to pitch first
@@ -46,26 +46,26 @@ Quick version:
 
 ## Step 4. A client's hardest roles to fill
 
-Ranks what the client posted most in your territory by Draup's hiring-difficulty score and shows who else competes for the hardest roles. Carry forward the two hardest roles: lead your pitch with them.
+Ranks what the client posted most in your market by Draup's hiring-difficulty score and shows who else competes for the hardest roles. Carry forward the two hardest roles: lead your pitch with them.
 
 Open the full prompt: [A client's hardest roles to fill](../prompts/02-hiring-difficulty/client-hard-roles.md)
 
 Quick version:
 
 ```text
-For [Company] in [Territory]: its top posting titles in the last 12 months, merged and mapped to Draup roles, ranked by 0–10 hiring-difficulty score with pool size, plus who else hires the 2 hardest roles. Give pitch angles.
+For [Company] in [Market you serve]: its top posting titles in the last 12 months, merged and mapped to Draup roles, ranked by 0–10 hiring-difficulty score with pool size, plus who else hires the 2 hardest roles. Give pitch angles.
 ```
 
 ## Step 5. Price a hard-to-fill search
 
-Builds the case for retained, exclusive or contingent terms on the hardest role, with your fee at three points of the base-pay range. For a batch of easier roles use "Quote a placement fee from market pay". If the client asks for a diverse shortlist, add "Pitch a client on a diverse slate".
+Builds the case for retained, exclusive or contingent terms on the hardest role, with your fee at three points of the base-pay range. For a batch of easier roles use [Quote a placement fee from market pay](../prompts/03-pay-benchmarks/placement-fee.md). If the client asks for a diverse shortlist, add [Pitch a client on a diverse slate](../prompts/11-diverse-talent/slate-pitch.md).
 
 Open the full prompt: [Price a hard-to-fill search](../prompts/02-hiring-difficulty/search-pricing.md)
 
 Quick version:
 
 ```text
-Should a search for [Role] in [Place] be retained, exclusive or contingent? Use Draup's 0–10 difficulty score, pool, postings per 100 people, rival recruiters posting and the base-pay range, and show our fee at [Fee rate].
+Should a search for [Role] in [Place] be retained, exclusive or contingent? Use Draup's 0–10 difficulty score, pool, postings per 100 people, rival recruiters posting and the base-pay range, and show our fee at [Our fee rate].
 ```
 
 ## What you finish with
@@ -74,4 +74,4 @@ A chosen prospect with a dated reason to call now, an account brief, the two har
 
 ---
 
-[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Glossary](../guides/glossary.md)
+[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Getting started](../guides/getting-started.md) · [Glossary](../guides/glossary.md)

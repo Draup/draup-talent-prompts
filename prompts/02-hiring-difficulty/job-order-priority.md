@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Which job orders to work first
 
@@ -8,7 +8,7 @@
 |---|---|---|---|---|
 | At the Monday desk meeting or whenever new orders land and recruiters can't work them all. Use "Rank open roles by hiring difficulty" for an in-house team splitting recruiter time across one site's requisitions, "Triage my stalled reqs" for orders already stuck, and "Price a hard-to-fill search" to argue for exclusive or retained terms on one hard order. | Recruiter & Sourcer, Talent Acquisition Leader, Staffing & RPO Firms | Staffing & RPO firms | 2–4 min | Hiring difficulty, Talent supply, Pay & rewards |
 
-**Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
+**Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Set up your staffing or RPO desk](../../prompts/00-start-here/agency-desk.md) once in the chat so your desks, the roles you place, your clients and your markets fill in automatically.
 
 ## 1. Fill in
 
@@ -18,11 +18,11 @@
 | `[Perm fee rate]` | 20% of first-year base |
 | `[Contract spread]` | CAD 18 per hour, or 25% of base per hour |
 | `[Contract length]` | 6 months at 1,950 hours a year |
-| `[Context (optional)]` | quarter ends in 3 weeks |
+| `[Context]` | Optional: quarter ends in 3 weeks |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my desk manager's analyst at a staffing firm. Use Draup for Talent for every fact.
@@ -74,7 +74,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-Rank my job orders [code | role | place | openings | perm or contract | terms] by fee at [fee rate] or margin at [spread], weighted by Draup's difficulty, pool and terms; flag what to renegotiate.
+Rank my job orders [Job orders] (code | role | place | openings | perm or contract | terms) by fee at [Perm fee rate] or margin at [Contract spread] over [Contract length], weighted by Draup's difficulty, pool and terms; flag what to renegotiate or park.
 ```
 
 </details>
@@ -113,15 +113,8 @@ Suggest a wider spec for the thin-pool order: adjacent titles and cities to sear
 - [Quote a placement fee from market pay](../../prompts/03-pay-benchmarks/placement-fee.md): Placement-fee estimates for up to 5 roles built from Draup's market base pay and your fee rate, with a low-to-high fee range, a confidence label per role and a check of the client's salary budget against market.
 - [Client and candidate map for one role](../../prompts/07-recruiting-and-sourcing/client-candidate-map.md): One page for a staffing or RPO firm: the employers posting most for a role in a city (client leads) next to the employers holding the most people (candidate sources), with overlaps, your own clients and staffing competitors flagged.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `talent_dashboard_talent_hdi_analyze_roles`, `get_talent_size_compare_roles_v3`, `get_base_pay_compare_roles_v3`
-
-Status: **tested live**. Prompt id: `difficulty-job-order-priority`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Hiring difficulty](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Hiring difficulty](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

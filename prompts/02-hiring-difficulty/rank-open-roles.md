@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Rank open roles by hiring difficulty
 
@@ -16,12 +16,12 @@
 |---|---|
 | `[Location]` | Manchester, UK |
 | `[Open roles]` | Software Development Engineer ×4, DevOps Engineer ×2, Payroll Administrator ×1 |
-| `[Recruiters (optional)]` | 3 recruiters |
-| `[Context (optional)]` | agency budget for two roles this quarter |
+| `[Recruiters]` | Optional: 3 recruiters |
+| `[Context]` | Optional: agency budget for two roles this quarter |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my recruiting-operations analyst. Use Draup for Talent for every fact.
@@ -68,7 +68,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-Rank my open roles in [Location] by Draup's 0–10 hiring-difficulty score: [Open roles with openings]. Show band, main driver and talent pool, flag surprises, then split [Recruiters] by openings × difficulty.
+Rank my open roles in [Location] by Draup's 0–10 hiring-difficulty score: [Open roles] (with openings). Show band, main driver and talent pool, flag surprises, then split [Recruiters] by openings × difficulty.
 ```
 
 </details>
@@ -106,15 +106,8 @@ Compare median base pay for the three hardest roles here, with the 10th–90th p
 - [Hardest roles to hire in my industry](../../prompts/14-industry-outlook/hard-roles.md): Your industry's most-posted roles in one country, each with Draup's 0–10 hiring-difficulty score and its drivers, talent pool size and projected growth, ranked into a Critical / High / Manageable scarcity list ready for a risk register.
 - [Recruiter capacity for our hiring plan](../../prompts/09-workforce-planning/recruiter-capacity.md): The number of recruiters your hiring plan needs each quarter, with every plan line weighted by Draup's hiring difficulty, pool pressure and competing employers, the gap against your team today, and where to add sourcing or agency support.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `talent_dashboard_talent_hdi_analyze_roles`, `get_talent_size_compare_roles_v3`
-
-Status: **tested live**. Prompt id: `difficulty-rank-open-roles`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Hiring difficulty](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Hiring difficulty](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

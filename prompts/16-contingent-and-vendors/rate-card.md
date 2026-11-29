@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Contract rate card for a bid
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| You're a staffing, RPO or managed-service firm pricing a multi-role bid, or an employer building a should-cost card before a supplier renewal. Use "Contract rates for a role" to see where posted contract rates sit for one role, "Quote a placement fee from market pay" for permanent placements, and "Bill rate versus market pay" to test rates you already have. | Recruiter & Sourcer, Talent Acquisition Leader, Total Rewards & Compensation | Everyone | 2–4 min | Pay & rewards |
+| You're a staffing, RPO or managed-service firm pricing a multi-role bid, or an employer building a should-cost card before a supplier renewal. Use "Contract rates for a role" to see where posted contract rates sit for one role, "Quote a placement fee from market pay" for permanent placements, and "Bill rate versus market pay" to test rates you already have. | Recruiter & Sourcer, Talent Acquisition Leader, Total Rewards & Compensation, Staffing & RPO Firms | Everyone | 2–4 min | Pay & rewards |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -17,14 +17,14 @@
 | `[Roles]` | Business Analyst, Java Developer, Data Engineer, DevOps Engineer, Scrum Master, Cloud Architect |
 | `[Place]` | Toronto |
 | `[Rate unit and hours]` | hourly at 1,950 hours a year |
-| `[Levels (optional)]` | Junior 0–2 years, Mid (all experience), Senior 7–12 years |
-| `[Multipliers (optional)]` | 1.3 / 1.55 / 1.8 |
-| `[Bid currency (optional)]` | USD |
-| `[Context (optional)]` | bank renewal, about 40 contractors |
+| `[Levels]` | Optional: Junior 0–2 years, Mid (all experience), Senior 7–12 years |
+| `[Multipliers]` | Optional: 1.3 / 1.55 / 1.8 |
+| `[Bid currency]` | Optional: USD |
+| `[Context]` | Optional: bank renewal, about 40 contractors |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my contract-rate pricing analyst. Use Draup for Talent for every fact.
@@ -39,7 +39,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "bank renewal, about 40 contractors"]
 
 STEPS
-1. Resolve each role and the place to Draup's exact names. Not a Draup role: use the nearest role and say so; flag AI-suggested matches. Over 10: price 10, offer more.
+1. Resolve each role and the place to Draup's exact names. Not a Draup role: use the nearest role and say so; flag suggested near matches. Over 10: price 10, offer more.
 2. One lookup for all roles in the place: median, 10th and 90th percentiles, confidence, salaries counted, exchange rate, date updated.
 3. If I gave Levels: one lookup per band, all roles together, for Draup's modelled median (an all-experience band uses step 2). First match wins: role missing = "no level figure" (blank cell; price at Mid); junior figure at, within 1% of, or below the 10th = "floored", use the 10th; senior figure below the all-experience median = "flat", use that median; senior figure above the all-experience 90th, or experience coverage a quarter or less = keep, mark "check".
 4. Pay basis = annual base ÷ billable hours (or days), labelled "employee base per hour", never "contractor pay rate".
@@ -75,7 +75,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-Contract rate card for up to 10 [Roles] in [Place]: Draup's market base pay per [hour or day], floor, target and ceiling bill rates at [Multipliers], rates by [Levels] if given, thin-data roles flagged. Base pay only.
+Contract rate card for up to 10 [Roles] in [Place]: Draup's market base pay per [Rate unit and hours], floor, target and ceiling bill rates at [Multipliers], rates by [Levels] if given, thin-data roles flagged. Base pay only.
 ```
 
 </details>
@@ -117,15 +117,8 @@ For the roles flagged "Price manually", suggest the nearest Draup roles with sol
 - [Contract rates for a role](../../prompts/03-pay-benchmarks/contract-rates.md): Where the hourly or daily rates in contract job postings sit for one role and place, set against the employee base-pay equivalent from Draup's benchmark, and where your own contract rate falls.
 - [Quote a placement fee from market pay](../../prompts/03-pay-benchmarks/placement-fee.md): Placement-fee estimates for up to 5 roles built from Draup's market base pay and your fee rate, with a low-to-high fee range, a confidence label per role and a check of the client's salary budget against market.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_base_pay_compare_roles_v3`
-
-Status: **tested live**. Prompt id: `vendors-rate-card`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Contingent workforce and vendors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Contingent workforce and vendors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

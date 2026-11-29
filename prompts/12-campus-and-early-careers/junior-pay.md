@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Junior pay benchmark
 
@@ -16,12 +16,12 @@
 |---|---|
 | `[Roles]` | Data Analyst, Software Development Engineer, Business Analyst |
 | `[Places]` | Kraków (or, for one role: Kraków, Warsaw, Manila, Bengaluru, Mexico City) |
-| `[Junior band (optional)]` | 0–2 years |
-| `[Our current offer (optional)]` | PLN 7,000 a month in Poland; INR 6 lakh a year in India |
+| `[Junior band]` | Optional: 0–2 years |
+| `[Our current offer]` | Optional: PLN 7,000 a month in Poland; INR 6 lakh a year in India |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my total-rewards analyst for early careers. Use Draup for Talent for every fact.
@@ -29,7 +29,7 @@ Act as my total-rewards analyst for early careers. Use Draup for Talent for ever
 INPUTS (edit these)
 - Roles: [1–4 roles, e.g. Data Analyst, Software Development Engineer, Business Analyst]
 - Places: [one place for several roles, or up to 5 for one role, e.g. Kraków]
-- Junior band (optional): [default 0–2 years (editable default)]
+- Junior band (optional): [default 0–2 years]
 - Our current offer (optional): [e.g. PLN 7,000 a month in Poland; INR 6 lakh a year in India]
 
 STEPS
@@ -38,7 +38,7 @@ STEPS
 3. Pull the modelled median for the junior band for the same roles and places.
 4. Classify each junior figure (first match wins):
    - "No junior estimate": the role or place is missing from the junior answer, or the junior figure equals the all-experience median exactly.
-   - "At the floor": the junior figure is within 2% of the all-experience 10th percentile (editable default).
+   - "At the floor": the junior figure is within 5% of the all-experience 10th percentile (editable default).
    - "Below the range": the junior figure is under the all-experience 10th percentile.
    - "Within the range": anything else.
 5. If I gave our current offer (one per country if needed), convert it to annual base in local currency (show the maths) and compare it with the junior figure or rough floor. Over 30% apart (editable default): say to check the role match and recent local offers first.
@@ -99,7 +99,7 @@ Draft a short note to hiring managers explaining the proposed graduate band. Che
 
 ## Tips for better results
 
-- If Draup's junior figure sits exactly on the 10th percentile, treat it as a ceiling check rather than a target: some entry offers in the market are likely lower.
+- If Draup's junior figure sits on the 10th percentile, treat it as a rough floor rather than a target: some entry offers in the market are likely lower, so check recent local offers.
 - Junior estimates are often missing for niche roles; a broader sibling role frequently has one.
 - Convert monthly offers to annual base before comparing; many countries quote graduate pay monthly.
 
@@ -110,15 +110,8 @@ Draft a short note to hiring managers explaining the proposed graduate band. Che
 - [Pay by years of experience](../../prompts/03-pay-benchmarks/experience-ladder.md): A junior-to-senior base-pay ladder for one role in one place: Draup's experience bands for that market, the modelled median for each band and the step between bands, with the all-experience range kept separate.
 - [Hire junior and train, or experienced?](../../prompts/09-workforce-planning/junior-or-experienced.md): An experience-mix recommendation for one role in one location: how the talent pool splits by years of experience, the pool size and modelled base pay for junior, mid and senior bands, what experience job postings ask for, and the annual base cost of the mix.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_base_pay_compare_roles_v3`, `get_base_pay_by_role_locations`
-
-Status: **tested live**. Prompt id: `campus-junior-pay`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Campus and early careers](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Campus and early careers](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

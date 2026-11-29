@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Plan a seasonal frontline hiring peak
 
@@ -16,11 +16,11 @@
 |---|---|
 | `[Roles and locations]` | Warehouse Associate \| Columbus, Ohio; Customer Service Representative \| Columbus, Ohio |
 | `[Peak hires]` | Warehouse Associate 300, Customer Service Representative 80, starting by 1 November |
-| `[Context (optional)]` | people need 2 weeks of training before the peak; we use seasonal temporary contracts |
+| `[Context]` | Optional: people need 2 weeks of training before the peak; we use seasonal temporary contracts |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my high-volume recruiting planner. Use Draup for Talent for every fact.
@@ -106,15 +106,8 @@ Write a short brief for our staffing agency with the peak volumes, start dates a
 - [Hourly equivalents for frontline roles](../../prompts/03-pay-benchmarks/hourly-frontline.md): Draup's annual base pay for store, warehouse and other frontline roles turned into hourly equivalents at your standard hours, by place, with the 10th–90th range, salaries behind each figure, a flag where part-time pay may drag the low end down, and your current rates placed against market.
 - [Industry hiring month by month](../../prompts/14-industry-outlook/monthly.md): A 24-month view of one industry's job postings in one country: the trend by quarter, peak and low months, the latest 3 months against the same months a year earlier, a plain verdict on whether hiring has turned, and the departments and employers driving the turn.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `talent_demand_visualize_job_post_ym`, `talent_demand_visualize_work_type`, `get_talent_size_compare_roles_v3`, `get_base_pay_compare_roles_v3`
-
-Status: **tested live**. Prompt id: `planning-seasonal-peak`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Workforce planning](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Workforce planning](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

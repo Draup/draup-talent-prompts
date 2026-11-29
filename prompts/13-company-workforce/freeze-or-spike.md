@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Spot a hiring freeze or spike
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| When you hear a company has paused hiring or is on a hiring spree, or before planning a campaign around a rival's slowdown. Use "What a company is hiring for now" for the roles and places behind its hiring, "What's behind a rival's hiring surge" for one surge, "Is a rival growing or shrinking?" for a 24-month hires-and-exits view, and "What a peer's restructuring really cuts" when cuts have already been announced. | Talent Acquisition Leader, Workforce Planner & People Analytics, HR Business Partner, CHRO & HR Leadership | Everyone | 2–4 min | Company workforce, Hiring demand, Talent flow, News signals |
+| You hear a company has paused hiring or is on a hiring spree, or before planning a campaign around a rival's slowdown. Use "What a company is hiring for now" for the roles and places behind its hiring, "What's behind a rival's hiring surge" for one surge, "Is a rival growing or shrinking?" for a 24-month hires-and-exits view, and "What a peer's restructuring really cuts" when cuts have already been announced. | Talent Acquisition Leader, Workforce Planner & People Analytics, HR Business Partner, CHRO & HR Leadership | Everyone | 2–4 min | Company workforce, Hiring demand, Talent flow, News signals |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -15,21 +15,21 @@
 | Placeholder | Example |
 |---|---|
 | `[Company]` | intel.com |
-| `[Function (optional)]` | ER&D |
-| `[Country (optional)]` | United States of America |
-| `[News window (optional)]` | 12 months |
-| `[Context (optional)]` | candidates say their offers were put on hold |
+| `[Function]` | Optional: ER&D (engineering and R&D) |
+| `[Country]` | Optional: United States of America |
+| `[News window]` | Optional: 12 months |
+| `[Context]` | Optional: we want to know whether to keep sourcing from them this quarter |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my workforce-market analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
 - Company: [website, e.g. intel.com]
-- Function (optional): [e.g. ER&D; default: all]
+- Function (optional): [e.g. ER&D (engineering and R&D); default: all]
 - Country (optional): [e.g. United States of America; default: all]
 - News window (optional): [default 12 months]
 - Context (optional): [e.g. "offers put on hold"]
@@ -113,15 +113,8 @@ Turn the verdict into a 100-word note for our recruiting team with the one actio
 - [What's behind a rival's hiring surge](../../prompts/05-talent-competitors/hiring-surge.md): Which months a rival's job postings spiked, which functions, work areas, titles and skills drove it, and whether it is real growth against the same months last year or a seasonal peak.
 - [Is a rival growing or shrinking?](../../prompts/05-talent-competitors/workforce-trend.md): A 24-month view of one rival's hires, exits and tracked workforce, with spike and freeze months flagged, matched against layoff and restructuring news, and what it means for recruiting from them.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `extract_entities`, `accounts_hiring_timeline_v3`, `talent_demand_visualize_verticals_v3`, `accounts_hiring_demand_category_v3`, `accounts_talent_flow_workforce_trends_v3`, `get_signal_news_v3`
-
-Status: **tested live**. Prompt id: `company-freeze-or-spike`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Company workforce](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Company workforce](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

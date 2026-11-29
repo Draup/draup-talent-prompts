@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Who could build our centre for us?
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| You're weighing a build-operate-transfer deal, a managed centre or a partner-run start in a city instead of building it yourself. For engineering, R&D or embedded centres it also checks engineering-services firms. Use "Vet a staffing, RPO or IT vendor" for a full due-diligence scorecard on one firm, and "Can a vendor staff this role?" to test named vendors' bench for one role. | Location Strategy & GCC, CHRO & HR Leadership, Workforce Planner & People Analytics | In-house HR & TA | 4–6 min | Industry ecosystem, Vendors & contingent, Hiring demand, Company workforce |
+| You're weighing a build-operate-transfer arrangement, a managed centre or a partner-run start in a city instead of building it yourself. For engineering, R&D or embedded centres it also checks engineering-services firms. Use "Vet a staffing, RPO or IT vendor" for a full due-diligence scorecard on one firm, and "Can a vendor staff this role?" to test named vendors' bench for one role. | Location Strategy & GCC, CHRO & HR Leadership, Workforce Planner & People Analytics | In-house HR & TA | 4–6 min | Industry ecosystem, Vendors & contingent, Hiring demand, Company workforce |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -17,11 +17,11 @@
 | `[City]` | Hyderabad |
 | `[Industry]` | Insurance |
 | `[Main role]` | Business Analyst |
-| `[Context (optional)]` | 300-person tech and claims centre; open to build-operate-transfer |
+| `[Context]` | Optional: 300-person tech and claims centre; open to build-operate-transfer |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my centre-partner analyst. Use Draup for Talent for every fact.
@@ -110,15 +110,8 @@ Draft an RFI question list for the top 3 firms covering build-operate-transfer t
 - [Vet a staffing, RPO or IT vendor](../../prompts/16-contingent-and-vendors/due-diligence.md): A one-page due-diligence scorecard on one vendor: scale and key clients, clients in your industry, delivery hubs and workloads, its own workforce stability and employer brand, conflicts with your competitors and recent risk news, each rated Green, Amber or Red.
 - [Can a vendor staff this role?](../../prompts/16-contingent-and-vendors/bench-check.md): A comparison of up to 3 vendors on one role: how many of their tracked people hold that title and where, whether they are hiring for it now, and how big the local talent pool is, so you can test a vendor's staffing claims before signing.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`extract_entities`, `get_ecosystem_employers_data`, `get_vertical_outsourcing_details`, `talent_demand_top_companies_v3`, `customers_deals_v3`
-
-Status: **tested live**. Prompt id: `location-build-partners`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Location and GCC strategy](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Location and GCC strategy](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

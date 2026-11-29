@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Benefits rivals advertise for a role
 
@@ -17,12 +17,12 @@
 | `[Role]` | Data Analyst |
 | `[Place]` | Chicago |
 | `[Competitors]` | JPMorgan Chase, Capital One |
-| `[Our benefits (optional)]` | health, 401(k) match, hybrid, tuition support |
+| `[Our benefits]` | Optional: health, 401(k) match, hybrid, tuition support |
 | `[Our company (optional; adds the brand step)]` | contosoretail.com · agency: your client's website |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my rewards and brand analyst. Use Draup for Talent for every fact.
@@ -35,7 +35,7 @@ INPUTS (edit these)
 - Our company (optional; adds the brand step): [website, e.g. contosoretail.com; agency: the client's]
 
 STEPS
-1. Resolve role, place and companies (website if ambiguous); if a company match is another organisation, a subsidiary or fuzzy, retry by name, show both, ask me.
+1. Resolve role, place and companies (website if ambiguous); if a company match is another organisation, a subsidiary or a loose name match, retry by name, show both, ask me.
 2. Market: top 10 benefits in the role's postings in Place (postings mentioning each).
 3. Each competitor: benefits in its postings for the role (all locations by default). Empty list: check its posting count; postings but no benefits = "names no benefits in its postings", not "offers none". Band each benefit against that competitor's most-named one (editable defaults): 80%+ standard, 20–79% frequent, under 20% targeted.
 4. Clean: names only; merge near-duplicates; flag benefits that don't fit the country or role.
@@ -119,15 +119,8 @@ Run "Is our posted pay range competitive?" so the job ad gets the pay side right
 - [Turn brand strengths into recruiting messages](../../prompts/10-employer-brand/messaging.md): Three recruitment message pillars built from what your employees rate highly, each with its evidence, a headline and draft copy for your channel, plus the claims to avoid and the benefits candidates in that market already see everywhere.
 - [Brand problem or pay problem?](../../prompts/10-employer-brand/pay-or-brand.md): For one role and the rival you lose people to in one metro, a clear call on whether the gap looks like pay (Draup base pay by employer against the market) or brand (themes where the rival's employees rate it higher), so you know whether to fund a pay review or a brand campaign.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_account_id`, `talent_demand_top_benefits`, `talent_demand_visualize_verticals_v3`, `Account_Candidate_Attraction`
-
-Status: **tested live**. Prompt id: `pay-benefits-advertised`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Pay benchmarks](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Pay benchmarks](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

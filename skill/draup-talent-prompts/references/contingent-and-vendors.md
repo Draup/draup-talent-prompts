@@ -23,7 +23,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "consolidating IT vendors next year"]
 
 STEPS
-1. Find the company by website and confirm it is the parent, not a subsidiary, captive centre or AI-suggested look-alike; if there is no match or a wrong one, retry once by name, show both and ask me. Resolve the delivery city to Draup's location name.
+1. Find the company by website and confirm it is the parent, not a subsidiary, captive centre or similar-sounding company Draup suggests; if there is no match or a wrong one, retry once by name, show both and ask me. Resolve the delivery city to Draup's location name.
 2. Pull the company's total active vendor engagements from its directory profile.
 3. Pull the workloads it outsources most (Draup ranks them but gives no counts) and keep the top 4. If I gave a function focus, map it to up to 4 Draup workloads instead (no look-alikes) and say which (e.g. HR and recruiting = Talent Acquisition, Payroll, Compensation & Benefits).
 4. Pull the vendor list ranked by engagements, largest first, top 15 (sort yourself if rows come back alphabetical): vendor, engagements, workloads, delivery locations, tier, and the total vendor count.
@@ -80,7 +80,7 @@ Map [Company]'s outside vendors from Draup: top 10 by active engagements with ty
 
 - **id:** `vendors-staffing-suppliers`
 - **What you get:** The staffing, recruitment and RPO firms one company works with across all its outsourced work, with name variants merged, engagements, tiers, delivery cities, each firm's share and how the list compares with your own supplier list.
-- **Use it when:** When you review your contingent-labour supplier base, benchmark a peer's, or (for agencies) see who already supplies a target. Use "Which vendors a company uses" for every vendor type including IT-services firms, "Vet a staffing, RPO or IT vendor" to check one firm in depth, "How much hiring runs through agencies" for agencies active in a job market rather than at one company, and "How much contract labour a company uses" for evidence of contract hiring in its postings.
+- **Use it when:** You review your contingent-labour supplier base, benchmark a peer's, or (for agencies) see who already supplies a target. Use "Which vendors a company uses" for every vendor type including IT-services firms, "Vet a staffing, RPO or IT vendor" to check one firm in depth, "How much hiring runs through agencies" for agencies active in a job market rather than at one company, and "How much contract labour a company uses" for evidence of contract hiring in its postings.
 - **Best for:** Workforce Planner & People Analytics, Talent Acquisition Leader, CHRO & HR Leadership
 - **Time:** 4–6 min
 - **Inputs:** Company (e.g. jpmorganchase.com); Our supplier list (optional) (e.g. Randstad, Kforce, Insight Global); Delivery city (optional) (e.g. Hyderabad); Our firm (optional, agencies) (e.g. Tailspin Talent Partners); Context (optional) (e.g. moving contractors to a managed-service provider next year)
@@ -98,7 +98,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "moving contractors to a managed-service provider next year"]
 
 STEPS
-1. Find the company by website and check it is the company I meant (no match, a different organisation, a subsidiary or an AI-suggested look-alike: retry once by name, show both and ask me). Resolve the delivery city to Draup's location name.
+1. Find the company by website and check it is the company I meant (no match, a different organisation, a subsidiary or a similar-sounding company Draup suggests: retry once by name, show both and ask me). Resolve the delivery city to Draup's location name.
 2. Pull the company's total active vendor engagements from its directory profile.
 3. Recruiting vendors: pull its vendors in Talent Acquisition ranked by engagement count, largest first (up to 25; if rows come back alphabetical, sort them yourself), plus the total vendor count.
 4. Largest vendors overall: pull its whole vendor list ranked by engagements, top 25.
@@ -156,7 +156,7 @@ List the staffing, recruitment and RPO firms [Company] uses from Draup: top 10 b
 
 - **id:** `vendors-peer-benchmark`
 - **What you get:** A side-by-side benchmark of up to 4 companies: how heavily each relies on outside vendors, which vendors they share, and how each sources one chosen workload (consolidated, core plus tail, mixed or fragmented).
-- **Use it when:** When you need evidence for a vendor strategy, an RPO or MSP decision, or a board question such as "do our peers outsource recruiting?". Use "Which vendors a company uses" for the full picture of one company, "Outsourcing landscape in an industry" for the whole industry rather than named peers, and "Shortlist vendors for an RFP" when you need names to invite rather than a benchmark.
+- **Use it when:** You need evidence for a vendor strategy, an RPO or MSP decision, or a board question such as "do our peers outsource recruiting?". Use "Which vendors a company uses" for the full picture of one company, "Outsourcing landscape in an industry" for the whole industry rather than named peers, and "Shortlist vendors for an RFP" when you need names to invite rather than a benchmark.
 - **Best for:** Workforce Planner & People Analytics, CHRO & HR Leadership, Talent Acquisition Leader
 - **Time:** 4–6 min
 - **Inputs:** Our company (optional) (e.g. northwindhealth.com); Peers (e.g. pfizer.com, merck.com, astrazeneca.com); Workload to compare (e.g. Talent Acquisition); Context (optional) (e.g. moving to a single RPO partner?)
@@ -173,7 +173,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "moving to a single RPO partner?"]
 
 STEPS
-1. Find each company by website and confirm it is the parent, not a subsidiary or AI-suggested look-alike (no match or a wrong one: retry once by name, show both and ask me). Cap the first pass at 4 companies. Map the workload to Draup's exact name, no look-alikes (e.g. "recruiting" = Talent Acquisition); say which names you used.
+1. Find each company by website and confirm it is the parent, not a subsidiary or similar-sounding company Draup suggests (no match or a wrong one: retry once by name, show both and ask me). Cap the first pass at 4 companies. Map the workload to Draup's exact name, no look-alikes (e.g. "recruiting" = Talent Acquisition); say which names you used.
 2. Pull all companies' directory profiles in one lookup: reported headcount, active vendor engagements and the top 10 vendor partners for each. Work out engagements per 1,000 reported employees.
 3. Shared vendors: every vendor in the top-10 lists of 2 or more companies, with the companies it serves.
 4. For each company, pull its vendors in the workload ranked by engagements, largest first (up to 25; if alphabetical, sort yourself), merging name variants of one vendor: total vendor count, engagements summed (say if only the top 25), top vendor share, top 3 share, Strategic Partners, and vendors with only 1–2 engagements.
@@ -229,7 +229,7 @@ Benchmark vendor use for [Our company] and [Peers]: active vendor engagements pe
 
 - **id:** `vendors-dependency-risk`
 - **What you get:** A concentration-risk view of one outsourced workload at your company: how much rests on one vendor, that vendor's workforce trend and risk news, which other vendors already deliver the same work from the same city at peers, and an overall Red, Amber or Green rating.
-- **Use it when:** When a board, regulator or risk team asks about third-party concentration, before renewing a dominant vendor, or when a vendor shows signs of trouble. Use "Vet a staffing, RPO or IT vendor" for a full scorecard on one vendor, "Shortlist vendors for an RFP" to build a longlist from scratch, and "Which vendors a company uses" for the whole vendor map.
+- **Use it when:** A board, regulator or risk team asks about third-party concentration, before renewing a dominant vendor, or when a vendor shows signs of trouble. Use "Vet a staffing, RPO or IT vendor" for a full scorecard on one vendor, "Shortlist vendors for an RFP" to build a longlist from scratch, and "Which vendors a company uses" for the whole vendor map.
 - **Best for:** Workforce Planner & People Analytics, CHRO & HR Leadership, Talent Acquisition Leader
 - **Time:** 4–6 min
 - **Inputs:** Our company (e.g. northwindhealth.com); Workload (e.g. Software Testing); Delivery city (optional) (e.g. Hyderabad); Peers (e.g. pfizer.com, merck.com); Context (optional) (e.g. regulator asked about concentration risk)
@@ -247,7 +247,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "regulator asked about concentration risk"]
 
 STEPS
-1. Find our company and each peer by website and check each match is the company I meant (a different organisation, subsidiary or AI-suggested match: retry once by name, show both and ask me). Resolve the workload (no look-alikes) and the city; say which names you used.
+1. Find our company and each peer by website and check each match is the company I meant (a different organisation, subsidiary or suggested near match: retry once by name, show both and ask me). Resolve the workload (no look-alikes) and the city; say which names you used.
 2. Our dependency: pull our vendors in the workload (from the city, if given) ranked by engagements, largest first (up to 25), merging name variants: total vendor count, engagements summed, each vendor's share and tier. If the city returns nothing, say so and retry without it.
 3. Main vendor (largest share): its tracked-workforce growth and leavers as a share of tracked workforce, in the delivery city (else company-wide), over the 12 months ending about 3 months ago; then its news in the last 90 days: layoffs, mergers or unit sales, delivery-centre changes, leadership changes (by role only).
 4. Replacement options: for each peer, pull its vendors in the same workload from the same city (up to 10). List vendors we don't use ("new options") and vendors we use with a smaller share ("scale-up options").
@@ -302,7 +302,7 @@ Exit-risk check for [Workload] at [Our company] in [Delivery city]: each vendor'
 
 - **id:** `vendors-rfp-shortlist`
 - **What you get:** A longlist of up to 10 vendors that already deliver one workload from one city to companies in your industry, rated by how proven they are, with the 4 strongest profiled and a question for each to put in the RFP.
-- **Use it when:** When you are about to run an RFP or RFI for outsourced work or a staffed team and need names to invite. Use "Vet a staffing, RPO or IT vendor" once you have a shortlist and want to check one vendor in depth, and "Vendor dependency and exit risk" when you are looking for alternatives to a vendor you already rely on.
+- **Use it when:** You are about to run an RFP or RFI for outsourced work or a staffed team and need names to invite. Use "Vet a staffing, RPO or IT vendor" once you have a shortlist and want to check one vendor in depth, and "Vendor dependency and exit risk" when you are looking for alternatives to a vendor you already rely on.
 - **Best for:** Workforce Planner & People Analytics, Talent Acquisition Leader, Location Strategy & GCC
 - **Time:** 4–6 min
 - **Inputs:** Workload (e.g. Software Testing); Delivery city (e.g. Hyderabad); Our industry (e.g. Banking & Financial Services); Peers (optional) (e.g. bankofamerica.com, jpmorganchase.com, wellsfargo.com); Vendors to leave out (optional) (e.g. our current supplier); Context (optional) (e.g. RFP for a 40-person testing team, decision in Q2)
@@ -321,7 +321,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "RFP for a 40-person testing team, decision in Q2"]
 
 STEPS
-1. Resolve the workload (exact Draup workload, no look-alikes), the city and our industry; say which names you used. Find each peer by website and check the name returned is the company I meant (a different organisation, subsidiary or AI-suggested match: retry once by name, show both and ask me). If I gave no peers, take the 3 biggest outsourcers in our industry from Draup's industry list and say so.
+1. Resolve the workload (exact Draup workload, no look-alikes), the city and our industry; say which names you used. Find each peer by website and check the name returned is the company I meant (a different organisation, subsidiary or suggested near match: retry once by name, show both and ask me). If I gave no peers, take the 3 biggest outsourcers in our industry from Draup's industry list and say so.
 2. Industry vendors: pull our industry's most-engaged vendors (top 50 with active engagement counts).
 3. Peer evidence: for each peer, pull its vendors in the workload that deliver from the city, ranked by engagements, largest first (up to 10; sort yourself if needed): vendor, engagements, tier. If a peer shows none, say so and retry once without the city, marking those rows "other locations".
 4. Longlist: every vendor from step 3, topped up from the step 2 list (IT-services or staffing firms only) if fewer than 8. Merge name variants; drop job boards, marketing agencies, the peers' own units and vendors I asked to leave out.
@@ -392,7 +392,7 @@ INPUTS (edit these)
 - Work we'd give them: [workload and place, e.g. Talent Acquisition from India]
 - Competitors (optional): [up to 2 websites, e.g. hsbc.com, standardchartered.com]
 - News window (optional): [default 180 days for vendor checks; up to 365]
-- Context (optional): [e.g. "renewal due next quarter"]
+- Context (optional): [e.g. "renewal decision due next quarter"]
 
 STEPS
 1. Find the vendor by website: the operating company, not its parent group or sister brand (if wrong, retry by name, show both and ask me). Resolve our industry, workload and place (no look-alikes).
@@ -455,7 +455,7 @@ Due diligence on [Vendor] from Draup: active clients and engagements, top client
 
 - **id:** `vendors-bench-check`
 - **What you get:** A comparison of up to 3 vendors on one role: how many of their tracked people hold that title and where, whether they are hiring for it now, and how big the local talent pool is, so you can test a vendor's staffing claims before signing.
-- **Use it when:** When vendors propose to staff a team (e.g. 25 data engineers in Chennai) and you want evidence of real bench depth. Use "Vet a staffing, RPO or IT vendor" for a full due-diligence scorecard, and "Contract or full-time for this role?" when you have not yet decided to use a vendor at all.
+- **Use it when:** Vendors propose to staff a team (e.g. 25 data engineers in Chennai) and you want evidence of real bench depth. Use "Vet a staffing, RPO or IT vendor" for a full due-diligence scorecard, and "Contract or full-time for this role?" when you have not yet decided to use a vendor at all.
 - **Best for:** Workforce Planner & People Analytics, Talent Acquisition Leader, Location Strategy & GCC
 - **Time:** 4–6 min
 - **Inputs:** Vendors (e.g. hexaware.com, ltimindtree.com, coforge.com); Role (e.g. Data Engineer); Delivery locations (e.g. Chennai, Pune); Headcount needed (e.g. 25); Context (optional) (e.g. start within 8 weeks)
@@ -473,7 +473,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "start within 8 weeks"]
 
 STEPS
-1. Find each vendor by website and use Draup's exact company name (a rebranded firm may sit under its new legal name); a wrong or fuzzy match: retry once by name, show both and ask me. Resolve the role (say if only an AI-suggested match) and each city to Draup's names; say which you used.
+1. Find each vendor by website and use Draup's exact company name (a rebranded firm may sit under its new legal name); a wrong or loose name match: retry once by name, show both and ask me. Resolve the role (say if only a suggested near match) and each city to Draup's names; say which you used.
 2. Bench: for each vendor, count Draup-tracked people whose current title contains the role name, by location: top 8 locations plus the count in my delivery locations. If a vendor returns nothing, retry once with the commonest alternative title and say so.
 3. Hiring now: pull postings for the role from all vendors in one lookup (last 12 months), then again limited to my delivery locations. Merge a vendor's name variants into it.
 4. Market context: for each delivery location, pull Draup's talent size for the role.
@@ -529,7 +529,7 @@ Compare [Vendors] on [Role] for [Headcount needed] people in [Delivery locations
 
 - **id:** `vendors-bill-rate-check`
 - **What you get:** A check of up to 4 contractor bill rates against Draup's market base pay for the same roles in one location: the bill-to-pay ratio for each, a Lean, Mid or High band, and which rates to challenge or raise.
-- **Use it when:** When you review a staffing supplier's rate card, approve an out-of-band rate, or (for agencies) price a new role. Use "Pay range for one role and city" for a full pay benchmark for one role, and "Contract or full-time for this role?" when the question is whether to use contractors at all.
+- **Use it when:** You review a staffing supplier's rate card, approve an out-of-band rate, or (for agencies) price a new role. Use "Pay range for one role and city" for a full pay benchmark for one role, and "Contract or full-time for this role?" when the question is whether to use contractors at all.
 - **Best for:** Workforce Planner & People Analytics, Total Rewards & Compensation, Talent Acquisition Leader
 - **Time:** 2–4 min
 - **Inputs:** Roles and bill rates (e.g. Java Developer USD 95/hour; Business Analyst USD 78/hour); Location (e.g. Charlotte); Hours per year (optional) (e.g. 2,080); Context (optional) (e.g. renewing our IT staffing rate card in January)
@@ -546,7 +546,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "renewing our IT staffing rate card in January"]
 
 STEPS
-1. Resolve each role to Draup's role name (if a title isn't a Draup role, use the nearest role and say so; say if a match is only AI-suggested) and the location to Draup's location name.
+1. Resolve each role to Draup's role name (if a title isn't a Draup role, use the nearest role and say so; say if a match is only a suggested near match) and the location to Draup's location name.
 2. Pull base pay for all roles in the location in one lookup: median, 10th and 90th percentiles, currency, Draup's exchange rate, confidence, number of salaries and date updated.
 3. Turn each bill rate into an annual figure: hourly × hours per year, daily × days, monthly × 12. If the bill currency differs from the pay currency, convert with Draup's exchange rate and say so.
 4. Bill-to-pay ratio = annual bill ÷ median base pay. Also work out annual bill ÷ 90th-percentile base pay.
@@ -599,7 +599,7 @@ Compare these bill rates with Draup's market base pay in [Location]: [Roles and 
 
 - **id:** `vendors-industry-landscape`
 - **What you get:** What an industry outsources most, which vendors deliver it (grouped by type, including the leading staffing and RPO firms), which companies outsource most, and who handles one workload you care about at the biggest outsourcers.
-- **Use it when:** When you set a sourcing strategy, prepare a CHRO or board view on how the industry staffs work, or (for agencies) size a vertical. Use "Compare how peers use vendors" for named peers side by side, "Which vendors a company uses" for one company in depth, and "Shortlist vendors for an RFP" to turn the industry's vendors into a longlist for one workload and city.
+- **Use it when:** You set a sourcing strategy, prepare a CHRO or board view on how the industry staffs work, or (for agencies) size a vertical. Use "Compare how peers use vendors" for named peers side by side, "Which vendors a company uses" for one company in depth, and "Shortlist vendors for an RFP" to turn the industry's vendors into a longlist for one workload and city.
 - **Best for:** CHRO & HR Leadership, Workforce Planner & People Analytics, Talent Acquisition Leader
 - **Time:** 2–4 min
 - **Inputs:** Industry (e.g. Life Sciences); Workload focus (optional) (e.g. Talent Acquisition); Our company (optional) (e.g. northwindhealth.com); Context (optional) (e.g. board asked whether peers outsource recruiting)
@@ -671,11 +671,11 @@ Outsourcing landscape for [Industry] from Draup: top outsourced workloads by act
 ## Find clients for my staffing desk
 
 - **id:** `vendors-agency-prospects`
-- **What you get:** A ranked prospect list for a staffing or search desk: employers posting most for the roles you place in your territory, their demand growth, how hard the roles are to fill, and which rival agencies already supply them.
-- **Use it when:** When planning business development for a desk, entering a new territory or refreshing a target-account list. Use "How much hiring runs through agencies" to size rival agencies first, "Trigger events that create staffing demand" for prospects with fresh news, and "Client hiring brief for a staffing pitch" once you have picked one prospect.
+- **What you get:** A ranked prospect list for a staffing or search desk: employers posting most for the roles you place in your market, their demand growth, how hard the roles are to fill, and which rival agencies already supply them.
+- **Use it when:** Planning business development for a desk, entering a new market or refreshing a target-account list. Use "How much hiring runs through agencies" to size rival agencies first, "Trigger events that create staffing demand" for prospects with fresh news, and "Client hiring brief for a staffing pitch" once you have picked one prospect.
 - **Best for:** Talent Acquisition Leader, Recruiter & Sourcer, Staffing & RPO Firms
 - **Time:** 4–6 min
-- **Inputs:** Roles I place (e.g. Electrical Engineer, Controls Engineer); Territory (e.g. Dallas–Fort Worth); Our firm (optional) (e.g. Tailspin Talent Partners); Rival agencies (optional) (e.g. Actalent, Jobot); Context (optional) (e.g. we place contract and permanent engineers)
+- **Inputs:** Roles I place (e.g. Electrical Engineer, Controls Engineer); Market (e.g. Dallas–Fort Worth); Our firm (optional) (e.g. Tailspin Talent Partners); Rival agencies (optional) (e.g. Actalent, Jobot); Context (optional) (e.g. we place contract and permanent engineers)
 
 ### Detailed prompt
 
@@ -684,17 +684,17 @@ Act as my staffing-desk business-development analyst. Use Draup for Talent for e
 
 INPUTS (edit these)
 - Roles I place: [1–3 roles, e.g. Electrical Engineer, Controls Engineer]
-- Territory: [one metro or country, e.g. Dallas–Fort Worth]
+- Market: [one metro or country, e.g. Dallas–Fort Worth]
 - Our firm (optional): [e.g. Tailspin Talent Partners]
 - Rival agencies (optional): [e.g. Actalent, Jobot; default: top staffing firms posting for these roles]
 - Context (optional): [e.g. "we place contract and permanent engineers"]
 
 STEPS
-1. Resolve each role and the territory to Draup's names; say which you used.
-2. Difficulty: pull Draup's hiring-difficulty score for all roles in the territory in one lookup, with its band and top driver.
-3. Demand: pull the top 20 employers posting for the roles in the territory over the last 12 complete months, excluding job portals and Draup's "Recruitment & Staffing Services" sub-industry, then the same for the 12 months before. Merge legal-entity variants, drop leftover job boards and mark services firms and contract research organisations (they buy differently and may compete with agencies; rank them below equal-priority in-house employers).
-4. Rivals: if I named none, take the top 6 staffing firms posting for the same roles and territory (staffing sub-industry, minus marketplaces and our firm).
-5. Incumbents (if past about 12 lookups, check 2): for the top 3 prospects, find each in Draup and check its vendor list filtered to the rival names (one lookup each): rival, engagements, workloads, tier. If none, note its other Talent Acquisition vendors.
+1. Resolve each role and the market to Draup's names; say which you used.
+2. Difficulty: pull Draup's hiring-difficulty score for all roles in the market in one lookup, with its band and top driver.
+3. Demand: pull the top 20 employers posting for the roles in the market over the last 12 complete months, excluding job portals and Draup's "Recruitment & Staffing Services" sub-industry, then the same for the 12 months before. Merge legal-entity variants, drop leftover job boards and mark services firms and contract research organisations (they buy differently and may compete with agencies; rank them below equal-priority in-house employers).
+4. Rivals: if I named none, take the top 6 staffing firms posting for the same roles and market (staffing sub-industry, minus marketplaces and our firm).
+5. Incumbents (check 3 prospects; if you have already made about 12 lookups, check 2): for the top 3 prospects, find each in Draup and check its vendor list filtered to the rival names (one lookup each): rival, engagements, workloads, tier. If none, note its other Talent Acquisition vendors.
 
 OUTPUT
 - Bottom line: 2 sentences: the best 2–3 prospects and why now.
@@ -705,7 +705,7 @@ OUTPUT
 - Detail: prior-year list, rivals used, prospects 11–20.
 
 RULES (editable defaults)
-- Priority, checked in this order, first match wins: Hot = all three of 20+ postings (or 5%+ of the top-20 total), change of -5% or better, and High or Very High difficulty for the role it mostly posts (unknown with 2+ roles). Warm = two of the three. Watch = the rest. Missing data, including employers absent from the prior-year list, counts as not met (write "unknown").
+- Priority, checked in this order, first match wins: Hot = meets all three tests: 20+ postings (or 5%+ of the top-20 total); a change of −5% or better; and High or Very High difficulty for the role it posts most (with 2+ roles this test is "unknown"). Warm = two of the three. Watch = the rest. Missing data, including employers absent from the prior-year list, counts as not met (write "unknown").
 - A rival already supplying a prospect means it buys agency help: note "displace or add"; none seen: "possible greenfield: confirm they use agencies".
 - Show change only when the employer had 20 or more postings in at least one window; else "too few postings".
 - Drop any staffing firm that slipped through and say so.
@@ -725,7 +725,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-Prospect list for [Roles I place] in [Territory]: top 10 direct employers by postings with growth, Draup difficulty per role, and for the top 3 which of [Rival agencies] already supply them; rank Hot, Warm or Watch.
+Prospect list for [Roles I place] in [Market]: top 10 direct employers by postings with growth, Draup difficulty per role, and for the top 3 which of [Rival agencies] already supply them; rank Hot, Warm or Watch.
 ```
 
 ### Follow-ups
@@ -739,14 +739,14 @@ Prospect list for [Roles I place] in [Territory]: top 10 direct employers by pos
 
 - Rival agencies already supplying a prospect are often a better sign than a blank: the company has budget and process for agency hiring.
 - Use Draup's role names for the roles you place; postings with many title variants are grouped under one role, so you don't need to list every title.
-- Run it for one territory at a time; difficulty scores and rival activity change a lot from city to city.
+- Run it for one market at a time; difficulty scores and rival activity change a lot from city to city.
 - Run one role at a time when you want Hot ratings: with several roles, an employer's difficulty can't be tied to one role and shows as unknown.
 
 ## Recruiting vendors across my target accounts
 
 - **id:** `vendors-target-benches`
 - **What you get:** For up to 5 target companies, who holds their recruiting work today: recruiting-vendor counts, the largest vendor and its share, any RPO-scale incumbent, whether your firm or named rivals appear, and a Consolidation, In-house, Incumbent or Mixed label, ranked as a pitch list.
-- **Use it when:** When you have a named account list and want to know where the recruiting bench is open before you plan outreach. Use "Which prospect to pitch first" to rank 2–3 prospects on hiring demand and why-now news, "Client hiring brief for a staffing pitch" for a full evidence pack on one target, and "Staffing suppliers a company uses" for one company's whole staffing supplier base across all work.
+- **Use it when:** You have a named account list and want to know where the recruiting bench is open before you plan outreach. Use "Which prospect to pitch first" to rank 2–3 prospects on hiring demand and why-now news, "Client hiring brief for a staffing pitch" for a full evidence pack on one target, and "Staffing suppliers a company uses" for one company's whole staffing supplier base across all work.
 - **Best for:** Talent Acquisition Leader, Recruiter & Sourcer, CHRO & HR Leadership, Staffing & RPO Firms
 - **Time:** 4–6 min
 - **Inputs:** Target companies (e.g. amgen.com, gilead.com, biogen.com); Our firm (optional) (e.g. Tailspin Talent Partners); Rivals to watch (optional) (e.g. Cielo, Alexander Mann Solutions); Context (optional) (e.g. we sell project RPO for clinical and manufacturing hiring)
@@ -763,7 +763,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "we sell project RPO for clinical and manufacturing hiring"]
 
 STEPS (first pass: 5 companies, about 10 lookups; then offer more)
-1. Find each company by website and check it is the parent I meant, not a subsidiary or AI-suggested look-alike (if wrong, retry once by name, show both and ask me).
+1. Find each company by website and check it is the parent I meant, not a subsidiary or similar-sounding company Draup suggests (if wrong, retry once by name, show both and ask me).
 2. For each company, pull its vendors with active Talent Acquisition engagements, largest first (up to 25; if rows come back alphabetical, sort them yourself), plus the total vendor count. One lookup per company.
 3. Type each vendor from its name (inferred): RPO, recruitment or staffing firm (the "recruiting vendors" below), IT services, consulting, marketing agency, or not a vendor (own units, job boards); list non-recruiting types in Detail.
 4. For each company, from its recruiting vendors: count; engagements summed; the largest vendor with engagements, share and tier; how many have only 1–2 engagements; any RPO-scale partner (tiered Strategic Partner or 10+ engagements); any RPO provider below that scale; any recently formed partnership Draup flags.
@@ -797,7 +797,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-For [Target companies] (up to 5), from Draup's recruiting-vendor data: vendor count, largest vendor and share, RPO-scale incumbent, whether [Our firm] or [Rivals] appear, and a Consolidation, In-house, Incumbent or Mixed label; rank as a pitch list.
+For [Target companies] (up to 5), from Draup's recruiting-vendor data: vendor count, largest vendor and share, RPO-scale incumbent, whether [Our firm] or [Rivals to watch] appear, and a Consolidation, In-house, Incumbent or Mixed label; rank as a pitch list.
 ```
 
 ### Follow-ups
@@ -817,7 +817,7 @@ For [Target companies] (up to 5), from Draup's recruiting-vendor data: vendor co
 
 - **id:** `vendors-rival-clients`
 - **What you get:** A displacement list built from one rival staffing or RPO firm: its client base and engagements, the companies in your industry that use it, how deep it sits at the top 4 (engagements, workloads, tier) and the opening at each.
-- **Use it when:** When you plan a competitive campaign against one rival agency or RPO, or want to know where a rival is strong before a pitch. Use "How much hiring runs through agencies" to see which rival agencies post most in a job market, "Vet a staffing, RPO or IT vendor" for an employer's due-diligence view of one vendor, and "Recruiting vendors across my target accounts" to start from your own account list instead of the rival's.
+- **Use it when:** You plan a competitive campaign against one rival agency or RPO, or want to know where a rival is strong before a pitch. Use "How much hiring runs through agencies" to see which rival agencies post most in a job market, "Vet a staffing, RPO or IT vendor" for an employer's due-diligence view of one vendor, and "Recruiting vendors across my target accounts" to start from your own account list instead of the rival's.
 - **Best for:** Talent Acquisition Leader, Recruiter & Sourcer, CHRO & HR Leadership, Staffing & RPO Firms
 - **Time:** 2–4 min
 - **Inputs:** Rival firm (e.g. cielotalent.com); Our industry focus (e.g. Life Sciences); Our firm (optional) (e.g. Tailspin Talent Partners); Context (optional) (e.g. planning a displacement campaign next quarter)
@@ -905,7 +905,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "we sell temporary lab and quality staff"]
 
 STEPS (about 8 lookups; 9 with a peer)
-1. Find the company (and peer) by website and check each is the company I meant (wrong or AI-suggested match: retry once by name, show both and ask me).
+1. Find the company (and peer) by website and check each is the company I meant (wrong or suggested near match: retry once by name, show both and ask me).
 2. Work types: split its job postings for the last 12 months into full-time, contract, temporary, part-time, intern, freelance and unstated. If I gave a peer, do the same for the peer.
 3. Contract titles: its top 10 posting titles tagged contract or temporary (one lookup). Say whether they read like contract work or like permanent roles mis-tagged.
 4. Temp-titled roles: its top 10 posting titles containing "temp", "temporary", "interim", "fixed term" or "seasonal" (one lookup). Drop titles where the word describes the job's subject (e.g. contract strategy, contractor safety) and merge level variants.
@@ -941,7 +941,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-How much contract labour does [Company] use? From Draup: postings by work type (last 12 months), contract-tagged and temp-titled roles, active vendor engagements and top contingent providers, recruiting vendors, and a verdict against [Peer].
+How much contract labour does [Company] use? From Draup: postings by work type (last 12 months), contract-tagged and temp-titled roles, active vendor engagements and top contingent providers, recruiting vendors, and a verdict against [Peer for comparison].
 ```
 
 ### Follow-ups
@@ -961,7 +961,7 @@ How much contract labour does [Company] use? From Draup: postings by work type (
 
 - **id:** `vendors-agency-or-direct`
 - **What you get:** A Direct, Agency or Retained call for up to 3 open reqs in one place, each backed by Draup's 0–10 difficulty score, talent pool, the share of postings placed by staffing firms and market base pay, with the fee cost at your own fee rate.
-- **Use it when:** When a hiring manager asks for an agency, at quarterly agency-budget planning, or when a req has stalled. Use "How much hiring runs through agencies" to compare agency share across several roles or markets without a call per req, "Contract or full-time for this role?" when the question is contract versus permanent, and "Price a hard-to-fill search" if you are the agency setting terms with a client.
+- **Use it when:** A hiring manager asks for an agency, at quarterly agency-budget planning, or when a req has stalled. Use "How much hiring runs through agencies" to compare agency share across several roles or markets without a call per req, "Contract or full-time for this role?" when the question is contract versus permanent, and "Price a hard-to-fill search" if you are the agency setting terms with a client.
 - **Best for:** Talent Acquisition Leader, Workforce Planner & People Analytics
 - **Time:** 4–6 min
 - **Inputs:** Reqs (e.g. Site Reliability Engineer, senior individual contributor, 2 openings; Payroll Analyst, individual contributor, 1; Director of Engineering, director, 1); Place (e.g. Atlanta); Agency fee (e.g. 20% of first-year base); Retained fee (optional) (e.g. 30%); Days open (optional) (e.g. Site Reliability Engineer 75 days); Context (optional) (e.g. agency budget cut next year)
@@ -1039,7 +1039,7 @@ Direct, Agency or Retained for each of [Reqs] in [Place]? Use Draup's 0–10 dif
 - **id:** `vendors-rate-card`
 - **What you get:** A bid-ready contract rate card for up to 10 roles in one place: Draup's market base pay turned into a pay basis per hour or day, floor, target and ceiling bill rates at your multipliers, optional rates by experience level, and a flag on every role whose pay data is too thin to price.
 - **Use it when:** You're a staffing, RPO or managed-service firm pricing a multi-role bid, or an employer building a should-cost card before a supplier renewal. Use "Contract rates for a role" to see where posted contract rates sit for one role, "Quote a placement fee from market pay" for permanent placements, and "Bill rate versus market pay" to test rates you already have.
-- **Best for:** Recruiter & Sourcer, Talent Acquisition Leader, Total Rewards & Compensation
+- **Best for:** Recruiter & Sourcer, Talent Acquisition Leader, Total Rewards & Compensation, Staffing & RPO Firms
 - **Time:** 2–4 min
 - **Inputs:** Roles (e.g. Business Analyst, Java Developer, Data Engineer, DevOps Engineer, Scrum Master, Cloud Architect); Place (e.g. Toronto); Rate unit and hours (e.g. hourly at 1,950 hours a year); Levels (optional) (e.g. Junior 0–2 years, Mid (all experience), Senior 7–12 years); Multipliers (optional) (e.g. 1.3 / 1.55 / 1.8); Bid currency (optional) (e.g. USD); Context (optional) (e.g. bank renewal, about 40 contractors)
 
@@ -1058,7 +1058,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "bank renewal, about 40 contractors"]
 
 STEPS
-1. Resolve each role and the place to Draup's exact names. Not a Draup role: use the nearest role and say so; flag AI-suggested matches. Over 10: price 10, offer more.
+1. Resolve each role and the place to Draup's exact names. Not a Draup role: use the nearest role and say so; flag suggested near matches. Over 10: price 10, offer more.
 2. One lookup for all roles in the place: median, 10th and 90th percentiles, confidence, salaries counted, exchange rate, date updated.
 3. If I gave Levels: one lookup per band, all roles together, for Draup's modelled median (an all-experience band uses step 2). First match wins: role missing = "no level figure" (blank cell; price at Mid); junior figure at, within 1% of, or below the 10th = "floored", use the 10th; senior figure below the all-experience median = "flat", use that median; senior figure above the all-experience 90th, or experience coverage a quarter or less = keep, mark "check".
 4. Pay basis = annual base ÷ billable hours (or days), labelled "employee base per hour", never "contractor pay rate".
@@ -1093,7 +1093,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-Contract rate card for up to 10 [Roles] in [Place]: Draup's market base pay per [hour or day], floor, target and ceiling bill rates at [Multipliers], rates by [Levels] if given, thin-data roles flagged. Base pay only.
+Contract rate card for up to 10 [Roles] in [Place]: Draup's market base pay per [Rate unit and hours], floor, target and ceiling bill rates at [Multipliers], rates by [Levels] if given, thin-data roles flagged. Base pay only.
 ```
 
 ### Follow-ups
@@ -1117,7 +1117,7 @@ Contract rate card for up to 10 [Roles] in [Place]: Draup's market base pay per 
 - **Use it when:** Before a supplier rationalisation, a managed-service renewal or a preferred-supplier list refresh, when you already know which firms you use. Use "Staffing suppliers a company uses" to discover a company's staffing firms from scratch, "Vet a staffing, RPO or IT vendor" to check one firm in depth, and "How much hiring runs through agencies" for the agency share of a job market rather than supplier calls.
 - **Best for:** Workforce Planner & People Analytics, Talent Acquisition Leader, CHRO & HR Leadership
 - **Time:** 6–10 min
-- **Inputs:** Our company (e.g. northwindhealth.com); Our suppliers (e.g. Randstad, Kforce, Insight Global, Robert Half, TEKsystems); Peers (e.g. pnc.com, usbank.com); Main role–market pairs (e.g. Business Analyst in Pittsburgh; Registered Nurse in Houston); Context (optional) (e.g. cutting from 8 suppliers to 4 at the managed-service renewal)
+- **Inputs:** Our company (e.g. woodgrovebank.com); Our suppliers (e.g. Randstad, Kforce, Insight Global, Robert Half, TEKsystems); Peers (e.g. pnc.com, usbank.com); Main role–market pairs (e.g. Business Analyst in Pittsburgh; Registered Nurse in Houston); Context (optional) (e.g. cutting from 8 suppliers to 4 at the managed-service renewal)
 
 ### Detailed prompt
 
@@ -1125,14 +1125,14 @@ Contract rate card for up to 10 [Roles] in [Place]: Draup's market base pay per 
 Act as my contingent-workforce analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Our company: [website, e.g. northwindhealth.com — skip if you ran the start-here prompt]
+- Our company: [website, e.g. woodgrovebank.com — skip if you ran the start-here prompt]
 - Our suppliers: [up to 8 staffing, recruitment or RPO firms we use, e.g. Randstad, Kforce, Insight Global, Robert Half, TEKsystems]
 - Peers: [2 company websites, e.g. pnc.com, usbank.com]
 - Main role–market pairs: [1–2 roles and markets where we use agencies most, e.g. Business Analyst in Pittsburgh; Registered Nurse in Houston]
-- Context (optional): [e.g. "cutting from 8 suppliers to 4"]
+- Context (optional): [e.g. "cutting from 8 suppliers to 4 at the managed-service renewal"]
 
 STEPS
-1. Find our company and each peer by website and check each match (a different organisation, subsidiary or AI-suggested look-alike: retry once by name, show both and ask me). Resolve each role and market (a metro or a full country name). First pass: 8 suppliers and 2 pairs (about 14 lookups); offer to continue.
+1. Find our company and each peer by website and check each match (a different organisation, subsidiary or similar-sounding company Draup suggests: retry once by name, show both and ask me). Resolve each role and market (a metro or a full country name). First pass: 8 suppliers and 2 pairs (about 14 lookups); offer to continue.
 2. Market footprint: all pairs together, Draup's "Recruitment & Staffing Services" sub-industry only, job portals excluded: top 20 firms by postings in the 12 most recent complete months, then the 12 months before (print both windows). Merge group brands.
 3. Exact supplier names: match each supplier to the names in step 2. For any not found, one company lookup by name: keep the staffing firm itself (not a look-alike or a client), use the name Draup returns, and include its separately listed brands.
 4. Footprint at each company: one lookup each for our company and each peer, limited to those exact names, across all work: engagements, top 3 workloads, tier.
@@ -1202,10 +1202,10 @@ INPUTS (edit these)
 - Delivery city (optional): [e.g. Hyderabad; narrows the workforce check]
 - News window (optional): [default 90 days; up to 365]
 - Last sweep (optional): [paste last month's table to show only what changed]
-- Context (optional): [e.g. "monthly risk committee"]
+- Context (optional): [e.g. "monthly report to the third-party risk committee"]
 
 STEPS
-1. Find each supplier by website or name: the operating firm, not its parent group, a sister brand or a client. Flag AI-suggested matches and ask me if unsure. Find our company the same way and resolve the city.
+1. Find each supplier by website or name: the operating firm, not its parent group, a sister brand or a client. Flag suggested near matches and ask me if unsure. Find our company the same way and resolve the city.
 2. News, all suppliers in one lookup, in my window: a short, general question about workforce changes, layoffs, acquisitions and leadership, limited to these firms. Empty: retry once with a shorter question. If one firm fills over half of the 20 items, run once more without it.
 3. Keep only items where the supplier is the actor and sort them: layoffs or exit programmes; mergers, acquisitions or unit sales; leadership changes (by role only); delivery-centre openings or closures; client wins or losses that move work. Drop surveys, awards and the firm's own market reports, whatever their tag.
 4. Workforce trend per supplier: tracked-workforce change over the 12 months ending about 3 months ago, in the delivery city if given (else company-wide; say so).
@@ -1257,14 +1257,14 @@ Sweep [Suppliers] (up to 5) in Draup for the last [90] days: layoffs, mergers, l
 - A staffing firm's tracked workforce may include people on client assignments, so read its trend as direction, not precision.
 - Sweep your largest suppliers by spend first; five at a time keeps the news list from being crowded out by one big firm.
 
-## Scope an RPO deal for a prospect
+## Scope an RPO bid for a prospect
 
 - **id:** `vendors-rpo-scope`
 - **What you get:** An evidence-based scope for an RPO bid: the prospect's postings by function, monthly peaks, main hiring metros and hiring difficulty, turned into estimated hires, average and peak recruiter headcount and, if you give a price, a low, expected and high annual value.
-- **Use it when:** When a prospect invites an RPO proposal or you are sizing a full or project RPO pitch before pricing it. Use "Client hiring brief for a staffing pitch" first to judge fit, incumbents and the pitch angle, "When a client's hiring peaks" for a 24-month calendar of a few roles, and "Recruiter capacity for our hiring plan" when the client has given you its own hiring plan.
+- **Use it when:** A prospect invites an RPO proposal or you are sizing a full or project RPO pitch before pricing it. Use "Client hiring brief for a staffing pitch" first to judge fit, incumbents and the pitch angle, "When a client's hiring peaks" for a 24-month calendar of a few roles, and "Recruiter capacity for our hiring plan" when the client has given you its own hiring plan.
 - **Best for:** Talent Acquisition Leader, Workforce Planner & People Analytics, Staffing & RPO Firms
 - **Time:** 4–6 min
-- **Inputs:** Prospect (e.g. novanthealth.org); Scope (e.g. full RPO, or project RPO for Healthcare Operations and IT); Territory (optional) (e.g. United States of America); Hires per posting (e.g. 0.8 (editable default)); Hires per recruiter per year (e.g. Low 150, Moderate 100, High 70, Very High 40); Pricing model (optional) (e.g. USD 4,000 per hire); Context (optional) (e.g. RFP due in 3 weeks)
+- **Inputs:** Prospect (e.g. novanthealth.org); Scope (e.g. full RPO, or project RPO for Healthcare Operations and IT); Market (optional) (e.g. United States of America); Hires per posting (e.g. 0.8 (editable default)); Hires per recruiter per year (e.g. Low 150, Moderate 100, High 70, Very High 40); Pricing model (optional) (e.g. USD 4,000 per hire); Context (optional) (e.g. RFP due in 3 weeks)
 
 ### Detailed prompt
 
@@ -1274,19 +1274,19 @@ Act as my RPO solutions analyst. Use Draup for Talent for every fact.
 INPUTS (edit these)
 - Prospect: [website, e.g. novanthealth.org]
 - Scope: [full RPO (all hiring) or project RPO for named functions, e.g. "Healthcare Operations and IT"]
-- Territory (optional): [a country or metro, e.g. United States of America; default all; states are not supported]
+- Market (optional): [a country or metro, e.g. United States of America; default all; states are not supported]
 - Hires per posting: [default 0.8 (editable default), or your own ratio]
 - Hires per recruiter per year: [Low 150, Moderate 100, High 70, Very High 40 by difficulty band (editable defaults)]
 - Pricing model (optional): [e.g. "USD 4,000 per hire"]
 - Context (optional): [e.g. "RFP due in 3 weeks"]
 
 STEPS (about 12 lookups)
-1. Find the prospect by website. If it returns a subsidiary, another organisation or a fuzzy match, retry once by name, show both and ask me.
-2. Volume: postings, last 12 months, and metro count in my territory.
+1. Find the prospect by website. If it returns a subsidiary, another organisation or a loose name match, retry once by name, show both and ask me.
+2. Volume: postings, last 12 months, and metro count in my market.
 3. Monthly postings, the complete months Draup returns (usually 11) in date order (drop partial edge months): average, busiest and quietest month, peak-to-average ratio.
 4. Mix: postings by business function, top 6, with shares and monthly counts. Postings outside the top 6 (smaller functions or no tag) are one remainder; never spread them across functions. Project RPO: keep my named functions only.
 5. In the largest in-scope function, the 12 most-posted titles: merge grade variants (I, II, senior), map each to the nearest Draup role; say which had none.
-6. Where: the prospect's key locations, all functions, up to 80 rows; keep that function's rows in my territory and re-rank them by postings (the list sorts by site workforce, so busy New Site metros come last); top 5 with tags.
+6. Where: the prospect's key locations, all functions, up to 80 rows; keep that function's rows in my market and re-rank them by postings (the list sorts by site workforce, so busy metros with newly opened sites come last); top 5 with tags.
 7. Difficulty: in the top 2 metros, one lookup per metro for up to 5 mapped roles: score and band; no score = "unknown".
 8. Estimated hires per function = postings × Hires per posting.
 9. Recruiters per function = estimated hires ÷ the yearly throughput for the band of its most-posted mapped role in its top metro (no score: High, marked "assumed"). Peak recruiters = recruiters × peak-to-average ratio. Round up to the nearest 0.5.
@@ -1320,7 +1320,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-Scope an RPO bid for [prospect website], [full or project RPO]: postings by function, monthly peak, top metros and difficulty, turned into estimated hires and recruiters (average and peak) at [hires per posting], priced at [pricing model].
+Scope an RPO bid for [Prospect], [Scope]: postings by function, monthly peak, top metros and difficulty, turned into estimated hires and recruiters (average and peak) at [Hires per posting], priced at [Pricing model].
 ```
 
 ### Follow-ups
@@ -1345,7 +1345,7 @@ Scope an RPO bid for [prospect website], [full or project RPO]: postings by func
 - **Use it when:** Quarterly desk reviews, budget season, or when a rival seems to be moving into your market. Use "Clients of a rival staffing firm" for the rival's client base, "How much hiring runs through agencies" to rank every agency in one job market, and "Which roles should our desk specialise in?" to choose your own niche.
 - **Best for:** Talent Acquisition Leader, Recruiter & Sourcer, Staffing & RPO Firms
 - **Time:** 4–6 min
-- **Inputs:** Rival firm (e.g. roberthalf.com); Country (e.g. Canada); Metros to check (e.g. Toronto, Calgary, Vancouver); Our desks (optional) (e.g. finance and accounting, IT contract, nursing); Our firm (optional) (e.g. Tailspin Talent Partners)
+- **Inputs:** Rival firm (e.g. roberthalf.com); Country (e.g. Canada); Metros to check (e.g. Toronto, Calgary, Vancouver); Our desks (optional) (e.g. finance and accounting, IT contract, nursing); Our firm (optional) (e.g. Tailspin Talent Partners); Context (optional) (e.g. budget planning)
 
 ### Detailed prompt
 
@@ -1396,7 +1396,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-For rival agency [website] in [Country], compare postings (last 6 months vs a year earlier) by desk and in [3 metros], flag its own recruiter hiring, and mark Head-on or Opening against our [desks].
+For rival agency [Rival firm] in [Country], compare postings (last 6 months vs a year earlier) by desk and in [Metros to check], flag its own recruiter hiring, and mark Head-on or Opening against our [Our desks].
 ```
 
 ### Follow-ups

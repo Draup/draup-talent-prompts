@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Weekly talent sweep of my competitors
 
@@ -15,14 +15,14 @@
 | Placeholder | Example |
 |---|---|
 | `[Competitors]` | novartis.com, astrazeneca.com, sanofi.com, pfizer.com |
-| `[Mode (optional)]` | phone screen, hiring pace in United States of America, Sales & Marketing |
-| `[Window (optional)]` | last 14 days |
-| `[Our locations (optional)]` | Boston, Hyderabad, Barcelona |
-| `[Context (optional)]` | we are Northwind Health, competing for clinical research talent |
+| `[Mode]` | Optional: phone screen, hiring pace in United States of America, Sales & Marketing |
+| `[Window]` | Optional: last 14 days |
+| `[Our locations]` | Optional: Boston, Hyderabad, Barcelona |
+| `[Context]` | Optional: we are Northwind Health, competing for clinical research talent |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my talent-market intelligence analyst. Use Draup for Talent for every fact.
@@ -111,15 +111,8 @@ Turn this sweep into five bullets for our TA leadership email. Check your Draup 
 - [Which rivals are cutting, and who gains](../../prompts/05-talent-competitors/cutting-who-gains.md): One ranked list of up to 3 rivals by recruiting opportunity: job-cut or restructuring news from the last 90 days, where each rival's leavers have been going, your share and rank, and who is beating you to that talent.
 - [Where rivals are building sites](../../prompts/04-location-strategy/rival-footprints.md): For 2–3 named competitors: where their sites and capability centres are, which cities they're gaining people in, what they've announced in the last 12 months, and a Building / Scaling / Stable / Shrinking status per city set against your own cities.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `extract_entities`, `get_signal_news_v3`, `accounts_hiring_timeline_v3`
-
-Status: **tested live**. Prompt id: `signals-weekly-sweep`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Talent signals](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Talent signals](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

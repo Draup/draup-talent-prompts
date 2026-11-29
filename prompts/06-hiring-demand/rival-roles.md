@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Rival hiring for my roles
 
@@ -17,12 +17,12 @@
 | `[Rivals]` | target.com, homedepot.com, walmart.com |
 | `[Roles]` | Data Engineer, Data Analyst, Software Development Engineer |
 | `[Market]` | United States of America |
-| `[My company (optional)]` | Contoso Retail |
-| `[Context (optional)]` | our data team keeps losing finalists to big-box retailers |
+| `[My company]` | Optional: Contoso Retail |
+| `[Context]` | Optional: our data team keeps losing finalists to big-box retailers |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my competitive-hiring analyst. Use Draup for Talent for every fact.
@@ -35,7 +35,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "losing data finalists to retailers"]
 
 STEPS
-1. Resolve the roles, [Market] and each company. Find companies by website and check the name returned: if it is AI-suggested, a subsidiary or a different organisation, retry once by name, show both and ask me. Add a rival's separately listed tech or digital arm, reported inside the parent. First pass: 3 rivals × 3 roles (10–13 lookups); say what was left out.
+1. Resolve the roles, [Market] and each company. Find companies by website and check the name returned: if it is a suggested near match, a subsidiary or a different organisation, retry once by name, show both and ask me. Add a rival's separately listed tech or digital arm, reported inside the parent. First pass: 3 rivals × 3 roles (10–13 lookups); say what was left out.
 2. Per role: postings by employer for all rivals (and my company) together, filtered to that role and market, for the 12 most recent complete months and the 12 before (two lookups per role).
 3. Recent read, all my roles together: the same companies, last 3 complete months vs the same 3 a year earlier (two lookups).
 4. Label each rival × role cell, first match wins (editable defaults): Not posting = 0 in the latest 12 months; Thin = under 20 in both windows (counts only); New = under 5 before and 10+ now; Ramping = up 50%+ with 20+ now; Slowing = down 30%+; Steady = the rest.
@@ -115,15 +115,8 @@ Re-run next month with the same windows and list only the cells whose label chan
 - [Is a rival targeting our team?](../../prompts/05-talent-competitors/targeting-our-team.md): An early warning on one rival: its job postings for your key titles in your metros (last 3 months vs before, against yours), the job moves between you over the last two half-years, and an Act now / Watch / Low risk verdict.
 - [What a company is hiring for now](../../prompts/13-company-workforce/hiring-now.md): The roles a company is hiring for right now, cleaned and merged, with 12-month and last-3-month postings, a burst-or-steady pattern per role, the metros and sites behind them and the skills its ads ask for.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_account_id`, `talent_demand_top_companies_v3`
-
-Status: **tested live**. Prompt id: `demand-rival-roles`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Hiring demand](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Hiring demand](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

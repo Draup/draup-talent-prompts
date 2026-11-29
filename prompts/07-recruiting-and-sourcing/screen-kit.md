@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Phone-screen kit for one req
 
@@ -17,13 +17,13 @@
 | `[Role]` | Backend Engineer |
 | `[City]` | London |
 | `[Experience asked]` | 5–8 years |
-| `[Manager's must-haves (optional)]` | Kotlin, Apache Kafka, PostgreSQL |
-| `[Our range (optional)]` | GBP 75,000–90,000 annual base |
-| `[Context (optional)]` | a coordinator runs first screens |
+| `[Manager's must-haves]` | Optional: Kotlin, Apache Kafka, PostgreSQL |
+| `[Our range]` | Optional: GBP 75,000–90,000 annual base |
+| `[Context]` | Optional: a coordinator runs first screens |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my technical screening partner. Use Draup for Talent for every fact.
@@ -121,15 +121,8 @@ Write a short note to the hiring manager proposing the knock-out list and the on
 - [Draft a job description from postings](../../prompts/08-skills-and-roles/jd-draft.md): An editable job description grounded in what employers in your market post for the role, plus an evidence table showing how common each requirement is and the experience level the market typically asks for.
 - [Skills employers ask for in postings](../../prompts/06-hiring-demand/top-skills.md): The skills that appear most in postings for one role in one market, tiered into must-haves, common asks and differentiators by share of postings, with a junior-versus-senior comparison and a check of your hiring manager's wish-list.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `talent_demand_visualize_verticals_v3`, `talent_demand_visualize_core_skills_v3`, `get_core_skill_filter_options_v3`, `talent_demand_visualize_min_experience`, `talent_demand_visualize_job_title_v3`, `role_description_v3`, `get_base_pay_compare_roles_v3`
-
-Status: **tested live**. Prompt id: `sourcing-screen-kit`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Recruiting and sourcing](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Recruiting and sourcing](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

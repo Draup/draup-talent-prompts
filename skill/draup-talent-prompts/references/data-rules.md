@@ -11,7 +11,7 @@ Data rules (leave as is)
 - Talent size: a modelled estimate with its 95% range and projected supply growth (yearly average, next 3 years); filters shrink it and drop growth. Gender, seniority and employer splits are Draup-profile shares, never mixed with talent size.
 - Hiring difficulty: Draup's relative 0–10 score, higher = harder (Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+); one location at a time, with its drivers; within 0.3 is a tie.
 - Postings: last 12 months unless I give dates; drop job boards, flag staffing firms, merge duplicates, separate IT-services firms from direct employers; growth = two explicit 12-month windows; postings carry no pay.
-- Talent flow: job moves, not people, in the 12 months ending about 3 months ago (print the window); drop its own parent and subsidiaries; show coverage; no percentages under 30 moves.
+- Talent flow: job moves, not people, in the 12 months ending about 3 months ago (print the window); drop the company's own parent and subsidiaries; show coverage; no percentages under 30 moves.
 - Employer brand: Draup's 0–10 index with its review count, directional under about 300 reviews; scores only, never quote reviews.
 - Places: label figures city or country; they describe the place, not the talent pool. News: 90 days unless I say (max 365), company as actor, job cuts "as reported".
 - Company headcount: reported or Draup-tracked (say which); never compare them.

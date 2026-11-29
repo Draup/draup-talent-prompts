@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Rank our teams by attrition pressure
 
@@ -16,12 +16,13 @@
 |---|---|
 | `[Our company]` | fabrikam.com |
 | `[Teams]` | Platform engineering: Software Development Engineer; Data science: Data Scientist; Inside sales: Sales Development Representative |
-| `[Location (optional)]` | India |
-| `[Job families (optional)]` | Software Developers |
+| `[Location]` | Optional: India |
+| `[Job families]` | Optional: Software Developers |
+| `[Context]` | Optional: Q3 retention review |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my retention analyst. Use Draup for Talent for every fact.
@@ -113,15 +114,8 @@ Turn this into a one-page retention brief for the business-unit leadership team,
 - [Does brand explain losing people to rivals?](../../prompts/10-employer-brand/attrition-rival.md): Whether employer brand plausibly explains the people you lose to your top destination employers: the moves in and out, the themes where each destination outscores you, and the retention fix those themes point to.
 - [Quarterly talent review for my business unit](../../prompts/17-executive-briefings/bu-quarterly-review.md): A fixed-layout quarterly talent pack for one business unit: the function's hires, exits and net by quarter and year, where its leavers went, external difficulty and pay for its 3 critical roles, who else is hiring them, a status per section and three asks for the BU leader.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `extract_entities`, `search_talent_entities_v3`, `get_account_details_v3`, `get_talent_flow_job_family_suggestions`, `accounts_talent_flow_top_metrics_v3`, `accounts_talent_flow_insights_companies_v3`, `talent_demand_visualize_verticals_v3`, `talent_demand_top_companies_v3`
-
-Status: **tested live**. Prompt id: `rivals-team-attrition-pressure`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Talent competitors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Talent competitors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

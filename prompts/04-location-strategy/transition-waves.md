@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Which roles to move offshore first
 
@@ -18,11 +18,11 @@
 | `[Home country]` | United States of America |
 | `[Destination city]` | Hyderabad |
 | `[Roles and planned hires]` | Software Development Engineer 200, Data Analyst 80, Claims Associate 120, Actuarial Analyst 40 |
-| `[Context (optional)]` | claims leads must stay onshore for licensing |
+| `[Context]` | Optional: claims leads must stay onshore for licensing |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my centre-transition planner. Use Draup for Talent for every fact.
@@ -72,7 +72,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-For [roles and hires] moving from [home country] to [city], compare how often [industry] already hires each role offshore against its norm, check the city pool and pay saving, and assign Wave 1, 2, 3 or Hold.
+For [Roles and planned hires] moving from [Home country] to [Destination city], compare how often [Industry] already hires each role offshore against its norm, check the city pool and pay saving, and assign Wave 1, 2, 3 or Hold.
 ```
 
 </details>
@@ -94,7 +94,7 @@ Show which companies in our industry post the Wave 1 roles most in the destinati
 ```
 
 ```text
-Rerun with Poland as the destination so I can compare the wave plans.
+Rerun with Kraków as the destination city so I can compare the wave plans.
 ```
 
 ```text
@@ -115,15 +115,8 @@ Turn the wave plan into one slide for the steering committee. Check your Draup l
 - [Offshoring savings on base pay](../../prompts/03-pay-benchmarks/offshoring-savings.md): A base-pay savings case for moving or building a team of up to 5 roles in up to 3 destinations: per-head and team saving in USD, talent depth at each destination, data confidence and country inflation, plus what the case leaves out.
 - [Is a company moving work offshore?](../../prompts/13-company-workforce/offshore-shift.md): Whether a company's hiring is shifting from its home country to offshore countries: each country's share of hires and postings across two windows, changes in people tracked, dated centre-opening and job-cut news, and a verdict with what it means for you.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`extract_entities`, `search_talent_entities_v3`, `get_talent_demand_across_locations`, `get_talent_size_compare_roles_v3`, `get_base_pay_compare_roles_v3`
-
-Status: **tested live**. Prompt id: `location-transition-waves`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Location and GCC strategy](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Location and GCC strategy](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

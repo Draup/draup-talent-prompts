@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Pay brief for the remuneration committee
 
@@ -17,11 +17,11 @@
 | `[Critical roles]` | Actuarial Analyst, Underwriter, Cyber Security Analyst, Data Scientist, Claims Adjuster |
 | `[Locations]` | Toronto, Montreal |
 | `[Our pay]` | Actuarial Analyst, Toronto: CAD 78,000 range midpoint, 40 staff |
-| `[Context (optional)]` | market-adjustment budget is 1.5% of base payroll |
+| `[Context]` | Optional: market-adjustment budget is 1.5% of base payroll |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my total-rewards adviser writing a paper for the remuneration committee. Use Draup for Talent for every market fact.
@@ -29,7 +29,7 @@ Act as my total-rewards adviser writing a paper for the remuneration committee. 
 INPUTS (edit these)
 - Critical roles: [up to 5, e.g. Actuarial Analyst, Underwriter, Cyber Security Analyst, Data Scientist, Claims Adjuster]
 - Locations: [1–2 cities or countries, e.g. Toronto, Montreal]
-- Our pay: [per role and location: range midpoint or median base pay, and headcount, e.g. "Actuarial Analyst, Toronto: CAD 78,000 midpoint, 40 staff"]
+- Our pay: [per role and location: range midpoint or median base pay, and headcount, e.g. "Actuarial Analyst, Toronto: CAD 78,000 range midpoint, 40 staff"]
 - Context (optional): [e.g. "market-adjustment budget is 1.5% of base payroll"]
 
 STEPS
@@ -111,15 +111,8 @@ Draft the one-page committee paper text from this brief. Check your Draup licenc
 - [Audit our pay ranges against market](../../prompts/03-pay-benchmarks/range-audit.md): For up to 10 existing pay ranges, each midpoint as a percentage of Draup's market median (or the median for the level's years), lag, match or lead flags, range edges outside the market's 10th–90th, and the cost to bring lagging midpoints to market.
 - [Check staff pay against market](../../prompts/03-pay-benchmarks/staff-market-check.md): For up to 10 employees (code, role, city, years, base pay), each person's pay as a percentage of Draup's experience-band median, flagged below or above market, with hiring difficulty to rank retention fixes and the cost to fix.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_base_pay_compare_roles_v3`, `talent_dashboard_talent_hdi_analyze_roles`
-
-Status: **tested live**. Prompt id: `exec-remco-pay-brief`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Executive briefings](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Executive briefings](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

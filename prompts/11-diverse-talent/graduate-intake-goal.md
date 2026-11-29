@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Gender goal for our graduate intake
 
@@ -16,13 +16,13 @@
 |---|---|
 | `[Graduate role]` | Software Development Engineer |
 | `[Intake by city]` | Bengaluru 30; London 15; Austin 10 |
-| `[Graduate titles per city (optional)]` | India: associate software engineer, software engineer trainee; UK: graduate software engineer, junior software engineer |
-| `[Proposed goal (optional)]` | 40% of the intake are women |
-| `[Context (optional)]` | last year's intake was 28% women; Contoso Retail's graduate programme starts in September |
+| `[Graduate titles per city]` | Optional: India: associate software engineer, software engineer trainee; UK: graduate software engineer, junior software engineer |
+| `[Proposed goal]` | Optional: 40% of the intake are women |
+| `[Context]` | Optional: last year's intake was 28% women; Contoso Retail's graduate programme starts in September |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my early-careers planner with a DEI lens. Use Draup for Talent for every fact.
@@ -112,15 +112,8 @@ Run "Bootcamp and community routes into a role" for the weakest city to find non
 - [Split a graduate intake across cities](../../prompts/12-campus-and-early-careers/split-intake.md): A proposed split of a fixed graduate intake across 2–4 cities, built from graduates in the major, entry-level competition and a stretch check, with every adjustment shown.
 - [Build a target-school list across cities](../../prompts/12-campus-and-early-careers/target-school-list.md): One tiered list of anchor, core and opportunistic universities across 2–4 cities, built from graduates in the role's fields, where working juniors actually studied, and each school's gender diversity index.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`extract_entities`, `search_talent_entities_v3`, `role_description_v3`, `recruitment_visualize_gender`, `get_talent_size_breakup_gender`, `university_hiring_universities`
-
-Status: **tested live**. Prompt id: `diversity-graduate-intake-goal`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Diverse talent pipelines](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Diverse talent pipelines](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

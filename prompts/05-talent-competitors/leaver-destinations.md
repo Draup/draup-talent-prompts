@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Where a rival's leavers go
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| When a rival is restructuring or losing people and you want to recruit from it, or as a staffing or search firm sizing a candidate pool. Use "Head-to-head with one rival" when you only care about the flow between you two, "Talent risk after a rival's acquisition" after a deal, and "Which rivals are cutting, and who gains" to sweep up to 3 rivals at once. | Talent Acquisition Leader, Recruiter & Sourcer, CHRO & HR Leadership | Everyone | 2–4 min | Talent flow, Company workforce, News signals |
+| A rival is restructuring or losing people and you want to recruit from it, or as a staffing or search firm sizing a candidate pool. Use "Head-to-head with one rival" when you only care about the flow between you two, "Talent risk after a rival's acquisition" after an acquisition, and "Which rivals are cutting, and who gains" to sweep up to 3 rivals at once. | Talent Acquisition Leader, Recruiter & Sourcer, CHRO & HR Leadership | Everyone | 2–4 min | Talent flow, Company workforce, News signals |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -15,13 +15,14 @@
 | Placeholder | Example |
 |---|---|
 | `[Rival]` | intel.com |
-| `[Our company (optional)]` | fabrikam.com |
-| `[Job family (optional)]` | Computer Hardware Engineering |
-| `[Location (optional)]` | United States of America |
+| `[Our company]` | Optional: fabrikam.com |
+| `[Job family]` | Optional: Computer Hardware Engineering |
+| `[Location]` | Optional: United States of America |
+| `[Context]` | Optional: we need 40 verification engineers this year |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my recruiting-intelligence analyst. Use Draup for Talent for every fact.
@@ -106,19 +107,12 @@ Draft a three-bullet pitch to a hiring manager on why now is the moment to recru
 ## Related prompts
 
 - [Head-to-head with one rival](../../prompts/05-talent-competitors/head-to-head.md): Every job move between you and one rival over the latest tracked year (hires from them, exits to them, net), split by experience band, metro and up to 3 job families, with a verdict on where you win or lose the exchange.
-- [Talent risk after a rival's acquisition](../../prompts/05-talent-competitors/acquisition-talent.md): For a deal a rival closed in the last 3 years: whether the acquired company's people are leaving faster than before (integration transfers excluded), where they go, and whether there is a recruiting window for you.
+- [Talent risk after a rival's acquisition](../../prompts/05-talent-competitors/acquisition-talent.md): For an acquisition a rival completed in the last 3 years: whether the acquired company's people are leaving faster than before (integration transfers excluded), where they go, and whether there is a recruiting window for you.
 - [Where local centre staff move to](../../prompts/04-location-strategy/leaver-magnets.md): For up to 3 peer centres in one city, the employers their local leavers moved to over the latest tracked year, combined into a ranked list of local talent magnets (who draws from several peers, and who is a net taker), with transfers and one-off bulk moves set aside.
 - [Deals that move talent in my market](../../prompts/15-talent-signals/deals-that-move-talent.md): Recent acquisitions, mergers and take-privates in your industry or watch-list ranked by talent impact, with the acquired company's size and hiring trend, the deal type and the likely recruiting window or retention risk for you.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `get_account_details_v3`, `get_talent_flow_job_family_suggestions`, `accounts_talent_flow_top_metrics_v3`, `accounts_talent_flow_insights_companies_v3`, `get_signal_news_v3`
-
-Status: **tested live**. Prompt id: `rivals-leaver-destinations`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Talent competitors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Talent competitors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

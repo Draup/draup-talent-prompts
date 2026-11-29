@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Contract rates for a role
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| You're pricing a contractor or temp, quoting a bill or pay rate to a client, or checking whether a contract rate will attract applicants. Use "Is our posted pay range competitive?" for annual salary ranges in postings, "Hourly equivalents for frontline roles" for employee hourly figures, "Pay range for one role and city" for the employee benchmark alone, "Bill rate versus market pay" to test a supplier's rates, and "Contract rate card for a bid" for many roles at once. | Recruiter & Sourcer, Talent Acquisition Leader, Total Rewards & Compensation | Everyone | 2–4 min | Pay & rewards, Hiring demand |
+| You're pricing a contractor or temp, quoting a bill or pay rate to a client, or checking whether a contract rate will attract applicants. Use "Is our posted pay range competitive?" for annual salary ranges in postings, "Hourly equivalents for frontline roles" for employee hourly figures, "Pay range for one role and city" for the employee benchmark alone, "Bill rate versus market pay" to test a supplier's rates, and "Contract rate card for a bid" for many roles at once. | Recruiter & Sourcer, Talent Acquisition Leader, Total Rewards & Compensation, Staffing & RPO Firms | Everyone | 2–4 min | Pay & rewards, Hiring demand |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -16,13 +16,13 @@
 |---|---|
 | `[Role]` | Data Engineer |
 | `[Place]` | Chicago |
-| `[Rate period (optional)]` | hourly (default: whichever of hourly or daily more pay-stating postings use) |
-| `[Our rate (optional)]` | USD 65 an hour |
-| `[Paid hours or days a year (optional)]` | 2,080 hours; 220 days |
+| `[Rate period]` | Optional: hourly (default: whichever of hourly or daily more pay-stating postings use) |
+| `[Our rate]` | Optional: USD 65 an hour |
+| `[Paid hours, days or weeks a year]` | Optional: 2,080 hours; 220 days; 52 weeks |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my contingent-workforce pay analyst. Use Draup for Talent for every fact.
@@ -112,15 +112,8 @@ Write the rate line for our contract job ad. Check your Draup licence before pub
 - [Bill rate versus market pay](../../prompts/16-contingent-and-vendors/bill-rate-check.md): A check of up to 4 contractor bill rates against Draup's market base pay for the same roles in one location: the bill-to-pay ratio for each, a Lean, Mid or High band, and which rates to challenge or raise.
 - [Contract rate card for a bid](../../prompts/16-contingent-and-vendors/rate-card.md): A bid-ready contract rate card for up to 10 roles in one place: Draup's market base pay turned into a pay basis per hour or day, floor, target and ceiling bill rates at your multipliers, optional rates by experience level, and a flag on every role whose pay data is too thin to price.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `talent_demand_visualize_verticals_v3`, `suggestions_pay_rate`, `get_base_pay_compare_roles_v3`
-
-Status: **tested live**. Prompt id: `pay-contract-rates`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Pay benchmarks](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Pay benchmarks](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

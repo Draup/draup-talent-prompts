@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Talent supply
 
@@ -8,7 +8,7 @@ How many people do a role, where they sit, how fast the pool is growing and how 
 
 | Prompt | What you get | Best for | Time |
 |---|---|---|---|
-| [**How big is the talent pool?**](pool-size.md) | Draup's estimate of how many people do one role in one place, its likely range, projected yearly growth against the national trend, and how experienced and settled those people are. | Workforce Planner & People Analytics, Talent Acquisition Leader, Location Strategy & GCC, HR Business Partner | 1–2 min |
+| [**How big is the talent pool?**](pool-size.md) | Draup's estimate of how many people do one role in one place, its likely range, projected yearly growth against the national trend, and how experienced and settled those people are. | Workforce Planner & People Analytics, Talent Acquisition Leader, Location Strategy & GCC, HR Business Partner, Staffing & RPO Firms | 1–2 min |
 | [**Compare supply across several roles**](compare-roles.md) | A side-by-side view of 2–10 roles in one place: pool size with range, projected yearly growth, typical experience and the industries each role is concentrated in, so you can see which roles are thin and which compete for the same people. | Workforce Planner & People Analytics, Talent Acquisition Leader, HR Business Partner | 2–4 min |
 | [**Compare one role across cities**](compare-cities.md) | A ranked side-by-side of 2–6 places for one role: pool size with range, projected yearly growth, typical experience and tenure, with low-precision and country-level rows clearly flagged. | Location Strategy & GCC, Workforce Planner & People Analytics, Talent Acquisition Leader | 2–4 min |
 | [**Size several roles across several places**](role-city-grid.md) | One grid of Draup's talent estimates for up to 5 roles across up to 5 places, with ranges and projected yearly growth, the deepest and thinnest place for each role, and an optional fit check for your hiring plan. | Workforce Planner & People Analytics, Location Strategy & GCC, Talent Acquisition Leader | 2–4 min |
@@ -27,4 +27,4 @@ How many people do a role, where they sit, how fast the pool is growing and how 
 
 ---
 
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

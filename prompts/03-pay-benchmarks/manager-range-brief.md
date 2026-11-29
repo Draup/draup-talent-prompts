@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Explain new pay ranges to managers
 
@@ -16,13 +16,13 @@
 |---|---|
 | `[Country]` | Spain |
 | `[Range changes]` | Store Manager \| EUR 24,000 \| EUR 25,200; Category Manager \| EUR 39,000 \| EUR 39,500 |
-| `[Increase budget (optional)]` | 3.5% average merit |
+| `[Increase budget]` | Optional: 3.5% average merit |
 | `[Audience]` | store and area managers |
-| `[Context (optional)]` | Contoso Retail; letters go out in March |
+| `[Context]` | Optional: Contoso Retail; letters go out in March |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my reward communications partner preparing managers for new pay ranges. Use Draup for Talent for every fact.
@@ -77,7 +77,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-For [Country], explain new pay ranges for [roles with old and new midpoints] to [Audience]: midpoint change, position against Draup's market median, hiring difficulty, change against inflation, talking points and a manager Q&A. Base pay only.
+For [Country], explain new pay ranges for [Range changes] to [Audience]: midpoint change, position against Draup's market median, hiring difficulty, change against inflation, talking points and a manager Q&A. Base pay only.
 ```
 
 </details>
@@ -116,15 +116,8 @@ Turn the Q&A into a one-page FAQ for the HR intranet. Check your Draup licence b
 - [Structure increase by country](../../prompts/03-pay-benchmarks/structure-increase.md): An indicative salary-structure increase for each of 2–4 countries, built from Draup's latest country inflation figure and where your midpoints sit against Draup's market medians, with the method shown so reward can adjust it.
 - [Retention brief for a team's manager](../../prompts/05-talent-competitors/team-retention-brief.md): A one-page brief a people manager can use before stay conversations: how hard the market is pulling at the team's main role in its city, who could recruit the team, where its pay sits, where our people have gone, the brand themes we win or lose on, a High, Elevated or Normal pressure call and five talking points.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_base_pay_compare_roles_v3`, `talent_dashboard_talent_hdi_analyze_roles`, `get_location_ecosystem_analyze_locations_v3`
-
-Status: **tested live**. Prompt id: `pay-manager-range-brief`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Pay benchmarks](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Pay benchmarks](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Which industries are hiring more
 
@@ -15,12 +15,12 @@
 | Placeholder | Example |
 |---|---|
 | `[Market]` | India |
-| `[Our industry (optional)]` | Insurance |
-| `[Context (optional)]` | we are Tailspin Talent Partners deciding which two sector desks to grow next year |
+| `[Our industry]` | Optional: Insurance |
+| `[Context]` | Optional: we are Northwind Health and want to know which sectors our engineers are being pulled into |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my labour-market analyst. Use Draup for Talent for every fact.
@@ -28,7 +28,7 @@ Act as my labour-market analyst. Use Draup for Talent for every fact.
 INPUTS (edit these)
 - Market: [a full country name or a metro, e.g. India; or "worldwide"]
 - Our industry (optional): [e.g. Insurance]
-- Context (optional): [e.g. "we are Tailspin Talent Partners choosing two sector desks to grow"]
+- Context (optional): [e.g. "we are Northwind Health and want to know which sectors our engineers are being pulled into"]
 
 STEPS
 1. Resolve [Market] and [Our industry] to Draup's exact names and say which were used.
@@ -104,15 +104,8 @@ Write a short note for our leadership team explaining whether our hiring slowdow
 - [Which industries hire for a skill](../../prompts/06-hiring-demand/industries.md): Where demand for a skill comes from: postings by industry with each industry's share and change on last year, the departments asking for it, and the top employers in the industries that matter most.
 - [Which industries hold the talent](../../prompts/01-talent-supply/industries.md): The industries where a role's talent works in one place, set against where the job postings are, so you can see which industries are under-tapped recruit-from pools and which are contested, plus the biggest local employers in the best pools.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`extract_entities`, `talent_demand_visualize_verticals_v3`, `talent_demand_top_business_function_v3`
-
-Status: **tested live**. Prompt id: `industry-league-table`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Industry talent outlook](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Industry talent outlook](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

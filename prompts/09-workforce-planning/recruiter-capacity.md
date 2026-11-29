@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Recruiter capacity for our hiring plan
 
@@ -15,14 +15,14 @@
 | Placeholder | Example |
 |---|---|
 | `[Hiring plan]` | Registered Nurse, Phoenix, 10/10/10/10; Pharmacy Technician, Tucson, 12/6/6/0; Data Analyst, Phoenix, 2/2/2/2 |
-| `[Recruiters today (optional)]` | Phoenix: 3 at 80%; Tucson: 1 at 50% |
-| `[Hires per recruiter per quarter by band]` | Low 18, Moderate 12, High 8, Very High 5 (editable defaults) |
-| `[Line overrides (optional)]` | Pharmacy Technician: 15 per quarter |
-| `[Context (optional)]` | plan starts in January; one sourcer shared with another region |
+| `[Recruiters today]` | Optional: Phoenix: 3 at 80%; Tucson: 1 at 50% |
+| `[Hires per recruiter per quarter]` | Low 18, Moderate 12, High 8, Very High 5 (editable defaults) |
+| `[Line overrides]` | Optional: Pharmacy Technician: 15 per quarter |
+| `[Context]` | Optional: plan starts in January; one sourcer shared with another region |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my recruiting-capacity planner. Use Draup for Talent for every fact.
@@ -115,15 +115,8 @@ Turn this into a one-page request for contract recruiters: the quarterly gap, th
 - [Agency or direct for this role?](../../prompts/16-contingent-and-vendors/agency-or-direct.md): A Direct, Agency or Retained call for up to 3 open reqs in one place, each backed by Draup's 0–10 difficulty score, talent pool, the share of postings placed by staffing firms and market base pay, with the fee cost at your own fee rate.
 - [Rank open roles by hiring difficulty](../../prompts/02-hiring-difficulty/rank-open-roles.md): Your open requisitions in one location ranked hardest to easiest on Draup's 0–10 score, with band, main driver and talent pool, the surprises worth a second look, and a suggested split of recruiter time.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `talent_dashboard_talent_hdi_analyze_roles`, `get_talent_size_compare_roles_v3`, `talent_demand_top_companies_v3`
-
-Status: **tested live**. Prompt id: `planning-recruiter-capacity`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Workforce planning](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Workforce planning](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

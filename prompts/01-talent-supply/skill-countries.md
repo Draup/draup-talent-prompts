@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Compare a scarce skill across countries
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| When a skill, not the title, decides the hire and the country is still open, for example a lakehouse team or a cloud-security platform team. Use "Where a skill clusters in a country" for metros inside one country, "Size a niche skill combination" for several must-have skills in one place, and "Source countries for international recruitment" when people will relocate to you. | Workforce Planner & People Analytics, Location Strategy & GCC, Total Rewards & Compensation | Everyone | 4–6 min | Talent supply, Roles & skills, Pay & rewards |
+| A skill, not the title, decides the hire and the country is still open, for example a lakehouse team or a cloud-security platform team. Use "Where a skill clusters in a country" for metros inside one country, "Size a niche skill combination" for several must-have skills in one place, and "Source countries for international recruitment" when people will relocate to you. | Workforce Planner & People Analytics, Location Strategy & GCC, Total Rewards & Compensation | Everyone | 4–6 min | Talent supply, Roles & skills, Pay & rewards |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -17,11 +17,11 @@
 | `[Role]` | Data Engineer |
 | `[Skill]` | Databricks |
 | `[Countries]` | Poland, Portugal, Romania, India |
-| `[Context (optional)]` | Contoso Retail needs a 15-person lakehouse team and is open on country |
+| `[Context]` | Optional: Contoso Retail needs a 15-person lakehouse team and is open on country |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my location-strategy analyst. Use Draup for Talent for every fact.
@@ -33,7 +33,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "Contoso Retail needs a 15-person lakehouse team and is open on country"]
 
 STEPS
-1. Resolve Role, Skill and each country (in full, e.g. United Kingdom) and say which names were used. A product may carry another Draup name or map to several skills (e.g. Zscaler → Zscaler Platform): list them and count people listing any. First pass: 4 countries; offer the rest.
+1. Resolve Role, Skill and each country (in full, e.g. United Kingdom) and say which names were used. A product may carry another Draup name or map to several skills (e.g. Databricks may also appear as Databricks Lakehouse): list them and count people listing any. First pass: 4 countries; offer the rest.
 2. For each country separately, pull the role's estimate twice: without the skill (estimate, 95% range, projected growth) and with it required (estimate, 95% range, profiles).
 3. Skill share = skill estimate ÷ role estimate, same country only.
 4. Pull the role's base pay for every country in one lookup: median (local and USD), 10th–90th percentile, confidence. Role pay, not a skill premium.
@@ -108,15 +108,8 @@ Turn this into a short country-choice note for our location steering group.
 - [Source countries for international recruitment](../../prompts/07-recruiting-and-sourcing/source-countries.md): For one role, up to 3 source countries per pass compared on talent pool and projected growth, base pay in USD against your destination market, how hard the role is to hire at home, and labour-market basics, with a verdict per country and the ethical-recruitment checks to run first.
 - [How hard is this skill to hire?](../../prompts/02-hiring-difficulty/skill-hard.md): For one skill in one place (often a new AI skill), how many people in the roles that hold it list it, what share of those pools that is, how fast postings asking for it are growing, and a plain verdict with the best role to hire from or build on.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `get_talent_size_compare_roles_v3`, `get_base_pay_by_role_locations`
-
-Status: **tested live**. Prompt id: `supply-skill-countries`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Talent supply](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Talent supply](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

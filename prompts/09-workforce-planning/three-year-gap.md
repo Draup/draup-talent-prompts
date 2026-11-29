@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Three-year talent gap for critical roles
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| When you build a two- or three-year strategic workforce plan (for example sizing the cyber and data talent gap for 2027–2029) and need to know which lines outrun the market over the whole horizon, not just next year. Use "Stress-test our hiring plan" for a 12-month plan with budgets, "Best, base and worst hiring cases" to test volumes for one location, and "Turn a headcount target into hires" first if you only have headcount targets. | Workforce Planner & People Analytics, CHRO & HR Leadership, HR Business Partner | In-house HR & TA | 4–6 min | Talent supply, Hiring difficulty, Hiring demand |
+| You build a two- or three-year strategic workforce plan (for example sizing the cyber and data talent gap for 2027–2029) and need to know which lines outrun the market over the whole horizon, not just next year. Use "Stress-test our hiring plan" for a 12-month plan with budgets, "Best, base and worst hiring cases" to test volumes for one location, and "Turn a headcount target into hires" first if you only have headcount targets. | Workforce Planner & People Analytics, CHRO & HR Leadership, HR Business Partner | In-house HR & TA | 4–6 min | Talent supply, Hiring difficulty, Hiring demand |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -16,11 +16,11 @@
 |---|---|
 | `[Plan lines]` | Data Engineer \| London \| 25 \| 30 \| 35; Cyber Security Analyst \| Krakow \| 20 \| 20 \| 20 |
 | `[Plan years]` | 2027–2029 |
-| `[Context (optional)]` | hires include backfill; Krakow is our lower-cost hub |
+| `[Context]` | Optional: hires include backfill; Krakow is our lower-cost hub |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my strategic workforce planner. Use Draup for Talent for every fact.
@@ -70,7 +70,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-For my plan [Role | Location | hires per year] over [Plan years]: each line's 3-year share of the talent pool, share of projected new supply per year and hiring difficulty; rate Red/Amber/Green with one lever each.
+For my plan [Plan lines] (role | location | hires per year) over [Plan years]: each line's 3-year share of the talent pool, share of projected new supply per year and hiring difficulty; rate Red/Amber/Green with one lever each.
 ```
 
 </details>
@@ -108,15 +108,8 @@ Turn the gap check into a one-slide summary for the workforce planning committee
 - [Track our critical pools quarter on quarter](../../prompts/01-talent-supply/quarterly-tracker.md): A quarter-on-quarter read of 4–6 critical role and place pools: each pool's movement with a "real change or noise" call against last quarter's 95% range, growth-forecast revisions, Draup's refresh dates, and ready-to-paste lines for next quarter.
 - [Rank open roles by hiring difficulty](../../prompts/02-hiring-difficulty/rank-open-roles.md): Your open requisitions in one location ranked hardest to easiest on Draup's 0–10 score, with band, main driver and talent pool, the surprises worth a second look, and a suggested split of recruiter time.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_talent_size_compare_roles_v3`, `talent_dashboard_talent_hdi_analyze_roles`, `get_talent_demand_across_locations`
-
-Status: **tested live**. Prompt id: `planning-three-year-gap`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Workforce planning](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Workforce planning](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

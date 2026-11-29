@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # How much contract labour a company uses
 
@@ -15,12 +15,12 @@
 | Placeholder | Example |
 |---|---|
 | `[Company]` | regeneron.com |
-| `[Peer for comparison (optional)]` | amgen.com |
-| `[Context (optional)]` | we sell temporary lab and quality staff |
+| `[Peer for comparison]` | Optional: amgen.com |
+| `[Context]` | Optional: we sell temporary lab and quality staff |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my contingent-workforce analyst. Use Draup for Talent for every fact.
@@ -31,7 +31,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "we sell temporary lab and quality staff"]
 
 STEPS (about 8 lookups; 9 with a peer)
-1. Find the company (and peer) by website and check each is the company I meant (wrong or AI-suggested match: retry once by name, show both and ask me).
+1. Find the company (and peer) by website and check each is the company I meant (wrong or suggested near match: retry once by name, show both and ask me).
 2. Work types: split its job postings for the last 12 months into full-time, contract, temporary, part-time, intern, freelance and unstated. If I gave a peer, do the same for the peer.
 3. Contract titles: its top 10 posting titles tagged contract or temporary (one lookup). Say whether they read like contract work or like permanent roles mis-tagged.
 4. Temp-titled roles: its top 10 posting titles containing "temp", "temporary", "interim", "fixed term" or "seasonal" (one lookup). Drop titles where the word describes the job's subject (e.g. contract strategy, contractor safety) and merge level variants.
@@ -68,7 +68,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-How much contract labour does [Company] use? From Draup: postings by work type (last 12 months), contract-tagged and temp-titled roles, active vendor engagements and top contingent providers, recruiting vendors, and a verdict against [Peer].
+How much contract labour does [Company] use? From Draup: postings by work type (last 12 months), contract-tagged and temp-titled roles, active vendor engagements and top contingent providers, recruiting vendors, and a verdict against [Peer for comparison].
 ```
 
 </details>
@@ -106,15 +106,8 @@ Draft a 100-word note to the company's operations leader on how we could cover i
 - [Client hiring brief for a staffing pitch](../../prompts/13-company-workforce/client-brief.md): An account brief on a target client for a staffing, project RPO or full RPO pitch: hiring volume and the roles that match what you place, momentum and hiring metros, the recruiting vendors already there and how fragmented they are, contingent workforce, a dated why-now and a fit rating; for RPO, seasonal peaks, talent-acquisition leader changes and the pitch angle.
 - [Contract, part-time and remote mix](../../prompts/06-hiring-demand/work-mix.md): How employers hire for one role in up to 3 markets: the full-time, contract, temporary, part-time and intern split, how the contract share moved in a year, the explicitly remote share, and who posts the contract roles.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `talent_demand_visualize_work_type`, `talent_demand_visualize_job_title_v3`, `get_universe_companies_v3`, `get_outsourcing_engagement_details`
-
-Status: **tested live**. Prompt id: `vendors-contract-footprint`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Contingent workforce and vendors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Contingent workforce and vendors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Split a graduate intake across cities
 
@@ -15,23 +15,23 @@
 | Placeholder | Example |
 |---|---|
 | `[Total intake]` | 60 |
-| `[Cities]` | Wroclaw, Pune, Coimbatore |
+| `[Cities]` | Wrocław, Pune, Coimbatore |
 | `[Role]` | Electrical Engineer |
-| `[Degree major (optional)]` | Electrical and Electronics Engineering |
-| `[Max share per city (optional)]` | 60% |
-| `[Minimum cohort (optional)]` | 5 graduates per city |
-| `[Context (optional)]` | Pune must take at least 20; Fabrikam Manufacturing already runs a site there |
+| `[Degree major]` | Optional: Electrical and Electronics Engineering |
+| `[Max share per city]` | Optional: 60% |
+| `[Minimum cohort]` | Optional: 5 graduates per city |
+| `[Context]` | Optional: Pune must take at least 20; Fabrikam Manufacturing already runs a site there |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my early-careers workforce planner. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
 - Total intake: [graduates per year to place, e.g. 60]
-- Cities: [2–4 metro areas, any country, e.g. Wroclaw, Pune, Coimbatore]
+- Cities: [2–4 metro areas, any country, e.g. Wrocław, Pune, Coimbatore]
 - Role: [the main graduate role, e.g. Electrical Engineer]
 - Degree major (optional): [default: closest to the role, e.g. Electrical and Electronics Engineering]
 - Max share per city (optional): [default 60%]
@@ -117,15 +117,8 @@ Turn the split into a one-slide proposal for the steering group. Check your Drau
 - [Split one team across two cities](../../prompts/04-location-strategy/team-split.md): A role-by-role plan for splitting one team between two finalist cities: how many of each role to hire in each city, kept within a safe share of each local talent pool, with base pay, hiring difficulty, the cost of the split and the hires neither city can absorb.
 - [Junior vs senior demand for my roles](../../prompts/06-hiring-demand/junior-senior.md): For up to 4 roles in one market: the share of postings open to 0–2 years and the share asking 5+ years, this year vs last, with junior postings' own growth and a signal per role, so you can see whether entry-level demand is shrinking before you set graduate intake.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`extract_entities`, `search_talent_entities_v3`, `role_description_v3`, `get_academia_visualize_top_locations`, `get_talent_demand_across_locations`, `get_base_pay_by_role_locations`
-
-Status: **tested live**. Prompt id: `campus-split-intake`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Campus and early careers](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Campus and early careers](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

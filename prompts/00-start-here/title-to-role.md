@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Find Draup's role for our job title
 
@@ -8,19 +8,21 @@
 |---|---|---|---|---|
 | Before sizing a role whose in-house title may not be a Draup role (e.g. Controls Engineer, PLC Programmer, Firmware Engineer), or when two Draup roles both look plausible. Use "Match your watch-list to Draup's names" instead to match a whole job catalogue at once, and "Score a niche role Draup doesn't name" when you need a difficulty read for a niche specialism, or "Stand-in roles for titles Draup doesn't name" when no Draup role fits and you want a saved stand-in. | Workforce Planner & People Analytics, Talent Acquisition Leader, Recruiter & Sourcer | Everyone | 2–4 min | Talent supply, Roles & skills, Hiring demand |
 
+**Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot.
+
 ## 1. Fill in
 
 | Placeholder | Example |
 |---|---|
 | `[Our job title]` | Controls Engineer |
 | `[Place]` | Charlotte |
-| `[What the job does (optional)]` | programs PLCs and commissions packaging lines |
-| `[Must-have skills (optional)]` | PLC programming, Allen-Bradley, SCADA |
-| `[Context (optional)]` | we call the same job Automation Engineer at two sites |
+| `[What the job does]` | Optional: programs PLCs and commissions packaging lines |
+| `[Must-have skills]` | Optional: PLC programming, Allen-Bradley, SCADA |
+| `[Context]` | Optional: we call the same job Automation Engineer at two sites |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my job-architecture analyst. Use Draup for Talent for every fact.
@@ -102,19 +104,12 @@ Map these other titles the same way: [Title 2], [Title 3].
 ## Related prompts
 
 - [Match your watch-list to Draup's names](../../prompts/00-start-here/watch-list.md): Every role, internal job title, skill, place, company and industry on your list matched to Draup's exact name, the ones needing your decision flagged with options, and one paste-ready block for every later prompt.
-- [Stand-in roles for titles Draup doesn't name](../../prompts/00-start-here/stand-ins.md): For each specialty, contract or local title Draup doesn't list (an ICU nurse, a travel nurse, a unit secretary), the nearest Draup role, how much of the title's own postings it holds, a narrower from posting titles or a Draup skill with its real share, what the stand-in misses, and a paste-ready STAND-INS block for later chats.
+- [Stand-in roles for titles Draup doesn't name](../../prompts/00-start-here/stand-ins.md): For each specialty, contract or local title Draup doesn't list (an ICU nurse, a travel nurse, a unit secretary), the nearest Draup role, how much of the title's own postings it holds, a narrower cut from posting titles or a Draup skill with its real share, what the stand-in misses, and a paste-ready STAND-INS block for later chats.
 - [How big is the talent pool?](../../prompts/01-talent-supply/pool-size.md): Draup's estimate of how many people do one role in one place, its likely range, projected yearly growth against the national trend, and how experienced and settled those people are.
 - [Compare supply across several roles](../../prompts/01-talent-supply/compare-roles.md): A side-by-side view of 2–10 roles in one place: pool size with range, projected yearly growth, typical experience and the industries each role is concentrated in, so you can see which roles are thin and which compete for the same people.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `role_description_v3`, `get_core_skill_filter_options_v3`, `get_talent_size_compare_roles_v3`, `talent_demand_visualize_job_title_v3`
-
-Status: **tested live**. Prompt id: `setup-title-to-role`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Start here](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Start here](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

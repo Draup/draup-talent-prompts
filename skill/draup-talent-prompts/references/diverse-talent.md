@@ -450,7 +450,7 @@ List the top 10 employers of women (inferred) titled [Job title] in [Place] from
 - **Use it when:** You are preparing a DEI review, a board question ("how do we compare?") or an employer-brand story with specific peers in mind. It works best for roles with common titles and sizeable local teams; where companies title the role in many ways (banks, for example), start with "Women's share by industry for a role". Use "Where women in a role work" instead to discover employers you hadn't considered.
 - **Best for:** DEI & Early Careers, HR Business Partner, CHRO & HR Leadership, Talent Acquisition Leader
 - **Time:** 4–6 min
-- **Inputs:** Job title (e.g. data scientist); Title variants (optional) (e.g. applied scientist); Place (e.g. Bengaluru); Companies (e.g. accenture.com, paypal.com); Our company (optional) (e.g. your website, e.g. northwindhealth.com); Experience band (optional) (e.g. 5+ years)
+- **Inputs:** Job title (e.g. data scientist); Title variants (optional) (e.g. applied scientist); Place (e.g. Bengaluru); Companies (e.g. accenture.com, paypal.com); Our company (optional) (e.g. northwindhealth.com); Experience band (optional) (e.g. 5+ years)
 
 ### Detailed prompt
 
@@ -466,7 +466,7 @@ INPUTS (edit these)
 - Experience band (optional): [total years, e.g. 5+ years; default: all]
 
 STEPS
-1. Resolve Place to Draup's exact name. Find each company by website and check the name returned is the company I meant; if it is a different organisation, a subsidiary or a fuzzy match, retry once by name, show both and ask me. If a company's local unit is listed separately, ask which to use or include both. Use Draup's exact names from then on. First pass: 3 companies including mine; offer to continue.
+1. Resolve Place to Draup's exact name. Find each company by website and check the name returned is the company I meant; if it is a different organisation, a subsidiary or a loose name match, retry once by name, show both and ask me. If a company's local unit is listed separately, ask which to use or include both. Use Draup's exact names from then on. First pass: 3 companies including mine; offer to continue.
 2. Market baseline: count profiles with the titles in the place by inferred gender (women, men, unknown).
 3. For each company separately, count profiles with the titles in the place currently working there, by inferred gender, with any band. If every company is under 50 profiles, rerun all rows once with titles containing the role's core words (e.g. "cyber security"); if still under 50, say Draup can't benchmark them here and suggest "Women's share by industry for a role".
 4. For each company and the market: women among known = women ÷ (women + men), unknown share and gap to the market in points; rank by women among known.
@@ -720,7 +720,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-Shortlist universities in [Place] with big STEM output and a high Draup gender diversity index (0–10), narrowed to [Role] if given, plus women-only colleges; then compare women's share of early-career vs all [Job title]s there.
+Shortlist universities in [Place] with big STEM output and a high Draup gender diversity index (0–10), narrowed to [Role you hire graduates into] if given, plus women-only colleges; then compare women's share of early-career vs all [Job title for the early-career check] profiles there.
 ```
 
 ### Follow-ups
@@ -944,7 +944,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-For [Role] in [Place], compare women's share (inferred) in the closest Draup peer roles and [Extra roles], with pool size, and flag which adjacent roles offer a wider, more balanced route into the role.
+For [Role] in [Place], compare women's share (inferred) in the closest Draup peer roles and [Extra roles to test], with pool size, and flag which adjacent roles offer a wider, more balanced route into the role.
 ```
 
 ### Follow-ups
@@ -1016,7 +1016,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-A client wants [Client brief] for [Role] in [Place] at [Experience band]. From Draup's inferred gender counts, show if it's deliverable, the longlist needed, and client talking points that commit to process, not outcomes.
+A client wants [Client brief] for [Role and job titles] in [Place] at [Experience band]. From Draup's inferred gender counts, show if it's deliverable, the longlist needed, and client talking points that commit to process, not outcomes.
 ```
 
 ### Follow-ups
@@ -1053,7 +1053,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "we launched a new parental-leave policy in March"]
 
 STEPS
-1. Find each company by website and check the name returned is the company I meant; if it is a different organisation, a subsidiary or a fuzzy match, retry once by name, show both and ask me. First pass: 3 companies including mine (each pull is large). Resolve the place, if given, to Draup's exact name.
+1. Find each company by website and check the name returned is the company I meant; if it is a different organisation, a subsidiary or a loose name match, retry once by name, show both and ask me. First pass: 3 companies including mine (each pull is large). Resolve the place, if given, to Draup's exact name.
 2. For each company, one pull each and with the place if given, take the employer-brand score (0–10), the review count and six sub-pillar scores with their weights: Inclusivity & Values, Well-being & Leave, Work Design & Flexibility, Career Advancement, Recognition & Respect, Leadership & Management. Ignore the review samples entirely.
 3. Per company, total weight = the sum of all its sub-pillar weights. A sub-pillar is "thin" if its weight is under 2% of that company's total (editable default) or missing.
 4. Per sub-pillar, each peer's gap to my company in points; within 0.3 is a tie.
@@ -1533,7 +1533,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-For each open requisition [Role · titles · place · band · slate target], up to 5, show women's share (Draup, inferred), the chance a slate meets its target, the longlist needed, a verdict, and one lever for the hardest.
+For each open requisition [Requisitions] (role · titles · place · band · slate target), up to 5, show women's share (Draup, inferred), the chance a slate meets its target, the longlist needed, a verdict, and one lever for the hardest.
 ```
 
 ### Follow-ups
@@ -1611,7 +1611,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-Test [Job titles] in [Place]: women's share (inferred, among known) with each must-have ([Experience], up to 4 [Skills]) alone and all together, against the whole pool; show which requirement narrows the women's pool or everyone.
+Test [Job titles] in [Place]: women's share (inferred, among known) with each must-have ([Experience must-have], up to 4 [Skill must-haves]) alone and all together, against the whole pool; show which requirement narrows the women's pool or everyone.
 ```
 
 ### Follow-ups
@@ -1872,7 +1872,7 @@ INPUTS (edit these)
 - Job title (optional): [as people write it on profiles, e.g. software engineer; blank = all roles]
 
 STEPS
-1. Resolve Place to Draup's exact name. Find my company by website; if the name returned is a different organisation, a subsidiary or a fuzzy match, retry once by name, show both and ask me.
+1. Resolve Place to Draup's exact name. Find my company by website; if the name returned is a different organisation, a subsidiary or a loose name match, retry once by name, show both and ask me.
 2. Current staff: count Draup profiles at my company now, in the place, with the band (and title), by inferred gender (women, men, unknown).
 3. Early-career leavers: count profiles in the place, same band and title, that list my company as an earlier employer and work elsewhere now, by inferred gender. People back with us after an earlier stint (converted interns, returners) are excluded.
 4. Market baseline: the same band and title in the place, all employers, by inferred gender.
@@ -1911,8 +1911,8 @@ For [Our company] in [Place], compare women's share (inferred, among known) of c
 ### Follow-ups
 
 - Run the same check for [Rival website] in the same place and band so we can see whether our pattern is unusual.
-- Repeat it with the job title [software engineer] so we compare like with like inside our biggest graduate track.
-- Run it for our other graduate cities, [Greater London] and [Austin], and put the three verdicts in one table.
+- Repeat it with the job title [Job title, e.g. software engineer] so we compare like with like inside our biggest graduate track.
+- Run it for our other graduate cities, [City 2] and [City 3] (e.g. Greater London and Austin), and put the three verdicts in one table.
 - Draft a one-paragraph note for our DEI council on what this does and doesn't show. Check your Draup licence before publishing Draup data externally.
 
 ### Tips

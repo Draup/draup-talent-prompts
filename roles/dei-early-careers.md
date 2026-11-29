@@ -1,10 +1,10 @@
-[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Glossary](../guides/glossary.md)
+[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Getting started](../guides/getting-started.md) · [Glossary](../guides/glossary.md)
 
 # Prompts for DEI & Early Careers
 
 Set realistic slate goals and build campus and early-career pipelines.
 
-57 prompts, grouped by job.
+56 prompts, grouped by job.
 
 **First:** [connect Draup for Talent](../guides/connect.md), then run [Tell your AI your hiring context](../prompts/00-start-here/about-me.md) once per chat so every answer is tailored to your hiring context.
 
@@ -59,7 +59,6 @@ Set realistic slate goals and build campus and early-career pipelines.
 | [Set a realistic representation goal](../prompts/11-diverse-talent/goal-setting.md) | For a whole hiring plan (roles × places × hires), the number and share of women hires you can expect if hiring mirrors each market, an 80% range around it, and whether a proposed goal is within the market, a stretch or beyond it, with the sourcing effort a stretch needs. | 4–6 min |
 | [Gender goal for our graduate intake](../prompts/11-diverse-talent/graduate-intake-goal.md) | For a graduate intake split across up to 3 cities, the women hires and share you can expect if each city's early-career pool is mirrored, an 80% range, a verdict on your proposed goal, and the campuses in each city that combine scale with gender balance. | 4–6 min |
 | [Adjacent roles with more women](../prompts/11-diverse-talent/adjacent-roles.md) | Women's share (inferred) in the roles closest to yours in one place, with pool sizes and a verdict on each, so you can open career-changer, internal-mobility or bridge-programme routes that widen a slate. | 2–4 min |
-| [Pitch a client on a diverse slate](../prompts/11-diverse-talent/slate-pitch.md) | For a staffing, RPO or search firm: the market evidence on whether a client's diverse-shortlist request is deliverable, the longlist it takes, and plain-language talking points that commit to process rather than outcomes, before you accept the brief. | 2–4 min |
 | [Inclusion scores against peers](../prompts/11-diverse-talent/inclusion-scores.md) | Your company's employee-review scores on inclusion-related themes (inclusivity and values, well-being and leave, flexibility, career advancement, recognition, leadership) next to up to two peers, with review counts and thin scores flagged, to answer "who does inclusion better than us?". | 4–6 min |
 | [Women's share by industry for a role](../prompts/11-diverse-talent/industry-mix.md) | For one role in one place, which industries employ most of the talent and women's share (inferred) of the role in each, so sourcing can point at industries with a more balanced pool, not just individual companies. | 2–4 min |
 | [Specialisms with more women in a role](../prompts/11-diverse-talent/specialisms.md) | Women's share (inferred) across up to 5 specialisms inside one role in one place (for example compliance-focused vs testing-focused security analysts), against the role as a whole, so you know which specialism to lead sourcing and job ads with, or that the mix is much the same throughout. | 2–4 min |
@@ -114,6 +113,8 @@ Set realistic slate goals and build campus and early-career pipelines.
 - [**Build a gender-balanced shortlist**](../playbooks/playbook-diverse-slate.md): Test whether a gender-balanced shortlist is realistic for a requisition and widen the pool with evidence, using aggregate market data only.
 - [**Quarterly DEI council pack**](../playbooks/playbook-dei-council-pack.md): Produce a consistent quarterly pack for the DEI council: representation in key roles against the market, where the pipeline narrows, slate realism for open roles and inclusion against peers, using aggregate data only.
 
+Prefer paper? [Download the DEI & Early Careers cheat sheet (PDF)](../pdf/roles/dei-early-careers.pdf).
+
 ---
 
-[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Glossary](../guides/glossary.md)
+[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Getting started](../guides/getting-started.md) · [Glossary](../guides/glossary.md)

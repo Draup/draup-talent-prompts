@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Sourcing plan for one req
 
@@ -16,13 +16,14 @@
 |---|---|
 | `[Role]` | Cyber Security Analyst |
 | `[City]` | Warsaw |
-| `[Must-have skills (optional)]` | Splunk, incident response |
-| `[My strengths (optional)]` | fully remote within Poland, 24/7 SOC with a career ladder |
-| `[Exclude (optional)]` | Fabrikam Manufacturing and its clients |
+| `[Must-have skills]` | Optional: Splunk, incident response |
+| `[My strengths]` | Optional: fully remote within Poland, 24/7 SOC with a career ladder |
+| `[Exclude]` | Optional: Fabrikam Manufacturing and its clients |
+| `[Context]` | Optional: two hires by end of quarter |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my sourcing lead. Use Draup for Talent for every fact.
@@ -111,15 +112,8 @@ Repeat the plan for the best back-up city.
 - [Recommend an offer range for a req](../../prompts/03-pay-benchmarks/offer-range.md): Floor, target and stretch base pay for one req or up to 5 at once, built from Draup's pay benchmark, the experience-band median and hiring difficulty, with a flag per req showing which offer needs approval first, and the risk at each point plus manager talking points when there is one req.
 - [Rescue a req that won't fill](../../prompts/02-hiring-difficulty/rescue-req.md): Every lever on a stalled requisition sized against the req as it stands (must-have skills, experience, pay, place and role), the two to pull first, and a short script to agree them with the hiring manager.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `visualize_account`, `talent_demand_visualize_job_title_v3`, `visualize_job_title`, `talent_demand_visualize_core_skills_v3`, `recruitment_visualize_gender`, `visualize_locations`, `get_account_id`, `Account_Candidate_Attraction`
-
-Status: **tested live**. Prompt id: `sourcing-req-plan`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Recruiting and sourcing](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Recruiting and sourcing](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

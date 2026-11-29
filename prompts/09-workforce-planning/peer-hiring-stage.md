@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Career stages peers hire into a function
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| When you set the early-careers versus experienced-hire split of a multi-year plan and leadership asks what peers do. Use "Experience mix of a role at peers" to see how a peer's population is shaped today, "Hire junior and train, or experienced?" for the market cost of a mix in one location, and "Which career stage we lose to rivals" for exits to rivals by stage. | Workforce Planner & People Analytics, CHRO & HR Leadership, HR Business Partner, L&D & Skills | In-house HR & TA | 4–6 min | Talent flow, Company workforce |
+| You set the early-careers versus experienced-hire split of a multi-year plan and leadership asks what peers do. Use "Experience mix of a role at peers" to see how a peer's population is shaped today, "Hire junior and train, or experienced?" for the market cost of a mix in one location, and "Which career stage we lose to rivals" for exits to rivals by stage. | Workforce Planner & People Analytics, CHRO & HR Leadership, HR Business Partner, L&D & Skills | In-house HR & TA | 4–6 min | Talent flow, Company workforce |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -17,13 +17,13 @@
 | `[Our company]` | woodgrovebank.com — skip if you ran the start-here prompt |
 | `[Peers]` | bankofamerica.com, wellsfargo.com |
 | `[Function]` | technology: software engineering, tech management and systems |
-| `[Career-stage bands (optional)]` | early = 0–4 years, senior = 15+ years |
-| `[Our hiring mix (optional)]` | 18% of last year's tech hires were early career |
-| `[Context (optional)]` | setting the early-careers share of our tech plan |
+| `[Career-stage bands]` | Optional: early = 0–4 years, senior = 15+ years |
+| `[Our hiring mix]` | Optional: 18% of last year's tech hires were early career |
+| `[Context]` | Optional: setting the early-careers share of our tech plan |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my workforce-planning analyst. Use Draup for Talent for every fact.
@@ -37,7 +37,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "setting the early-careers share of our tech plan"]
 
 STEPS
-1. Find each company by website; if the name returned is a different organisation, a subsidiary or a fuzzy match, retry once by name, show both and ask me. First pass: us plus 2 peers (about 19 short lookups; say so before starting). Note reported headcount, and pull each company's tracked people in the last month of the window with no family or experience filter: that is the coverage numerator.
+1. Find each company by website; if the name returned is a different organisation, a subsidiary or a loose name match, retry once by name, show both and ask me. First pass: us plus 2 peers (about 19 short lookups; say so before starting). Note reported headcount, and pull each company's tracked people in the last month of the window with no family or experience filter: that is the coverage numerator.
 2. Job families: list the 15 job families Draup tracks most at our company and pick those that make up the function; say which. Never pick families by name search: it returns Draup's general list, which may hold nobody here. Use the same set for every company; if a peer shows no tracked people in it, show that peer's top 15 and ask me.
 3. Per company, three month-by-month talent-flow lookups for the family set over the default window (12 months ending about 3 months ago): all experience, early band only, senior band only. Mid = all minus early minus senior.
 4. Per company and band: hires, exits and net, and tracked workforce in the last month. Early share of hires = early hires ÷ all hires; early share of workforce = early workforce ÷ all workforce; same for senior. Build ratio = early share of hires ÷ early share of workforce.
@@ -72,7 +72,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-For [Function] at [our company] and [Peers]: share of hires in the latest tracked year that were early career (0–4 yrs) and senior (15+) versus their share of the workforce, net change by stage, intake months and a build-or-buy verdict.
+For [Function] at [Our company] and [Peers]: share of hires in the latest tracked year that were early career (0–4 yrs) and senior (15+) versus their share of the workforce, net change by stage, intake months and a build-or-buy verdict.
 ```
 
 </details>
@@ -110,15 +110,8 @@ Turn the result into one slide for the workforce planning committee with our pro
 - [Which career stage we lose to rivals](../../prompts/05-talent-competitors/career-stage-losses.md): Your exits to your top 5 talent destinations split by experience band in one view, with each rival's pressure band, its net balance per band and the career stage where rivals take the biggest share of your leavers.
 - [Track a rival's graduate hiring](../../prompts/12-campus-and-early-careers/rival-graduate-hiring.md): Whether one competitor is hiring more or fewer juniors than a year ago, measured against its overall hiring, plus the entry-level titles, skills and cities behind the change.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `get_account_details_v3`, `get_talent_flow_job_family_suggestions`, `accounts_talent_flow_workforce_trends_v3`
-
-Status: **tested live**. Prompt id: `planning-peer-hiring-stage`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Workforce planning](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Workforce planning](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Talent brief for entering a new country
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| When leadership asks "we're entering [country], can we staff it?" and wants one page before any city is chosen. Use "Location decision memo" once you are choosing between 2–3 cities, "Board brief on a talent market" to compare up to 3 countries for one role family, and "Country risk screen" when the question is political, economic or regulatory risk rather than talent. | CHRO & HR Leadership, Location Strategy & GCC, Workforce Planner & People Analytics | In-house HR & TA | 6–10 min | Talent supply, Hiring difficulty, Pay & rewards, Hiring demand, Location ecosystem, News signals |
+| Leadership asks "we're entering [country], can we staff it?" and wants one page before any city is chosen. Use "Location decision memo" once you are choosing between 2–3 cities, "Board brief on a talent market" to compare up to 3 countries for one role family, and "Country risk screen" when the question is political, economic or regulatory risk rather than talent. | CHRO & HR Leadership, Location Strategy & GCC, Workforce Planner & People Analytics | In-house HR & TA | 6–10 min | Talent supply, Hiring difficulty, Pay & rewards, Hiring demand, Location ecosystem, News signals |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -17,12 +17,12 @@
 | `[Country]` | Mexico |
 | `[Roles and headcount]` | 60 Software Development Engineers, 40 Customer Service Representatives, 15 Accountants, 10 Mechanical Engineers |
 | `[Timeline]` | fully staffed within 18 months |
-| `[Comparison location (optional)]` | United States of America |
-| `[Must-haves (optional)]` | English-speaking support staff |
+| `[Comparison location]` | Optional: United States of America |
+| `[Must-haves]` | Optional: English-speaking support staff |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my location-strategy adviser writing a one-page country entry brief. Use Draup for Talent for every fact.
@@ -114,15 +114,8 @@ Turn this brief into one slide for the executive committee. Check your Draup lic
 - [Country risk screen](../../prompts/04-location-strategy/country-risk.md): A red/amber/green risk table for 2–4 countries across governance, political stability, labour-market flexibility, civil liberties, fragility and inflation, plus a recent-news check on centre openings and layoffs and an overall rating per country.
 - [One-city centre business case](../../prompts/04-location-strategy/centre-business-case.md): A forwardable one-page business case for a planned centre in one chosen city: annual base-pay bill by role (median, with 10th–90th percentile bounds and USD), a staffing verdict per role, the bottleneck, peers already in the city and the country's risk basics.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `get_talent_size_compare_roles_v3`, `talent_dashboard_talent_hdi_analyze_roles`, `get_base_pay_compare_roles_v3`, `get_talent_size_hotspots_by_roles`, `talent_demand_top_companies_v3`, `demographics_data`, `get_signal_news_v3`
-
-Status: **tested live**. Prompt id: `exec-country-entry-brief`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Executive briefings](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Executive briefings](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

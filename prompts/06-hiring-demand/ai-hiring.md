@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # AI hiring in my industry or company
 
@@ -16,13 +16,13 @@
 |---|---|
 | `[Industry]` | Insurance |
 | `[Market]` | United States of America |
-| `[Company (optional)]` | a peer, e.g. thehartford.com |
-| `[AI terms (optional)]` | Generative AI, Machine Learning, LLM, Agentic AI |
-| `[Context (optional)]` | the board asked how our AI hiring compares with peers such as The Hartford |
+| `[Company]` | Optional: a peer, e.g. thehartford.com |
+| `[AI terms]` | Optional: Generative AI, Machine Learning, LLM, Agentic AI |
+| `[Context]` | Optional: the board asked how our AI hiring compares with peers such as The Hartford |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my AI-workforce analyst. Use Draup for Talent for every fact.
@@ -35,7 +35,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "the board wants our AI hiring vs peers"]
 
 STEPS
-1. Resolve [Industry], [Market] (a metro or full country name) and, by website, [Company] to Draup's exact names; say which you used. For the company, use the parent, reject AI-suggested look-alikes, and if a different organisation comes back, retry once by name, show both and ask me.
+1. Resolve [Industry], [Market] (a metro or full country name) and, by website, [Company] to Draup's exact names; say which you used. For the company, use the parent, reject similar-sounding companies Draup suggests, and if a different organisation comes back, retry once by name, show both and ask me.
 2. AI postings: count postings mentioning any AI term at employers whose main industry is [Industry], in [Market], for the 12 most recent complete months and the 12 before, job portals excluded. Never add bare "AI" or "ML": they match unrelated text.
 3. All postings: the same count without the AI terms, for both windows. AI share = AI postings ÷ all postings; report its change in percentage points.
 4. Departments and roles (latest 12 months of AI postings): the departments and top 12 job titles. Group titles (data science, ML or AI engineering, data engineering, software engineering, product, other); flag an oddly specific title far above its neighbours as a possible repeated posting.
@@ -110,15 +110,8 @@ Show the AI postings trend month by month for the last 24 months.
 - [AI skills in non-tech job postings](../../prompts/08-skills-and-roles/ai-in-non-tech.md): How fast AI is appearing in job postings outside tech: the share of postings mentioning AI terms by business function, this year vs last, plus the titles and skills behind it in the function you choose.
 - [Which industries are hiring more](../../prompts/14-industry-outlook/league-table.md): Every industry ranked by job postings in a country or worldwide, with its change on last year, its change against the whole market and its share of postings, so you can see where hiring demand, and competition for talent, is moving.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`extract_entities`, `get_account_id`, `talent_demand_visualize_verticals_v3`, `talent_demand_top_business_function_v3`, `talent_demand_visualize_job_title_v3`, `talent_demand_top_companies_v3`
-
-Status: **tested live**. Prompt id: `demand-ai-hiring`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Hiring demand](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Hiring demand](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

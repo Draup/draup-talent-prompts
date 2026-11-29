@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Skills employers want from juniors
 
@@ -16,13 +16,13 @@
 |---|---|
 | `[Role]` | Cyber Security Analyst |
 | `[Place]` | United States |
-| `[Junior band (optional)]` | 0–2 years required |
-| `[Experienced band (optional)]` | 5 or more years required |
-| `[Context (optional)]` | our graduate academy runs 12 weeks and covers networking and Python |
+| `[Junior band]` | Optional: 0–2 years required |
+| `[Experienced band]` | Optional: 5 or more years required |
+| `[Context]` | Optional: our graduate academy runs 12 weeks and covers networking and Python |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my early-careers skills analyst. Use Draup for Talent for every fact.
@@ -30,8 +30,8 @@ Act as my early-careers skills analyst. Use Draup for Talent for every fact.
 INPUTS (edit these)
 - Role: [the job you hire juniors into, e.g. Cyber Security Analyst]
 - Place: [a metro area or country, e.g. United States]
-- Junior band (optional): [years required in the posting; default 0–2 years (editable default)]
-- Experienced band (optional): [default 5 or more years (editable default)]
+- Junior band (optional): [years required in the posting; default 0–2 years]
+- Experienced band (optional): [default 5 or more years]
 - Context (optional): [e.g. "our graduate academy runs 12 weeks and covers networking and Python"]
 
 STEPS
@@ -112,15 +112,8 @@ Which degrees feed this role in the same place?
 - [Junior vs senior demand for my roles](../../prompts/06-hiring-demand/junior-senior.md): For up to 4 roles in one market: the share of postings open to 0–2 years and the share asking 5+ years, this year vs last, with junior postings' own growth and a signal per role, so you can see whether entry-level demand is shrinking before you set graduate intake.
 - [Rising and fading skills for a role](../../prompts/08-skills-and-roles/rising-fading.md): A ranked list of the skills gaining and losing ground in job postings for one role, last 12 months vs the 12 before, corrected for changes in posting volume, with the foundation skills that aren't moving.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `talent_demand_visualize_verticals_v3`, `talent_demand_visualize_core_skills_v3`, `talent_demand_visualize_soft_skills_v3`
-
-Status: **tested live**. Prompt id: `campus-entry-skills`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Campus and early careers](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Campus and early careers](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

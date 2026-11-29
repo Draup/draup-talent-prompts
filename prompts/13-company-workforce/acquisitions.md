@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # A company's acquisitions and talent impact
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| When a peer or client keeps buying companies whose people you hire, before a talent-competitor review, or to see whether a buyer keeps or loses acquired teams. Use "Talent risk after a rival's acquisition" for a deep before-and-after on one deal, "Deals that move talent in my market" for deals across an industry, "People due diligence for a deal" before a deal closes, and "Is a deal's integration under way?" for one deal closed in the last 12 months. | HR Business Partner, CHRO & HR Leadership, Talent Acquisition Leader | Everyone | 4–6 min | Business context, Company workforce, Talent flow |
+| A peer or client keeps buying companies whose people you hire, before a talent-competitor review, or to see whether an acquirer keeps or loses acquired teams. Use "Talent risk after a rival's acquisition" for a deep before-and-after on one deal, "Deals that move talent in my market" for deals across an industry, "People due diligence for a deal" before a deal closes, and "Is a deal's integration under way?" for one deal closed in the last 12 months. | HR Business Partner, CHRO & HR Leadership, Talent Acquisition Leader | Everyone | 4–6 min | Business context, Company workforce, Talent flow |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -17,17 +17,17 @@
 | `[Company]` | novartis.com |
 | `[Period]` | 3 years |
 | `[Why I'm looking]` | a peer keeps buying firms we recruit from |
-| `[Context (optional)]` | we hire RNA scientists |
+| `[Context]` | Optional: we hire RNA scientists |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my M&A talent analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Company: [website of the buyer, e.g. novartis.com]
+- Company: [website of the acquirer, e.g. novartis.com]
 - Period: [1 year or 3 years; default 3 years]
 - Why I'm looking: [e.g. "a peer keeps buying firms we recruit from"]
 - Context (optional): [e.g. "we hire RNA scientists"]
@@ -36,11 +36,11 @@ STEPS (first pass: profile up to 3 deals, about 12 lookups; then offer the next 
 1. Find the company by website; if the profile names a parent, switch to it and say so; if it isn't the company I meant, retry by name, show both and ask me.
 2. Its acquisitions in my period: date, company, intent, location, size (USD) and whether it has its own Draup profile. Write "not stated" for any missing field; never shift values between columns.
 3. Pick up to 3 deals with a Draup profile, dated 6+ months before the flow window ends: largest disclosed size first, then newest. Mark newer deals "too recent", the rest "not profiled".
-4. For each picked deal: note whether the acquired company's profile now names the buyer as parent (if another, say the field disagrees and go by where its people moved). Pull its monthly talent flow from 6 months before the deal month to about 3 months ago (hires, exits, people tracked) and compare the 6 months before the deal month with the latest 6. Under 50 tracked: take the next eligible deal (at most 2 swaps).
-5. For each: where its leavers went (latest flow window, top 15 by exits), split into the buyer and its units (match by name), spin-outs or one-way bulk moves, and outside employers (keep the top 5).
+4. For each picked deal: note whether the acquired company's profile now names the acquirer as parent (if another, say the field disagrees and go by where its people moved). Pull its monthly talent flow from 6 months before the deal month to about 3 months ago (hires, exits, people tracked) and compare the 6 months before the deal month with the latest 6. Under 50 tracked: take the next eligible deal (at most 2 swaps).
+5. For each: where its leavers went (latest flow window, top 15 by exits), split into the acquirer and its units (match by name), spin-outs or one-way bulk moves, and outside employers (keep the top 5).
 6. Talent-impact label per deal (first match wins; editable defaults):
    - "Not trackable": no Draup profile, or under 50 people tracked before the deal.
-   - "Integrated": tracked people fell and most leavers went to the buyer.
+   - "Integrated": tracked people fell and most leavers went to the acquirer.
    - "Restructured": a spin-out or one-way bulk move took the largest share of leavers.
    - "Talent leaking": exits per month after the deal at least double the before rate, and outside employers took most leavers.
    - "Hiring frozen": hires per month after the deal under half the before rate.
@@ -58,7 +58,7 @@ OUTPUT
 RULES
 - Total disclosed value covers sized deals only; say how many have none.
 - If exits jump months after the deal month, closing may be later: split there.
-- Moves to the buyer are integration, not attrition.
+- Moves to the acquirer are integration, not attrition.
 
 STANDARD RULES (leave as is)
 - If an input still shows its bracketed example, use my saved context or ask me first.
@@ -75,7 +75,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-List [Company]'s acquisitions in the last [Period] with size and intent; for the 3 largest Draup tracks, compare hires and exits before and after the deal, show where leavers went, label each deal's talent impact, one action.
+List [Company]'s acquisitions in the last [Period] with size and intent; for the 3 largest Draup tracks, compare hires and exits before and after the deal, show where leavers went, label each deal's talent impact, one action for [Why I'm looking].
 ```
 
 </details>
@@ -102,26 +102,19 @@ Write a 150-word note for our sourcing team on which acquired teams are worth ap
 
 ## Tips for better results
 
-- Small acquired companies often have too few profiles to read; the deal list is still useful as a map of what capabilities the buyer is adding.
+- Small acquired companies often have too few profiles to read; the deal list is still useful as a map of what capabilities the acquirer is adding.
 - Exits that spike well after the announcement often mark the real closing or integration date.
 - A spin-out that takes a block of the acquired team usually reads as a bulk move, not as a rival recruiting them.
 
 ## Related prompts
 
-- [People due diligence for a deal](../../prompts/13-company-workforce/deal-diligence.md): An integration-risk scorecard for a buyer and a target: momentum, capability overlap, location overlap, culture gap, HR systems and the employers already recruiting the target's people, rated Low, Medium or High with the evidence.
-- [Is a deal's integration under way?](../../prompts/13-company-workforce/deal-integration.md): For a deal closed in the last 12 months: whether the target's job ads are winding down, how many of its people have moved to the buyer, talent-acquisition leader moves (counts only), integration news and an integration stage.
-- [Talent risk after a rival's acquisition](../../prompts/05-talent-competitors/acquisition-talent.md): For a deal a rival closed in the last 3 years: whether the acquired company's people are leaving faster than before (integration transfers excluded), where they go, and whether there is a recruiting window for you.
+- [People due diligence for a deal](../../prompts/13-company-workforce/deal-diligence.md): An integration-risk scorecard for an acquirer and a target: momentum, capability overlap, location overlap, culture gap, HR systems and the employers already recruiting the target's people, rated Low, Medium or High with the evidence.
+- [Is a deal's integration under way?](../../prompts/13-company-workforce/deal-integration.md): For a deal closed in the last 12 months: whether the target's job ads are winding down, how many of its people have moved to the acquirer, talent-acquisition leader moves (counts only), integration news and an integration stage.
+- [Talent risk after a rival's acquisition](../../prompts/05-talent-competitors/acquisition-talent.md): For an acquisition a rival completed in the last 3 years: whether the acquired company's people are leaving faster than before (integration transfers excluded), where they go, and whether there is a recruiting window for you.
 - [Deals that move talent in my market](../../prompts/15-talent-signals/deals-that-move-talent.md): Recent acquisitions, mergers and take-privates in your industry or watch-list ranked by talent impact, with the acquired company's size and hiring trend, the deal type and the likely recruiting window or retention risk for you.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `get_account_acquisitions`, `get_account_details_v3`, `accounts_talent_flow_workforce_trends_v3`, `accounts_talent_flow_insights_companies_v3`
-
-Status: **tested live**. Prompt id: `company-acquisitions`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Company workforce](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Company workforce](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

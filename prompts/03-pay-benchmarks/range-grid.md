@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Draft pay ranges for a job family
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| You're building or refreshing pay ranges for a job family: the annual range cycle, a new job architecture or a new country. Use "Pay by years of experience" for one role's full ladder in one place, and "Audit our pay ranges against market" when ranges already exist and you want to test them, and "Structure increase by country" to decide how far existing structures move in each country. | Total Rewards & Compensation, HR Business Partner, Workforce Planner & People Analytics | In-house HR & TA | 6–10 min | Pay & rewards |
+| You're building or refreshing pay ranges for a job family: the annual range cycle, a new job architecture or a new country. Use "Pay by years of experience" for one role's full ladder in one place, "Audit our pay ranges against market" when ranges already exist and you want to test them, and "Structure increase by country" to decide how far existing structures move in each country. | Total Rewards & Compensation, HR Business Partner, Workforce Planner & People Analytics | In-house HR & TA | 6–10 min | Pay & rewards |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -16,14 +16,14 @@
 |---|---|
 | `[Roles]` | Data Analyst, Data Engineer, Supply Chain Analyst, Demand Planner |
 | `[Places]` | United Kingdom, Mexico |
-| `[Levels (optional)]` | L1 = 0–3, L2 = 4–7, L3 = 8–12 years of experience |
-| `[Range spread (optional)]` | 50% (maximum ÷ minimum − 1) |
-| `[Market position (optional)]` | midpoint at the market median; median + 5% for Data Engineer |
-| `[Context (optional)]` | next year's ranges for Contoso Retail's new analytics and planning team |
+| `[Levels]` | Optional: L1 = 0–3, L2 = 4–7, L3 = 8–12 years of experience |
+| `[Range spread]` | Optional: 50% (maximum ÷ minimum − 1) |
+| `[Market position]` | Optional: midpoint at the market median; median + 5% for Data Engineer |
+| `[Context]` | Optional: next year's ranges for Contoso Retail's new analytics and planning team |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my reward analyst. Use Draup for Talent for every fact.
@@ -114,15 +114,8 @@ Turn the grid into a one-page note for the pay committee, with the policy-step r
 - [Pay brief for the remuneration committee](../../prompts/17-executive-briefings/remco-pay-brief.md): A committee-ready brief on base pay for up to 5 critical roles in 1–2 locations: where your pay or range midpoints sit against Draup's market median and 10th–90th percentile, which hard-to-hire roles lag, the annual cost to close those gaps and the decision to ask for.
 - [Career ladder for a job family](../../prompts/08-skills-and-roles/career-ladder.md): A market-based career ladder for one job family: roles in the family ordered by base pay, the experience employers ask for at each step, and the skills that mark each move up.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_base_pay_compare_roles_v3`
-
-Status: **tested live**. Prompt id: `pay-range-grid`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Pay benchmarks](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Pay benchmarks](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

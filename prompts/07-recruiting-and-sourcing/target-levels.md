@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # How a target company levels a role
 
@@ -17,12 +17,12 @@
 | `[Target companies]` | monzo.com, revolut.com |
 | `[Work family]` | software engineer, backend engineer |
 | `[City]` | London |
-| `[Our level (optional)]` | Senior Engineer, 8–12 years expected |
-| `[Our ladder (optional)]` | Engineer 2–5, Senior 5–9, Staff 9+ |
+| `[Our level]` | Optional: Senior Engineer, 8–12 years expected |
+| `[Our ladder]` | Optional: Engineer 2–5, Senior 5–9, Staff 9+ |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my sourcing and levelling analyst. Use Draup for Talent for every fact.
@@ -35,7 +35,7 @@ INPUTS (edit these)
 - Our ladder (optional): [levels with years, e.g. Engineer 2–5, Senior 5–9, Staff 9+ — skip if you ran the start-here prompt]
 
 STEPS
-1. Resolve City and each company by website. Different organisation, subsidiary or fuzzy match? Retry once by name, show both and ask me. First pass: 2 companies (about 12 lookups).
+1. Resolve City and each company by website. Different organisation, subsidiary or loose name match? Retry once by name, show both and ask me. First pass: 2 companies (about 12 lookups).
 2. Titles: each company's current profile titles in [City] containing my Work family words. Use the top 30; merge spelling variants; drop interns, contractors, one-offs and different jobs (e.g. test or quality engineers).
 3. Ladder: sort titles into steps, lowest first: entry (junior, associate, graduate, I), core (no prefix, II, III), senior, staff, lead, principal. Managers are a separate track, left out. Give profiles per step and name steps the company doesn't use (e.g. "no Staff: Lead follows Senior").
 4. Experience: for 2 steps per company (default: my level's step and the one above; a third on request), total years of experience at the company in [City]: median and count. Titles match on words, so exclude the higher steps' words and "manager" (count Senior without Staff, Lead, Principal, Manager); say which.
@@ -71,7 +71,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-For [target companies] in [city], list the titles they use for [work family], sort them into level steps, and compare the median years of experience per step with the market's. Which titles match our [level]?
+For [Target companies] in [City], list the titles they use for [Work family], sort them into level steps, and compare the median years of experience per step with the market's. Which titles match our [Our level]?
 ```
 
 </details>
@@ -110,15 +110,8 @@ Turn the level map into a one-paragraph note for the hiring manager explaining w
 - [Turn our job levels into experience bands](../../prompts/00-start-here/job-levels.md): Each of your internal levels (I–IV, Senior, Lead) mapped to a years-of-experience range for your critical roles in one place, sense-checked against Draup's talent size and modelled pay per band, plus a paste-ready block so later prompts filter by level.
 - [Experience mix of a role at peers](../../prompts/09-workforce-planning/peer-experience-mix.md): For one role, how peers' people split by years of experience and by time at their current employer, set against the whole market in your country, with a shape verdict per company you can use to design your own pyramid.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `extract_entities`, `visualize_job_title`, `visualize_work_experience`
-
-Status: **tested live**. Prompt id: `sourcing-target-levels`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Recruiting and sourcing](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Recruiting and sourcing](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

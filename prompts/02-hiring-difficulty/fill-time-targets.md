@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Set fill-time targets by role difficulty
 
@@ -16,13 +16,13 @@
 |---|---|
 | `[Place]` | Milwaukee, Wisconsin |
 | `[Roles]` | Registered Nurse 46 days, 180 hires; Phlebotomist 38 days, 40 hires; Business Analyst 52 days, 12 hires |
-| `[Planned hires next year (optional)]` | Registered Nurse 200 |
-| `[Target policy (optional)]` | no target more than 15% looser than today |
-| `[Context (optional)]` | corporate roles share one recruiter |
+| `[Planned hires next year]` | Optional: Registered Nurse 200 |
+| `[Target policy]` | Optional: no target more than 15% looser than today |
+| `[Context]` | Optional: corporate roles share one recruiter |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my recruiting-operations lead setting days-to-fill targets with hiring managers. Use Draup for Talent for every market fact; days-to-fill history is mine.
@@ -42,7 +42,7 @@ STEPS
 5. Tier per role (first match wins; editable defaults):
    - Tier 1 (specialist): Very High difficulty, pool pressure 5%+, or a pool under 100 or masked.
    - Tier 2 (hard): High difficulty or pool pressure 2–4.9%.
-   - Tier 3 (standard): Moderate or Low; or no score, a pool and pressure under 2% ("score unknown").
+   - Tier 3 (standard): Moderate or Low difficulty; or no score but a known pool with pressure under 2% ("score unknown").
    - Unknown: no score, no pool: keep the row, no market target.
 6. Tier baseline = median of OUR days across that tier's roles (under 2 roles: our median across all roles, say so). Roles under 5 hires a year (editable default) stay out of baselines. A harder tier's baseline must exceed the easier tier's; else use the easier one's +10% (editable default) and say so.
 7. Target = tier baseline; Heating (+10% or more) adds 10%, Cooling (−10% or less) takes off 10%; apply my policy; round to 5 days, never breaking my policy.
@@ -119,15 +119,8 @@ Add our other site and show where the same role lands in a different tier.
 - [Recruiter capacity for our hiring plan](../../prompts/09-workforce-planning/recruiter-capacity.md): The number of recruiters your hiring plan needs each quarter, with every plan line weighted by Draup's hiring difficulty, pool pressure and competing employers, the gap against your team today, and where to add sourcing or agency support.
 - [Monthly scorecard for my critical roles](../../prompts/06-hiring-demand/critical-roles-scorecard.md): One monthly page for up to 4 critical roles in one market: posting momentum against a year ago, hiring difficulty, your pay against the median, who is hiring now and an Act now / Watch / Hold priority for each role.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `talent_dashboard_talent_hdi_analyze_roles`, `get_talent_size_compare_roles_v3`, `talent_demand_visualize_job_post_ym`
-
-Status: **tested live**. Prompt id: `difficulty-fill-time-targets`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Hiring difficulty](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Hiring difficulty](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

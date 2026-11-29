@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Brand problem or pay problem?
 
@@ -15,14 +15,14 @@
 | Placeholder | Example |
 |---|---|
 | `[Our company]` | northwindhealth.com · agency: your client's website |
-| `[Rival (optional)]` | hcahealthcare.com (blank = the employer we lose most people to in the metro) |
+| `[Rival]` | Optional: hcahealthcare.com (blank = the employer we lose most people to in the metro) |
 | `[Role]` | Registered Nurse |
 | `[Metro area]` | Charlotte |
-| `[Context (optional)]` | nurse exits to the rival doubled this year |
+| `[Context]` | Optional: nurse exits to the rival doubled this year |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my total-rewards and employer-brand advisor. Use Draup for Talent for every fact.
@@ -35,7 +35,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "exits to the rival doubled"]
 
 STEPS
-1. Resolve the companies by website (wrong organisation, subsidiary or fuzzy match: retry by name, show both, ask me), the role and the metro; say which were used.
+1. Resolve the companies by website (wrong organisation, subsidiary or loose name match: retry by name, show both, ask me), the role and the metro; say which were used.
 2. Pull our talent flow by company in the metro (12 rows, by moves out); drop our own units and bulk moves; merge duplicates. No Rival given: take the top destination. Record moves with the Rival.
 3. Pull market base pay for the role in the metro (median, 10th–90th, confidence, salaries), then base pay by employer, keeping only our row and the Rival's.
 4. Pay gap = Rival's median minus ours, as % of ours. Pay signal, first match wins: "Unknown" = a row missing, under 30 salaries, or equal to the market median; "Behind" = Rival 5%+ higher; "Ahead" = we are 5%+ higher; else "Level".
@@ -110,15 +110,8 @@ Draft a 200-word note for our CHRO recommending a pay review, a brand campaign o
 - [Head-to-head with one rival](../../prompts/05-talent-competitors/head-to-head.md): Every job move between you and one rival over the latest tracked year (hires from them, exits to them, net), split by experience band, metro and up to 3 job families, with a verdict on where you win or lose the exchange.
 - [Who we lose to and hire from](../../prompts/05-talent-competitors/lose-to-hire-from.md): Your top 10 talent destinations and top 10 talent sources by job moves over the latest tracked year, with your own subsidiaries and acquisitions taken out, the net balance against each company and a coverage check.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `search_talent_entities_v3`, `extract_entities`, `accounts_talent_flow_insights_companies_v3`, `get_base_pay_compare_roles_v3`, `get_talent_base_pay_by_companies_roles`, `Account_Candidate_Attraction`
-
-Status: **tested live**. Prompt id: `brand-pay-or-brand`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Employer brand](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Employer brand](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

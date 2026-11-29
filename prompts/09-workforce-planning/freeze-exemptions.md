@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Roles to exempt from a hiring freeze
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| When the executive committee announces a hiring freeze or cost programme and HR must say which roles cannot wait without becoming much harder to refill later. Use "Grow, hold or reshape our roles" for the structural, annual decision on which roles to keep backfilling, and "Critical-role risk register" for a full risk score per role with your own bench and attrition. | CHRO & HR Leadership, Workforce Planner & People Analytics, HR Business Partner, Talent Acquisition Leader | In-house HR & TA | 4–6 min | Talent supply, Hiring difficulty, Hiring demand, Pay & rewards |
+| The executive committee announces a hiring freeze or cost programme and HR must say which roles cannot wait without becoming much harder to refill later. Use "Grow, hold or reshape our roles" for the structural, annual decision on which roles to keep backfilling, and "Critical-role risk register" for a full risk score per role with your own bench and attrition. | CHRO & HR Leadership, Workforce Planner & People Analytics, HR Business Partner, Talent Acquisition Leader | In-house HR & TA | 4–6 min | Talent supply, Hiring difficulty, Hiring demand, Pay & rewards |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -16,12 +16,12 @@
 |---|---|
 | `[Roles under the freeze]` | Actuarial Analyst, Claims Adjuster, Data Scientist, Customer Service Representative |
 | `[Location]` | United States of America |
-| `[Our open roles (optional)]` | Actuarial Analyst 12, Claims Adjuster 40 |
-| `[Context (optional)]` | six-month external freeze from January |
+| `[Our open roles]` | Optional: Actuarial Analyst 12, Claims Adjuster 40 |
+| `[Context]` | Optional: six-month external freeze from January |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my workforce planner advising the executive committee on a hiring freeze. Use Draup for Talent for every fact.
@@ -77,7 +77,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-For [Roles] in [Location], compare 12 months of postings with each talent pool, hiring difficulty and the postings trend against the whole market, and call each role Exempt, Exempt critical vacancies only or Pause, with the exemptions' base-pay cost.
+For [Roles under the freeze] in [Location], compare 12 months of postings with each talent pool, hiring difficulty and the postings trend against the whole market, and call each role Exempt, Exempt critical vacancies only or Pause, with the exemptions' base-pay cost.
 ```
 
 </details>
@@ -107,24 +107,17 @@ Turn the freeze calls into one slide for the executive committee, with the exemp
 - Run it before the freeze list is fixed: an exemption argued with market data in week one is easier than a reversal three months later.
 - Large countries often give similar difficulty scores across roles; market pressure and the trend usually separate them better.
 - Pair each Exempt call with your own time to fill and vacancy cost; the market shows how hard refilling will be, only your data shows what waiting costs.
-- Revisit Pause calls monthly: a role that turns Cooling now into rising postings may need to come off the freeze list.
+- Revisit Pause calls monthly: a paused role whose postings start rising again may need to come off the freeze list.
 
 ## Related prompts
 
-- [Grow, hold or reshape our roles](../../prompts/09-workforce-planning/grow-hold-reshape.md): A Grow, Hold, Watch or Reshape call for up to 4 of your current roles in one location, built from 24 months of job postings, projected talent supply, Draup's digitisation label and base pay, with what to do about each role's backfills next year.
+- [Grow, hold or reshape our roles](../../prompts/09-workforce-planning/grow-hold-reshape.md): A Grow, Hold, Watch or Reshape call for up to 4 of your current roles in one location, built from 24 months of job postings, projected talent supply, Draup's automation label and base pay, with what to do about each role's backfills next year.
 - [Critical-role risk register](../../prompts/09-workforce-planning/critical-role-risk.md): A scored risk register for up to 6 critical roles in one location: hiring difficulty, pool depth, supply growth, pay and which employers post for them, combined with your own bench and attrition (if you paste them) into Red/Amber/Green with one mitigation per role.
 - [Workforce reduction brief for the board](../../prompts/17-executive-briefings/reduction-board-brief.md): A board brief for a planned reduction: how easily the local job market can absorb each affected role (postings, share, employers hiring, pay), how peers handled recent reductions as reported, your employer-brand exposure, and the conditions the board should set.
 - [Turn any answer into a slide](../../prompts/17-executive-briefings/answer-to-slide.md): One presentation-ready slide from any earlier answer: an action title, five bullets, one table of up to 5 rows, a source line and speaker notes, with the key numbers re-checked against Draup before they go on the page.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_talent_size_compare_roles_v3`, `talent_dashboard_talent_hdi_analyze_roles`, `talent_demand_visualize_job_post_ym`, `get_base_pay_compare_roles_v3`, `talent_demand_top_companies_v3`
-
-Status: **tested live**. Prompt id: `planning-freeze-exemptions`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Workforce planning](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Workforce planning](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

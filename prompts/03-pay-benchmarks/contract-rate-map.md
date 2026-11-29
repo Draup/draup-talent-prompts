@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Contract rates across several cities
 
@@ -6,9 +6,9 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| When you redeploy contractors or travel staff coming off assignment, or price the same role for clients in several cities. Use "Contract rates for a role" for one city in depth (several cut-offs and your own rate), "Contract rate card for a bid" for many roles in one city, and "One role's pay across cities" for employee salaries only. | Recruiter & Sourcer, Total Rewards & Compensation, Talent Acquisition Leader | Everyone | 4–6 min | Pay & rewards, Hiring demand |
+| You redeploy contractors or travel staff coming off assignment, or price the same role for clients in several cities. Use "Contract rates for a role" for one city in depth (several cut-offs and your own rate), "Contract rate card for a bid" for many roles in one city, and "One role's pay across cities" for employee salaries only. | Recruiter & Sourcer, Staffing & RPO Firms, Talent Acquisition Leader | Staffing & RPO firms | 4–6 min | Pay & rewards, Hiring demand |
 
-**Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
+**Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Set up your staffing or RPO desk](../../prompts/00-start-here/agency-desk.md) once in the chat so your desks, the roles you place, your clients and your markets fill in automatically.
 
 ## 1. Fill in
 
@@ -17,12 +17,12 @@
 | `[Role]` | Registered Nurse |
 | `[Places]` | Phoenix, Dallas, Charlotte, Seattle |
 | `[Hours]` | 1,872 a year for 36-hour nursing weeks; weekly view uses 52 weeks |
-| `[Our rates (optional)]` | Phoenix USD 2,100 a week; Dallas USD 58 an hour |
-| `[Context (optional)]` | 12 travel nurses coming off assignment in January |
+| `[Our rates]` | Optional: Phoenix USD 2,100 a week; Dallas USD 58 an hour |
+| `[Context]` | Optional: 12 travel nurses coming off assignment in January |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my contingent-workforce pricing analyst. Use Draup for Talent for every fact.
@@ -72,7 +72,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-For [Role] across [up to 4 cities in one country], where do posted hourly and weekly contract rates (last 12 months) most often start above local staff base pay? Rich, In line, Lean or Thin per city.
+For [Role] across [Places] (up to 4 cities in one country), where do posted hourly and weekly contract rates (last 12 months) most often start above local staff base pay? Rich, In line, Lean or Thin per city.
 ```
 
 </details>
@@ -115,15 +115,8 @@ Turn the rate map into a one-paragraph note for our recruiters. Check your Draup
 - [One role's pay across cities](../../prompts/03-pay-benchmarks/role-across-cities.md): A geo pay index for one role across up to 8 cities or countries: median base pay in local currency and USD, each place indexed to your base city, plus range and confidence, cheapest first.
 - [Which employers to market a candidate to](../../prompts/07-recruiting-and-sourcing/market-candidate.md): For up to 5 anonymised candidate profiles, the in-house employers posting that profile now in the candidate's city, which of them are new or ramping up, and how hard the role is to hire there, so you know where to send each profile first.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_base_pay_by_role_locations`, `suggestions_pay_rate`
-
-Status: **tested live**. Prompt id: `pay-contract-rate-map`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Pay benchmarks](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Pay benchmarks](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

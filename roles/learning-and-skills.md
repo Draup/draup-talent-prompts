@@ -1,4 +1,4 @@
-[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Glossary](../guides/glossary.md)
+[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Getting started](../guides/getting-started.md) · [Glossary](../guides/glossary.md)
 
 # Prompts for L&D & Skills
 
@@ -136,9 +136,10 @@ Track rising skills, design job architecture and plan reskilling.
 ## Playbooks for you
 
 - [**Reskill roles exposed to AI**](../playbooks/playbook-reskill-for-ai.md): Find which of your roles are most exposed to automation, pick realistic destination roles and feeder teams, cost the reskilling against hiring and win leadership backing.
-- [**Workforce plan for a new product line**](../playbooks/playbook-new-product-line.md): Tell the business what team a new product line needs, where to put it, what it will cost and how to source each role, before budgets are set.
 - [**Annual academy refresh**](../playbooks/playbook-annual-academy-refresh.md): Refresh the learning academy each year: benchmark against peers, retire stale modules, decide what to teach, which certifications to fund, what to build or buy and how to staff delivery.
+
+Prefer paper? [Download the L&D & Skills cheat sheet (PDF)](../pdf/roles/learning-and-skills.pdf).
 
 ---
 
-[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Glossary](../guides/glossary.md)
+[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Getting started](../guides/getting-started.md) · [Glossary](../guides/glossary.md)

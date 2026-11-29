@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Quarterly representation snapshot for key roles
 
@@ -16,13 +16,13 @@
 |---|---|
 | `[Roles]` | Data Engineer, Data Scientist, Product Manager |
 | `[Sites]` | Toronto, Austin |
-| `[Last quarter's figures (optional)]` | paste last quarter's table from this prompt |
-| `[Our figures (optional)]` | Data Engineer Toronto 21%; Product Manager Toronto 35% |
-| `[Context (optional)]` | for the Q1 DEI council pack |
+| `[Last quarter's figures]` | Optional: paste last quarter's table from this prompt |
+| `[Our figures]` | Optional: Data Engineer Toronto 21%; Product Manager Toronto 35% |
+| `[Context]` | Optional: for the Q1 DEI council pack |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my DEI reporting analyst. Use Draup for Talent for every fact.
@@ -111,15 +111,8 @@ For the least balanced role, run "Women's share by career stage" to see where th
 - [Gender balance brief for the board](../../prompts/17-executive-briefings/gender-balance-brief.md): A board page on gender balance in up to 3 key roles: women's share of the market against our own profiles, a read-out per role, peers and the senior pipeline for the headline role, an optional goal check and what it means for sourcing and retention.
 - [Quarterly brand tracker snapshot](../../prompts/10-employer-brand/tracker.md): One dated, paste-ready table of the employer-brand score, review count, five pillars and top "Fix first" theme for you and up to five peers, with the change since the snapshot you last saved.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`extract_entities`, `search_talent_entities_v3`, `get_talent_size_breakup_gender`, `get_talent_size_compare_roles_v3`
-
-Status: **tested live**. Prompt id: `diversity-quarterly-snapshot`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Diverse talent pipelines](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Diverse talent pipelines](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

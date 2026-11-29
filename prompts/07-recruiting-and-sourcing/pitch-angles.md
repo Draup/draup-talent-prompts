@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Candidate pitch versus target employers
 
@@ -18,12 +18,13 @@
 | `[Target employers]` | deloitte.com, accenture.com |
 | `[Role]` | Data Engineer |
 | `[City]` | Hyderabad |
-| `[My pay range (optional)]` | INR 2,200,000–2,800,000 annual base |
-| `[My strengths (optional)]` | hybrid 2 days, owns the data platform end to end |
+| `[My pay range]` | Optional: INR 2,200,000–2,800,000 annual base |
+| `[My strengths]` | Optional: hybrid 2 days, owns the data platform end to end |
+| `[Context]` | Optional: we can't match consulting bonuses |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my recruitment marketing partner. Use Draup for Talent for every fact.
@@ -38,7 +39,7 @@ INPUTS (edit these)
 - Context (optional): [anything else, e.g. "we can't match consulting bonuses"]
 
 STEPS
-1. Resolve each company by website, plus Role and City; say which names were used. If a website returns a different organisation, a subsidiary or a fuzzy match, retry once by name, show both and ask me. If my company isn't in Draup, continue with My strengths only and say so.
+1. Resolve each company by website, plus Role and City; say which names were used. If a website returns a different organisation, a subsidiary or a loose name match, retry once by name, show both and ask me. If my company isn't in Draup, continue with My strengths only and say so.
 2. Employer brand: for my company and each target, pull Draup's employer-brand scores for [City]. Under about 300 city reviews or missing sub-scores? Use company-level scores and say so. Keep only the index, review count, pillar scores and sub-scores with weights.
 3. For each target, find its 3 weakest sub-scores among those with weight over half the average (editable default). Put my score next to each.
 4. Edge = my score 0.5+ higher; tie = within 0.3 either way (no meaningful difference); anything else = no edge (editable defaults).
@@ -113,15 +114,8 @@ Which of these targets holds the most [Role] people in [City]?
 - [Recruiter pitch card against a rival](../../prompts/10-employer-brand/pitch-card.md): A one-screen card a recruiter can use with candidates at (or holding an offer from) one named rival: up to three honest reasons to choose you, topics to handle with care, answers to likely objections, and how many people move between the two.
 - [Recommend an offer range for a req](../../prompts/03-pay-benchmarks/offer-range.md): Floor, target and stretch base pay for one req or up to 5 at once, built from Draup's pay benchmark, the experience-band median and hiring difficulty, with a flag per req showing which offer needs approval first, and the risk at each point plus manager talking points when there is one req.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `search_talent_entities_v3`, `extract_entities`, `Account_Candidate_Attraction`, `get_base_pay_compare_roles_v3`, `get_talent_base_pay_by_companies_roles`
-
-Status: **tested live**. Prompt id: `sourcing-pitch-angles`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Recruiting and sourcing](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Recruiting and sourcing](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

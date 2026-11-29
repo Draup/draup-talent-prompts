@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Build our annual market data file
 
@@ -15,15 +15,15 @@
 | Placeholder | Example |
 |---|---|
 | `[Country]` | Spain |
-| `[Cities (optional)]` | Madrid, Barcelona |
+| `[Cities]` | Optional: Madrid, Barcelona |
 | `[Roles]` | RT-110 Store Manager; RT-120 Cashier; HO-310 Category Manager; HO-320 Inventory Analyst |
-| `[Levels (optional)]` | HO-310 = 3–6 years |
+| `[Levels]` | Optional: HO-310 = 3–6 years |
 | `[Cycle label]` | FY27 range refresh, November cut |
-| `[Context (optional)]` | Contoso Retail; loads into our range workbook |
+| `[Context]` | Optional: Contoso Retail; loads into our range workbook |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my compensation data analyst building this cycle's market data file. Use Draup for Talent for every fact.
@@ -48,7 +48,7 @@ OUTPUT
 - Bottom line: 2 sentences: how many rows are usable, and the codes to price from another source.
 - Recommended next step: one action, owner and date (e.g. "reward analyst sends the placeholder codes to the survey vendor by 15 December"), and the count behind it.
 - "Market data file" table: Code | Draup role | Place (city or country) | Median (local) | Flag. Country rows only, usable first, up to 10; city rows in the file block.
-- File block: the same rows as plain comma-separated text with a header row, ready to paste into a spreadsheet, columns in this order: cycle_label, job_code, draup_role, stand_in (Y/N), place, place_level, currency, median, p10, p90, usd_median, exchange_rate, salaries, confidence, refresh_date, level_years, level_median, flag. No thousands separators; empty cells stay empty, never zero.
+- File block: the same rows as plain comma-separated text with a header row, ready to paste into a spreadsheet, columns in this order: Cycle, Job code, Draup role, Stand-in (Y/N), Place, Place level, Currency, Median, 10th percentile, 90th percentile, Median (USD), Exchange rate, Salaries, Confidence, Refresh date, Level years, Level median, Flag. No thousands separators; empty cells stay empty, never zero.
 - Notes: up to 4 bullets: stand-ins, floored or missing level figures, cities 15+ points off that city's typical gap to the country (editable default).
 - Gaps: no 25th or 75th percentile and no pay history; check job matches against your survey codes.
 - Detail: names resolved and anything left out.
@@ -74,7 +74,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-Build a market data file for [Roles with job codes] in [Country] and [Cities]: Draup median, 10th–90th, salaries, confidence, refresh date and a usability flag per row, plus a comma-separated block to paste and save. Base pay only.
+Build a market data file labelled [Cycle label] for [Roles] (with job codes) in [Country] and [Cities]: Draup median, 10th–90th, salaries, confidence, refresh date and a usability flag per row, plus a comma-separated block to paste and save. Base pay only.
 ```
 
 </details>
@@ -117,15 +117,8 @@ Turn the flags into a one-paragraph data-quality note for the range committee.
 - [Check Draup's coverage of your markets](../../prompts/00-start-here/coverage-check.md): A Strong / Usable / Thin rating of Draup's pay, talent size, hiring difficulty and job-posting data for each of your roles in each place, with a fallback for every weak spot.
 - [Pay brief for the remuneration committee](../../prompts/17-executive-briefings/remco-pay-brief.md): A committee-ready brief on base pay for up to 5 critical roles in 1–2 locations: where your pay or range midpoints sit against Draup's market median and 10th–90th percentile, which hard-to-hire roles lag, the annual cost to close those gaps and the decision to ask for.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_base_pay_compare_roles_v3`
-
-Status: **tested live**. Prompt id: `pay-market-data-file`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Pay benchmarks](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Pay benchmarks](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

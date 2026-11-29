@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Pay zones across our store network
 
@@ -16,14 +16,14 @@
 |---|---|
 | `[Country]` | United Kingdom |
 | `[Store roles]` | Cashier, Store Manager, Merchandiser |
-| `[Our store metros (optional)]` | Greater London, Glasgow, Kent, Bristol, Aberdeen |
-| `[Zone cut-offs (optional)]` | A 110+, B 100–109, C 90–99, D under 90 |
-| `[Current zones (optional)]` | London A, Manchester B, Kent C |
-| `[Context (optional)]` | Contoso Retail, new zone map from April |
+| `[Our store metros]` | Optional: Greater London, Greater Manchester, Kent, Bristol, Glasgow |
+| `[Zone cut-offs]` | Optional: A 110+, B 100–109, C 90–99, D under 90 |
+| `[Current zones]` | Optional: London A, Manchester B, Kent C |
+| `[Context]` | Optional: Contoso Retail, new zone map from April |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my reward analyst setting geographic pay zones for a national store network. Use Draup for Talent for every fact.
@@ -31,7 +31,7 @@ Act as my reward analyst setting geographic pay zones for a national store netwo
 INPUTS (edit these)
 - Country: [in full, e.g. United Kingdom]
 - Store roles: [1–3 roles covering most store headcount, e.g. Cashier, Store Manager, Merchandiser]
-- Our store metros (optional): [up to 10, e.g. Greater London, Glasgow, Kent, Bristol, Aberdeen; default: Draup's top metros for the first role]
+- Our store metros (optional): [up to 10, e.g. Greater London, Greater Manchester, Kent, Bristol, Glasgow; default: Draup's top metros for the first role]
 - Zone cut-offs (optional): [metro median as % of national; default A 110+, B 100–109, C 90–99, D under 90]
 - Current zones (optional): [e.g. "London A, Manchester B, Kent C"]
 - Context (optional): [e.g. "Contoso Retail, new zone map from April"]
@@ -75,7 +75,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-For [Cashier, Store Manager] in [United Kingdom], index each metro's median base pay to the national median, group metros into [4] pay zones, flag placeholders and compare with our current zones.
+For [Store roles] in [Country], index each metro's median base pay to the national median, group metros into pay zones using [Zone cut-offs], flag placeholders and compare with [Current zones].
 ```
 
 </details>
@@ -114,15 +114,8 @@ Draft a one-page note for retail operations explaining the new zones and the met
 - [Cheaper second-tier cities in a country](../../prompts/04-location-strategy/second-tier-cities.md): The best alternatives to a country's main hub for one role: metros with enough talent and lower median pay, checked for pay confidence, hiring difficulty, projected supply growth, competition for the talent and cost of living, with a quick supply-only or pay-only mode for a first screen.
 - [Where the talent sits in a country](../../prompts/01-talent-supply/country-hotspots.md): A ranked list of the metros holding a role's talent in one country, with each metro's share of the national pool, median base pay, how concentrated the market is, and growth in the top hubs.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_talent_size_hotspots_by_roles`, `get_base_pay_by_role_locations`
-
-Status: **tested live**. Prompt id: `pay-national-zones`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Pay benchmarks](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Pay benchmarks](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

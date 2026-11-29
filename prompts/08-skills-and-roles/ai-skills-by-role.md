@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # AI skills to add to each role
 
@@ -16,11 +16,11 @@
 |---|---|
 | `[Roles]` | Marketing Manager, Financial Analyst |
 | `[Location]` | United States of America |
-| `[AI terms (optional)]` | Generative AI, ChatGPT, Copilot, Prompt Engineering |
+| `[AI terms]` | Optional: Generative AI, ChatGPT, Copilot, Prompt Engineering |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my skills-intelligence analyst. Use Draup for Talent for every fact.
@@ -34,7 +34,7 @@ INPUTS (edit these)
 STEPS
 1. Resolve the roles and location to Draup's exact names; say which were used.
 2. Windows: Recent = the last 12 full months; Previous = the 12 before. Print both.
-3. For each role and window, count all postings and postings mentioning any AI term (the sum of every industry bucket, job boards left out, identical filters). AI share = AI-term postings ÷ all postings. Change = Recent minus Previous share (points) and the ratio Recent ÷ Previous.
+3. For each role and window, count all postings and postings mentioning any AI term (the total across all industries, job boards left out, identical filters). AI share = AI-term postings ÷ all postings. Change = Recent minus Previous share (points) and the ratio Recent ÷ Previous.
 4. For each role, Recent window only, pull the top 25 skills in its AI-term postings. Keep AI skills and AI tools (e.g. ChatGPT, Generative AI, Prompt Engineering); drop the role's ordinary skills. Flag a tool a term may have pulled in wrongly (e.g. a coding assistant matched by "Copilot" in a non-coding role) and keep it out of the verdicts. Skill share = its postings ÷ the role's Recent total postings.
 5. Role verdict, first match wins (editable defaults):
    a. Too thin: under 500 postings in either window; rerun once at country or global level and label it.
@@ -111,15 +111,8 @@ Write a short note for role owners on the AI skills to add this year. Check your
 - [AI skills asked for in my roles](../../prompts/06-hiring-demand/ai-skills-roles.md): For up to 3 roles in one market: the share of postings that ask for AI, machine-learning or large-language-model skills this year vs last, a Mainstreaming / Growing / Flat / Fading label per role, and the employers leading AI-flavoured hiring for those roles.
 - [Fast-growing tech and the skills it needs](../../prompts/14-industry-outlook/tech-skills.md): The technologies an industry is adopting fastest, grouped into capability themes with the skills and roles they imply, how often the industry's job postings already name them this year versus last, and a hire, build or watch call for each.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `talent_demand_visualize_verticals_v3`, `talent_demand_visualize_core_skills_v3`
-
-Status: **tested live**. Prompt id: `skills-ai-skills-by-role`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Skills and job architecture](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Skills and job architecture](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Is it rivals or the whole market?
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| When leaders ask whether attrition is a competitor problem or a market-wide pull, before you fund a rival-specific counter-offer or retention plan. Use "Who we lose to and hire from" for the company-by-company list, "Talent flow for one function" for one function's top destinations, and "Which career stage we lose to rivals" when the rivals are already known. | HR Business Partner, CHRO & HR Leadership, Talent Acquisition Leader | In-house HR & TA | 4–6 min | Talent flow, Company workforce |
+| Leaders ask whether attrition is a competitor problem or a market-wide pull, before you fund a rival-specific counter-offer or retention plan. Use "Who we lose to and hire from" for the company-by-company list, "Talent flow for one function" for one function's top destinations, and "Which career stage we lose to rivals" when the rivals are already known. | HR Business Partner, CHRO & HR Leadership, Talent Acquisition Leader | In-house HR & TA | 4–6 min | Talent flow, Company workforce |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -15,12 +15,13 @@
 | Placeholder | Example |
 |---|---|
 | `[Company]` | northwindhealth.com |
-| `[Job families (optional)]` | Business Intelligence & Analytics |
-| `[Location (optional)]` | United States of America |
+| `[Job families]` | Optional: Business Intelligence & Analytics |
+| `[Location]` | Optional: United States of America |
+| `[Context]` | Optional: leaders think two rivals take our analysts |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my retention strategist. Use Draup for Talent for every fact.
@@ -95,7 +96,7 @@ Write a three-bullet note for our CHRO on whether to fund a rival-specific reten
 ## Tips for better results
 
 - A thin spread across hundreds of companies usually calls for broad levers (pay review, career paths, manager quality) rather than counter-offers aimed at one rival.
-- Confirm big one-way flows before setting them aside: an outsourcing deal or divestiture can look like a rival taking your people, but so can a real rival push.
+- Confirm big one-way flows before setting them aside: an outsourcing contract or divestiture can look like a rival taking your people, but so can a real rival push.
 - Run it with and without a job-family filter; specialists often go to a narrower set of employers than the company as a whole.
 - If coverage is low, the destinations still show direction, but treat the shares as indicative.
 
@@ -106,15 +107,8 @@ Write a three-bullet note for our CHRO on whether to fund a rival-specific reten
 - [Find all our company's Draup profiles](../../prompts/00-start-here/our-profiles.md): Every Draup profile that belongs to your company (parent, operating brands, subsidiaries and former names), the people Draup tracks in each, the coverage it gives (against your own HR headcount when Draup has none), one-way flows to keep out of rival rankings, and which profile to use in every talent-competitor prompt.
 - [Does brand explain losing people to rivals?](../../prompts/10-employer-brand/attrition-rival.md): Whether employer brand plausibly explains the people you lose to your top destination employers: the moves in and out, the themes where each destination outscores you, and the retention fix those themes point to.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `get_account_details_v3`, `get_talent_flow_job_family_suggestions`, `accounts_talent_flow_top_metrics_v3`, `accounts_talent_flow_insights_companies_v3`
-
-Status: **tested live**. Prompt id: `rivals-rival-or-market`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Talent competitors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Talent competitors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

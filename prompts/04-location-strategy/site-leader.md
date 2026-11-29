@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Find a leader for the new centre
 
@@ -17,14 +17,14 @@
 | `[City]` | Kraków |
 | `[Leadership roles]` | Software Development Manager, Systems Engineering Manager |
 | `[Leader titles]` | head of engineering, engineering director, site leader |
-| `[Experience floor (optional)]` | 12 years |
-| `[Leaders needed (optional)]` | 4 |
-| `[My company (optional)]` | Fabrikam Manufacturing |
-| `[Context (optional)]` | the site head must have run a 100+ person engineering team |
+| `[Experience floor]` | Optional: 12 years |
+| `[Leaders needed]` | Optional: 4 |
+| `[My company]` | Optional: Fabrikam Manufacturing |
+| `[Context]` | Optional: the site head must have run a 100+ person engineering team |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my leadership-search analyst for one city. Use Draup for Talent for every fact.
@@ -115,15 +115,8 @@ Run "Compare the senior bench across cities" for [Role] across our shortlist.
 - [Market map for a leadership search](../../prompts/07-recruiting-and-sourcing/leadership-market-map.md): A counts-only market map for a senior search: how many people hold the leadership title in a country or metro, which employers and metros hold most of them, how settled they are, which employers are recruiting that layer now, and the senior pay band, with no names.
 - [Compare the senior bench across cities](../../prompts/01-talent-supply/senior-bench.md): For one role across up to 5 places: how many experienced people sit in one common senior band, what share of each pool that is, and a deep, workable or thin verdict for staffing leads and managers.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`extract_entities`, `search_talent_entities_v3`, `get_talent_size_compare_roles_v3`, `get_talent_size_breakup_seniority_roles_v3`, `visualize_account`, `talent_demand_top_companies_v3`
-
-Status: **tested live**. Prompt id: `location-site-leader`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Location and GCC strategy](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Location and GCC strategy](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Where early-career talent works now
 
@@ -16,12 +16,12 @@
 |---|---|
 | `[Job title]` | mechanical engineer |
 | `[Place]` | Pune, or a country such as Germany |
-| `[Experience band (optional)]` | 0–3 years |
-| `[Our company (optional)]` | Fabrikam Manufacturing |
+| `[Experience band]` | Optional: 0–3 years |
+| `[Our company]` | Optional: Fabrikam Manufacturing |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my early-careers sourcing analyst. Use Draup for Talent for every fact.
@@ -29,7 +29,7 @@ Act as my early-careers sourcing analyst. Use Draup for Talent for every fact.
 INPUTS (edit these)
 - Job title: [the title people hold, e.g. mechanical engineer; add a local-language title if common, e.g. "Maschinenbauingenieur"]
 - Place: [a metro area or country, e.g. Pune, or Germany]
-- Experience band (optional): [total years of experience; default 0–3 years (editable default)]
+- Experience band (optional): [total years of experience; default 0–3 years]
 - Our company (optional): [your employer, e.g. Fabrikam Manufacturing — skip if you ran the start-here prompt]
 
 STEPS
@@ -108,15 +108,8 @@ Draft three outreach angles for juniors at engineering-services firms.
 - [Schools that produce this talent](../../prompts/07-recruiting-and-sourcing/schools.md): The universities, colleges and training programmes most listed by people already in your role and city, cleaned and labelled by type, with three picks for alumni outreach and three for early-career or skills-based pipelines.
 - [Big STEM campuses with gender balance](../../prompts/11-diverse-talent/campus-women.md): A shortlist of universities and colleges in a place that combine large STEM graduate output with a high share of women graduates (Draup's 0–10 gender diversity index), optionally narrowed to the field you hire into, plus women-only colleges worth adding and a check of whether early-career people in the role are more gender-balanced than experienced ones.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`extract_entities`, `visualize_account`, `visualize_locations`
-
-Status: **tested live**. Prompt id: `campus-early-career-employers`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Campus and early careers](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Campus and early careers](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

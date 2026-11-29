@@ -7,7 +7,7 @@ Base-pay ranges by city and experience, geo differentials, employer pay, benefit
 - **id:** `pay-range-one-city`
 - **What you get:** A defensible base-pay benchmark for one role in one city: median, 10th–90th percentile range, confidence, the salaries behind it and how the city compares with the national median, in local currency and USD.
 - **Use it when:** You need one set of numbers to quote, file or sanity-check: a new req, a band review, a hiring manager who says the market is higher. Use "Recommend an offer range for a req" when you need offer points for a specific candidate, "Pay by years of experience" when seniority matters more than the overall range, and "Price a role we've never hired" when the title is new and Draup's own figure may be thin.
-- **Best for:** Total Rewards & Compensation, Recruiter & Sourcer, Talent Acquisition Leader
+- **Best for:** Total Rewards & Compensation, Recruiter & Sourcer, Talent Acquisition Leader, Staffing & RPO Firms
 - **Time:** 1–2 min
 - **Inputs:** Role (e.g. Data Scientist); City (e.g. Dublin); Peer roles (optional) (e.g. Data Analyst, Machine Learning Engineer); Context (optional) (e.g. our band midpoint for this role is EUR 72,000)
 
@@ -82,7 +82,7 @@ Draup base pay for [Role] in [City]: median, 10th–90th percentile, confidence 
 - **Use it when:** You're deciding where to hire a role, quoting pay to a candidate in another city, or testing whether a cheaper location is really cheaper. Use "Remote and relocation pay zones" to set a policy across several roles, and "Cheaper second-tier cities in a country" when you don't yet know which cities to compare.
 - **Best for:** Total Rewards & Compensation, Talent Acquisition Leader, Recruiter & Sourcer, Location Strategy & GCC
 - **Time:** 1–2 min
-- **Inputs:** Role (e.g. Full Stack Engineer); Base city (e.g. Austin); Compare places (e.g. Chicago, Guadalajara, Krakow, Pune, Hyderabad, Manila, Portugal); Context (optional) (e.g. we pay USD 150,000 for this role in Austin)
+- **Inputs:** Role (e.g. Full Stack Engineer); Base city (e.g. Austin); Compare places (e.g. Chicago, Guadalajara, Krakow, Pune, Hyderabad, Manila, Portugal); Context (optional) (e.g. we pay USD 150,000 for this role in Austin); Reporting currency (optional) (e.g. EUR)
 
 ### Detailed prompt
 
@@ -376,7 +376,7 @@ Junior-to-senior base pay for [Role] in [Place]: Draup's experience bands for th
 
 - **id:** `pay-range-grid`
 - **What you get:** A draft salary-range grid (minimum, midpoint, maximum) for up to 4 roles × 3 experience levels in up to 2 places, built from Draup's experience-level medians, with floored or flat levels flagged, policy steps labelled and the range spread stated.
-- **Use it when:** You're building or refreshing pay ranges for a job family: the annual range cycle, a new job architecture or a new country. Use "Pay by years of experience" for one role's full ladder in one place, and "Audit our pay ranges against market" when ranges already exist and you want to test them, and "Structure increase by country" to decide how far existing structures move in each country.
+- **Use it when:** You're building or refreshing pay ranges for a job family: the annual range cycle, a new job architecture or a new country. Use "Pay by years of experience" for one role's full ladder in one place, "Audit our pay ranges against market" when ranges already exist and you want to test them, and "Structure increase by country" to decide how far existing structures move in each country.
 - **Best for:** Total Rewards & Compensation, HR Business Partner, Workforce Planner & People Analytics
 - **Time:** 6–10 min
 - **Inputs:** Roles (e.g. Data Analyst, Data Engineer, Supply Chain Analyst, Demand Planner); Places (e.g. United Kingdom, Mexico); Levels (optional) (e.g. L1 = 0–3, L2 = 4–7, L3 = 8–12 years of experience); Range spread (optional) (e.g. 50% (maximum ÷ minimum − 1)); Market position (optional) (e.g. midpoint at the market median; median + 5% for Data Engineer); Context (optional) (e.g. next year's ranges for Contoso Retail's new analytics and planning team)
@@ -623,7 +623,7 @@ INPUTS (edit these)
 - Our company (optional; adds the brand step): [website, e.g. contosoretail.com; agency: the client's]
 
 STEPS
-1. Resolve role, place and companies (website if ambiguous); if a company match is another organisation, a subsidiary or fuzzy, retry by name, show both, ask me.
+1. Resolve role, place and companies (website if ambiguous); if a company match is another organisation, a subsidiary or a loose name match, retry by name, show both, ask me.
 2. Market: top 10 benefits in the role's postings in Place (postings mentioning each).
 3. Each competitor: benefits in its postings for the role (all locations by default). Empty list: check its posting count; postings but no benefits = "names no benefits in its postings", not "offers none". Band each benefit against that competitor's most-named one (editable defaults): 80%+ standard, 20–79% frequent, under 20% targeted.
 4. Clean: names only; merge near-duplicates; flag benefits that don't fit the country or role.
@@ -685,7 +685,7 @@ Top 10 benefits in [Role] postings in [Place], [Competitors]' benefits banded st
 
 - **id:** `pay-offer-range`
 - **What you get:** Floor, target and stretch base pay for one req or up to 5 at once, built from Draup's pay benchmark, the experience-band median and hiring difficulty, with a flag per req showing which offer needs approval first, and the risk at each point plus manager talking points when there is one req.
-- **Use it when:** A req is open and you need an offer range before the first candidate conversation, a candidate has named a number, or you carry up to 5 open reqs before a pipeline review or client call. Use "Counter a competing offer" when the candidate holds a rival offer, "Pay range for one role and city" for a benchmark without offer advice, "Set pay positioning by hiring difficulty" to set lead or match policy across several roles, and "Check staff pay against market" for people already on the payroll, and "Will this offer compress our team?" before an offer lands above current staff.
+- **Use it when:** A req is open and you need an offer range before the first candidate conversation, a candidate has named a number, or you carry up to 5 open reqs before a pipeline review or client call. Use "Counter a competing offer" when the candidate holds a rival offer, "Pay range for one role and city" for a benchmark without offer advice, "Set pay positioning by hiring difficulty" to set lead or match policy across several roles, "Check staff pay against market" for people already on the payroll, and "Will this offer compress our team?" before an offer lands above current staff.
 - **Best for:** Talent Acquisition Leader, Recruiter & Sourcer, Total Rewards & Compensation
 - **Time:** 2–4 min
 - **Inputs:** Reqs (e.g. Product Manager | Seattle | 6 | USD 158,000 (one req); or up to 5 lines, e.g. Data Engineer | Austin | 3; Financial Analyst | Dallas | 8 | USD 115,000); Pay policy (optional) (e.g. target the market median; up to the 75th percentile for hard-to-hire roles); Internal bands (optional) (e.g. Product Manager USD 135,000–175,000)
@@ -740,7 +740,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-Offer points for 1–5 reqs [role | place | years | ask, optional]: floor, target and stretch base pay from Draup's benchmark, experience median and hiring difficulty, a flag per req, talking points for one req. Base pay only.
+Offer points for 1–5 reqs [Reqs] (role | place | years | ask, optional): floor, target and stretch base pay from Draup's benchmark, experience median and hiring difficulty, a flag per req, talking points for one req. Base pay only.
 ```
 
 ### Follow-ups
@@ -1068,7 +1068,7 @@ Compare our posted range [Our posted range] for [Role] in [Place] with pay range
 
 - **id:** `pay-range-audit`
 - **What you get:** For up to 10 existing pay ranges, each midpoint as a percentage of Draup's market median (or the median for the level's years), lag, match or lead flags, range edges outside the market's 10th–90th, and the cost to bring lagging midpoints to market.
-- **Use it when:** Annual range review, new pay-transparency rules, or a leader saying your ranges are behind. Use "Check staff pay against market" for individual employees' pay, "Is our posted pay range competitive?" for one range against rival job postings, and "Draft pay ranges for a job family" to build ranges from scratch, and "Market pay movement since our last review" to see how far the market moved against last cycle's figures.
+- **Use it when:** Annual range review, new pay-transparency rules, or a leader saying your ranges are behind. Use "Check staff pay against market" for individual employees' pay, "Is our posted pay range competitive?" for one range against rival job postings, "Draft pay ranges for a job family" to build ranges from scratch, and "Market pay movement since our last review" to see how far the market moved against last cycle's figures.
 - **Best for:** Total Rewards & Compensation, HR Business Partner
 - **Time:** 4–6 min
 - **Inputs:** Ranges (e.g. R1, Data Analyst, Chicago, USD 75,000–105,000, 12; R3, Supply Chain Analyst, United Kingdom, GBP 32,000–44,000, 9); Levels (optional) (e.g. R1 and R2 = 4–7 years); Thresholds (optional) (e.g. midpoint under 95% of market = lag; over 105% = lead); Context (optional) (e.g. new pay-transparency rules start next quarter)
@@ -1142,7 +1142,7 @@ Audit [Ranges] (code, role, place, minimum–maximum, headcount) against Draup: 
 
 - **id:** `pay-staff-market-check`
 - **What you get:** For up to 10 employees (code, role, city, years, base pay), each person's pay as a percentage of Draup's experience-band median, flagged below or above market, with hiring difficulty to rank retention fixes and the cost to fix.
-- **Use it when:** Pay review season, a retention scare or an equity check on a team. Use "Recommend an offer range for a req" for new hires, "Audit our pay ranges against market" to test the ranges themselves rather than people, and "Pay by years of experience" for the full ladder of one role, and "Will this offer compress our team?" to test one new-hire offer against the current team.
+- **Use it when:** Pay review season, a retention scare or an equity check on a team. Use "Recommend an offer range for a req" for new hires, "Audit our pay ranges against market" to test the ranges themselves rather than people, "Pay by years of experience" for the full ladder of one role, and "Will this offer compress our team?" to test one new-hire offer against the current team.
 - **Best for:** Total Rewards & Compensation, HR Business Partner
 - **Time:** 4–6 min
 - **Inputs:** Employees (e.g. E1, Data Analyst, Atlanta, 6, USD 82,000; E2, Data Analyst, Atlanta, 2, USD 70,000; E3, Human Resources Business Partner, Chicago, 10, USD 105,000); Market thresholds (optional) (e.g. below 90% = below market; above 110% = above market); Context (optional) (e.g. two resignations on this team last quarter)
@@ -1228,7 +1228,7 @@ For [Employees] (code, role, city, years, base pay), compare each with Draup's e
 Act as my frontline pay analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Roles: [up to 4 frontline roles, e.g. Warehouse Associate, Healthcare Assistant, Store Manager]
+- Roles: [up to 4 frontline roles, e.g. Warehouse Associate, Cashier, Shop Assistant, Store Manager]
 - Places: [up to 3 cities or countries, e.g. Dallas, United Kingdom]
 - Standard hours (optional): [paid full-time hours a year, per place if they differ; default 2,080 (40 × 52), e.g. "United Kingdom 1,950"]
 - Our rates (optional): [current hourly rates, e.g. "Warehouse Associate USD 18.50 in Dallas"]
@@ -1313,7 +1313,7 @@ INPUTS (edit these)
 - Internal band (optional): [e.g. USD 115,000–145,000]
 
 STEPS
-1. Resolve Role, City and Rival employer to Draup's exact names. If the company returned is a different organisation, a subsidiary or a fuzzy match, retry once by name, show both and ask me.
+1. Resolve Role, City and Rival employer to Draup's exact names. If the company returned is a different organisation, a subsidiary or a loose name match, retry once by name, show both and ask me.
 2. Benchmark for Role in City: median, 10th and 90th, confidence, salaries, exchange rate.
 3. Experience reference: Draup's modelled median for Candidate experience ±1 year. At, below or within 1% of the 10th = floored: use the 10th.
 4. Hiring difficulty for Role in City: score, band, top driver.
@@ -1354,7 +1354,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-A [Role] candidate in [City] with [years] holds a [Rival employer] offer of [Rival offer] against our [Our current offer]: compare it with Draup's experience median and the rival's reported pay; recommend match, beat, escalate or hold. Base pay only.
+A [Role] candidate in [City] with [Candidate experience] holds a [Rival employer] offer of [Rival offer] against our [Our current offer]: compare it with Draup's experience median and the rival's reported pay; recommend match, beat, escalate or hold. Base pay only.
 ```
 
 ### Follow-ups
@@ -1375,9 +1375,9 @@ A [Role] candidate in [City] with [years] holds a [Rival employer] offer of [Riv
 - **id:** `pay-contract-rates`
 - **What you get:** Where the hourly or daily rates in contract job postings sit for one role and place, set against the employee base-pay equivalent from Draup's benchmark, and where your own contract rate falls.
 - **Use it when:** You're pricing a contractor or temp, quoting a bill or pay rate to a client, or checking whether a contract rate will attract applicants. Use "Is our posted pay range competitive?" for annual salary ranges in postings, "Hourly equivalents for frontline roles" for employee hourly figures, "Pay range for one role and city" for the employee benchmark alone, "Bill rate versus market pay" to test a supplier's rates, and "Contract rate card for a bid" for many roles at once.
-- **Best for:** Recruiter & Sourcer, Talent Acquisition Leader, Total Rewards & Compensation
+- **Best for:** Recruiter & Sourcer, Talent Acquisition Leader, Total Rewards & Compensation, Staffing & RPO Firms
 - **Time:** 2–4 min
-- **Inputs:** Role (e.g. Data Engineer); Place (e.g. Chicago); Rate period (optional) (e.g. hourly (default: whichever of hourly or daily more pay-stating postings use)); Our rate (optional) (e.g. USD 65 an hour); Paid hours or days a year (optional) (e.g. 2,080 hours; 220 days)
+- **Inputs:** Role (e.g. Data Engineer); Place (e.g. Chicago); Rate period (optional) (e.g. hourly (default: whichever of hourly or daily more pay-stating postings use)); Our rate (optional) (e.g. USD 65 an hour); Paid hours, days or weeks a year (optional) (e.g. 2,080 hours; 220 days; 52 weeks)
 
 ### Detailed prompt
 
@@ -1511,7 +1511,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-Destination offer for a [Role] with [years] moving from [Origin] to [Destination]: origin and destination experience medians, the USD gap, offer points priced to the destination market, and the change against [current base]. Base pay only.
+Destination offer for a [Role] with [Candidate experience] moving from [Origin] to [Destination]: origin and destination experience medians, the USD gap, offer points priced to the destination market, and the change against [Candidate's current base]. Base pay only.
 ```
 
 ### Follow-ups
@@ -1590,7 +1590,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-Placement-fee estimates for up to 5 [Roles, with years] in [Place] at [Fee rate] of base: Draup's market base, expected and low-to-high fee, confidence per role, and a check of [Client's base budget]. Base pay only.
+Placement-fee estimates for up to 5 [Roles] (with years where known) in [Place] at [Fee rate] of base: Draup's market base, expected and low-to-high fee, confidence per role, and a check of [Client's base budget]. Base pay only.
 ```
 
 ### Follow-ups
@@ -1748,7 +1748,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-Check a [New-hire offer] for [Role] in [Place] against my team [code, years, base]: who would earn less with equal or more experience, each person against Draup's experience-band median, and the cost of each fix. Base pay only.
+Check a [New-hire offer] (role | place | years | base) against my team [Team] (code, years, base): who would earn less with equal or more experience, each person against Draup's experience-band median, and the cost of each fix. Base pay only.
 ```
 
 ### Follow-ups
@@ -1771,7 +1771,7 @@ Check a [New-hire offer] for [Role] in [Place] against my team [code, years, bas
 - **Use it when:** You're budgeting next year's structure movement across several countries and need a consistent, explainable starting point. Use "Market pay movement since our last review" when you have last year's market figures, "Audit our pay ranges against market" to test individual ranges, and "Country risk screen" for the wider country picture.
 - **Best for:** Total Rewards & Compensation, CHRO & HR Leadership
 - **Time:** 4–6 min
-- **Inputs:** Countries (e.g. United States of America, United Kingdom, India, Mexico); Roles and midpoints (e.g. Data Analyst: UK GBP 43,000, India INR 1,250,000; Supply Chain Analyst: UK GBP 38,000, India INR 1,100,000); Target position (optional) (e.g. 100% of Draup's median (default)); Context (optional) (e.g. Contoso Retail budget round; finance wants one figure per country by mid-January)
+- **Inputs:** Countries (e.g. United Kingdom, India); Roles and midpoints (e.g. Data Analyst: UK GBP 43,000, India INR 1,250,000; Supply Chain Analyst: UK GBP 38,000, India INR 1,100,000); Target position (optional) (e.g. 100% of Draup's median (default)); Context (optional) (e.g. Contoso Retail budget round; finance wants one figure per country by mid-January)
 
 ### Detailed prompt
 
@@ -1779,7 +1779,7 @@ Check a [New-hire offer] for [Role] in [Place] against my team [code, years, bas
 Act as my global reward analyst preparing the structure-increase budget. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Countries: [2–4 per run, in full, e.g. United States of America, United Kingdom, India, Mexico; for more, run in batches of 4 and ask me to merge the tables]
+- Countries: [2–4 per run, in full, e.g. United Kingdom, India; for more, run in batches of 4 and ask me to merge the tables]
 - Roles and midpoints: [up to 4 roles, your current midpoint in each country, e.g. "Data Analyst: UK GBP 43,000, India INR 1,250,000"]
 - Target position (optional): [default 100% of Draup's median]
 - Context (optional): [e.g. "finance wants one figure per country by mid-January"]
@@ -1827,14 +1827,14 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-For [Countries], suggest an indicative structure increase per country from Draup's latest inflation figure and my midpoints for [Roles] against Draup's medians, with the method shown. Country figures only. Base pay only.
+For [Countries], suggest an indicative structure increase per country from Draup's latest inflation figure and my [Roles and midpoints] against Draup's medians, with the method shown. Country figures only. Base pay only.
 ```
 
 ### Follow-ups
 
 - Re-run with a target position of [105%] for [Data Analyst] and show the change per country.
 - Run "Market pay movement since our last review" for these roles so I can set movement beside inflation.
-- Add [Mexico] and run it the same way.
+- Add [Mexico] with our midpoints there and run it the same way.
 - Turn this into a one-page note for finance with the method stated in two lines.
 
 ### Tips
@@ -1907,7 +1907,7 @@ For [Role] in [Countries], which benefits do job postings (last 12 months) name 
 
 ### Follow-ups
 
-- Add [Mexico] and re-run the comparison.
+- Add [Poland] and re-run the comparison.
 - Run "Benefits rivals advertise for a role" in [United Kingdom] for [Tesco, Sainsbury's] to see what named rivals lead with.
 - Re-run for [Data Analyst] so I can see whether the pattern holds across the family.
 - Draft a one-page benefits harmonisation proposal from this. Check your Draup licence before sharing Draup data outside the company.
@@ -1922,8 +1922,8 @@ For [Role] in [Countries], which benefits do job postings (last 12 months) name 
 
 - **id:** `pay-contract-rate-map`
 - **What you get:** For one role you place on contract, a map of up to 4 cities showing where posted hourly and weekly rates run richest or leanest against local staff base pay, so you know where to send available contractors and what to quote.
-- **Use it when:** When you redeploy contractors or travel staff coming off assignment, or price the same role for clients in several cities. Use "Contract rates for a role" for one city in depth (several cut-offs and your own rate), "Contract rate card for a bid" for many roles in one city, and "One role's pay across cities" for employee salaries only.
-- **Best for:** Recruiter & Sourcer, Total Rewards & Compensation, Talent Acquisition Leader
+- **Use it when:** You redeploy contractors or travel staff coming off assignment, or price the same role for clients in several cities. Use "Contract rates for a role" for one city in depth (several cut-offs and your own rate), "Contract rate card for a bid" for many roles in one city, and "One role's pay across cities" for employee salaries only.
+- **Best for:** Recruiter & Sourcer, Staffing & RPO Firms, Talent Acquisition Leader
 - **Time:** 4–6 min
 - **Inputs:** Role (e.g. Registered Nurse); Places (e.g. Phoenix, Dallas, Charlotte, Seattle); Hours (e.g. 1,872 a year for 36-hour nursing weeks; weekly view uses 52 weeks); Our rates (optional) (e.g. Phoenix USD 2,100 a week; Dallas USD 58 an hour); Context (optional) (e.g. 12 travel nurses coming off assignment in January)
 
@@ -1976,7 +1976,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-For [Role] across [up to 4 cities in one country], where do posted hourly and weekly contract rates (last 12 months) most often start above local staff base pay? Rich, In line, Lean or Thin per city.
+For [Role] across [Places] (up to 4 cities in one country), where do posted hourly and weekly contract rates (last 12 months) most often start above local staff base pay? Rich, In line, Lean or Thin per city.
 ```
 
 ### Follow-ups
@@ -2013,7 +2013,7 @@ INPUTS (edit these)
 - Hubs: [up to 3 cities, e.g. London, Berlin, Lisbon — skip if you ran the start-here prompt]
 - Level to quote (optional): [years of experience, e.g. 6–10; default: all experience]
 - Reporting currency (optional): [e.g. EUR; default: local currency plus USD]
-- Context (optional): [e.g. "quick reference for recruiter calls"]
+- Context (optional): [e.g. "candidates keep asking how Berlin pay compares with London"]
 
 STEPS
 1. Resolve roles and hubs (see standard rules). A common title may not be a Draup role (e.g. Software Engineer → Backend Engineer): use the nearest role and say so. First pass: 5 roles × 3 hubs.
@@ -2053,7 +2053,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-Draup median base pay for [Roles] in [Hubs] at [Level] years, local and [Reporting currency], with the 10th–90th range, salaries and confidence, flagging thin or placeholder figures. Base pay only.
+Draup median base pay for [Roles] in [Hubs] at [Level to quote] years, local and [Reporting currency], with the 10th–90th range, salaries and confidence, flagging thin or placeholder figures. Base pay only.
 ```
 
 ### Follow-ups
@@ -2077,7 +2077,7 @@ Draup median base pay for [Roles] in [Hubs] at [Level] years, local and [Reporti
 - **Use it when:** You run one global grade structure with country multipliers and need to reset them in the annual range cycle, or you're adding a country. Use "Remote and relocation pay zones" for city zones and individual moves, "Structure increase by country" for how far each country's structure should move this year, and "Pay zones across our store network" for zones inside one country.
 - **Best for:** Total Rewards & Compensation, CHRO & HR Leadership, HR Business Partner
 - **Time:** 4–6 min
-- **Inputs:** Reference country (e.g. United Kingdom); Countries (e.g. United States of America, Germany, Spain, Poland, Mexico, India, Japan); Store roles (e.g. Store Manager, Cashier); Office roles (e.g. Supply Chain Analyst, Category Manager); Current country multipliers (optional) (e.g. Germany 1.20, Poland 0.45; reference 1.00); Context (optional) (e.g. Contoso Retail, ranges refresh in January)
+- **Inputs:** Reference country (e.g. United Kingdom); Countries (e.g. United States of America, Germany, Spain, Poland, Mexico, India, Japan); Store roles (e.g. Store Manager, Cashier); Office roles (e.g. Supply Chain Analyst, Category Manager); Current country multipliers (optional) (e.g. Germany 1.20, Poland 0.45; reference 1.00); Statutory floors (optional) (e.g. Spain: EUR 16,576 a year); Context (optional) (e.g. Contoso Retail, ranges refresh in January)
 
 ### Detailed prompt
 
@@ -2090,7 +2090,7 @@ INPUTS (edit these)
 - Store roles: [1–2 frontline benchmark roles, e.g. Store Manager, Cashier]
 - Office roles: [1–2 head-office or support benchmark roles, e.g. Supply Chain Analyst, Category Manager]
 - Current country multipliers (optional): [e.g. "Germany 1.20, Poland 0.45; reference 1.00"]
-- Statutory floors (optional): [annual full-time minimum per country, local currency, from payroll, e.g. "Spain: our payroll floor"]
+- Statutory floors (optional): [annual full-time minimum per country, local currency, from payroll, e.g. "Spain: EUR 16,576 a year"]
 - Context (optional): [e.g. "Contoso Retail, ranges refresh in January"]
 
 STEPS
@@ -2130,7 +2130,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-Index base pay for [Store Manager, Cashier] and [Supply Chain Analyst] in [12 countries] against [United Kingdom], store and office roles separately; suggest a multiplier per country and flag where one can't fit both.
+Index base pay for [Store roles] and [Office roles] in [Countries] against [Reference country], store and office roles separately; suggest a multiplier per country, flag where one can't fit both, and compare with [Current country multipliers].
 ```
 
 ### Follow-ups
@@ -2155,7 +2155,7 @@ Index base pay for [Store Manager, Cashier] and [Supply Chain Analyst] in [12 co
 - **Use it when:** You set store or branch pay by zone (for example a London or big-city premium) and are refreshing the zone map in the annual cycle or opening stores in new metros. Use "City pay versus national pay" for many roles in one city, "Remote and relocation pay zones" for office roles and individual relocations, and "Hourly equivalents for frontline roles" to turn the zone medians into hourly rates.
 - **Best for:** Total Rewards & Compensation, HR Business Partner, Location Strategy & GCC
 - **Time:** 4–6 min
-- **Inputs:** Country (e.g. United Kingdom); Store roles (e.g. Cashier, Store Manager, Merchandiser); Our store metros (optional) (e.g. Greater London, Glasgow, Kent, Bristol, Aberdeen); Zone cut-offs (optional) (e.g. A 110+, B 100–109, C 90–99, D under 90); Current zones (optional) (e.g. London A, Manchester B, Kent C); Context (optional) (e.g. Contoso Retail, new zone map from April)
+- **Inputs:** Country (e.g. United Kingdom); Store roles (e.g. Cashier, Store Manager, Merchandiser); Our store metros (optional) (e.g. Greater London, Greater Manchester, Kent, Bristol, Glasgow); Zone cut-offs (optional) (e.g. A 110+, B 100–109, C 90–99, D under 90); Current zones (optional) (e.g. London A, Manchester B, Kent C); Context (optional) (e.g. Contoso Retail, new zone map from April)
 
 ### Detailed prompt
 
@@ -2165,7 +2165,7 @@ Act as my reward analyst setting geographic pay zones for a national store netwo
 INPUTS (edit these)
 - Country: [in full, e.g. United Kingdom]
 - Store roles: [1–3 roles covering most store headcount, e.g. Cashier, Store Manager, Merchandiser]
-- Our store metros (optional): [up to 10, e.g. Greater London, Glasgow, Kent, Bristol, Aberdeen; default: Draup's top metros for the first role]
+- Our store metros (optional): [up to 10, e.g. Greater London, Greater Manchester, Kent, Bristol, Glasgow; default: Draup's top metros for the first role]
 - Zone cut-offs (optional): [metro median as % of national; default A 110+, B 100–109, C 90–99, D under 90]
 - Current zones (optional): [e.g. "London A, Manchester B, Kent C"]
 - Context (optional): [e.g. "Contoso Retail, new zone map from April"]
@@ -2208,7 +2208,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-For [Cashier, Store Manager] in [United Kingdom], index each metro's median base pay to the national median, group metros into [4] pay zones, flag placeholders and compare with our current zones.
+For [Store roles] in [Country], index each metro's median base pay to the national median, group metros into pay zones using [Zone cut-offs], flag placeholders and compare with [Current zones].
 ```
 
 ### Follow-ups
@@ -2232,7 +2232,7 @@ For [Cashier, Store Manager] in [United Kingdom], index each metro's median base
 - **Use it when:** You are regrading after a job-architecture change, adding new roles to an existing grade structure, or checking that the grade order still matches the market before the pay cycle. Use "Draft pay ranges for a job family" to build new ranges rather than place roles into existing ones, and "Audit our pay ranges against market" to test whether each grade's range itself is positioned right.
 - **Best for:** Total Rewards & Compensation, HR Business Partner
 - **Time:** 2–4 min
-- **Inputs:** Place (e.g. United Kingdom); Grades (e.g. G1 22,000; G2 27,000; G3 33,000; G4 40,000; G5 48,000; G6 58,000); Roles (e.g. Shop Assistant (G1), Store Manager (G4), Buyer (G4), Category Manager (G5)); Levels (optional) (e.g. Category Manager = 6–10 years); Context (optional) (e.g. Contoso Retail, regrading before April)
+- **Inputs:** Place (e.g. United Kingdom); Grades (e.g. G1 GBP 22,000; G2 GBP 27,000; G3 GBP 33,000; G4 GBP 40,000; G5 GBP 48,000; G6 GBP 58,000); Roles (e.g. Shop Assistant (G1), Store Manager (G4), Buyer (G4), Category Manager (G5)); Levels (optional) (e.g. Category Manager = 6–10 years); Context (optional) (e.g. Contoso Retail, regrading before April)
 
 ### Detailed prompt
 
@@ -2241,7 +2241,7 @@ Act as my reward analyst slotting roles into our grades. Use Draup for Talent fo
 
 INPUTS (edit these)
 - Place: [one country or city, e.g. United Kingdom]
-- Grades: [grade midpoints in local currency, lowest first, e.g. "G1 22,000; G2 27,000; G3 33,000; G4 40,000; G5 48,000; G6 58,000"]
+- Grades: [grade midpoints in local currency, lowest first, e.g. "G1 GBP 22,000; G2 GBP 27,000; G3 GBP 33,000; G4 GBP 40,000; G5 GBP 48,000; G6 GBP 58,000"]
 - Roles: [up to 10 benchmark roles, with today's grade if known, e.g. "Shop Assistant (G1), Store Manager (G4), Buyer (G4), Category Manager (G5)"]
 - Levels (optional): [years a role is pitched at, e.g. "Category Manager = 6–10 years"; default: all-experience median]
 - Context (optional): [e.g. "Contoso Retail, regrading before April"]
@@ -2383,10 +2383,10 @@ Compare my survey medians [Survey rows] with Draup's base-pay medians: gap per r
 
 - **id:** `pay-rate-increase-case`
 - **What you get:** For one contract role in one market, evidence for or against a rate increase at a client review: how far posted contract rates have moved past your current rate in a year, which test increase still keeps your market position, demand and hiring-difficulty pressure, and the counter-points the client will raise.
-- **Use it when:** Before a client or MSP rate renewal, or when a client asks you to freeze or cut rates. Use "Contract rates for a role" for a one-off quote with no history, "Contract rates across several cities" to compare markets, and "Contract rate card for a bid" to price many roles at once.
-- **Best for:** Total Rewards & Compensation, Recruiter & Sourcer, Talent Acquisition Leader, Staffing & RPO Firms
+- **Use it when:** Before a client or managed service provider (MSP) rate renewal, or when a client asks you to freeze or cut rates. Use "Contract rates for a role" for a one-off quote with no history, "Contract rates across several cities" to compare markets, and "Contract rate card for a bid" to price many roles at once.
+- **Best for:** Recruiter & Sourcer, Staffing & RPO Firms, Talent Acquisition Leader
 - **Time:** 4–6 min
-- **Inputs:** Role (e.g. Registered Nurse); Place (e.g. Houston); Current rate (e.g. contractor pay USD 50 an hour); Rate period (e.g. hourly (weekly for travel packages)); Paid hours a year (optional) (e.g. 1,872 for 36-hour nursing weeks); Client (optional) (e.g. northwindhealth.com)
+- **Inputs:** Role (e.g. Registered Nurse); Place (e.g. Houston); Current rate (e.g. contractor pay USD 50 an hour); Rate period (e.g. hourly (weekly for travel packages)); Paid hours a year (optional) (e.g. 1,872 for 36-hour nursing weeks); Client (optional) (e.g. northwindhealth.com); Context (optional) (e.g. client wants rates frozen)
 
 ### Detailed prompt
 
@@ -2439,7 +2439,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-For [Role] in [Place], compare posted contract rates (last 6 months vs a year earlier) with our [Current rate]: how strong is the case for an increase, and does +3% or +6% hold our position?
+For [Role] in [Place], compare posted contract rates (last 6 months vs a year earlier) with our [Current rate] per [Rate period]: how strong is the case for an increase, and does +3% or +6% hold our position?
 ```
 
 ### Follow-ups
@@ -2490,7 +2490,7 @@ OUTPUT
 - Bottom line: 2 sentences: how many rows are usable, and the codes to price from another source.
 - Recommended next step: one action, owner and date (e.g. "reward analyst sends the placeholder codes to the survey vendor by 15 December"), and the count behind it.
 - "Market data file" table: Code | Draup role | Place (city or country) | Median (local) | Flag. Country rows only, usable first, up to 10; city rows in the file block.
-- File block: the same rows as plain comma-separated text with a header row, ready to paste into a spreadsheet, columns in this order: cycle_label, job_code, draup_role, stand_in (Y/N), place, place_level, currency, median, p10, p90, usd_median, exchange_rate, salaries, confidence, refresh_date, level_years, level_median, flag. No thousands separators; empty cells stay empty, never zero.
+- File block: the same rows as plain comma-separated text with a header row, ready to paste into a spreadsheet, columns in this order: Cycle, Job code, Draup role, Stand-in (Y/N), Place, Place level, Currency, Median, 10th percentile, 90th percentile, Median (USD), Exchange rate, Salaries, Confidence, Refresh date, Level years, Level median, Flag. No thousands separators; empty cells stay empty, never zero.
 - Notes: up to 4 bullets: stand-ins, floored or missing level figures, cities 15+ points off that city's typical gap to the country (editable default).
 - Gaps: no 25th or 75th percentile and no pay history; check job matches against your survey codes.
 - Detail: names resolved and anything left out.
@@ -2515,7 +2515,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-Build a market data file for [Roles with job codes] in [Country] and [Cities]: Draup median, 10th–90th, salaries, confidence, refresh date and a usability flag per row, plus a comma-separated block to paste and save. Base pay only.
+Build a market data file labelled [Cycle label] for [Roles] (with job codes) in [Country] and [Cities]: Draup median, 10th–90th, salaries, confidence, refresh date and a usability flag per row, plus a comma-separated block to paste and save. Base pay only.
 ```
 
 ### Follow-ups
@@ -2596,7 +2596,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-For [Country], explain new pay ranges for [roles with old and new midpoints] to [Audience]: midpoint change, position against Draup's market median, hiring difficulty, change against inflation, talking points and a manager Q&A. Base pay only.
+For [Country], explain new pay ranges for [Range changes] to [Audience]: midpoint change, position against Draup's market median, hiring difficulty, change against inflation, talking points and a manager Q&A. Base pay only.
 ```
 
 ### Follow-ups

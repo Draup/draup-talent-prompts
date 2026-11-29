@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # How big is the talent pool?
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| You need a fast, defensible answer to 'how many of these people are there, and is the pool growing?' for a hiring plan, a business case or a hiring-manager conversation. Use "Compare one role across cities" instead when you are choosing between two or more places. | Workforce Planner & People Analytics, Talent Acquisition Leader, Location Strategy & GCC, HR Business Partner | Everyone | 1–2 min | Talent supply |
+| You need a fast, defensible answer to 'how many of these people are there, and is the pool growing?' for a hiring plan, a business case or a hiring-manager conversation. Use "Compare one role across cities" instead when you are choosing between two or more places. | Workforce Planner & People Analytics, Talent Acquisition Leader, Location Strategy & GCC, HR Business Partner, Staffing & RPO Firms | Everyone | 1–2 min | Talent supply |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -16,12 +16,12 @@
 |---|---|
 | `[Role]` | Data Engineer |
 | `[Place]` | Hyderabad |
-| `[Hiring need (optional)]` | 60 hires in the next 12 months |
-| `[Context (optional)]` | we already employ 40 data engineers in Pune |
+| `[Hiring need]` | Optional: 60 hires in the next 12 months |
+| `[Context]` | Optional: we already employ 40 data engineers in Pune |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my talent-market analyst. Use Draup for Talent for every fact.
@@ -44,7 +44,7 @@ OUTPUT
 - Recommended next step: one concrete action (who does what, by when) and the single number that justifies it.
 - "The pool": Measure | Value | Unit and window. Rows: estimate; 95% range; projected supply growth; share of the national pool; national projected growth; profiles behind the estimate; precision; last refreshed.
 - "Experience and tenure": Years of experience | % of profiles (5 rows), then one line with median experience and median tenure and what they suggest (median tenure under about 3 years often signals a mobile pool; over 5, a settled one that needs a stronger pitch).
-- Gaps: what Draup doesn't have here (growth history (the growth figure is a forecast), who is open to a move, contractors outside the estimate) and what to check internally (your time-to-fill, offer-acceptance rate and referral yield for this role).
+- Gaps: what Draup doesn't have here (growth history, since the growth figure is a forecast; who is open to a move; contractors outside the estimate) and what to check internally (your time-to-fill, offer-acceptance rate and referral yield for this role).
 - Detail: the year-by-year experience mix.
 
 RULES
@@ -111,15 +111,8 @@ Turn this into a three-line summary I can send the hiring manager.
 - [Find Draup's role for our job title](../../prompts/00-start-here/title-to-role.md): The Draup role that matches one of your in-house job titles, chosen from up to 3 candidates by what the job does, the skills Draup lists for it, the titles employers post under it and its pool in your place, so every other supply prompt starts from the right role.
 - [Can we hire this many here?](../../prompts/09-workforce-planning/hire-feasibility.md): A Green/Amber/Red verdict on hiring a set number of people for one role in one location within your timeframe: your plan as a share of the talent pool, of yearly supply growth and of market postings, the employers you'd compete with, and fallback locations if it's a stretch.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_talent_size_compare_roles_v3`, `get_talent_size_breakup_seniority_roles_v3`
-
-Status: **tested live**. Prompt id: `supply-pool-size`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Talent supply](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Talent supply](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

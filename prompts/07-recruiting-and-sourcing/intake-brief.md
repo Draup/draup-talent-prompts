@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Intake meeting brief for a new req
 
@@ -17,14 +17,14 @@
 | `[Role]` | Cloud Architect |
 | `[City]` | Dallas |
 | `[Experience asked]` | 8–12 years |
-| `[Budget (optional)]` | USD 150,000–175,000 annual base |
-| `[Must-have skills (optional)]` | AWS, Terraform |
-| `[Other asks (optional)]` | financial-services background, filled in 45 days |
-| `[Version (optional)]` | to forward to the hiring manager |
+| `[Budget]` | Optional: USD 150,000–175,000 annual base |
+| `[Must-have skills]` | Optional: AWS, Terraform |
+| `[Other asks]` | Optional: financial-services background, filled in 45 days |
+| `[Version]` | Optional: to forward to the hiring manager |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my recruiting partner for a hiring-manager intake. Use Draup for Talent for every fact.
@@ -126,15 +126,8 @@ Run "Are my must-have skills too narrow?" for the must-have skills and show whic
 - [Why is this role hard to hire?](../../prompts/02-hiring-difficulty/why-hard.md): A diagnosis for one role in one place: Draup's score and band, each driver explained with evidence (pool, growth, posting trend, competing employers, experience profile, pay versus national) and a lever for each.
 - [Who is hiring this role most](../../prompts/06-hiring-demand/top-hirers.md): A ranked list of the employers posting most for one role in one market, split into companies hiring for themselves, IT-services and consulting firms, and staffing firms, with each one's share of postings, change on the previous window and a New / Ramping / Steady / Slowing label.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `role_description_v3`, `get_talent_size_compare_roles_v3`, `get_yoe_filter_options_v3`, `talent_demand_visualize_min_experience`, `talent_dashboard_talent_hdi_analyze_roles`, `get_base_pay_compare_roles_v3`, `get_base_pay_by_role_locations`, `talent_demand_top_companies_v3`, `talent_demand_visualize_verticals_v3`, `talent_demand_visualize_core_skills_v3`
-
-Status: **tested live**. Prompt id: `sourcing-intake-brief`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Recruiting and sourcing](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Recruiting and sourcing](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

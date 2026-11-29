@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Balance the intake across graduate tracks
 
@@ -16,13 +16,13 @@
 |---|---|
 | `[Place]` | London |
 | `[Graduate tracks and places]` | Software Development Engineer 14; Data Analyst 4; UI/UX Designer 2 |
-| `[Entry titles per track (optional)]` | graduate software engineer, junior software engineer; junior data analyst; junior ux designer |
-| `[Proposed goal (optional)]` | 35% of the intake are women |
-| `[Context (optional)]` | Northwind Health can move 2 places between tracks |
+| `[Entry titles per track]` | Optional: graduate software engineer, junior software engineer; junior data analyst; junior ux designer |
+| `[Proposed goal]` | Optional: 35% of the intake are women |
+| `[Context]` | Optional: Northwind Health can move 2 places between tracks |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my early-careers planner with a DEI lens. Use Draup for Talent for every fact.
@@ -112,15 +112,8 @@ Turn the levers into a half-page note for the early-careers steering group. Chec
 - [Graduate job titles by country](../../prompts/12-campus-and-early-careers/graduate-titles.md): The titles early-career people actually hold and the titles entry-level postings use for one graduate role in up to 3 places, merged into a paste-ready title set per place for sourcing, adverts and every gender, school or employer check.
 - [Split a graduate intake across cities](../../prompts/12-campus-and-early-careers/split-intake.md): A proposed split of a fixed graduate intake across 2–4 cities, built from graduates in the major, entry-level competition and a stretch check, with every adjustment shown.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`extract_entities`, `search_talent_entities_v3`, `recruitment_visualize_gender`, `get_talent_size_breakup_gender`, `talent_demand_visualize_verticals_v3`
-
-Status: **tested live**. Prompt id: `diversity-graduate-track-mix`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Diverse talent pipelines](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Diverse talent pipelines](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

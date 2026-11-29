@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Brief your team on using Draup
 
@@ -8,19 +8,21 @@
 |---|---|---|---|---|
 | You are rolling Draup in Claude, ChatGPT or Copilot out to a team and want one note that sets expectations and habits. Use "Ask how Draup calculates a number" instead to explain one metric in depth, and "Set up a Claude Project once" to build the shared Project the note points to. For one person choosing where to start, use "Pick your first five prompts". | Talent Acquisition Leader, CHRO & HR Leadership, HR Business Partner, L&D & Skills | Everyone | 2–4 min |  |
 
+**Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot.
+
 ## 1. Fill in
 
 | Placeholder | Example |
 |---|---|
 | `[Audience]` | 25 recruiters and 6 HRBPs across our hospitals |
-| `[Their most common questions (optional)]` | who else is hiring surgical techs here? |
-| `[Starter prompts (optional)]` | Tell your AI your hiring context, Pay range for one role and city, Why is this role hard to hire? |
-| `[Our own rules (optional)]` | no Draup figures in candidate-facing material without TA operations sign-off |
-| `[Setup route (optional)]` | a shared Claude Project for TA |
+| `[Their most common questions]` | Optional: who else is hiring surgical techs here? |
+| `[Starter prompts]` | Optional: Tell your AI your hiring context, Pay range for one role and city, Why is this role hard to hire? |
+| `[Our own rules]` | Optional: no Draup figures in candidate-facing material without TA operations sign-off |
+| `[Setup route]` | Optional: a shared Claude Project for TA |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my HR-technology enablement lead. Use Draup's help centre, through the Draup for Talent connector, for every claim about what Draup covers; label anything that is our own house rule.
@@ -28,9 +30,9 @@ Act as my HR-technology enablement lead. Use Draup's help centre, through the Dr
 INPUTS (edit these)
 - Audience: [e.g. 25 recruiters and 6 HRBPs across our hospitals]
 - Their most common questions (optional): [e.g. "what should we pay a travel-nurse conversion?", "who else is hiring surgical techs here?"]
-- Starter prompts (optional; blank = the defaults in RULES): [e.g. "Pay range for one role and city", "Why is this role hard to hire?"]
+- Starter prompts (optional; blank = the defaults in RULES): [e.g. "Tell your AI your hiring context", "Pay range for one role and city", "Why is this role hard to hire?"]
 - Our own rules (optional): [e.g. "no Draup figures in candidate-facing material without TA operations sign-off"]
-- Setup route (optional): [e.g. "a shared Claude Project for TA" or "each person runs the start-here prompt"]
+- Setup route (optional): [e.g. "a shared Claude Project for TA" or "each person runs "Tell your AI your hiring context""]
 
 STEPS
 1. Ask Draup's help centre what Draup for Talent has and doesn't have, and where its data comes from. Keep the article titles and links.
@@ -106,15 +108,8 @@ Write a 'Before you quote a Draup number' box covering talent size, hiring diffi
 - [Pay range for one role and city](../../prompts/03-pay-benchmarks/range-one-city.md): A defensible base-pay benchmark for one role in one city: median, 10th–90th percentile range, confidence, the salaries behind it and how the city compares with the national median, in local currency and USD.
 - [Why is this role hard to hire?](../../prompts/02-hiring-difficulty/why-hard.md): A diagnosis for one role in one place: Draup's score and band, each driver explained with evidence (pool, growth, posting trend, competing employers, experience profile, pay versus national) and a lever for each.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_knowledge_base_data`
-
-Status: **tested live**. Prompt id: `setup-team-rollout`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Start here](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Start here](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

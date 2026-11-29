@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # A rival is opening near our site
 
@@ -17,13 +17,14 @@
 | `[Rival]` | nvidia.com |
 | `[Our site]` | Bengaluru |
 | `[Our company]` | fabrikam.com |
-| `[Headline (optional)]` | Rival opens a 2,000-seat engineering centre in Bengaluru |
-| `[Job families (optional)]` | Software Developers |
-| `[News window (optional)]` | last 180 days |
+| `[Headline]` | Optional: Rival opens a 2,000-seat engineering centre in Bengaluru |
+| `[Job families]` | Optional: Software Developers |
+| `[News window]` | Optional: last 180 days |
+| `[Context]` | Optional: our site has 1,200 engineers |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my site talent-risk analyst. Use Draup for Talent for every fact.
@@ -38,7 +39,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "our site has 1,200 engineers"]
 
 STEPS
-1. Find both companies by website; if a match is a subsidiary, another organisation or a fuzzy match, retry by name, show both and ask me. Resolve the site to Draup's metro name.
+1. Find both companies by website; if a match is a subsidiary, another organisation or a loose name match, retry by name, show both and ask me. Resolve the site to Draup's metro name.
 2. News for the rival in the news window: centre setups and expansions. Keep items where the rival itself opens or grows a staffed office or centre in our metro; read the text, as location tags can be wrong. Drop partner facilities, unstaffed data centres, university labs and "considering" stories. Note the date, stated seats or hires (as reported) and functions. Nothing kept: carry on, labelled "no confirmed announcement".
 3. The rival's postings in the metro, month by month for the last 13 months, partial months dropped: last 3 complete months vs the 3 before, and vs the same 3 months a year earlier.
 4. Our site, latest tracked 12 months, my family filter: exits and attrition rate, beside the company rate; the site's share of our total exits.
@@ -117,15 +118,8 @@ Re-run this in 90 days and tell me which signals changed.
 - [Turn a news item into actions](../../prompts/15-talent-signals/signal-to-action.md): For one headline you paste (a layoff, a rival's new centre, a leadership change or a deal): whether Draup confirms it, how much talent is at stake in your roles and where it sits, and a dated 30-day plan with owners.
 - [Is our current site getting harder?](../../prompts/04-location-strategy/site-health.md): A red/amber/green health check on a city where you already have a team: talent pool growth, hiring difficulty, local pay versus the national median, the postings trend from other employers, your share of the pool, top local hirers, and recent layoffs or openings nearby.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `extract_entities`, `build_news_filters_v3`, `get_signal_news_v3`, `talent_demand_visualize_job_post_ym`, `accounts_talent_flow_top_metrics_v3`, `accounts_talent_flow_insights_companies_v3`
-
-Status: **tested live**. Prompt id: `rivals-rival-opening-near-us`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Talent competitors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Talent competitors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

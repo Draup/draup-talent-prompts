@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # What a company's strategy means for talent
 
@@ -15,12 +15,12 @@
 | Placeholder | Example |
 |---|---|
 | `[Company website]` | siemens.com |
-| `[Function focus (optional)]` | ER&D |
-| `[Context (optional)]` | we support the industrial software business unit |
+| `[Function focus]` | Optional: ER&D |
+| `[Context]` | Optional: we support the industrial software business unit |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my HR business partner for strategy. Use Draup for Talent for every fact.
@@ -31,7 +31,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "we support the industrial software business unit"]
 
 STEPS
-1. Find the company by website and check it is the company I meant; if it is another organisation, a subsidiary or a fuzzy match, retry by name, show both and ask me. Use the parent and Draup's exact name.
+1. Find the company by website and check it is the company I meant; if it is another organisation, a subsidiary or a loose name match, retry by name, show both and ask me. Use the parent and Draup's exact name.
 2. Pull its stated priorities, up to 8, newest first (filtered to the function focus if I gave one): name, function, workloads involved, source (earnings call or news) and quarter or month. Use the priority names, functions and workloads; ignore the use cases, tech products and vendors attached to them.
 3. Pull the company's job postings in the last 12 months by workload (top 10). Then pull postings for the workloads named in the priorities in one lookup; read only the rows for those workloads (other rows are co-tagged on the same postings). Trend: compare the latest 3 full months with the 3 before, ignoring the partial first and last months.
 4. Pull the company's talent-flow headline for the 12 months ending about 3 months ago: hires, exits and net workforce change, to show whether it is growing or shrinking overall.
@@ -104,15 +104,8 @@ Turn this into a short client briefing on likely hiring needs. Check your Draup 
 - [What's on a company's HR agenda](../../prompts/13-company-workforce/hr-agenda.md): A company's HR priorities from earnings calls and news, tagged by theme and dated, checked against its hiring, and compared with the HR priorities typical of its industry.
 - [Industry priorities and workforce impact](../../prompts/14-industry-outlook/priorities.md): What companies in an industry are focused on, filtered to HR and the functions you choose, turned into workforce implications (roles, skills, capacity) and checked against whether the industry's hiring by department actually backs them.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `get_account_priorities_v3`, `accounts_hiring_demand_category_v3`, `accounts_talent_flow_workforce_trends_v3`, `get_account_details_v3`
-
-Status: **tested live**. Prompt id: `planning-strategy-talent-impact`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Workforce planning](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Workforce planning](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

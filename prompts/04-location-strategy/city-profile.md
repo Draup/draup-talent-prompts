@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # One-page city talent profile
 
@@ -15,13 +15,13 @@
 | Placeholder | Example |
 |---|---|
 | `[City]` | Guadalajara |
-| `[Roles (optional)]` | Java Developer, Data Analyst |
-| `[Industry (optional)]` | automotive |
-| `[Context (optional)]` | board asked for a one-pager before the site visit |
+| `[Roles]` | Optional: Java Developer, Data Analyst |
+| `[Industry]` | Optional: automotive |
+| `[Context]` | Optional: board asked for a one-pager before the site visit |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my location-intelligence analyst. Use Draup for Talent for every fact.
@@ -42,7 +42,7 @@ STEPS
 OUTPUT
 - Bottom line: 2 sentences: what kind of talent market this is and the main reason for or against it.
 - Recommended next step: one concrete action (who, what, by when) and the data point behind it.
-- "The place": Measure | Value | Level (city/country) | As of. Up to 10 rows: cost of living (index, band), meal for two, commute, crime, unemployment, inflation, corporate tax, rule of law, political stability, time zone.
+- "The place": Measure | Value | Level (city/country) | As of. Up to 13 rows: cost of living (index, band), meal for two, commute, crime, population, median age, female workforce share, unemployment, inflation, corporate tax, rule of law, political stability, time zone.
 - "Who employs people here": Employer | Tracked workforce in city | Likely type (in-house, IT services/outsourcing, staffing, public sector; by name). Top 10 (in Detail if roles are given).
 - "Your roles here" (if given): Role | Talent pool (range; growth/yr, projected) | Median base pay (local; USD; confidence) | vs national median | Difficulty (band).
 - Gaps: what Draup doesn't cover (rents, incentives, visas).
@@ -106,19 +106,12 @@ Build the full visit pack with "Site-visit briefing for one city". Check your Dr
 ## Related prompts
 
 - [Site-visit briefing for one city](../../prompts/04-location-strategy/site-visit.md): A one-page brief to take on a site visit: the talent picture for your roles, the employers and hirers you'd meet or compete with, the last 90 days' openings and layoffs, place facts, and questions to ask agencies, universities, peer employers and the city's investment agency.
-- [Shortlist cities for a new hub](../../prompts/04-location-strategy/hub-shortlist.md): A ranked shortlist of up to 4 candidate cities (3 when you give 3 roles) for a team of up to 3 roles, scored on talent supply, base pay, hiring difficulty and cost of living with weights you can change, and the one city to visit first.
+- [Shortlist cities for a new hub](../../prompts/04-location-strategy/hub-shortlist.md): A ranked shortlist of up to 4 candidate cities (3 per pass if you give 3 roles) for a team of up to 3 roles, scored on talent supply, base pay, hiring difficulty and cost of living with weights you can change, and the one city to visit first.
 - [Talent brief for entering a new country](../../prompts/17-executive-briefings/country-entry-brief.md): A one-page brief on whether you can staff up to 4 roles in a new country: pool, hiring difficulty and base pay per role with a rating, where in the country the people are, who you would compete with, labour-market basics, 90 days of layoff and centre news, and an overall verdict.
 - [One-page company talent profile](../../prompts/13-company-workforce/talent-profile.md): A one-page talent profile of any employer: size and data coverage, what and where it is hiring, whether its workforce is growing, where it adds people, its HR agenda and employer-brand score, plus one action.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`extract_entities`, `search_talent_entities_v3`, `get_location_ecosystem_analyze_locations_v3`, `demographics_data`, `get_ecosystem_employers_data`, `get_talent_size_compare_roles_v3`, `get_base_pay`, `talent_dashboard_talent_hdi_analyze_roles`
-
-Status: **tested live**. Prompt id: `location-city-profile`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Location and GCC strategy](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Location and GCC strategy](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

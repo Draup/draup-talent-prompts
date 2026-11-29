@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Draft a job description from postings
 
@@ -17,12 +17,12 @@
 | `[Role]` | Human Resources Business Partner |
 | `[Location]` | Singapore |
 | `[Company and team]` | Northwind Health, HRBP for the Asia operations team |
-| `[Must-haves (optional)]` | Mandarin; experience with unionised workforces |
-| `[Tone (optional)]` | warm, plain English |
+| `[Must-haves]` | Optional: Mandarin; experience with unionised workforces |
+| `[Tone]` | Optional: warm, plain English |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my recruiting content partner. Use Draup for Talent for every fact about the market, and write the job description in your own words.
@@ -37,7 +37,7 @@ INPUTS (edit these)
 STEPS
 1. Resolve the role and location to Draup's exact names. If the role appears only as a suggested match, confirm it returns a Draup description before using it. Say which names were used.
 2. Pull Draup's role description and responsibilities.
-3. Pull postings for the role in the location (last 12 months, job boards left out): top 15 skills, top 8 soft skills, top 8 job titles, total postings (the sum of every industry bucket), and the distribution of minimum experience asked, with its median.
+3. Pull postings for the role in the location (last 12 months, job boards left out): top 15 skills, top 8 soft skills, top 8 job titles, total postings (the total across all industries), and the distribution of minimum experience asked, with its median.
 4. Read the 2–3 most recent full postings for the role in the location, for structure and common sections only. Prefer in-house employers; skip recruitment-agency ads if others exist. Never copy sentences, names or contact details from them.
 5. Write the job description: title (the most common market title unless I gave one); a 2–3 sentence summary; 6–8 responsibilities; Must have (the top 3–5 skills in 20%+ of postings, leaving out the skill that repeats the role's name, plus my must-haves); Nice to have (the next skills, down to 10%); experience as a range around the market median (median minus 2 to median plus 2 years), never a hard floor; and a short "About the team" placeholder. Thresholds are editable defaults.
 6. Run an inclusion check: remove gender-coded and age-coded words, unnecessary degree requirements and jargon; keep Must have to 8 items or fewer.
@@ -110,15 +110,8 @@ Rewrite the draft for [Second location] using that market's postings. Check your
 - [Write a graduate job advert](../../prompts/12-campus-and-early-careers/graduate-advert.md): A ready-to-edit graduate or intern advert grounded in entry-level postings for the role: the title students search for, must-have and nice-to-have skills with their market shares, and an eligibility line that names adjacent degrees.
 - [Decode a company's job ads](../../prompts/13-company-workforce/job-ads.md): How one company writes one role: posting volume, titles and levels, team names, minimum experience, tool stack and the skills it stresses more or less than its industry, with three pitch angles drawn from its real ads.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `role_description_v3`, `talent_demand_visualize_core_skills_v3`, `talent_demand_visualize_soft_skills_v3`, `talent_demand_visualize_job_title_v3`, `talent_demand_visualize_verticals_v3`, `talent_demand_visualize_min_experience`, `get_job_descriptions`
-
-Status: **tested live**. Prompt id: `skills-jd-draft`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Skills and job architecture](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Skills and job architecture](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

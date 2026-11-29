@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Compare gender mix across cities
 
@@ -16,12 +16,12 @@
 |---|---|
 | `[Role]` | Data Scientist |
 | `[Places]` | Hyderabad, Warsaw, Dublin, Singapore, São Paulo |
-| `[Job title (optional)]` | data scientist |
-| `[Context (optional)]` | new 80-person analytics hub; target 35% women |
+| `[Job title]` | Optional: data scientist |
+| `[Context]` | Optional: new 80-person analytics hub; target 35% women |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my location-strategy analyst with a DEI lens. Use Draup for Talent for every fact.
@@ -104,18 +104,11 @@ Run "Women's share of the workforce by country" for these countries to see the 5
 
 - [Cities with more women in a role](../../prompts/11-diverse-talent/women-hotspots.md): A ranked list of cities in one country where people in a role work, with the number of women (inferred) and their share in each city against the national share, so you can see where to source beyond the main hub.
 - [Women's share of the workforce by country](../../prompts/11-diverse-talent/country-workforce.md): A side-by-side of 2–8 countries: women's share of the national workforce with its 5-year direction, labour-force size and unemployment, plus women's share of your role's pool in each, to judge where gender-balanced hiring is easiest.
-- [Shortlist cities for a new hub](../../prompts/04-location-strategy/hub-shortlist.md): A ranked shortlist of up to 4 candidate cities (3 when you give 3 roles) for a team of up to 3 roles, scored on talent supply, base pay, hiring difficulty and cost of living with weights you can change, and the one city to visit first.
+- [Shortlist cities for a new hub](../../prompts/04-location-strategy/hub-shortlist.md): A ranked shortlist of up to 4 candidate cities (3 per pass if you give 3 roles) for a team of up to 3 roles, scored on talent supply, base pay, hiring difficulty and cost of living with weights you can change, and the one city to visit first.
 - [Compare cities for graduate hiring](../../prompts/12-campus-and-early-careers/compare-cities.md): A side-by-side scorecard for 2–4 candidate cities, in any countries, on field graduates, entry-level postings, junior base pay in USD and the clearest trade-off between them.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`extract_entities`, `search_talent_entities_v3`, `get_talent_size_breakup_gender`, `visualize_locations`, `demographics_data`
-
-Status: **tested live**. Prompt id: `diversity-compare-cities`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Diverse talent pipelines](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Diverse talent pipelines](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

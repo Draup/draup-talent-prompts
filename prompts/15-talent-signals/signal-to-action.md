@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Turn a news item into actions
 
@@ -14,21 +14,21 @@
 
 | Placeholder | Example |
 |---|---|
-| `[News item]` | AstraZeneca cuts US commercial roles in respiratory and immunology |
+| `[News item]` | A large pharma rival cuts 300 US field sales roles in respiratory and immunology |
 | `[Our roles]` | pharmaceutical sales representative, sales specialist, key account manager |
-| `[Place (optional)]` | United States of America |
-| `[Our position (optional)]` | we recruit from them |
-| `[Context (optional)]` | we are Northwind Health, hiring 40 field sales staff |
+| `[Place]` | Optional: United States of America |
+| `[Our position]` | Optional: we recruit from them |
+| `[Context]` | Optional: we are Northwind Health, hiring 40 field sales staff |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my talent-strategy adviser. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- News item: [paste the headline, e.g. "AstraZeneca cuts US commercial roles in respiratory and immunology"]
+- News item: [paste the headline, e.g. "A large pharma rival cuts 300 US field sales roles in respiratory and immunology"]
 - Our roles: [up to 3 roles, written as the job titles people hold, with variants, e.g. pharmaceutical sales representative, sales specialist, key account manager]
 - Place (optional): [default the place named in the news]
 - Our position (optional): [we recruit from them / we compete with them / both; default both]
@@ -112,15 +112,8 @@ What other companies employ people with these titles in the same metros?
 - [Talent affected by recent layoffs](../../prompts/07-recruiting-and-sourcing/layoff-talent.md): Recent job cuts in your country, city or industry that touch your role, deduplicated, with jobs cut as reported, functions and sites, when the affected people are likely to be free (now, within weeks, after consultation or phased) with a recheck date, and how many people in your role work at each cutting company there, so you can time outreach without lists of individuals.
 - [A rival is opening near our site](../../prompts/05-talent-competitors/rival-opening-near-us.md): A High / Elevated / Low exposure call for one of your sites when a rival opens or grows nearby: the announcement checked, the rival's local hiring trend, your site's attrition, your job moves with that rival and a stay-plan trigger.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `extract_entities`, `get_signal_news_v3`, `recruitment_visualize_gender`, `visualize_locations`, `accounts_hiring_timeline_v3`, `talent_demand_visualize_job_title_v3`, `accounts_hiring_demand_category_v3`
-
-Status: **tested live**. Prompt id: `signals-signal-to-action`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Talent signals](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Talent signals](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

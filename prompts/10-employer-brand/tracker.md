@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Quarterly brand tracker snapshot
 
@@ -16,12 +16,12 @@
 |---|---|
 | `[Our company]` | fabrikam.com · agency: your client's website |
 | `[Peers]` | siemens.com, bosch.com, abb.com (up to 5; the first pass runs 3) |
-| `[Last snapshot (optional)]` | paste the table this prompt gave you last quarter |
-| `[Context (optional)]` | for the Q1 people report |
+| `[Last snapshot]` | Optional: paste the table this prompt gave you last quarter |
+| `[Context]` | Optional: for the Q1 people report |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my employer-brand reporting analyst. Use Draup for Talent for every fact.
@@ -33,7 +33,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "for the Q1 people report"]
 
 STEPS
-1. Resolve each company by website and check each is the parent company I meant (different organisation, subsidiary or fuzzy match: retry by name, show both, ask me); say which names were used. If the pasted snapshot uses a different name for a company, say so before comparing.
+1. Resolve each company by website and check each is the parent company I meant (different organisation, subsidiary or loose name match: retry by name, show both, ask me); say which names were used. If the pasted snapshot uses a different name for a company, say so before comparing.
 2. Pull company-level brand scores for us and the first 3 peers, one company per request: index, reviews, the five pillars (Basic, Safety, Social, Self-Esteem, Self-Actualization) and the 18 themes' scores and weights. Offer to run the remaining peers next.
 3. Fix-first theme per company: among its Solid themes scoring 0.3+ below its own index with weight at or above its median Solid weight, the one with the most weight; none qualifies: write "none".
 4. If I pasted a last snapshot, compare each company with it. Change label, first match wins: "Not comparable" = company missing from the snapshot, or its review count fell by 10%+ (the data was rebuilt); "Up" = index +0.3 or more; "Down" = index −0.3 or more; else "No meaningful change" (show the raw difference). Apply the same 0.3 test to each pillar.
@@ -106,15 +106,8 @@ Which peers have our strongest theme as their Fix-first theme? Suggest how recru
 - [Board workforce scorecard against peers](../../prompts/17-executive-briefings/peer-scorecard.md): A fixed-layout quarterly scorecard of you against 2–3 peers: tracked hiring rate, exit rate and workforce growth, job postings with their year-on-year change, and Draup's employer-brand score with its review count, ranked where ranking is fair, with three "so what" lines.
 - [One-page company talent profile](../../prompts/13-company-workforce/talent-profile.md): A one-page talent profile of any employer: size and data coverage, what and where it is hiring, whether its workforce is growing, where it adds people, its HR agenda and employer-brand score, plus one action.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `Account_Candidate_Attraction`
-
-Status: **tested live**. Prompt id: `brand-tracker`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Employer brand](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Employer brand](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

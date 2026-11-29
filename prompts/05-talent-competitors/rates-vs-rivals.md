@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Hiring and attrition rates vs rivals
 
@@ -16,12 +16,13 @@
 |---|---|
 | `[Our company]` | northwindhealth.com |
 | `[Rivals]` | cvshealth.com, elevancehealth.com, humana.com |
-| `[Job family (optional)]` | Software Developers |
-| `[Location (optional)]` | United States of America |
+| `[Job family]` | Optional: Software Developers |
+| `[Location]` | Optional: United States of America |
+| `[Context]` | Optional: our HR system shows 14% voluntary attrition |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my people-analytics lead. Use Draup for Talent for every fact.
@@ -37,7 +38,7 @@ STEPS
 1. Find each company by website; pick the parent if a brand or subsidiary also matches. More than 3 rivals: do 3 and offer the rest.
 2. For each company, pull the profile (reported headcount).
 3. For each company, pull the month-by-month talent flow for the default window with my filters. Sum hires and exits. Starting workforce = the first month's tracked workforce minus that month's net change; ending workforce = the last month's tracked workforce.
-4. For each company, pull its top 10 companies by total moves. Rows flagged as its parent or subsidiaries are internal moves: subtract them from the totals and say how many. Keep an unflagged one-way inflow (hundreds of hires, almost no exits) in, labelled "possible deal, unconfirmed": a rival cutting jobs looks the same. Flag a recently spun-off former unit.
+4. For each company, pull its top 10 companies by total moves. Rows flagged as its parent or subsidiaries are internal moves: subtract them from the totals and say how many. Keep an unflagged one-way inflow (hundreds of hires, almost no exits) in, labelled "possible acquisition or transfer, unconfirmed": a rival cutting jobs looks the same. Flag a recently spun-off former unit.
 5. Compute for each company, on external moves: hiring rate = hires ÷ average of starting and ending workforce × 100; attrition rate = exits ÷ the same base × 100; net growth = (ending − starting − net internal moves) ÷ starting × 100; coverage = whole-company tracked workforce in the last month ÷ reported headcount (with filters, pull that unfiltered figure once per company); 100–150% = "about full"; above 150% = "reported headcount looks wrong, often a local unit's figure: check it", and leave that company unranked until I confirm.
 6. Note each company's peak exit and hiring months, with counts.
 
@@ -96,7 +97,7 @@ Turn the table into a one-slide summary with a one-line takeaway per company. Ch
 ## Tips for better results
 
 - Compare rates between companies, not with your own HR-system attrition: Draup's base is the profiled workforce, which is defined differently.
-- Acquisitions inflate hiring rates; the internal-moves step is what keeps a buyer from looking like a hiring machine.
+- Acquisitions inflate hiring rates; the internal-moves step is what keeps an acquirer from looking like a hiring machine.
 - A June or July hiring peak is often a graduate or analyst intake rather than a growth push.
 - Each company's figures come from its own side, so one pair of companies can show slightly different counts in each view; compare rates, not individual exchanges.
 
@@ -107,15 +108,8 @@ Turn the table into a one-slide summary with a one-line takeaway per company. Ch
 - [Find all our company's Draup profiles](../../prompts/00-start-here/our-profiles.md): Every Draup profile that belongs to your company (parent, operating brands, subsidiaries and former names), the people Draup tracks in each, the coverage it gives (against your own HR headcount when Draup has none), one-way flows to keep out of rival rankings, and which profile to use in every talent-competitor prompt.
 - [Quarterly talent report on rivals](../../prompts/17-executive-briefings/quarterly-rival-report.md): A quarterly one-pager on up to 3 talent competitors: job postings this quarter vs last quarter and a year ago, tracked hires, exits and net change, the 12-month talent flow between each rival and you, and the quarter's layoffs, site openings and leadership changes, each with a "so what".
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `get_account_details_v3`, `accounts_talent_flow_workforce_trends_v3`, `accounts_talent_flow_insights_companies_v3`, `get_talent_flow_job_family_suggestions`
-
-Status: **tested live**. Prompt id: `rivals-rates-vs-rivals`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Talent competitors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Talent competitors](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

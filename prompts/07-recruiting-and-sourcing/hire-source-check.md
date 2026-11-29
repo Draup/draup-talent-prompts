@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Are we hiring from the right companies?
 
@@ -17,12 +17,12 @@
 | `[Role]` | Data Engineer |
 | `[City]` | London |
 | `[Our hires by previous employer]` | Capgemini 4; Accenture 3; Barclays 3; HSBC 2; a startup 5; unknown 4 |
-| `[Our company (optional)]` | contosoretail.com |
-| `[Context (optional)]` | we avoid consultancies |
+| `[Our company]` | Optional: contosoretail.com |
+| `[Context]` | Optional: we avoid consultancies |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my sourcing strategist. Use Draup for Talent for every fact.
@@ -35,7 +35,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "we avoid consultancies"]
 
 STEPS
-1. Resolve Role and City; say which names were used. Find Our company by website; if the match looks wrong (a subsidiary, another organisation, a fuzzy match), retry by name, show both and ask me.
+1. Resolve Role and City; say which names were used. Find Our company by website; if the match looks wrong (a subsidiary, another organisation, a loose name match), retry by name, show both and ask me.
 2. Pool: current employers of people holding Role in City (Draup profiles), top 30 after dropping self-employed, freelance, universities, our group and mis-matched rows (a generic name or foreign unit with an implausibly high count: set aside, say so). List academies and graduate programmes that place trainees at clients separately; never Untapped unless we hire at entry level. Merge group units; tag each: bank or fintech, consulting or IT services, product or tech, other.
 3. Our list: total hires; set aside unknown and generic rows ("a startup") with their share. Each named company: pool rank (1–30) or "outside top 30", exact name matches only.
 4. Measures:
@@ -118,15 +118,8 @@ Turn the side-by-side into one slide for the quarterly sourcing review.
 - [Check our exit data against Draup](../../prompts/05-talent-competitors/exit-data-check.md): A side-by-side of where your HR system says leavers went and where Draup sees them go, with the matches and gaps per company and a short guide to which source to quote for which question.
 - [Who we lose to and hire from](../../prompts/05-talent-competitors/lose-to-hire-from.md): Your top 10 talent destinations and top 10 talent sources by job moves over the latest tracked year, with your own subsidiaries and acquisitions taken out, the net balance against each company and a coverage check.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_account_id`, `visualize_account`, `get_talent_flow_job_family_suggestions`, `accounts_talent_flow_insights_companies_v3`
-
-Status: **tested live**. Prompt id: `sourcing-hire-source-check`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Recruiting and sourcing](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Recruiting and sourcing](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

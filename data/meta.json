@@ -95,21 +95,21 @@
    "folder": "12-campus-and-early-careers",
    "name": "Campus and early careers",
    "short": "Campus",
-   "desc": "Universities, graduate output, entry-level demand and pay, and campus program plans."
+   "desc": "Universities, graduate output, entry-level demand and pay, and campus programme plans."
   },
   {
    "id": "company",
    "folder": "13-company-workforce",
    "name": "Company workforce",
    "short": "Company",
-   "desc": "The talent profile of any company: hiring, sites, function headcount, HR priorities and HR tech."
+   "desc": "The talent profile of any company: hiring, sites, function headcount, HR priorities and HR tech, plus acquisitions and restructuring, and client briefs for staffing and RPO firms."
   },
   {
    "id": "industry",
    "folder": "14-industry-outlook",
    "name": "Industry talent outlook",
    "short": "Industry",
-   "desc": "Top employers, growing and shrinking companies, startups and the skills an industry's tech implies."
+   "desc": "How an industry is hiring: league tables, monthly trends, hiring mix, growers and shrinkers, startups, hard-to-fill roles, pay in two countries and a board-ready outlook."
   },
   {
    "id": "signals",
@@ -294,18 +294,18 @@
    "sourcing-pitch-angles"
   ],
   "HRBP": [
-   "company-talent-profile",
+   "exec-bu-quarterly-review",
    "rivals-lose-to-hire-from",
+   "rivals-team-attrition-pressure",
    "planning-critical-role-risk",
-   "skills-role-profile",
-   "rivals-team-attrition-pressure"
+   "skills-role-profile"
   ],
   "WFP": [
-   "planning-build-buy-borrow",
-   "planning-hire-feasibility",
    "supply-pool-size",
+   "planning-hire-feasibility",
    "planning-cities-absorb",
-   "planning-critical-role-risk"
+   "planning-critical-role-risk",
+   "planning-build-buy-borrow"
   ],
   "TR": [
    "pay-range-one-city",
@@ -344,10 +344,10 @@
   ],
   "AGENCY": [
    "vendors-agency-prospects",
-   "difficulty-client-hard-roles",
+   "signals-agency-triggers",
    "company-client-brief",
-   "pay-contract-rates",
-   "signals-agency-triggers"
+   "difficulty-client-hard-roles",
+   "pay-placement-fee"
   ]
  },
  "trust_notes": [
@@ -362,5 +362,8 @@
   "both": "Everyone",
   "employer": "In-house HR & TA",
   "agency": "Staffing & RPO firms"
+ },
+ "role_setup": {
+  "AGENCY": "setup-agency-desk"
  }
 }

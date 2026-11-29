@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Schools early-career hires come from
 
@@ -16,13 +16,13 @@
 |---|---|
 | `[Job title]` | data analyst |
 | `[Place]` | Warsaw |
-| `[Company (optional)]` | a competitor's website, e.g. accenture.com |
-| `[Experience band (optional)]` | 0–3 years |
-| `[Field of study (optional)]` | Business |
+| `[Company]` | Optional: a competitor's website, e.g. accenture.com |
+| `[Experience band]` | Optional: 0–3 years |
+| `[Field of study]` | Optional: Business |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my campus sourcing analyst. Use Draup for Talent for every fact.
@@ -31,11 +31,11 @@ INPUTS (edit these)
 - Job title: [the title people hold, e.g. data analyst; consulting firms often use "analyst" or "consultant"; add a local-language title if common, e.g. "analityk danych"]
 - Place: [a metro area or country, e.g. Warsaw]
 - Company (optional): [a competitor's website, e.g. accenture.com]
-- Experience band (optional): [total years of experience; default 0–3 years (editable default)]
+- Experience band (optional): [total years of experience; default 0–3 years]
 - Field of study (optional): [for the graduate comparison, e.g. Business; default: the field closest to the title]
 
 STEPS
-1. Resolve Place to Draup's exact name. If I gave a company, find it by website and check the name returned is the one I meant; if it is another organisation, a subsidiary or a fuzzy match, retry once by name, show both and ask me. Say which names were used.
+1. Resolve Place to Draup's exact name. If I gave a company, find it by website and check the name returned is the one I meant; if it is another organisation, a subsidiary or a loose name match, retry once by name, show both and ask me. Say which names were used.
 2. Pull the schools of current profiles holding the title in the place (at the company, if given) with total experience in the band; keep the top 15 after cleaning.
 3. Clean the list: merge campus, faculty, translated and renamed variants of one university; move schools (including India's junior and coaching colleges), bootcamps, training and online courses to a separate line, and affiliating universities and exam boards (degree bodies, not campuses) to another.
 4. Pull the place's universities with the most graduates in the matching field (latest year).
@@ -109,15 +109,8 @@ Draft a short email to the under-tapped university's careers office proposing a 
 - [Big STEM campuses with gender balance](../../prompts/11-diverse-talent/campus-women.md): A shortlist of universities and colleges in a place that combine large STEM graduate output with a high share of women graduates (Draup's 0–10 gender diversity index), optionally narrowed to the field you hire into, plus women-only colleges worth adding and a check of whether early-career people in the role are more gender-balanced than experienced ones.
 - [Schools that produce this talent](../../prompts/07-recruiting-and-sourcing/schools.md): The universities, colleges and training programmes most listed by people already in your role and city, cleaned and labelled by type, with three picks for alumni outreach and three for early-career or skills-based pipelines.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`extract_entities`, `get_account_id`, `visualize_schools`, `get_academia_visualize_top_universities`
-
-Status: **tested live**. Prompt id: `campus-feeder-schools`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Campus and early careers](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Campus and early careers](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

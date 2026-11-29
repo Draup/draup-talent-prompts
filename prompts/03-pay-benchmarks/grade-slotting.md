@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Slot roles into our grade structure
 
@@ -15,21 +15,21 @@
 | Placeholder | Example |
 |---|---|
 | `[Place]` | United Kingdom |
-| `[Grades]` | G1 22,000; G2 27,000; G3 33,000; G4 40,000; G5 48,000; G6 58,000 |
+| `[Grades]` | G1 GBP 22,000; G2 GBP 27,000; G3 GBP 33,000; G4 GBP 40,000; G5 GBP 48,000; G6 GBP 58,000 |
 | `[Roles]` | Shop Assistant (G1), Store Manager (G4), Buyer (G4), Category Manager (G5) |
-| `[Levels (optional)]` | Category Manager = 6–10 years |
-| `[Context (optional)]` | Contoso Retail, regrading before April |
+| `[Levels]` | Optional: Category Manager = 6–10 years |
+| `[Context]` | Optional: Contoso Retail, regrading before April |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my reward analyst slotting roles into our grades. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
 - Place: [one country or city, e.g. United Kingdom]
-- Grades: [grade midpoints in local currency, lowest first, e.g. "G1 22,000; G2 27,000; G3 33,000; G4 40,000; G5 48,000; G6 58,000"]
+- Grades: [grade midpoints in local currency, lowest first, e.g. "G1 GBP 22,000; G2 GBP 27,000; G3 GBP 33,000; G4 GBP 40,000; G5 GBP 48,000; G6 GBP 58,000"]
 - Roles: [up to 10 benchmark roles, with today's grade if known, e.g. "Shop Assistant (G1), Store Manager (G4), Buyer (G4), Category Manager (G5)"]
 - Levels (optional): [years a role is pitched at, e.g. "Category Manager = 6–10 years"; default: all-experience median]
 - Context (optional): [e.g. "Contoso Retail, regrading before April"]
@@ -115,15 +115,8 @@ Draft a one-page note for the job-evaluation panel on the regrade reviews, with 
 - [Turn our job levels into experience bands](../../prompts/00-start-here/job-levels.md): Each of your internal levels (I–IV, Senior, Lead) mapped to a years-of-experience range for your critical roles in one place, sense-checked against Draup's talent size and modelled pay per band, plus a paste-ready block so later prompts filter by level.
 - [Career ladder for a job family](../../prompts/08-skills-and-roles/career-ladder.md): A market-based career ladder for one job family: roles in the family ordered by base pay, the experience employers ask for at each step, and the skills that mark each move up.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_base_pay_compare_roles_v3`
-
-Status: **tested live**. Prompt id: `pay-grade-slotting`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Pay benchmarks](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Pay benchmarks](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

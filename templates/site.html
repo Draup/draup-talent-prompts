@@ -182,7 +182,7 @@ pre mark{background:var(--mark);color:var(--mark-ink);border-radius:3px;padding:
 @media (max-width:560px){.card .top2{flex-direction:column}.card .head{flex:none}.inputs{grid-template-columns:1fr}}
 
 /* playbooks */
-.pbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:14px}
+.pbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(330px,100%),1fr));gap:14px}
 .pb{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:8px}
 .pb h3{font-size:17px}
 .pb .goal{margin:0;color:var(--muted);font-size:14px}
@@ -276,7 +276,7 @@ footer p{opacity:.85;margin:10px 0 0;max-width:72ch}
       <div class="step"><h3>Connect Draup to your AI</h3><p>Add <b>Draup for Talent</b> and sign in with your Draup account. It's read-only.</p>
         <div class="row"><a class="btn claude small" id="lnkClaude" href="#"><span class="ico">{{SVG_CLAUDE}}</span>Add to Claude</a><a class="btn gpt small" id="lnkGpt" href="#"><span class="ico">{{SVG_OPENAI}}</span>Add to ChatGPT</a><a class="btn teams small" id="lnkTeams" href="#"><span class="ico">{{SVG_TEAMS}}</span><span class="ico">{{SVG_COPILOT}}</span>Teams &amp; Copilot</a></div>
         <p class="minor">Claude Code, Cursor or your own agent? <a id="lnkCustom" href="#">Custom MCP setup</a></p></div>
-      <div class="step"><h3>Tell your AI your hiring context</h3><p>Paste the start-here prompt into a new chat with your organisation, critical roles, locations, talent competitors and pay policy. Every later prompt fills itself in.</p>
+      <div class="step"><h3>Tell your AI your hiring context</h3><p>Paste the start-here prompt into a new chat with your organisation, critical roles, locations, talent competitors and pay policy. Later prompts in the same chat or Project fill themselves in.</p>
         <div class="row"><button class="copy main" data-start>Copy the start-here prompt</button></div></div>
       <div class="step"><h3>Pick a prompt and fill the brackets</h3><p>Copy a detailed prompt, replace the highlighted <code style="background:var(--mark);color:var(--mark-ink);padding:0 4px;border-radius:4px">[parts]</code> and send. Every answer opens with the bottom line and ends with a recommended next step.</p></div>
     </div>
@@ -285,16 +285,17 @@ footer p{opacity:.85;margin:10px 0 0;max-width:72ch}
   <section class="block" id="skill">
     <div class="sec-head"><div><h2>Or add the whole library as a skill</h2><p class="sub">Give your AI every prompt at once. Then ask in plain words, like "how hard is it to hire data engineers in Pune?", and it picks the right prompt and follows it.</p></div></div>
     <div class="skills">
-      <div class="skillcard"><div class="sk-h"><span class="ico">{{SVG_CLAUDE}}</span><b>Claude</b></div><p>Download the skill, then in Claude go to <i>Customize → Skills → + → Upload a skill</i>.</p><div class="row"><a class="btn brand small" id="skZip" href="#">Download skill (zip)</a></div></div>
-      <div class="skillcard"><div class="sk-h"><span class="ico">{{SVG_CLAUDE}}</span><b>Claude Code</b></div><p>Installs the skill and connects Draup. Run both lines in Claude Code:</p><pre class="cmd">/plugin marketplace add Draup/draup-talent-prompts
+      <div class="skillcard"><div class="sk-h"><span class="ico">{{SVG_CLAUDE}}</span><b>Claude</b></div><p>Download the skill, then in Claude go to <i>Customize → Skills → + → Create skill → Upload a skill</i>.</p><div class="row"><a class="btn brand small" id="skZip" href="#">Download skill (zip)</a></div></div>
+      <div class="skillcard"><div class="sk-h"><span class="ico">{{SVG_CLAUDE}}</span><b>Claude Code</b></div><p>Installs the skill and adds the Draup connector. Run both lines in Claude Code, then type <code>/mcp</code>, choose <b>draup-talent</b> and sign in with your Draup account:</p><pre class="cmd">/plugin marketplace add Draup/draup-talent-prompts
 /plugin install draup-talent@draup-talent-prompts</pre><div class="row"><button class="copy" data-copy-text="/plugin marketplace add Draup/draup-talent-prompts">Copy line 1</button><button class="copy" data-copy-text="/plugin install draup-talent@draup-talent-prompts">Copy line 2</button></div></div>
       <div class="skillcard"><div class="sk-h"><span class="ico">{{SVG_OPENAI}}</span><b>ChatGPT</b></div><p>Create a Project or custom GPT, upload the one-file library and paste our ready-made instructions.</p><div class="row"><a class="btn brand small" id="skAll" href="#">Download library file</a><a class="btn small" id="skGuide" href="#" style="border-color:var(--brand);color:var(--brand)">Instructions</a></div></div>
-      <div class="skillcard"><div class="sk-h"><b>Any AI that can browse</b></div><p>Paste this into Gemini, Copilot or any assistant with web access:</p><pre class="cmd" id="llmsLine"></pre><div class="row"><button class="copy" id="copyLlms" data-copy-text="">Copy</button></div></div>
+      <div class="skillcard"><div class="sk-h"><b>Any AI that can browse</b></div><p>Paste this into Gemini or any assistant with web access that also has Draup for Talent connected:</p><pre class="cmd" id="llmsLine"></pre><div class="row"><button class="copy" id="copyLlms" data-copy-text="">Copy</button></div></div>
+      <div class="skillcard"><div class="sk-h"><span class="ico">{{SVG_TEAMS}}</span><b>Microsoft 365 Copilot &amp; Teams</b></div><p>Add the Draup for Talent agent, then paste any prompt from this library.</p><div class="row"><a class="btn brand small" id="skTeams" href="#">Get the agent</a></div></div>
     </div>
   </section>
 
   <section class="block" id="roles">
-    <div class="sec-head"><div><h2>What's your role?</h2><p class="sub">Pick one to see the five prompts that role uses most, and filter the library to you.</p></div></div>
+    <div class="sec-head"><div><h2>What's your role?</h2><p class="sub">Pick one to see the five prompts we recommend for that role, and filter the library to you.</p></div></div>
     <div class="roles" id="rolecards"></div>
   </section>
 
@@ -305,11 +306,11 @@ footer p{opacity:.85;margin:10px 0 0;max-width:72ch}
       <div>
         <div class="toolbar" role="search">
           <div class="row">
-            <label class="search"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M10 2a8 8 0 0 1 6.32 12.9l5.39 5.4-1.41 1.4-5.4-5.38A8 8 0 1 1 10 2zm0 2a6 6 0 1 0 0 12 6 6 0 0 0 0-12z"/></svg></span><input id="q" type="search" placeholder="Search: pay range, nurses, Pune, GCC, attrition, Boolean…" aria-label="Search prompts"></label>
+            <label class="search"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M10 2a8 8 0 0 1 6.32 12.9l5.39 5.4-1.41 1.4-5.4-5.38A8 8 0 1 1 10 2zm0 2a6 6 0 1 0 0 12 6 6 0 0 0 0-12z"/></svg></span><input id="q" type="search" placeholder="Search: pay range, nurses, GCC, attrition, Boolean, layoffs…" aria-label="Search prompts"></label>
             <span class="count" id="count" aria-live="polite"></span>
           </div>
           <div class="row"><span class="lbl" id="l-role">Role</span><div class="chips" id="roleschips" role="group" aria-labelledby="l-role"></div></div>
-          <div class="row"><span class="lbl" id="l-sell">I work at</span><div class="chips" id="sellers" role="group" aria-labelledby="l-sell"></div></div>
+          <div class="row"><span class="lbl" id="l-sell">Team</span><div class="chips" id="sellers" role="group" aria-labelledby="l-sell"></div></div>
           <div class="row mobile-only"><span class="lbl" id="l-job">Job</span><div class="chips" id="cats" role="group" aria-labelledby="l-job"></div></div>
         </div>
         <div id="starter"></div>
@@ -356,7 +357,7 @@ footer p{opacity:.85;margin:10px 0 0;max-width:72ch}
       <p id="footText"></p>
       <div class="links" id="footLinks"></div>
     </div>
-    <div><a class="btn ghost small" id="footGit" href="#"><span class="ico">{{SVG_GITHUB}}</span>Star on GitHub</a></div>
+    <div><a class="btn ghost small" id="footGit" href="#"><span class="ico">{{SVG_GITHUB}}</span>View on GitHub</a></div>
   </div>
 </footer>
 
@@ -384,7 +385,8 @@ const setHref=(id,h)=>{const a=document.getElementById(id); if(a&&h) a.href=h;};
 ["heroClaude","lnkClaude"].forEach(id=>setHref(id,LK.claude));
 ["heroGpt","lnkGpt"].forEach(id=>setHref(id,LK.chatgpt));
 ["navGit","heroGit","footGit"].forEach(id=>setHref(id,raw));
-setHref("lnkCustom", blob("guides/connect.md#option-3-any-mcp-client-custom-connector"));
+setHref("lnkCustom", blob("guides/connect.md#option-4-any-mcp-client-custom-connector"));
+setHref("skTeams", LK.teams);
 ["lnkTeams","worksTeams","heroTeams"].forEach(id=>setHref(id, LK.teams));
 setHref("skZip", LK.skill_zip); setHref("skAll", LK.all_md); setHref("skGuide", blob("guides/use-as-a-skill.md#chatgpt-project-or-custom-gpt"));
 { const line = `Use the Draup Talent Prompt Library at ${LK.llms} for my request: pick the matching prompt, fill in its inputs, and follow its steps, output format and rules exactly, using Draup for Talent data.`; $("#llmsLine").textContent=line; $("#copyLlms").dataset.copyText=line; }
@@ -411,7 +413,7 @@ function chipRow(el, items, cur, pick){
 const usedCats = ()=>M.categories.filter(c=>P.some(p=>p.category===c.id));
 function chips(){
   chipRow($("#roleschips"), Object.entries(M.roles).map(([k,v])=>[k,v.name]), role, v=>{role=v;save();refresh()});
-  chipRow($("#sellers"), [["employer","In-house HR & TA"],["agency","Staffing & RPO"]], seller, v=>{seller=v;save();refresh()});
+  chipRow($("#sellers"), [["employer",M.teams.employer],["agency",M.teams.agency]], seller, v=>{seller=v;save();refresh()});
   chipRow($("#cats"), usedCats().map(c=>[c.id,c.short]), cat, v=>{cat=v;save();refresh()});
   $("#sidecats").innerHTML = `<button data-cat="" aria-pressed="${!cat}"><span>All prompts</span><small>${P.length}</small></button>` + usedCats().map(c=>`<button data-cat="${c.id}" aria-pressed="${cat===c.id}"><span>${esc(c.short)}</span><small>${P.filter(p=>p.category===c.id).length}</small></button>`).join("");
   roleCards();
@@ -425,8 +427,7 @@ function cardBody(p){
      <pre>${hl(p.prompt)}</pre>
      ${p.followups.length?`<p class="when"><b>Follow-ups</b> (paste into the same chat):</p>${p.followups.map((f,j)=>`<div class="fu"><pre>${hl(f)}</pre><button class="copy" data-copy="fu" data-i="${i}" data-j="${j}" aria-label="Copy follow-up ${j+1}">Copy</button></div>`).join("")}`:""}
      ${p.tips.length?`<p class="when" style="margin-bottom:0"><b>Tips</b></p><ul class="tips">${p.tips.map(t=>`<li>${esc(t)}</li>`).join("")}</ul>`:""}
-     ${(p.related||[]).length?`<p class="when" style="margin-bottom:0"><b>Related prompts</b></p><ul class="tips">${p.related.map(r=>P.find(x=>x.id===r)).filter(Boolean).map(r=>`<li><button class="linkbtn" data-go="${r.id}">${esc(r.title)}</button></li>`).join("")}</ul>`:""}
-     <p class="tools">Under the hood: ${p.tools.map(esc).join(" · ")}</p>`;
+     ${(p.related||[]).length?`<p class="when" style="margin-bottom:0"><b>Related prompts</b></p><ul class="tips">${p.related.map(r=>P.find(x=>x.id===r)).filter(Boolean).map(r=>`<li><button class="linkbtn" data-go="${r.id}">${esc(r.title)}</button></li>`).join("")}</ul>`:""}`;
 }
 function card(p){
   const i = P.indexOf(p);
@@ -442,7 +443,7 @@ const reEsc = s=>s.replace(/[.*+?^${}()|[\]\\]/g,"\\$&");
 const SYN = {pay:["pay","salary","salaries","compensation","base pay"],gcc:["gcc","capability centre","capability center","centre","center","hub"],attrition:["attrition","leavers","losing","talent flow","exits"],rival:["rival","competitor","competitors","talent competitor"],evp:["evp","employer brand","brand"],dei:["dei","diversity","gender","women"],campus:["campus","graduate","graduates","university","universities","early careers","intern"],boolean:["boolean","search string","sourcing string"],difficulty:["difficulty","hard to hire","hard-to-fill","hdi","scarce"],supply:["supply","talent pool","pool size","headcount"],rpo:["rpo","staffing","agency","contingent","contractor"],layoff:["layoff","layoffs","job cuts","redundancies"],layoffs:["layoff","layoffs","job cuts","redundancies"],salary:["pay","salary","salaries","compensation","base pay"],skills:["skills","reskilling","upskilling","job architecture"]};
 function termRes(t){ const alts = SYN[t]||[t]; return alts.map(a=>new RegExp((a.length<=3?"\\b"+reEsc(a)+"\\b":"\\b"+reEsc(a)), "i")); }
 function score(p, terms){
-  const fields = [[p.title,10],[p.outcome,5],[CAT[p.category].name+" "+p.when+" "+p.quick,3],[p.inputs.map(x=>x.name+" "+x.example).join(" ")+" "+p.tools.join(" ")+" "+p.data.map(d=>M.data[d]?.name||d).join(" "),2],[p.prompt+" "+p.tips.join(" ")+" "+p.followups.join(" "),1]];
+  const fields = [[p.title,10],[p.outcome,5],[CAT[p.category].name+" "+p.when+" "+p.quick,3],[p.inputs.map(x=>x.name+" "+x.example).join(" ")+" "+p.data.map(d=>M.data[d]?.name||d).join(" "),2],[p.prompt+" "+p.tips.join(" ")+" "+p.followups.join(" "),1]];
   let total=0, hits=0, strong=0;
   for(const t of terms){
     const res = termRes(t); let best=0;
@@ -462,20 +463,22 @@ function starter(){
   const items = ids.map(id=>P.find(p=>p.id===id)).filter(Boolean);
   $("#starter").innerHTML = `<div class="starter"><h3>Start with these 5 for ${esc(roleName(role))}</h3><ol>${items.map(p=>`<li><button class="linkbtn" data-go="${p.id}">${esc(p.title)}</button> <span style="color:var(--muted);font-size:13px">· ${esc(p.time)}</span></li>`).join("")}</ol></div>`;
 }
+function clearBtn(){ return (role||seller||cat)?' <button class="linkbtn" data-clear>Clear all filters</button>':''; }
 function render(){
   const q = $("#q").value.trim().toLowerCase();
-  const terms = q.split(/\s+/).filter(t=>t.length>1);
-  const base = p=>(!role||p.roles.includes(role))&&(!seller||!p.team||p.team==="both"||p.team===seller)&&(!cat||p.category===cat);
+  const STOP=new Set(["in","of","for","to","the","a","an","and","my","our","we","is","on","at","by","with"]);
+  const terms = q.split(/\s+/).filter(t=>t.length>1&&!STOP.has(t));
+  const base = p=>(!role||(p.roles.includes(role)&&(role==="AGENCY"||p.team!=="agency")))&&(!seller||!p.team||p.team==="both"||p.team===seller)&&(!cat||p.category===cat);
   starter(); setHash();
   if(terms.length){
     const ranked = P.filter(base).map(p=>[p,score(p,terms)]).filter(x=>x[1]>0).sort((a,b)=>b[1]-a[1]).map(x=>x[0]);
     $("#count").textContent = ranked.length?`${ranked.length} result${ranked.length===1?"":"s"}, best match first`:"No results";
-    $("#list").innerHTML = ranked.length?`<section class="catsec"><h2>Search results <small>${ranked.length}</small></h2>${ranked.map(card).join("")}</section>`:`<p class="empty">No prompts match "${esc(q)}". Try a simpler word, or clear the search.</p>`;
+    $("#list").innerHTML = ranked.length?`<section class="catsec"><h2>Search results <small>${ranked.length}</small>${role?` <small>(filtered by ${esc(roleName(role))})</small>`:""}</h2>${ranked.map(card).join("")}</section>`:`<p class="empty">No prompts match "${esc(q)}". Search for the task (for example "pay range" or "hiring difficulty"); every prompt works for any role, city or country you type into it.${clearBtn()}</p>`;
     return;
   }
   const shown = P.filter(base);
   $("#count").textContent = `Showing ${shown.length} of ${P.length}`;
-  if(!shown.length){ $("#list").innerHTML = `<p class="empty">No prompts match. Clear the filters or choose "All".</p>`; return; }
+  if(!shown.length){ $("#list").innerHTML = `<p class="empty">No prompts match. Clear the filters or choose "All".${clearBtn()}</p>`; return; }
   $("#list").innerHTML = M.categories.map(c=>{
     const items = shown.filter(p=>p.category===c.id); if(!items.length) return "";
     return `<section class="catsec" id="cat-${c.id}"><h2>${esc(c.name)} <small>${items.length}</small></h2><p class="why">${esc(c.desc)}</p>${items.map(card).join("")}</section>`;
@@ -484,7 +487,7 @@ function render(){
 
 $("#pbs").innerHTML = PB.map(pb=>{
   const steps = pb.steps.map(s=>({s, p:P.find(x=>x.id===s.prompt_id)})).filter(x=>x.p);
-  return `<article class="pb"><h3>${esc(pb.title)}</h3><p class="goal">${esc(pb.goal)}</p><div class="pmeta">${esc(pb.time||"")} · ${steps.length} steps · ${(pb.for||pb.who||[]).map(roleName).map(esc).join(", ")}</div>
+  return `<article class="pb"><h3>${esc(pb.title)}</h3><p class="goal">${esc(pb.goal)}</p>${pb.when?`<p class="goal"><b>Use it when:</b> ${esc(pb.when)}</p>`:""}<div class="pmeta">${esc(pb.time||"")} · ${steps.length} steps · ${(pb.for||pb.who||[]).map(roleName).map(esc).join(", ")}</div>
   <ol>${steps.map(({p})=>`<li><button class="linkbtn" data-go="${p.id}">${esc(p.title)}</button></li>`).join("")}</ol>
   <details><summary>Show each step: why, what to look for, quick prompt</summary>
   ${steps.map(({s,p},n)=>{const i=P.indexOf(p);return `<div class="pbstep"><b>${n+1}. ${esc(p.title)}</b><p>${esc(s.why||"")}</p>${s.what_to_look_for?`<p><b style="display:inline">Look for:</b> ${esc(s.what_to_look_for)}</p>`:""}<pre>${hl(p.quick)}</pre><button class="copy" data-copy="quick" data-i="${i}" aria-label="Copy quick prompt for step ${n+1}">Copy quick prompt</button> <button class="linkbtn" data-go="${p.id}" style="margin-left:8px;font-size:13px">Open full prompt</button></div>`}).join("")}
@@ -500,11 +503,11 @@ $("#tiles").innerHTML = [
   [pdf("draup-talent-prompts-playbooks.pdf"),"Playbooks (PDF)","Step-by-step workflows for common talent jobs."],
   [pdf("draup-for-talent-connector-it-brief.pdf"),"Brief for your IT team (PDF)","One page to share when IT blocks external connectors: what it can reach, the reviews it passed, the controls admins keep."],
   [blob("guides/data-guide.md"),"Data guide","What each kind of Draup data contains and how to read it."],
-  [blob("guides/glossary.md"),"Glossary","Workloads, GCCs, MEDDPICC, Opportunity Index and more, in plain English."],
+  [blob("guides/glossary.md"),"Glossary","Talent pool, hiring difficulty, geo differentials, talent flow, GCCs and more, in plain English."],
 ].map(([h,t,d])=>`<a class="tile" href="${h}"><b>${esc(t)}</b><span>${esc(d)}</span></a>`).join("")
  + `<div class="tile"><b>Role cheat sheets (PDF)</b><span>Each role's top 5, then every quick prompt for that role.</span><div class="rolesheets">${Object.values(M.roles).map(r=>`<a href="${pdf("roles/"+r.slug+".pdf")}">${esc(r.name)}</a>`).join("")}</div></div>`;
 
-$("#footText").innerHTML = `Version ${esc(M.version)} · updated ${esc(M.updated)}. Prompts and guides licensed <a href="${blob("LICENSE")}">CC BY 4.0</a>; code <a href="${blob("LICENSE-CODE")}">MIT</a>. "Draup" is a trademark of Draup, Inc. "Claude" is a trademark of Anthropic; "ChatGPT" is a trademark of OpenAI. Not affiliated with or endorsed by Anthropic or OpenAI.`;
+$("#footText").innerHTML = `Version ${esc(M.version)} · updated ${esc(M.updated)}. Prompts and guides licensed <a href="${blob("LICENSE")}">CC BY 4.0</a>; code <a href="${blob("LICENSE-CODE")}">MIT</a>. "Draup" is a trademark of Draup, Inc. "Claude" is a trademark of Anthropic; "ChatGPT" is a trademark of OpenAI. "Microsoft 365", "Copilot" and "Teams" are trademarks of Microsoft. Not affiliated with or endorsed by Anthropic, OpenAI or Microsoft.`;
 $("#footLinks").innerHTML = [["Draup", LK.draup||"https://draup.com"],["Draup for Talent MCP docs", LK.mcp_docs],["Contributing", blob("CONTRIBUTING.md")],["Support: "+(LK.support||""), "#help"]].filter(x=>x[1]).map(([t,h])=>`<a href="${h}">${esc(t)}</a>`).join("");
 
 function flash(b, label){ const t=b.textContent; b.textContent=label; b.classList.add("done"); setTimeout(()=>{b.textContent=t;b.classList.remove("done")},1500); }
@@ -519,6 +522,7 @@ function goTo(id){
   if(el){ el.querySelector("details").open=true; scrollToEl(el); }
 }
 document.addEventListener("click", e=>{
+  if(e.target.closest("[data-clear]")){ role=null; seller=null; cat=null; save(); refresh(); return; }
   const c = e.target.closest("[data-copy]");
   if(c){ const p=P[+c.dataset.i]; copyText(c.dataset.copy==="fu"?p.followups[+c.dataset.j]:p[c.dataset.copy], c); return; }
   const ct = e.target.closest("[data-copy-text]");
@@ -542,11 +546,11 @@ document.addEventListener("click", e=>{
 $("#q").addEventListener("input", render);
 document.addEventListener("toggle", e=>{ const d=e.target; if(d.tagName==="DETAILS" && d.open && d.dataset.i!==undefined){ const b=d.querySelector(".dbody"); if(b && !b.dataset.done){ b.innerHTML=cardBody(P[+d.dataset.i]); b.dataset.done="1"; } } }, true);
 (function fromHash(){ const h=decodeURIComponent(INITIAL_HASH.slice(1)); if(h.startsWith("role-")){ const code=Object.keys(M.roles).find(k=>M.roles[k].slug===h.slice(5)); if(code){role=code;cat=null;} } else if(h.startsWith("job-")){ if(CAT[h.slice(4)]){cat=h.slice(4);role=null;} } })();
-window.addEventListener("hashchange", ()=>{ const h=location.hash.slice(1); if(h.startsWith("p-")){ const id=h.slice(2); if(document.getElementById("p-"+id)) goTo(id); } else if(h.startsWith("role-")){ const code=Object.keys(M.roles).find(k=>M.roles[k].slug===h.slice(5)); if(code&&code!==role){ role=code; cat=null; save(); refresh(); } } else if(h.startsWith("job-")&&CAT[h.slice(4)]&&cat!==h.slice(4)){ cat=h.slice(4); role=null; save(); refresh(); } });
+window.addEventListener("hashchange", ()=>{ const h=location.hash.slice(1); if(h.startsWith("p-")){ const id=h.slice(2); if(P.some(x=>x.id===id)) goTo(id); } else if(h.startsWith("role-")){ const code=Object.keys(M.roles).find(k=>M.roles[k].slug===h.slice(5)); if(code&&code!==role){ role=code; cat=null; save(); refresh(); } } else if(h.startsWith("job-")&&CAT[h.slice(4)]&&cat!==h.slice(4)){ cat=h.slice(4); role=null; save(); refresh(); } });
 window.addEventListener("scroll", ()=>{ $("#totop").hidden = window.scrollY < 900; }, {passive:true});
 document.addEventListener("keydown", e=>{ if(e.key==="Escape") $("#modal").hidden=true; });
 refresh();
-(function openFromHash(){ const h=INITIAL_HASH.slice(1); if(h.startsWith("p-")){ const el=document.getElementById(h); if(el){ el.querySelector("details").open=true; scrollToEl(el); } } else if(["playbooks","library","start","help","guides","roles","skill"].includes(h)){ const el=document.getElementById(h); if(el) el.scrollIntoView({block:"start"}); } })();
+(function openFromHash(){ const h=INITIAL_HASH.slice(1); if(h.startsWith("p-")){ if(P.some(x=>x.id===h.slice(2))) goTo(h.slice(2)); } else if(["playbooks","library","start","help","guides","roles","skill"].includes(h)){ const el=document.getElementById(h); if(el) el.scrollIntoView({block:"start"}); } })();
 </script>
 </body>
 </html>

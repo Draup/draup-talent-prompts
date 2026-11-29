@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Rising and fading skills for a role
 
@@ -16,11 +16,11 @@
 |---|---|
 | `[Role]` | Data Analyst |
 | `[Location]` | United Kingdom |
-| `[Window end (optional)]` | end of last month |
+| `[Window end]` | Optional: end of last month |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my skills-intelligence analyst. Use Draup for Talent for every fact.
@@ -35,7 +35,7 @@ STEPS
 1. Resolve the role and location to Draup's exact names and say which were used.
 2. Set two explicit windows: Recent = the 12 months ending at Window end; Previous = the 12 months before that. Print both date ranges.
 3. For each window, pull the top 50 skills in job postings for the role in the location (job boards left out), with posting counts. Use identical filters in both pulls.
-4. For each window, pull total postings for the role (the sum of every industry bucket) and report the % change separately.
+4. For each window, pull total postings for the role (the total across all industries) and report the % change separately.
 5. Work out each skill's share of skill mentions: its postings ÷ the sum of postings across the top 50 skills in that window. This corrects for volume changes. Momentum = Recent share ÷ Previous share.
 6. Merge only true duplicates (a product and its "(Generic Product)" form, spelling variants; keep near-synonyms separate but side by side) and drop items that aren't skills for this role. Two differently named skills whose counts are within 1% of each other in both windows are one tag counted twice: keep the larger and list the merge. If a platform the role clearly depends on (e.g. a cloud provider) is missing from both top 50s, say it is probably filed as a product rather than a skill and point to "Software and tools named in postings". List what you merged or dropped.
 7. Classify (editable defaults): Emerging = momentum 1.25 or higher, or new to the top 50 with a Recent share of 0.5% or more; Fading = momentum 0.85 or lower, or dropped out of the top 50; Stable = the rest. Check low volume first, then Emerging, then Fading. The 5 largest Stable skills are the "foundation skills".
@@ -109,15 +109,8 @@ Run "Which roles need this skill" for the top emerging skill.
 - [Fast-growing tech and the skills it needs](../../prompts/14-industry-outlook/tech-skills.md): The technologies an industry is adopting fastest, grouped into capability themes with the skills and roles they imply, how often the industry's job postings already name them this year versus last, and a hire, build or watch call for each.
 - [AI skills asked for in my roles](../../prompts/06-hiring-demand/ai-skills-roles.md): For up to 3 roles in one market: the share of postings that ask for AI, machine-learning or large-language-model skills this year vs last, a Mainstreaming / Growing / Flat / Fading label per role, and the employers leading AI-flavoured hiring for those roles.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `talent_demand_visualize_core_skills_v3`, `talent_demand_visualize_verticals_v3`
-
-Status: **tested live**. Prompt id: `skills-rising-fading`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Skills and job architecture](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Skills and job architecture](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

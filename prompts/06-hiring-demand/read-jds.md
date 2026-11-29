@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # What top employers' job ads ask for
 
@@ -16,12 +16,12 @@
 |---|---|
 | `[Role]` | Product Manager |
 | `[Market]` | Bengaluru |
-| `[Employers (optional)]` | target.com, visa.com |
-| `[Context (optional)]` | our product managers own B2B payments products |
+| `[Employers]` | Optional: target.com, visa.com |
+| `[Context]` | Optional: our product managers own B2B payments products |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my recruiting researcher. Use Draup for Talent for every fact.
@@ -35,7 +35,7 @@ INPUTS (edit these)
 STEPS
 1. Resolve [Role] to Draup's exact role name and [Market] to Draup's exact location (a metro such as "Bengaluru Area, India", or a full country name). Say which names you used.
 2. If I named no employers: pull the top 15 employers for [Role] in [Market] (last 12 months, job portals excluded, leaving out employers whose main industry is IT Services, Professional Services or Product Engineering Services). Merge legal-entity variants of one company, drop untagged staffing or consulting firms, and pick the top 3.
-3. Find each employer by website in Draup and confirm it is the parent company, not a subsidiary or brand. Reject AI-suggested look-alikes; if the name returned is a different organisation, retry once by name and ask me.
+3. Find each employer by website in Draup and confirm it is the parent company, not a subsidiary or brand. Reject similar-sounding companies Draup suggests; if the name returned is a different organisation, retry once by name and ask me.
 4. For each employer separately, pull its single newest job description for [Role] in [Market] (one pull per employer: a combined pull returns only the newest employer's ads). Note the posting date, the title and how many postings that employer has for the role in the window. If an employer has none in [Market], try the country once, then say so.
 5. Pull the top 15 skills in postings for [Role] in [Market] for comparison.
 6. Read each description and extract: title and level; years required; must-have skills; nice-to-haves; tools named; scope (what they own, team, stakeholders); selling points (mission, growth, flexibility); and anything unusual (very long wish-lists, seniority that doesn't match the years asked). Skip company boilerplate and any benefits text that looks written for another country.
@@ -107,15 +107,8 @@ Turn the side-by-side into intake-meeting questions for my hiring manager.
 - [Decode a company's job ads](../../prompts/13-company-workforce/job-ads.md): How one company writes one role: posting volume, titles and levels, team names, minimum experience, tool stack and the skills it stresses more or less than its industry, with three pitch angles drawn from its real ads.
 - [What a company is hiring for now](../../prompts/13-company-workforce/hiring-now.md): The roles a company is hiring for right now, cleaned and merged, with 12-month and last-3-month postings, a burst-or-steady pattern per role, the metros and sites behind them and the skills its ads ask for.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `talent_demand_top_companies_v3`, `get_account_id`, `get_job_descriptions`, `talent_demand_visualize_core_skills_v3`
-
-Status: **tested live**. Prompt id: `demand-read-jds`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Hiring demand](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Hiring demand](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Are my must-have skills too narrow?
 
@@ -17,11 +17,11 @@
 | `[Role]` | Data Engineer |
 | `[Place]` | Warsaw |
 | `[Must-have skills]` | Snowflake, dbt, Apache Airflow, Python |
-| `[Context (optional)]` | the hiring manager calls all four non-negotiable |
+| `[Context]` | Optional: the hiring manager calls all four non-negotiable |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my sourcing strategist. Use Draup for Talent for every fact.
@@ -37,7 +37,7 @@ STEPS
 2. Pull Draup's hiring-difficulty score for the role in the place. Show it on the 0–10 scale (×10 if it comes back as 0–1) with its band. Skill filters don't change it; the pools below show what each skill costs.
 3. Pull the baseline talent pool: size, 95% range, projected supply growth per year.
 4. Pull the pool for each skill alone (one lookup each), then for all of them together, each as a share of the baseline.
-5. Pull the top 30 skills in postings for the role in the place (last 12 months) and total postings (sum every industry bucket, unclassified included). Give each must-have's share of postings; outside the top 30, write "under X%" from the 30th skill's count.
+5. Pull the top 30 skills in postings for the role in the place (last 12 months) and total postings (total across all industries, unclassified included). Give each must-have's share of postings; outside the top 30, write "under X%" from the 30th skill's count.
 6. Verdict (editable defaults): Keep if in 25%+ of postings and it keeps 40%+ of the pool; Nice-to-have if in under 15% of postings; otherwise Discuss.
 7. Suggest the must-have set: Keep skills, then Discuss skills (most-asked first) while the pool stays at 20%+ of the baseline (editable default); confirm with one more pool lookup.
 
@@ -108,15 +108,8 @@ Draft three interview questions to check the skills we moved to nice-to-have.
 - [Requirements that narrow the women's pool](../../prompts/11-diverse-talent/requirements-check.md): For one role in one place, women's share (inferred) among profiles that meet each must-have on its own (experience and up to 4 skills) and all of them together, against the whole pool, so you can show a hiring manager which requirement narrows the women's pool, which narrows everyone, and which make no difference.
 - [Size a niche skill combination](../../prompts/01-talent-supply/skill-combo.md): How many people in a role and place have your exact must-have skill combination, a step-by-step view of how each skill shrinks the pool, the bottleneck skill, and what relaxing it would open up.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `talent_dashboard_talent_hdi_analyze_roles`, `get_talent_size_compare_roles_v3`, `talent_demand_visualize_core_skills_v3`, `talent_demand_visualize_verticals_v3`
-
-Status: **tested live**. Prompt id: `difficulty-must-have-skills`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Hiring difficulty](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Hiring difficulty](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

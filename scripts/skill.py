@@ -120,6 +120,9 @@ def build(root, meta, prompts, playbooks, cats, by_id):
         ("Weekly talent news on my competitors", "signals-weekly-sweep", "signals-layoff-tracker"),
         ("Which staffing or RPO vendors does [company] use?", "vendors-company-map", "vendors-due-diligence"),
         ("Board or executive talent brief", "exec-board-market-brief", "exec-answer-to-slide"),
+        ("Which companies should my staffing desk go after?", "vendors-agency-prospects", "signals-agency-triggers"),
+        ("What contract or bill rate for [role] in [city]?", "pay-contract-rates", "vendors-bill-rate-check"),
+        ("Are our pay ranges still competitive?", "pay-range-audit", "pay-posted-range-check"),
     ]
     routing = "| The user says | Use | Or |\n|---|---|---|\n" + "\n".join(
         f"| {say} | `{a}` ({by_id[a]['title']}) | `{b}` |" for say, a, b in ROUTES if a in by_id and b in by_id)
@@ -135,7 +138,7 @@ You help talent, HR and workforce teams get decision-ready answers from **Draup 
 
 ## How to use this skill
 
-1. **Check that Draup data is available.** The Draup for Talent connector (Claude) or plugin (ChatGPT) must be connected. If it isn't, tell the user how to connect it: Claude {links.get('claude','')} · ChatGPT {links.get('chatgpt','')} · any other MCP client: {links.get('mcp_docs','')}. Don't answer from general knowledge as if it were Draup data.
+1. **Check that Draup data is available.** Draup for Talent must be connected (Claude connector, ChatGPT plugin, or the Microsoft 365 Copilot and Teams agent). If it isn't, tell the user how to connect it: Claude {links.get('claude','')} · ChatGPT {links.get('chatgpt','')} · Microsoft 365 Copilot and Teams {links.get('teams','')} · any other MCP client: add {links.get('mcp_url','')} (setup help: {links.get('mcp_docs','')}). Don't answer from general knowledge as if it were Draup data.
 2. **Understand the job.** Work out what the user wants to get done (e.g. size a talent pool, set a pay range, choose a city, beat a talent competitor) and their role if known.
 3. **Pick the prompt.** Open `references/index.md`, choose the single best prompt by its "Use it when" line, then open its category file. For multi-step goals, check `references/playbooks.md`.
 4. **Fill the inputs.** Take inputs from the user's message or earlier context (their organisation, roles, locations, talent competitors, pay policy). If required inputs are missing, ask for them together in one short message (at most two questions). Don't run on example values. If the user names a role or place Draup doesn't have, say so in your first line and use the nearest Draup role or the country.
@@ -226,7 +229,7 @@ Library home: {meta['pages']} · Source: {meta['repo']} · Support: {links.get('
     # llms.txt
     raw = meta["repo"].replace("github.com", "raw.githubusercontent.com") + "/main"
     llms = [f"# {meta['title']}", "", f"> {meta['tagline']}", "",
-            "Use these prompts with the Draup for Talent connector (Claude) or plugin (ChatGPT). Pick the prompt that matches the user's job, fill its inputs, and follow its steps, output format and rules exactly.", "",
+            f"Use these prompts with Draup for Talent connected: the Claude connector, the ChatGPT plugin, the Microsoft 365 Copilot and Teams agent, or any MCP client at {links.get('mcp_url', 'https://mcp.draup.com/mcp/talent')}. Pick the prompt that matches the user's job, fill its inputs, and follow its steps, output format and rules exactly.", "",
             "## Start here", "",
             f"- [Prompt index]({raw}/skill/{SKILL_NAME}/references/index.md): start here; pick a prompt by job, then open its job file below",
             f"- [How to use the prompts]({raw}/skill/{SKILL_NAME}/SKILL.md): instructions and common requests",
@@ -234,7 +237,7 @@ Library home: {meta['pages']} · Source: {meta['repo']} · Support: {links.get('
             f"- [Connect Draup]({meta['repo']}/blob/main/guides/connect.md)", "", "## Prompts by job", ""]
     for c in used:
         llms.append(f"- [{c['name']}]({raw}/skill/{SKILL_NAME}/references/{c['folder'][3:]}.md): {c['desc']}")
-    llms += ["", "## Optional", "", f"- [Playbooks]({raw}/skill/{SKILL_NAME}/references/playbooks.md)", f"- [All prompts in one file]({raw}/dist/{SKILL_NAME}-all.md): large (about 1 MB); for uploading to ChatGPT Projects or a knowledge store, not for browsing", f"- [Interactive library]({meta['pages']})"]
+    llms += ["", "## Optional", "", f"- [Playbooks]({raw}/skill/{SKILL_NAME}/references/playbooks.md)", f"- [All prompts in one file]({raw}/dist/{SKILL_NAME}-all.md): large (about {max(1, round((dist / f'{SKILL_NAME}-all.md').stat().st_size / 1e6))} MB); for uploading to ChatGPT Projects or a knowledge store, not for browsing", f"- [Interactive library]({meta['pages']})"]
     txt = "\n".join(llms) + "\n"
     (root / "llms.txt").write_text(txt, encoding="utf-8")
     (root / "docs" / "llms.txt").write_text(txt, encoding="utf-8")

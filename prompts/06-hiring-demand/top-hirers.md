@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Who is hiring this role most
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| Building a target-company list, sizing the competition for a role, or (for agencies) choosing which employers to approach; run it on the last 90 days vs the 90 before for a monthly sweep of new and ramping hirers. Use "Hiring demand snapshot for one role" for the wider picture, "Which industries hire for a skill" when you start from a skill, "What a company is hiring for now" when you start from one company, "How much hiring runs through agencies" for the agency share and the agencies behind it, and "Target companies to source from" for where the talent works now rather than who is posting; use "Rival hiring for my roles" to track named competitors across your roles. | Talent Acquisition Leader, Recruiter & Sourcer, Workforce Planner & People Analytics | Everyone | 2–4 min | Hiring demand |
+| Building a target-company list, sizing the competition for a role, or (for agencies) choosing which employers to approach; run it on the last 90 days vs the 90 before for a monthly sweep of new and ramping hirers. Use "Hiring demand snapshot for one role" for the wider picture, "Which industries hire for a skill" when you start from a skill, "What a company is hiring for now" when you start from one company, "How much hiring runs through agencies" for the agency share and the agencies behind it, and "Target companies to source from" for where the talent works now rather than who is posting; use "Rival hiring for my roles" to track named competitors across your roles. | Talent Acquisition Leader, Recruiter & Sourcer, Workforce Planner & People Analytics, Staffing & RPO Firms | Everyone | 2–4 min | Hiring demand |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -16,13 +16,13 @@
 |---|---|
 | `[Role]` | Data Engineer |
 | `[Market]` | Kraków |
-| `[Windows (optional)]` | last 90 days vs the 90 before |
-| `[My company (optional)]` | Northwind Health |
-| `[Context (optional)]` | we lose data engineers to consultancies |
+| `[Windows]` | Optional: last 90 days vs the 90 before |
+| `[My company]` | Optional: Northwind Health |
+| `[Context]` | Optional: we lose data engineers to consultancies |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my talent-competition analyst. Use Draup for Talent for every fact.
@@ -35,7 +35,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "we lose data engineers to consultancies"]
 
 STEPS
-1. Resolve [Role], [Market] (a metro such as "Krakow, Poland", or a full country name) and my company (by website; reject AI-suggested look-alikes; a subsidiary or other organisation: retry once by name, show both, ask me). Name what you used; print both windows.
+1. Resolve [Role], [Market] (a metro such as "Krakow, Poland", or a full country name) and my company (by website; reject similar-sounding companies Draup suggests; a subsidiary or other organisation: retry once by name, show both, ask me). Name what you used; print both windows.
 2. Current window, job portals excluded: the top 25 employers; the top 10 whose main industry is IT Services, Professional Services or Product Engineering Services; the top 15 excluding those industries. If job boards or staffing firms lead with huge counts, recheck names and rerun once.
 3. Industry breakdown, both windows: sum every row (unassigned included) for total postings and growth.
 4. The previous window's top 25: match across windows, merging name variants; an absent employer shows "below N" (the 25th employer's count).
@@ -43,7 +43,7 @@ STEPS
 6. Label each employer, first match wins (editable defaults): New = not in the previous top 25 and now at or above its 25th count; Ramping = up 50%+ with 20+ postings now (5+ in windows of 90 days or less); Slowing = down 30%+; Steady = the rest.
 
 OUTPUT
-- Bottom line: 2 sentences: who dominates, who is new or ramping, and what it means for me (rivals or prospects).
+- Bottom line: 2 sentences: who dominates, who is new or ramping, and what it means for me (rivals, or for agencies, client leads).
 - Recommended next step: one action (who, by when) and the data point behind it.
 - "Companies hiring for themselves": Rank | Employer | Postings (current window) | Share of all postings | Change and label. Top 10.
 - "IT services, consulting and staffing": Employer | Type | Postings (current window) | Change and label. Top 8.
@@ -104,7 +104,7 @@ Draft a one-paragraph note for my hiring manager on who we compete with for this
 - Give your company's website rather than its name; it is the surest way to land on the right company record.
 - In markets dominated by IT-services firms, the in-house list is often the more useful target list: those teams hire for themselves and tend to keep people longer.
 - Keep the same windows when you re-run, so changes and labels stay comparable from month to month.
-- Agencies: ramping in-house employers that also appear next to staffing firms are often warm prospects.
+- Agencies: ramping in-house employers that also appear next to staffing firms are often warm client leads.
 
 ## Related prompts
 
@@ -113,15 +113,8 @@ Draft a one-paragraph note for my hiring manager on who we compete with for this
 - [What a company is hiring for now](../../prompts/13-company-workforce/hiring-now.md): The roles a company is hiring for right now, cleaned and merged, with 12-month and last-3-month postings, a burst-or-steady pattern per role, the metros and sites behind them and the skills its ads ask for.
 - [Target companies to source from](../../prompts/07-recruiting-and-sourcing/target-companies.md): The 15 employers where people in your role and city work today, split into in-house employers and IT-services or consulting firms, each flagged if it is also advertising the same role, plus five companies to search first.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_account_id`, `talent_demand_top_companies_v3`, `talent_demand_visualize_verticals_v3`
-
-Status: **tested live**. Prompt id: `demand-top-hirers`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Hiring demand](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Hiring demand](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Industry-specific skills for a role
 
@@ -16,11 +16,11 @@
 |---|---|
 | `[Role]` | Cloud Engineer |
 | `[Our industry]` | Telecommunications |
-| `[Location (optional)]` | United Kingdom |
+| `[Location]` | Optional: United Kingdom |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my skills-curriculum analyst. Use Draup for Talent for every fact.
@@ -32,8 +32,8 @@ INPUTS (edit these)
 - Context (optional): [e.g. "our academy buys vendor courses and builds telecom modules in-house"]
 
 STEPS
-1. Resolve the role, the industry and the location to Draup's exact names; say which were used. Use one of step 2's industry buckets; map a sub-industry to its bucket (e.g. Pharmaceuticals → Life Sciences) and say so. An empty industry pull means a name mismatch, not zero: fix it and retry once.
-2. Market baseline: pull the top 40 skills in job postings for the role in the location (last 12 months, job boards left out) and the role's total postings (the sum of every industry bucket in the same pull). Share = a skill's postings ÷ total postings.
+1. Resolve the role, the industry and the location to Draup's exact names; say which were used. Use one of step 2's industry groups; map a sub-industry to its group (e.g. Pharmaceuticals → Life Sciences) and say so. An empty industry pull means a name mismatch, not zero: fix it and retry once.
+2. Market baseline: pull the top 40 skills in job postings for the role in the location (last 12 months, job boards left out) and the role's total postings (the total across all industries in the same pull). Share = a skill's postings ÷ total postings.
 3. Industry view: pull the top 25 skills in the role's postings from employers whose primary industry is my industry, same location and filters. Industry share = skill postings ÷ the industry's bucket total from step 2.
 4. Thin check (editable defaults): if the industry has under 300 postings for the role in the location, or its top skill appears in under 100, rerun steps 2 and 3 at country or global level and label every figure with the level used.
 5. Lift = industry share ÷ market share. A skill in the industry top 25 but outside the market top 40 gets "market share below X%", X being the 40th skill's share, and its lift is "at least" industry share ÷ X.
@@ -112,15 +112,8 @@ Turn the industry-specific list into a one-page brief for our learning vendors. 
 - [Skills employers ask for in postings](../../prompts/06-hiring-demand/top-skills.md): The skills that appear most in postings for one role in one market, tiered into must-haves, common asks and differentiators by share of postings, with a junior-versus-senior comparison and a check of your hiring manager's wish-list.
 - [Fast-growing tech and the skills it needs](../../prompts/14-industry-outlook/tech-skills.md): The technologies an industry is adopting fastest, grouped into capability themes with the skills and roles they imply, how often the industry's job postings already name them this year versus last, and a hire, build or watch call for each.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `talent_demand_visualize_core_skills_v3`, `talent_demand_visualize_verticals_v3`
-
-Status: **tested live**. Prompt id: `skills-industry-flavour`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Skills and job architecture](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Skills and job architecture](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Assemble the quarterly board talent pack
 
@@ -19,12 +19,12 @@
 | `[Industry]` | Healthcare Insurance |
 | `[Main country]` | United States of America |
 | `[Critical roles]` | Actuarial Analyst, Data Scientist |
-| `[Previous pack (optional)]` | last quarter's two tables |
-| `[Context (optional)]` | our HR system shows 10% voluntary attrition |
+| `[Previous pack]` | Optional: last quarter's two tables |
+| `[Context]` | Optional: our HR system shows 10% voluntary attrition |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as the CHRO's chief of staff assembling the quarterly board talent pack. Use Draup for Talent for every fact.
@@ -46,7 +46,7 @@ STEPS
 5. Top 10 companies we lost people to, without our own units and one-way bulk flows.
 6. Hiring difficulty for the critical roles in the country.
 7. Monthly postings for the critical roles together, last 15 complete months: latest 3 months vs the same 3 a year ago.
-8. News, 90 days: one lookup for the industry in the country (layoffs, centre setups and expansions) and one for us and the peers by name (any category: cuts, acquisitions, leadership changes, openings). Stories from other parts of the industry (e.g. health insurers when we are a property insurer) go after ours and count towards the market rating only if I say they compete with us for talent.
+8. News, 90 days: one lookup for the industry in the country (layoffs, centre setups and expansions) and one for us and the peers by name (any category: cuts, acquisitions, leadership changes, openings). Stories from other parts of the industry (e.g. property insurers when we are a health insurer) go after ours and count towards the market rating only if I say they compete with us for talent.
 9. Ratings (editable defaults; first match wins; missing = Unknown, never Low):
    - Scarcity: any critical role High or Very High = High; Moderate = Medium; else Low.
    - Exit trend: our exit rate up 10%+ on the prior year (relative) = High; down 10%+ = Low; else Medium.
@@ -123,15 +123,8 @@ Prepare the 5 questions directors are most likely to ask about this pack, with a
 - [Critical-role risk register](../../prompts/09-workforce-planning/critical-role-risk.md): A scored risk register for up to 6 critical roles in one location: hiring difficulty, pool depth, supply growth, pay and which employers post for them, combined with your own bench and attrition (if you paste them) into Red/Amber/Green with one mitigation per role.
 - [Industry talent outlook for the board](../../prompts/14-industry-outlook/board-outlook.md): A board-ready industry talent outlook on one page: where the industry sits in the hiring league, its pulse against the whole market, who is growing and shrinking (and why), what peers prioritise for people, three headline messages, the risks to your plan and a slide version.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `search_talent_entities_v3`, `extract_entities`, `get_account_details_v3`, `accounts_talent_flow_workforce_trends_v3`, `accounts_talent_flow_insights_companies_v3`, `talent_demand_visualize_verticals_v3`, `talent_dashboard_talent_hdi_analyze_roles`, `talent_demand_visualize_job_post_ym`, `build_news_filters_v3`, `get_signal_news_v3`
-
-Status: **tested live**. Prompt id: `exec-board-talent-pack`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Executive briefings](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Executive briefings](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Own centre or partner: decision memo
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| When leadership has picked (or nearly picked) a city and must choose between building its own centre and handing the work to an IT-services or outsourcing partner. Use "Location decision memo" when the open question is which city, and "Who could build our centre for us?" to shortlist partner firms once the lean is partner. | CHRO & HR Leadership, Location Strategy & GCC, Workforce Planner & People Analytics | In-house HR & TA | 6–10 min | Talent supply, Hiring difficulty, Pay & rewards, Hiring demand, Vendors & contingent, Company workforce |
+| Leadership has picked (or nearly picked) a city and must choose between building its own centre and handing the work to an IT-services or outsourcing partner. Use "Location decision memo" when the open question is which city, and "Who could build our centre for us?" to shortlist partner firms once the lean is partner. | CHRO & HR Leadership, Location Strategy & GCC, Workforce Planner & People Analytics | In-house HR & TA | 6–10 min | Talent supply, Hiring difficulty, Pay & rewards, Hiring demand, Vendors & contingent, Company workforce |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -18,12 +18,12 @@
 | `[Team]` | 40 Accounts Payable Administrators, 15 General Ledger Accountants |
 | `[City]` | Krakow |
 | `[Timeline]` | live within 9 months |
-| `[Peers (optional)]` | hsbc.com, ubs.com |
-| `[Context (optional)]` | a partner already runs our payroll |
+| `[Peers]` | Optional: hsbc.com, ubs.com |
+| `[Context]` | Optional: a partner already runs our payroll |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my location-strategy adviser. Use Draup for Talent for every fact.
@@ -37,7 +37,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "a partner already runs our payroll"]
 
 STEPS
-1. Resolve the workload, city and roles. A role showing only "fewer than 50" or no pay: use the country figure or the closest established role, labelled. Find each peer by website; if the name returned is a subsidiary, fuzzy match or different organisation, retry once by name, show both and ask me.
+1. Resolve the workload, city and roles. A role showing only "fewer than 50" or no pay: use the country figure or the closest established role, labelled. Find each peer by website; if the name returned is a subsidiary, loose name match or different organisation, retry once by name, show both and ask me.
 2. Own-centre case, one lookup each for all roles in the city: talent size (95% range, growth/yr, projected), hiring difficulty with drivers, base pay (median, 10th–90th percentile, confidence, salaries). Team cost = headcount × median, local and USD.
 3. Partner bench: these roles' postings in the city, last 12 months, with the IT-services, professional-services and outsourcing share; then the top 15 posting employers, job boards and aggregators removed, duplicates merged, service providers and staffing firms marked.
 4. Per peer: vendors with active engagements in this workload delivered from the city (names, counts); and any Draup-tagged capability centre it runs there for this function (check up to 25 sites), with tracked site workforce.
@@ -114,15 +114,8 @@ Turn this memo into one slide for the executive committee. Check your Draup lice
 - [Who could build our centre for us?](../../prompts/04-location-strategy/build-partners.md): A shortlist of IT-services, engineering-services and outsourcing firms that could build or run a centre for you in one city: each firm's local workforce, its footprint serving your industry, whether it is hiring your main role there now, and its delivery cities, customer industries and workloads.
 - [One-city centre business case](../../prompts/04-location-strategy/centre-business-case.md): A forwardable one-page business case for a planned centre in one chosen city: annual base-pay bill by role (median, with 10th–90th percentile bounds and USD), a staffing verdict per role, the bottleneck, peers already in the city and the country's risk basics.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`extract_entities`, `search_talent_entities_v3`, `get_account_id`, `get_talent_size_compare_roles_v3`, `talent_dashboard_talent_hdi_analyze_roles`, `get_base_pay_compare_roles_v3`, `talent_demand_visualize_verticals_v3`, `talent_demand_top_companies_v3`, `get_outsourcing_engagement_details`, `get_account_key_locations`
-
-Status: **tested live**. Prompt id: `exec-captive-or-partner-memo`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Executive briefings](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Executive briefings](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

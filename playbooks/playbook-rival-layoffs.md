@@ -1,4 +1,4 @@
-[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Glossary](../guides/glossary.md)
+[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Getting started](../guides/getting-started.md) · [Glossary](../guides/glossary.md)
 
 # Respond to a rival's layoffs
 
@@ -6,7 +6,7 @@
 
 **For:** Recruiter & Sourcer, Talent Acquisition Leader, CHRO & HR Leadership · **Time:** About 20–25 min · **Steps:** 5
 
-**Step 0.** [Connect Draup for Talent](../guides/connect.md) and run [Tell your AI your hiring context](../prompts/00-start-here/about-me.md) so your assistant knows your hiring context. Then run the steps below in the same chat.
+**Step 0.** [Connect Draup for Talent](../guides/connect.md) and run [Tell your AI your hiring context](../prompts/00-start-here/about-me.md) so your assistant knows your hiring context. Then run the steps below in the same chat. If the work spans days or weeks, keep it in one Claude Project, or paste the answers you carry forward into the new chat.
 
 ## Step 1. Is this layoff rumour real?
 
@@ -17,12 +17,12 @@ Open the full prompt: [Is this layoff rumour real?](../prompts/15-talent-signals
 Quick version:
 
 ```text
-Check this layoff claim with Draup: [Claim] at [Company]. Sort the evidence by source, check for a company statement and the hiring trend in [Function] in [Place], give a verdict and what would settle it.
+Check this layoff claim with Draup: [Claim] at [Company]. Sort the evidence by source, check for a company statement and the hiring trend in [Function or team] in [Place], give a verdict and what would settle it.
 ```
 
 ## Step 2. Turn a news item into actions
 
-For the confirmed item, shows how much talent in your roles is at stake, where it sits and a dated 30-day plan with owners. Carry forward the roles and places with the most people affected.
+For the confirmed item, shows how much talent in your roles is at stake, where it sits and a dated 30-day plan with owners. Carry forward the roles and places with the most people affected. Treat its dates as a draft: reset them with the timing from step 3 before anyone reaches out.
 
 Open the full prompt: [Turn a news item into actions](../prompts/15-talent-signals/signal-to-action.md)
 
@@ -74,4 +74,4 @@ A verified picture of the cuts, the roles and places affected, an outreach calen
 
 ---
 
-[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Glossary](../guides/glossary.md)
+[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Getting started](../guides/getting-started.md) · [Glossary](../guides/glossary.md)

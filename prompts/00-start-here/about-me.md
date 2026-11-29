@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Tell your AI your hiring context
 
@@ -7,6 +7,8 @@
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
 | At the start of a new chat, before any other prompt in this library. If you use Claude Projects, use "Set up a Claude Project once" instead so every chat starts ready; for a long list of roles or internal job titles, use "Match your watch-list to Draup's names"; for a staffing or RPO desk with several clients, use "Set up your staffing or RPO desk". | Talent Acquisition Leader, Recruiter & Sourcer, HR Business Partner, DEI & Early Careers | Everyone | 4–6 min |  |
+
+**Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot.
 
 ## 1. Fill in
 
@@ -19,13 +21,13 @@
 | `[Locations]` | Phoenix, Dallas, Tucson |
 | `[Talent competitors]` | hcahealthcare.com, bannerhealth.com · agency (companies you recruit from): accenture.com, infosys.com |
 | `[Currency]` | USD |
-| `[Pay policy (optional)]` | median for nurses, above median for data roles |
-| `[How we hire (optional)]` | in-house recruiters plus travel-nurse agencies · agency: contract and permanent placements |
-| `[Key skills (optional)]` | Epic EHR · agency: SAP S/4HANA, Kubernetes |
+| `[Pay policy]` | Optional: median for nurses, above median for data roles |
+| `[How we hire]` | Optional: in-house recruiters plus travel-nurse agencies · agency: contract and permanent placements |
+| `[Key skills]` | Optional: Epic EHR · agency: SAP S/4HANA, Kubernetes |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 You are my talent-market research partner for this chat. Use Draup for Talent for every fact.
@@ -45,8 +47,8 @@ ABOUT ME (edit these; optional lines can stay blank)
 STEPS (now)
 1. Roles and skills: exact Draup names; search the core job without levels (Senior, II); judge hits by the job, not the words (a specialty isn't the general job); no hit: try the plain occupation; one name covering several roles (e.g. "SAP consultant"): list them and ask; confirm suggested names by searching them alone; ignore place names in role results.
 2. Places: Draup metro names; check each against the state and country I meant. Country, wider region or wrong place (London → UK): retry it alone with province or state, then Draup's place list; still wrong: say so.
-3. Companies: by website (score under 1 or a different organisation: retry by name, show both); confirm the parent; flag subsidiaries, brands and AI-suggested matches. Industry: Draup's name.
-4. Pay policy: Draup gives only the 10th, median and 90th percentiles; a 75th is "between median and 90th", never estimated.
+3. Companies: by website (score under 1 or a different organisation: retry by name, show both); confirm the parent; flag subsidiaries, brands and suggested near matches. Industry: Draup's name.
+4. Pay policy: Draup gives only the 10th, median and 90th percentiles. Read a 75th-percentile policy as "between median and 90th"; prompts that need a figure estimate it and label it "estimated", never as a Draup figure.
 
 OUTPUT (now)
 - "Needs your call": What I wrote | Options in Draup | Why it's unclear.
@@ -62,7 +64,7 @@ Data rules (leave as is)
 - Talent size: a modelled estimate with its 95% range and projected supply growth (yearly average, next 3 years); filters shrink it and drop growth. Gender, seniority and employer splits are Draup-profile shares, never mixed with talent size.
 - Hiring difficulty: Draup's relative 0–10 score, higher = harder (Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+); one location at a time, with its drivers; within 0.3 is a tie.
 - Postings: last 12 months unless I give dates; drop job boards, flag staffing firms, merge duplicates, separate IT-services firms from direct employers; growth = two explicit 12-month windows; postings carry no pay.
-- Talent flow: job moves, not people, in the 12 months ending about 3 months ago (print the window); drop its own parent and subsidiaries; show coverage; no percentages under 30 moves.
+- Talent flow: job moves, not people, in the 12 months ending about 3 months ago (print the window); drop the company's own parent and subsidiaries; show coverage; no percentages under 30 moves.
 - Employer brand: Draup's 0–10 index with its review count, directional under about 300 reviews; scores only, never quote reviews.
 - Places: label figures city or country; they describe the place, not the talent pool. News: 90 days unless I say (max 365), company as actor, job cuts "as reported".
 - Company headcount: reported or Draup-tracked (say which); never compare them.
@@ -116,15 +118,8 @@ Which of my critical roles is hardest to hire in each of my locations?
 - [How big is the talent pool?](../../prompts/01-talent-supply/pool-size.md): Draup's estimate of how many people do one role in one place, its likely range, projected yearly growth against the national trend, and how experienced and settled those people are.
 - [Pay range for one role and city](../../prompts/03-pay-benchmarks/range-one-city.md): A defensible base-pay benchmark for one role in one city: median, 10th–90th percentile range, confidence, the salaries behind it and how the city compares with the national median, in local currency and USD.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_talent_dashboard_locations`, `get_account_id`
-
-Status: **tested live**. Prompt id: `setup-about-me`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Start here](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Start here](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

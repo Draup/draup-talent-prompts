@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # How peers invest in learning
 
@@ -15,25 +15,25 @@
 | Placeholder | Example |
 |---|---|
 | `[Peers]` | vodafone.com, bt.com, telekom.com |
-| `[Our company (optional)]` | fabrikam.com |
-| `[Focus (optional)]` | reskilling for cloud and AI |
-| `[Context (optional)]` | choosing a learning platform next year |
+| `[Our company]` | Optional: contosotelecom.com |
+| `[Focus]` | Optional: reskilling for cloud and AI |
+| `[Context]` | Optional: choosing a learning platform next year |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my learning-strategy analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
 - Peers: [up to 3 company websites, e.g. vodafone.com, bt.com, telekom.com — skip if you ran the start-here prompt]
-- Our company (optional): [website, e.g. fabrikam.com, to set us beside the peers]
+- Our company (optional): [website, e.g. contosotelecom.com, to set us beside the peers]
 - Focus (optional): [e.g. reskilling for cloud and AI; default: all learning]
 - Context (optional): [e.g. "choosing a learning platform next year"]
 
 STEPS
-1. Find each company by website; if the name returned is a different organisation, a subsidiary or a fuzzy match, retry once by name, show both and ask me. Say which names were used.
+1. Find each company by website; if the name returned is a different organisation, a subsidiary or a loose name match, retry once by name, show both and ask me. Say which names were used.
 2. Priorities: pull each company's Human Resources priorities that list Learning & Development as a work area (up to 10). Draup attaches that work area to most HR priorities, so keep only those whose name or description is about reskilling, upskilling, training, academies, education partnerships or certifications; list the rest under Detail as "hiring or leadership priorities with a learning tag". For each kept one give: name, one-line summary in your words, source (earnings call or news) and calendar month. Newest first; drop items over 18 months old (editable default) and say how many. Focus matches first.
 3. Technology: pull each company's tech-stack products for the Learning & Development work area (up to 50; the list is sorted by product type, so a shorter pull silently cuts off content libraries, virtual classrooms and simulators). If exactly 50 come back, say the list may be cut and offer the rest. Keep High or Medium usage with last evidence within 18 months (the rest under Detail). Group: learning platform (learning management or experience platform), content library, course authoring, virtual classroom, coaching, digital adoption, language learning, other (put science or engineering software tagged as learning, such as simulation tools, here and never call it a learning platform). Ignore the confidence score.
 4. Partners: pull each company's vendors with active Learning & Development engagements (up to 10): name, engagement count, delivery locations, relationship type. Mark Specialist if Learning & Development is its only work area with this company, otherwise Generalist (it delivers other kinds of work too).
@@ -108,15 +108,8 @@ Turn the shared themes into a one-page benchmark for our L&D steering committee.
 - [People priorities of our industry's biggest employers](../../prompts/14-industry-outlook/peer-priorities.md): The dated HR priorities of your industry's three biggest employers (or three peers you name), grouped into shared themes such as AI upskilling, succession or launch hiring, each with its source month or quarter, what it means for your workforce and the questions it raises for your plan.
 - [How our people rate learning vs peers](../../prompts/10-employer-brand/learning-scores.md): Your employees' learning and career-growth scores set beside up to three peers, with how much people talk about learning, the gap between learning and career progression, and one story label for your academy.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `get_account_priorities_v3`, `get_account_tech_stack_products_v3`, `get_outsourcing_engagement_details`
-
-Status: **tested live**. Prompt id: `company-learning-investments`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Company workforce](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Company workforce](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

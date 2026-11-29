@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Benchmark gender mix against rivals
 
@@ -15,15 +15,15 @@
 | Placeholder | Example |
 |---|---|
 | `[Job title]` | data scientist |
-| `[Title variants (optional)]` | applied scientist |
+| `[Title variants]` | Optional: applied scientist |
 | `[Place]` | Bengaluru |
 | `[Companies]` | accenture.com, paypal.com |
-| `[Our company (optional)]` | your website, e.g. northwindhealth.com |
-| `[Experience band (optional)]` | 5+ years |
+| `[Our company]` | Optional: northwindhealth.com |
+| `[Experience band]` | Optional: 5+ years |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my DEI benchmarking analyst. Use Draup for Talent for every fact.
@@ -37,7 +37,7 @@ INPUTS (edit these)
 - Experience band (optional): [total years, e.g. 5+ years; default: all]
 
 STEPS
-1. Resolve Place to Draup's exact name. Find each company by website and check the name returned is the company I meant; if it is a different organisation, a subsidiary or a fuzzy match, retry once by name, show both and ask me. If a company's local unit is listed separately, ask which to use or include both. Use Draup's exact names from then on. First pass: 3 companies including mine; offer to continue.
+1. Resolve Place to Draup's exact name. Find each company by website and check the name returned is the company I meant; if it is a different organisation, a subsidiary or a loose name match, retry once by name, show both and ask me. If a company's local unit is listed separately, ask which to use or include both. Use Draup's exact names from then on. First pass: 3 companies including mine; offer to continue.
 2. Market baseline: count profiles with the titles in the place by inferred gender (women, men, unknown).
 3. For each company separately, count profiles with the titles in the place currently working there, by inferred gender, with any band. If every company is under 50 profiles, rerun all rows once with titles containing the role's core words (e.g. "cyber security"); if still under 50, say Draup can't benchmark them here and suggest "Women's share by industry for a role".
 4. For each company and the market: women among known = women ÷ (women + men), unknown share and gap to the market in points; rank by women among known.
@@ -110,15 +110,8 @@ Draft three questions for our DEI council based on this benchmark.
 - [Gender balance brief for the board](../../prompts/17-executive-briefings/gender-balance-brief.md): A board page on gender balance in up to 3 key roles: women's share of the market against our own profiles, a read-out per role, peers and the senior pipeline for the headline role, an optional goal check and what it means for sourcing and retention.
 - [Where early-career talent works now](../../prompts/12-campus-and-early-careers/early-career-employers.md): The employers and cities where people with 0–3 years in a role currently work, so you know who you compete with for graduates and where to recruit juniors with a first job behind them.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`extract_entities`, `get_account_id`, `recruitment_visualize_gender`
-
-Status: **tested live**. Prompt id: `diversity-rival-benchmark`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Diverse talent pipelines](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Diverse talent pipelines](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

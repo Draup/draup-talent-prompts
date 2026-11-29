@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Turn a headcount target into hires
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| When finance or a business leader gives you headcount targets ("customer service flat at 120, data analysts from 40 to 55") and you must turn them into a hiring number before anyone can test it. Use "Stress-test our hiring plan" once you already have hires and budgets per line, and "Best, base and worst hiring cases" to see how far each line can stretch. | Workforce Planner & People Analytics, HR Business Partner, Talent Acquisition Leader | In-house HR & TA | 4–6 min | Talent supply, Hiring difficulty, Pay & rewards, Talent flow |
+| Finance or a business leader gives you headcount targets ("customer service flat at 120, data analysts from 40 to 55") and you must turn them into a hiring number before anyone can test it. Use "Stress-test our hiring plan" once you already have hires and budgets per line, and "Best, base and worst hiring cases" to see how far each line can stretch. | Workforce Planner & People Analytics, HR Business Partner, Talent Acquisition Leader | In-house HR & TA | 4–6 min | Talent supply, Hiring difficulty, Pay & rewards, Talent flow |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -16,12 +16,12 @@
 |---|---|
 | `[Headcount plan]` | Data Analyst \| Minneapolis \| 40 \| 55 \| 12%; Customer Service Representative \| Minneapolis \| 120 \| 120 \| 30%; Data Engineer \| Bengaluru \| 20 \| 45 |
 | `[Timeframe]` | 12 months |
-| `[Our company website (optional)]` | contosoretail.com |
-| `[Context (optional)]` | customer service target may fall 10% if the new self-service channel launches |
+| `[Our company website]` | Optional: contosoretail.com |
+| `[Context]` | Optional: customer service target may fall 10% if the new self-service channel launches |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my workforce-planning analyst. Use Draup for Talent for every fact.
@@ -34,7 +34,7 @@ INPUTS (edit these)
 
 STEPS
 1. Resolve every role and location; say which names were used. First pass: 4 lines, up to 2 locations.
-2. Attrition: use mine. Lines without it: if I gave our website, find our company (not ours, a subsidiary or a fuzzy match: retry once by name, show both, ask me) and use its company-wide exit rate from Draup's talent-flow data, labelled "Draup proxy"; else backfill is "not calculated". A proxy above 25% a year (editable default) or driven by a spin-off, sale or layoff wave is likely distorted: show it, don't use it, ask me.
+2. Attrition: use mine. Lines without it: if I gave our website, find our company (not ours, a subsidiary or a loose name match: retry once by name, show both, ask me) and use its company-wide exit rate from Draup's talent-flow data, labelled "Draup proxy"; else backfill is "not calculated". A proxy above 25% a year (editable default) or driven by a spin-off, sale or layoff wave is likely distorted: show it, don't use it, ask me.
 3. Per line: backfill = average of today and target × attrition × months ÷ 12. Total = (target − today) + backfill, rounded up, never below 0 (on a shrinking line leavers absorb the cut first).
 4. Per location, one lookup per measure for its roles: talent size, difficulty with drivers, base pay.
 5. Rate each line (editable defaults; first match wins): Red = over 5% of pool or Very High difficulty; Amber = over 2% of pool or High difficulty; Green = everything else. Scale pool cut-offs by months ÷ 12 (18 months: ×1.5) and say so. A missing measure: rate on the rest, adding "(difficulty not checked)" or similar. No hires: "No hiring".
@@ -70,7 +70,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-Turn my [Headcount plan: role | location | today | target | attrition %] over [Timeframe] into hires (growth plus backfill), check each line against pool and difficulty, cost it at median base pay, and give paste-ready plan lines.
+Turn my [Headcount plan] (role | location | today | target | attrition %) over [Timeframe] into hires (growth plus backfill), check each line against pool and difficulty, cost it at median base pay, and give paste-ready plan lines.
 ```
 
 </details>
@@ -108,15 +108,8 @@ Turn the hires-needed table into a one-slide summary for finance: growth vs back
 - [Hiring and attrition rates vs rivals](../../prompts/05-talent-competitors/rates-vs-rivals.md): A side-by-side of hiring rate, attrition rate and net workforce growth for you and up to 3 rivals over the same tracked year, corrected for internal and acquisition moves, with coverage flags and the stand-out months.
 - [Workforce plan memo for a new capability](../../prompts/17-executive-briefings/new-capability-memo.md): A leadership memo for standing up a new capability in one location: the role mix, how big and how contested each pool is, a build-buy-borrow route per role, the annual base-pay budget (median and a 90th-percentile case for contested roles), a quarter-by-quarter hiring plan and the headcount ask.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `get_account_id`, `accounts_talent_flow_top_metrics_v3`, `get_talent_size_compare_roles_v3`, `talent_dashboard_talent_hdi_analyze_roles`, `get_base_pay_compare_roles_v3`
-
-Status: **tested live**. Prompt id: `planning-headcount-to-hires`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Workforce planning](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Workforce planning](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

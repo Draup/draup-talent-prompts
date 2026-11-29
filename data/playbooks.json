@@ -81,7 +81,7 @@
    },
    {
     "prompt_id": "exec-location-decision-memo",
-    "why": "Packages the choice for sign-off: the recommendation, the finalists compared side by side, the risks and the decision you're asking for. Enter the two finalists plus the location where the work sits today as the comparison, so leadership sees the case against the status quo. Once the city is chosen, \"Which roles to move offshore first\" sets the first-wave scope."
+    "why": "Packages the choice for sign-off: the recommendation, the finalists compared side by side, the risks and the decision you're asking for. Enter the two finalists plus the location where the work sits today as the comparison, so leadership sees the case against the status quo. Once the city is chosen, if the hub takes over work from existing sites, \"Which roles to move offshore first\" sets the first-wave scope."
    }
   ],
   "outcome": "A one-page decision memo naming the recommended city, backed by a country risk screen, a role-by-role staffing plan with hiring waves and a base-pay business case finance can check."
@@ -100,15 +100,15 @@
   "steps": [
    {
     "prompt_id": "pay-market-data-file",
-    "why": "Builds this cycle's market cut once: median, 10th–90th percentiles, salaries, confidence and a usable, thin, indicative or placeholder flag per job code, as a table and a paste-ready block. Every later step should use these figures, and saving the block gives next year's \"Market pay movement since our last review\" a like-for-like baseline."
+    "why": "Builds this cycle's market cut once: median, 10th–90th percentiles, salaries, confidence and a usable, thin, indicative or placeholder flag per job code, as a table and a paste-ready block. Every later step should use these figures, and saving the block gives next year's \"Market pay movement since our last review\" a like-for-like baseline. If you also buy a salary survey, run \"Check Draup against our salary survey\" before this step so you know where the two sources disagree."
    },
    {
     "prompt_id": "pay-market-movement",
-    "why": "Shows how far Draup's current market medians sit from the figures you used last cycle, per role and place, and warns where the comparison isn't like for like. Carry forward the roles and places that moved beyond your threshold: they are where ranges most likely need to change."
+    "why": "Skip it in your first cycle on Draup unless you can paste last year's survey medians. Shows how far Draup's current market medians sit from the figures you used last cycle, per role and place, and warns where the comparison isn't like for like. Carry forward the roles and places that moved beyond your threshold: they are where ranges most likely need to change."
    },
    {
     "prompt_id": "pay-range-audit",
-    "why": "Tests today's ranges: each midpoint as a percentage of the market median, lag, match or lead flags, edges outside the market's 10th–90th percentile and the cost to bring lagging midpoints to market. Carry forward the lagging ranges and their cost. If you also buy a salary survey, run \"Check Draup against our salary survey\" first so you know where the two sources disagree."
+    "why": "Tests today's ranges: each midpoint as a percentage of the market median, lag, match or lead flags, edges outside the market's 10th–90th percentile and the cost to bring lagging midpoints to market. Carry forward the lagging ranges and their cost."
    },
    {
     "prompt_id": "pay-positioning-by-difficulty",
@@ -144,7 +144,7 @@
   ],
   "goal": "Confirm which rival takes your people, find where and at what career stage you lose, decide whether pay or brand is the gap, and arm recruiters and managers with an honest response.",
   "when": "When one company keeps showing up in exit interviews or offer declines, or at the quarterly retention review.",
-  "time": "About 15–25 min",
+  "time": "About 20–30 min",
   "steps": [
    {
     "prompt_id": "rivals-lose-to-hire-from",
@@ -152,11 +152,11 @@
    },
    {
     "prompt_id": "rivals-head-to-head",
-    "why": "Splits every move between you and that rival by experience band, metro and job family. Carry forward the band, metro and family where you lose most: they set the role and place for the next three steps."
+    "why": "Splits every move between you and that rival by experience band, metro and job family. Carry forward the band, metro and family where you lose most: they set the role and place for the next four steps."
    },
    {
     "prompt_id": "brand-pay-or-brand",
-    "why": "For that role and metro, calls whether the gap looks like pay (base pay by employer against the market) or brand (themes where the rival's employees rate it higher). Carry the verdict: it decides whether you need step 4."
+    "why": "Pick the main role in the job family where you lose most and use the metro from step 2. It calls whether the gap looks like pay (base pay by employer against the market) or brand (themes where the rival's employees rate it higher). Carry the verdict: it decides whether you need step 4."
    },
    {
     "prompt_id": "pay-by-employer",
@@ -164,10 +164,14 @@
    },
    {
     "prompt_id": "brand-pitch-card",
-    "why": "Turns the findings into a one-screen card: up to three honest reasons to choose you, topics to handle with care and answers to likely objections. Give it to recruiters approaching the rival's people and to managers holding stay conversations; if pay was the gap, take step 4's figure to reward first."
+    "why": "Turns the findings into a one-screen card: up to three honest reasons to choose you, topics to handle with care and answers to likely objections. Give it to recruiters approaching the rival's people; if pay was the gap, take step 4's figure to reward first."
+   },
+   {
+    "prompt_id": "rivals-team-retention-brief",
+    "why": "Gives the manager of the team you lose most from a one-page brief for stay conversations: market pull on the role, who could recruit the team, where pay sits and five talking points. Use the role and metro from step 2 and, if pay was the gap, step 4's figure."
    }
   ],
-  "outcome": "A confirmed main talent competitor, the band, metro and family where you lose to it, a pay-or-brand verdict with evidence, and a pitch card recruiters and managers can use this week."
+  "outcome": "A confirmed main talent competitor, the band, metro and family where you lose to it, a pay-or-brand verdict with evidence, , a pitch card recruiters can use this week and a retention brief for the manager of the team you lose most from."
  },
  {
   "id": "playbook-next-year-hiring-plan",
@@ -192,11 +196,11 @@
    },
    {
     "prompt_id": "planning-build-buy-borrow",
-    "why": "For the one or two Red lines, recommends a build, buy or borrow mix with adjacent roles to reskill and vendors you already use. Carry forward the revised number of external hires per line: work you build or borrow comes off the hiring plan."
+    "why": "Run it once for each Red line (one or two). It recommends a build, buy or borrow mix with adjacent roles to reskill and vendors you already use. Carry forward the revised number of external hires per line: work you build or borrow comes off the hiring plan."
    },
    {
     "prompt_id": "planning-plan-scenarios",
-    "why": "For up to 3 contested lines in one location, shows Green, Amber or Red at three volumes and two timeframes and the tipping points. Use it to agree a base case with finance and a trigger for the worst case."
+    "why": "Use the revised external-hire numbers from step 3. For up to 3 contested lines in one location, shows Green, Amber or Red at three volumes and two timeframes and the tipping points. Use it to agree a base case with finance and a trigger for the worst case."
    },
    {
     "prompt_id": "planning-recruiter-capacity",
@@ -210,8 +214,7 @@
   "title": "Launch a campus hiring programme",
   "who": [
    "DEI",
-   "TA",
-   "TR"
+   "TA"
   ],
   "goal": "Set up a graduate programme from scratch: size the competition, pick target schools, split the intake, set a competitive offer and write the campus pitch.",
   "when": "Six to nine months before the first graduate start date, once the intake number is agreed but schools and the offer are not.",
@@ -239,7 +242,7 @@
    },
    {
     "prompt_id": "campus-offer-check",
-    "why": "Tests the draft offer in your main city: base pay against the junior figure, the benefits juniors see most in postings and where rivals score weakest. Make the three changes it suggests that you can afford before offers go out."
+    "why": "Tests the draft offer in your main city: base pay against the junior figure, the benefits juniors see most in postings and where rivals score weakest. Make the three changes it suggests that you can afford before offers go out. Name the three biggest entry-level hirers from step 2 as the rivals."
    },
    {
     "prompt_id": "campus-graduate-pitch",
@@ -301,7 +304,7 @@
    },
    {
     "prompt_id": "signals-signal-to-action",
-    "why": "For the confirmed item, shows how much talent in your roles is at stake, where it sits and a dated 30-day plan with owners. Carry forward the roles and places with the most people affected."
+    "why": "For the confirmed item, shows how much talent in your roles is at stake, where it sits and a dated 30-day plan with owners. Carry forward the roles and places with the most people affected. Treat its dates as a draft: reset them with the timing from step 3 before anyone reaches out."
    },
    {
     "prompt_id": "sourcing-layoff-talent",
@@ -380,7 +383,7 @@
    },
    {
     "prompt_id": "skills-best-feeder-roles",
-    "why": "Treats the destination as the target and ranks 2–4 of your current teams (the exposed role plus others) by how much of its skill set they cover. Carry forward the best feeder; it may not be the exposed role."
+    "why": "Treats the destination as the target and ranks 2–4 of your current teams (the exposed role plus others) by how much of its skill set they cover. Keep the exposed role as the first feeder if it covers enough of the skill set. If another team covers far more, add that team as a second feeder rather than replacing the exposed role."
    },
    {
     "prompt_id": "skills-reskilling-path",
@@ -392,7 +395,7 @@
    },
    {
     "prompt_id": "skills-reskill-cost-case",
-    "why": "Compares first-year cost per filled seat for reskilling against hiring, from your training cost and time to proficiency plus Draup's pay, difficulty and pool. Use the months from step 4 and your real training quote."
+    "why": "Compares first-year cost per filled seat for reskilling against hiring, from your training cost and time to proficiency plus Draup's pay, difficulty and pool. Use the months from step 4 (plus step 5's learning time if you ran it) and your real training quote."
    },
    {
     "prompt_id": "exec-redeployment-memo",
@@ -436,11 +439,11 @@
    },
    {
     "prompt_id": "location-build-partners",
-    "why": "Run it if a partner-led or build-operate-transfer start is on the table; skip it otherwise. It lists IT-services and outsourcing firms that could build the centre for you, with their local workforce and fit."
+    "why": "Run it if a partner-led or build-operate-transfer start is on the table; skip it otherwise. Run it for the leading metro from step 2. It lists IT-services and outsourcing firms that could build the centre for you, with their local workforce and fit."
    },
    {
     "prompt_id": "exec-country-entry-brief",
-    "why": "Pulls it together into a one-page verdict for up to 4 roles: pool, difficulty, pay, where people are, who you'd compete with, labour basics and recent news. Once leadership says go, use \"Location decision memo\" to choose between the metros from step 2."
+    "why": "Pulls it together into a one-page verdict for up to 4 roles: pool, difficulty, pay, where people are, who you'd compete with, labour basics and recent news. Once leadership says go, run the \"Choose a city for a new hub\" playbook with the metros from step 2."
    }
   ],
   "outcome": "A one-page country-entry verdict with role-by-role staffing ratings, the leading metros, local rivals, benefits gaps, country risks and, if relevant, a partner shortlist."
@@ -453,13 +456,13 @@
    "REC",
    "TA"
   ],
-  "goal": "For a staffing, RPO or search firm: find the best prospect in your territory, build the account brief, lead with its hardest roles and price the work.",
-  "when": "At quarterly business-development planning for a desk, or when a territory needs new client accounts.",
+  "goal": "For a staffing, RPO or search firm: find the best prospective client in your market, build the account brief, lead with its hardest roles and price the work.",
+  "when": "At quarterly business-development planning for a desk, or when a market needs new client accounts.",
   "time": "About 20–30 min",
   "steps": [
    {
     "prompt_id": "vendors-agency-prospects",
-    "why": "Ranks employers in your territory by postings for the roles you place, demand growth, how hard the roles are and which rival agencies already supply them. Carry forward the top 3 prospects' websites."
+    "why": "Ranks employers in your market by postings for the roles you place, demand growth, how hard the roles are and which rival agencies already supply them. Carry forward the top 3 prospects' websites."
    },
    {
     "prompt_id": "company-prospect-rank",
@@ -471,14 +474,16 @@
    },
    {
     "prompt_id": "difficulty-client-hard-roles",
-    "why": "Ranks what the client posted most in your territory by Draup's hiring-difficulty score and shows who else competes for the hardest roles. Carry forward the two hardest roles: lead your pitch with them."
+    "why": "Ranks what the client posted most in your market by Draup's hiring-difficulty score and shows who else competes for the hardest roles. Carry forward the two hardest roles: lead your pitch with them."
    },
    {
     "prompt_id": "difficulty-search-pricing",
     "why": "Builds the case for retained, exclusive or contingent terms on the hardest role, with your fee at three points of the base-pay range. For a batch of easier roles use \"Quote a placement fee from market pay\". If the client asks for a diverse shortlist, add \"Pitch a client on a diverse slate\"."
    }
   ],
-  "outcome": "A chosen prospect with a dated reason to call now, an account brief, the two hardest roles to lead with, and data-backed terms and fees ready for the proposal."
+  "outcome": "A chosen prospect with a dated reason to call now, an account brief, the two hardest roles to lead with, and data-backed terms and fees ready for the proposal.",
+  "team": "agency",
+  "setup": "setup-agency-desk"
  },
  {
   "id": "playbook-quarterly-competitor-report",
@@ -538,19 +543,19 @@
    },
    {
     "prompt_id": "brand-pay-or-brand",
-    "why": "For the role where you lose most people to that rival, calls whether the gap is pay or brand. If it is pay, a message refresh alone won't fix it: take the evidence to reward before step 5."
+    "why": "For the role where you lose most people to that rival (if you don't know it, run \"Head-to-head with one rival\" first), calls whether the gap is pay or brand. If it is pay, a message refresh alone won't fix it: take the evidence to reward before step 6."
    },
    {
     "prompt_id": "brand-benefits",
     "why": "Gives a lead, match or don't-lead call on each benefit area from what rivals advertise and how employees rate yours. Carry forward the benefits marked lead."
    },
    {
-    "prompt_id": "brand-messaging",
-    "why": "Writes three message pillars with evidence, headlines and draft copy for your channel, plus the claims to avoid. Feed it the winning themes from step 2 and the lead benefits from step 4. Check your Draup licence before publishing Draup data externally."
+    "prompt_id": "brand-campaign-cities",
+    "why": "Picks the two cities where a local brand or retention campaign is most likely to pay back. Carry forward the first city for the messages in step 6, and track the scorecard each quarter with \"Quarterly brand tracker snapshot\"."
    },
    {
-    "prompt_id": "brand-campaign-cities",
-    "why": "Picks the two cities where a local brand or retention campaign is most likely to pay back. Run the new messages there first and track the scorecard each quarter with \"Quarterly brand tracker snapshot\"."
+    "prompt_id": "brand-messaging",
+    "why": "Writes three message pillars with evidence, headlines and draft copy for your channel, plus the claims to avoid. Feed it the winning themes from step 2 and the lead benefits from step 4, and write it for the first city from step 5. Check your Draup licence before publishing Draup data externally."
    }
   ],
   "outcome": "A brand baseline, the themes to lead with against named rivals, a pay-or-brand verdict, a benefits line-up, three message pillars with copy and the two cities to launch in."
@@ -561,8 +566,7 @@
   "who": [
    "WFP",
    "CHRO",
-   "HRBP",
-   "LND"
+   "HRBP"
   ],
   "goal": "Tell the business what team a new product line needs, where to put it, what it will cost and how to source each role, before budgets are set.",
   "when": "When the business commits to a new product, platform or capability and asks HR what it will take.",
@@ -653,10 +657,6 @@
     "why": "Gives a Grow, Hold, Reshape or Exit-watch call for up to 4 sites from local pool growth, difficulty, pay against the national median, your own net hiring and other employers' postings. Carry forward any Reshape or Exit-watch site."
    },
    {
-    "prompt_id": "location-centre-next-capability",
-    "why": "Run it for any centre you mark Grow; skip it for the rest. It tests up to 4 higher-value roles you could add there (local pool share, difficulty, pay step-up, peers already hiring that work) and gives a two-year sequence. Carry forward the roles marked Add here into next year's site plan."
-   },
-   {
     "prompt_id": "supply-site-risk",
     "why": "Reads supply risk for 3–4 critical roles at each site: pool size, projected growth against the national trend and your share of each pool. Carry forward the site and role to act on first."
    },
@@ -667,6 +667,10 @@
    {
     "prompt_id": "location-site-health",
     "why": "Goes deep on the one site flagged in the earlier steps: pool growth, difficulty, local pay, other employers' postings, your share of the pool, top local hirers and recent layoffs or openings nearby. Use it to agree the action for that site."
+   },
+   {
+    "prompt_id": "location-centre-next-capability",
+    "why": "Run it for any centre still marked Grow after the supply, attrition and health checks; skip it for the rest. It tests up to 4 higher-value roles you could add there (local pool share, difficulty, pay step-up, peers already hiring that work) and gives a two-year sequence. Carry forward the roles marked Add here into next year's site plan."
    },
    {
     "prompt_id": "exec-centre-quarterly-report",
@@ -689,7 +693,7 @@
   "steps": [
    {
     "prompt_id": "skills-exposed-role-destinations",
-    "why": "Finds up to 3 less exposed roles that people in the affected role could move into, ranked by shared skills, with bridge skills. Carry forward the destination roles: they are the redeployment options."
+    "why": "Finds up to 3 less exposed roles that people in the affected role could move into, ranked by shared skills, with bridge skills. Carry forward the destination roles: they are the redeployment options. If the cut is cost-driven rather than automation-driven, list your own destination roles in the prompt."
    },
    {
     "prompt_id": "exec-redeployment-memo",
@@ -712,8 +716,7 @@
   "who": [
    "WFP",
    "TA",
-   "CHRO",
-   "TR"
+   "CHRO"
   ],
   "goal": "Decide which staffing suppliers to keep, check their risk and rates, and shortlist and vet replacements where you need them.",
   "when": "Before a managed-service renewal, a preferred-supplier refresh or a rate-card renewal; the risk sweep can also run monthly.",
@@ -801,15 +804,17 @@
     "why": "Scores prospects in your market whose postings for the roles you place are rising, or who just announced funding, a new site or a deal, with an opening angle. Carry forward the top three that are not yet clients."
    },
    {
-    "prompt_id": "signals-labour-watch",
-    "why": "Run it only for desks that place unionised roles, such as nursing; skip it otherwise. It lists strike votes, notices and new contracts at employers in your territory. Treat any strike opening as a legal and reputational decision for existing clients only, and flag new contracts that limit agency staff as volume at risk."
-   },
-   {
     "prompt_id": "company-prospect-rank",
     "why": "Scores the prospects from step 3 on postings, momentum, how open their recruiting-vendor bench is, in-house build signals and a dated why-now. Carry forward the one to call first and its why-now line for the opening email."
+   },
+   {
+    "prompt_id": "signals-labour-watch",
+    "why": "Run it only for desks that place unionised roles, such as nursing; skip it otherwise. It lists strike votes, notices and new contracts at employers in your market. Treat any strike opening as a legal and reputational decision for existing clients only, and flag new contracts that limit agency staff as volume at risk."
    }
   ],
-  "outcome": "This week's two priority job orders, a renegotiate-or-park list, two target employers per available candidate, and one prospect to call with a dated reason."
+  "outcome": "This week's two priority job orders, a renegotiate-or-park list, two target employers per available candidate, and one prospect to call with a dated reason.",
+  "team": "agency",
+  "setup": "setup-agency-desk"
  },
  {
   "id": "playbook-agency-book-review",
@@ -844,7 +849,9 @@
     "why": "Builds the client-ready one-pager: hiring momentum, postings for your roles, who the client loses talent to, and pay and difficulty in its main location, with three talking points and one proposal. Make the proposal the upsell from step 3, timed to the peak from step 4. Check your Draup licence before sharing Draup data with a client."
    }
   ],
-  "outcome": "A health call on every major client, a renewal plan for the account at risk, an upsell timed to the client's next hiring peak and a client-ready review pack."
+  "outcome": "A health call on every major client, a renewal plan for the account at risk, an upsell timed to the client's next hiring peak and a client-ready review pack.",
+  "team": "agency",
+  "setup": "setup-agency-desk"
  },
  {
   "id": "playbook-agency-rpo-bid",
@@ -882,7 +889,9 @@
     "why": "Turns the scope, the hard-role plan and the pricing into one proposal slide with re-checked numbers and speaker notes. Check your Draup licence before publishing Draup data in a client proposal."
    }
   ],
-  "outcome": "An evidence-based RPO scope with estimated hires and recruiter headcount, a lead story built on the prospect's two hardest roles, a rate card or fee schedule and a proposal slide."
+  "outcome": "An evidence-based RPO scope with estimated hires and recruiter headcount, a lead story built on the prospect's two hardest roles, a rate card or fee schedule and a proposal slide.",
+  "team": "agency",
+  "setup": "setup-agency-desk"
  },
  {
   "id": "playbook-hrbp-quarterly-bu-review",
@@ -971,14 +980,14 @@
  },
  {
   "id": "playbook-deal-people-diligence",
-  "title": "Plan the people side of a deal",
+  "title": "Plan the people side of an acquisition or merger",
   "who": [
    "CHRO",
    "HRBP",
    "WFP"
   ],
   "goal": "Assess the talent risks of an acquisition, merger or divestiture before signing, learn from comparable past deals and track integration after close.",
-  "when": "From the first diligence request through the first year after close; run steps 1–3 before signing and step 4 after.",
+  "when": "From the first diligence request through the first year after close; run steps 1–4 before signing and step 5 monthly after close.",
   "time": "About 25–35 min",
   "steps": [
    {
@@ -994,12 +1003,12 @@
     "why": "For that comparable deal, shows whether the acquired company's people left faster than before (integration transfers excluded) and where they went. Use it to set a realistic retention assumption and to name the employers likely to recruit the target's people."
    },
    {
-    "prompt_id": "company-deal-integration",
-    "why": "After close, run it monthly for the first year: whether the target's job ads are winding down, how many people have moved to the buyer and integration news, with an integration stage. Carry forward any stage that is behind plan."
-   },
-   {
     "prompt_id": "exec-answer-to-slide",
     "why": "Turns the risk scorecard and the retention assumption into one slide for the deal team or board, with numbers re-checked. Keep deal names out of shared files until the deal is public."
+   },
+   {
+    "prompt_id": "company-deal-integration",
+    "why": "After close, run it monthly for the first year: whether the target's job ads are winding down, how many people have moved to the buyer and integration news, with an integration stage. Carry forward any stage that is behind plan."
    }
   ],
   "outcome": "A rated people-risk scorecard for the deal, a retention assumption based on a comparable past deal, the employers likely to recruit the target's people, a monthly integration tracker and a deal-team slide."
@@ -1067,12 +1076,12 @@
     "why": "Checks each module against two years of postings for the roles it serves: which skills are fading, which stay current and which rising skills no module covers. Carry forward modules to retire and gaps to fill."
    },
    {
-    "prompt_id": "skills-industry-flavour",
-    "why": "For the main audience role, shows which skills your industry asks for far more than the wider market. Use it to split the new modules into buy off the shelf (market-wide skills) and build in-house (industry-specific)."
-   },
-   {
     "prompt_id": "skills-learning-priorities",
     "why": "Gives a teach-now, teach-next and stop list for up to 3 roles in the job family. Paste your team's skill counts if you have them. Carry forward the teach-now skills."
+   },
+   {
+    "prompt_id": "skills-industry-flavour",
+    "why": "For the main audience role, shows which skills your industry asks for far more than the wider market. Run it on the teach-now skills from step 4: market-wide skills can use off-the-shelf courses; industry-specific skills need modules you write in-house."
    },
    {
     "prompt_id": "skills-certifications-to-fund",
@@ -1080,13 +1089,13 @@
    },
    {
     "prompt_id": "skills-build-or-buy",
-    "why": "Calls build, buy or borrow for up to 4 teach-now skills from how much of the pool already has them and whether demand is rising. Carry forward the skills marked build."
+    "why": "For up to 4 teach-now skills, decides whether to train your own people (build), hire people who already have the skill (buy) or use contractors (borrow), from how much of the pool already has them and whether demand is rising. Carry forward the skills marked build: they are what the academy must teach."
    },
    {
     "prompt_id": "skills-academy-faculty",
     "why": "Gives a hire, borrow or partner call for each academy seat (subject trainers, learning designers) from trainer pools and the pay gap to practitioners. Close with \"Turn any answer into a slide\" for the budget paper."
    }
   ],
-  "outcome": "A peer benchmark, modules to retire and gaps to fill, a teach-now list split into buy and build, three certifications to fund and a staffing plan for the academy's trainers and designers."
+  "outcome": "A peer benchmark, modules to retire and gaps to fill, a teach-now list split into off-the-shelf and in-house modules, the skills to train rather than hire, three certifications to fund and a staffing plan for the academy's trainers and designers."
  }
 ]

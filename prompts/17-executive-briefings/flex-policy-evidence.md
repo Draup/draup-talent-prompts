@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Hybrid and remote evidence for leadership
 
@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| When ExCo debates an office-attendance or remote policy and asks what peers offer. Use "Contract, part-time and remote mix" for the work mix of one role across markets, "Remote employers competing for a role" to see who advertises remote roles nationally, and "Employer brand vs three rivals" for the full brand comparison. | CHRO & HR Leadership, HR Business Partner, Talent Acquisition Leader | In-house HR & TA | 4–6 min | Hiring demand, Employer brand |
+| ExCo debates an office-attendance or remote policy and asks what peers offer. Use "Contract, part-time and remote mix" for the work mix of one role across markets, "Remote employers competing for a role" to see who advertises remote roles nationally, and "Employer brand vs three rivals" for the full brand comparison. | CHRO & HR Leadership, HR Business Partner, Talent Acquisition Leader | In-house HR & TA | 4–6 min | Hiring demand, Employer brand |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -18,12 +18,12 @@
 | `[Peers]` | siemens.com, abb.com, schneider-electric.com |
 | `[Country]` | Germany |
 | `[Key roles]` | Software Development Engineer, Data Analyst, Project Manager |
-| `[Policy under discussion (optional)]` | four office days a week from January |
-| `[Context (optional)]` | engineering exits rose after the last office mandate |
+| `[Policy under discussion]` | Optional: four office days a week from January |
+| `[Context]` | Optional: engineering exits rose after the last office mandate |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my people-analytics partner preparing evidence for a leadership discussion on hybrid and remote work. Use Draup for Talent for every fact.
@@ -113,15 +113,8 @@ Compare our Work Design & Flexibility score in [Country] with our score in [Seco
 - [Contract, part-time and remote mix](../../prompts/06-hiring-demand/work-mix.md): How employers hire for one role in up to 3 markets: the full-time, contract, temporary, part-time and intern split, how the contract share moved in a year, the explicitly remote share, and who posts the contract roles.
 - [Remote employers competing for a role](../../prompts/06-hiring-demand/remote-employers.md): The employers posting explicitly remote roles for one role across a country, this year vs last, with a New / Ramping / Steady / Slowing label each, and the explicitly remote share of all postings, so you know who competes with every local market for your candidates.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `search_talent_entities_v3`, `talent_demand_visualize_location_type`, `Account_Candidate_Attraction`
-
-Status: **tested live**. Prompt id: `exec-flex-policy-evidence`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Executive briefings](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Executive briefings](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # One-page company talent profile
 
@@ -16,12 +16,12 @@
 |---|---|
 | `[Company]` | novartis.com |
 | `[Why I'm looking]` | a business unit I support benchmarks against them |
-| `[Location (optional)]` | Switzerland |
-| `[Context (optional)]` | we compete with them for clinical data talent |
+| `[Location]` | Optional: Switzerland |
+| `[Context]` | Optional: we compete with them for clinical data talent |
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my talent-intelligence analyst. Use Draup for Talent for every fact.
@@ -104,7 +104,7 @@ Turn this profile into a five-bullet briefing for my business-unit leader. Check
 - Use the company website rather than its name; it is the surest way to land on the parent company rather than a brand or subsidiary.
 - Groups that run units as separate companies often show low coverage: the people usually sit in subsidiaries, so run the largest one before drawing conclusions.
 - Read hiring and talent flow together: postings show intent over the last 12 months, while flow shows moves that actually happened up to about 3 months ago.
-- Direction compares winter months with late summer; companies with a summer holiday dip or a spring hiring burst can read "falling" for seasonal reasons, so glance at the monthly counts before quoting it.
+- Direction compares the first and last 3 complete months of the 12-month window, so a holiday dip or a seasonal hiring burst at either end can make it read "rising" or "falling" for seasonal reasons; glance at the monthly counts before quoting it.
 
 ## Related prompts
 
@@ -113,15 +113,8 @@ Turn this profile into a five-bullet briefing for my business-unit leader. Check
 - [Who we lose to and hire from](../../prompts/05-talent-competitors/lose-to-hire-from.md): Your top 10 talent destinations and top 10 talent sources by job moves over the latest tracked year, with your own subsidiaries and acquisitions taken out, the net balance against each company and a coverage check.
 - [One-page city talent profile](../../prompts/04-location-strategy/city-profile.md): A one-page profile of one city: cost of living, safety and commute, country-level governance, tax and inflation, the 10 biggest employers after cleaning, and (optional) talent pool, base pay and hiring difficulty for up to 3 of your roles.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`get_account_id`, `get_account_details_v3`, `get_account_hiring_summary`, `accounts_hiring_demand_category_v3`, `accounts_talent_flow_workforce_trends_v3`, `accounts_talent_flow_insights_locations_v3`, `get_account_priorities_v3`, `Account_Candidate_Attraction`
-
-Status: **tested live**. Prompt id: `company-talent-profile`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Company workforce](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Company workforce](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)

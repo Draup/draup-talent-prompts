@@ -1,4 +1,4 @@
-[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Glossary](../guides/glossary.md)
+[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Getting started](../guides/getting-started.md) · [Glossary](../guides/glossary.md)
 
 # Annual pay review for a job family
 
@@ -6,23 +6,23 @@
 
 **For:** Total Rewards & Compensation, HR Business Partner, CHRO & HR Leadership · **Time:** About 35–45 min · **Steps:** 8
 
-**Step 0.** [Connect Draup for Talent](../guides/connect.md) and run [Tell your AI your hiring context](../prompts/00-start-here/about-me.md) so your assistant knows your hiring context. Then run the steps below in the same chat.
+**Step 0.** [Connect Draup for Talent](../guides/connect.md) and run [Tell your AI your hiring context](../prompts/00-start-here/about-me.md) so your assistant knows your hiring context. Then run the steps below in the same chat. If the work spans days or weeks, keep it in one Claude Project, or paste the answers you carry forward into the new chat.
 
 ## Step 1. Build our annual market data file
 
-Builds this cycle's market cut once: median, 10th–90th percentiles, salaries, confidence and a usable, thin, indicative or placeholder flag per job code, as a table and a paste-ready block. Every later step should use these figures, and saving the block gives next year's "Market pay movement since our last review" a like-for-like baseline.
+Builds this cycle's market cut once: median, 10th–90th percentiles, salaries, confidence and a usable, thin, indicative or placeholder flag per job code, as a table and a paste-ready block. Every later step should use these figures, and saving the block gives next year's [Market pay movement since our last review](../prompts/03-pay-benchmarks/market-movement.md) a like-for-like baseline. If you also buy a salary survey, run [Check Draup against our salary survey](../prompts/03-pay-benchmarks/survey-check.md) before this step so you know where the two sources disagree.
 
 Open the full prompt: [Build our annual market data file](../prompts/03-pay-benchmarks/market-data-file.md)
 
 Quick version:
 
 ```text
-Build a market data file for [Roles with job codes] in [Country] and [Cities]: Draup median, 10th–90th, salaries, confidence, refresh date and a usability flag per row, plus a comma-separated block to paste and save. Base pay only.
+Build a market data file labelled [Cycle label] for [Roles] (with job codes) in [Country] and [Cities]: Draup median, 10th–90th, salaries, confidence, refresh date and a usability flag per row, plus a comma-separated block to paste and save. Base pay only.
 ```
 
 ## Step 2. Market pay movement since our last review
 
-Shows how far Draup's current market medians sit from the figures you used last cycle, per role and place, and warns where the comparison isn't like for like. Carry forward the roles and places that moved beyond your threshold: they are where ranges most likely need to change.
+Skip it in your first cycle on Draup unless you can paste last year's survey medians. Shows how far Draup's current market medians sit from the figures you used last cycle, per role and place, and warns where the comparison isn't like for like. Carry forward the roles and places that moved beyond your threshold: they are where ranges most likely need to change.
 
 Open the full prompt: [Market pay movement since our last review](../prompts/03-pay-benchmarks/market-movement.md)
 
@@ -34,7 +34,7 @@ Compare my last-cycle market medians [Baseline] with Draup's current medians: mo
 
 ## Step 3. Audit our pay ranges against market
 
-Tests today's ranges: each midpoint as a percentage of the market median, lag, match or lead flags, edges outside the market's 10th–90th percentile and the cost to bring lagging midpoints to market. Carry forward the lagging ranges and their cost. If you also buy a salary survey, run "Check Draup against our salary survey" first so you know where the two sources disagree.
+Tests today's ranges: each midpoint as a percentage of the market median, lag, match or lead flags, edges outside the market's 10th–90th percentile and the cost to bring lagging midpoints to market. Carry forward the lagging ranges and their cost.
 
 Open the full prompt: [Audit our pay ranges against market](../prompts/03-pay-benchmarks/range-audit.md)
 
@@ -58,7 +58,7 @@ For [Roles] in [Place], recommend lead, match or lag pay per role from Draup's h
 
 ## Step 5. Draft pay ranges for a job family
 
-Drafts new minimum, midpoint and maximum by experience level from Draup's experience-level medians. Set the market position per role from step 4 and your house range spread. Carry forward the new midpoints. To check the new midpoints still fall in the right grade order, follow with "Slot roles into our grade structure".
+Drafts new minimum, midpoint and maximum by experience level from Draup's experience-level medians. Set the market position per role from step 4 and your house range spread. Carry forward the new midpoints. To check the new midpoints still fall in the right grade order, follow with [Slot roles into our grade structure](../prompts/03-pay-benchmarks/grade-slotting.md).
 
 Open the full prompt: [Draft pay ranges for a job family](../prompts/03-pay-benchmarks/range-grid.md)
 
@@ -77,7 +77,7 @@ Open the full prompt: [Structure increase by country](../prompts/03-pay-benchmar
 Quick version:
 
 ```text
-For [Countries], suggest an indicative structure increase per country from Draup's latest inflation figure and my midpoints for [Roles] against Draup's medians, with the method shown. Country figures only. Base pay only.
+For [Countries], suggest an indicative structure increase per country from Draup's latest inflation figure and my [Roles and midpoints] against Draup's medians, with the method shown. Country figures only. Base pay only.
 ```
 
 ## Step 7. Pay brief for the remuneration committee
@@ -101,7 +101,7 @@ Open the full prompt: [Explain new pay ranges to managers](../prompts/03-pay-ben
 Quick version:
 
 ```text
-For [Country], explain new pay ranges for [roles with old and new midpoints] to [Audience]: midpoint change, position against Draup's market median, hiring difficulty, change against inflation, talking points and a manager Q&A. Base pay only.
+For [Country], explain new pay ranges for [Range changes] to [Audience]: midpoint change, position against Draup's market median, hiring difficulty, change against inflation, talking points and a manager Q&A. Base pay only.
 ```
 
 ## What you finish with
@@ -110,4 +110,4 @@ A saved market data file for this cycle, refreshed draft ranges for the job fami
 
 ---
 
-[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Glossary](../guides/glossary.md)
+[Home](../README.md) · [Connect Draup](../guides/connect.md) · [Use as a skill](../guides/use-as-a-skill.md) · [All prompts](../README.md#find-prompts-by-job) · [Playbooks](../playbooks/README.md) · [Getting started](../guides/getting-started.md) · [Glossary](../guides/glossary.md)

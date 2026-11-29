@@ -173,7 +173,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "2,400 staff; target 3,000 by June"]
 
 STEPS
-1. Find our company by website; if the name returned is a subsidiary, brand, fuzzy match or different organisation, retry once by name, show both and ask me. Resolve the city and roles.
+1. Find our company by website; if the name returned is a subsidiary, brand, loose name match or different organisation, retry once by name, show both and ask me. Resolve the city and roles.
 2. Our monthly talent flow in the city, default window: hires, exits, net, tracked workforce. Sum the window's last 3 months and the same months a year earlier. Then our Draup-tracked site workforce there (centre's main function).
 3. Our postings for the centre roles in the city: last 3 complete months and the same months a year ago.
 4. Market postings for those roles there, same windows, job boards excluded, with the IT-services and professional-services share.
@@ -233,7 +233,7 @@ Quarterly page for our [Centre city] centre: our tracked hires, exits and postin
 
 - **id:** `exec-location-decision-memo`
 - **What you get:** A one-page decision memo choosing between 2–3 candidate cities for a planned team: the recommendation, options compared on talent pool, hiring difficulty, annual base-pay cost of the team, local competition and country basics, the risks, and the decision you're asking for.
-- **Use it when:** When leadership must sign off a site for a new team or centre and wants one page, not a deck. Use "Two cities head to head" or "Shortlist cities for a new hub" first if you are still finding candidates, and "Own centre or partner: decision memo" once the city is set and the question is build or outsource.
+- **Use it when:** Leadership must sign off a site for a new team or centre and wants one page, not a deck. Use "Two cities head to head" or "Shortlist cities for a new hub" first if you are still finding candidates, and "Own centre or partner: decision memo" once the city is set and the question is build or outsource.
 - **Best for:** CHRO & HR Leadership, Location Strategy & GCC, Workforce Planner & People Analytics
 - **Time:** 6–10 min
 - **Inputs:** Candidate cities (e.g. Guadalajara, Bogotá, Kuala Lumpur); Team (e.g. 25 Financial Analysts, 15 Accountants); Timeline (e.g. fully staffed within 12 months); Comparison location (optional) (e.g. Dallas, where the work sits today); Must-haves (optional) (e.g. Spanish-speaking, overlap with US Central time)
@@ -312,7 +312,7 @@ Decision memo: put [Team] in one of [Candidate cities] within [Timeline]. Compar
 
 - **id:** `exec-captive-or-partner-memo`
 - **What you get:** A one-page memo on whether to staff a block of work in one city with your own centre or an outsourcing partner: talent pool and difficulty per role, your own annual base-pay cost, how strongly service providers already hire these roles there, what peers do, a lean with the reasons, risks and the decision to take.
-- **Use it when:** When leadership has picked (or nearly picked) a city and must choose between building its own centre and handing the work to an IT-services or outsourcing partner. Use "Location decision memo" when the open question is which city, and "Who could build our centre for us?" to shortlist partner firms once the lean is partner.
+- **Use it when:** Leadership has picked (or nearly picked) a city and must choose between building its own centre and handing the work to an IT-services or outsourcing partner. Use "Location decision memo" when the open question is which city, and "Who could build our centre for us?" to shortlist partner firms once the lean is partner.
 - **Best for:** CHRO & HR Leadership, Location Strategy & GCC, Workforce Planner & People Analytics
 - **Time:** 6–10 min
 - **Inputs:** Work to place (e.g. accounts payable and general ledger); Team (e.g. 40 Accounts Payable Administrators, 15 General Ledger Accountants); City (e.g. Krakow); Timeline (e.g. live within 9 months); Peers (optional) (e.g. hsbc.com, ubs.com); Context (optional) (e.g. a partner already runs our payroll)
@@ -331,7 +331,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "a partner already runs our payroll"]
 
 STEPS
-1. Resolve the workload, city and roles. A role showing only "fewer than 50" or no pay: use the country figure or the closest established role, labelled. Find each peer by website; if the name returned is a subsidiary, fuzzy match or different organisation, retry once by name, show both and ask me.
+1. Resolve the workload, city and roles. A role showing only "fewer than 50" or no pay: use the country figure or the closest established role, labelled. Find each peer by website; if the name returned is a subsidiary, loose name match or different organisation, retry once by name, show both and ask me.
 2. Own-centre case, one lookup each for all roles in the city: talent size (95% range, growth/yr, projected), hiring difficulty with drivers, base pay (median, 10th–90th percentile, confidence, salaries). Team cost = headcount × median, local and USD.
 3. Partner bench: these roles' postings in the city, last 12 months, with the IT-services, professional-services and outsourcing share; then the top 15 posting employers, job boards and aggregators removed, duplicates merged, service providers and staffing firms marked.
 4. Per peer: vendors with active engagements in this workload delivered from the city (names, counts); and any Draup-tagged capability centre it runs there for this function (check up to 25 sites), with tracked site workforce.
@@ -389,7 +389,7 @@ Own centre or partner for [Work to place] in [City]: pool and difficulty for [Te
 
 - **id:** `exec-new-capability-memo`
 - **What you get:** A leadership memo for standing up a new capability in one location: the role mix, how big and how contested each pool is, a build-buy-borrow route per role, the annual base-pay budget (median and a 90th-percentile case for contested roles), a quarter-by-quarter hiring plan and the headcount ask.
-- **Use it when:** When the business wants a new capability (generative AI, cyber, data, a new product line) and HR must say what it takes before budgets are set. Use "Build, buy or borrow a capability" for the deeper sourcing decision on a single role, and "Location decision memo" when the open question is where, not what.
+- **Use it when:** The business wants a new capability (generative AI, cyber, data, a new product line) and HR must say what it takes before budgets are set. Use "Build, buy or borrow a capability" for the deeper sourcing decision on a single role, and "Location decision memo" when the open question is where, not what.
 - **Best for:** CHRO & HR Leadership, Workforce Planner & People Analytics, HR Business Partner
 - **Time:** 6–10 min
 - **Inputs:** Capability (e.g. generative AI engineering); Team (optional) (e.g. 30 people: 10 Machine Learning Engineers, 8 Data Engineers, 6 Data Scientists, 6 AI engineers); Location (e.g. Lisbon); Timeline (e.g. 12 months); Current bench (optional) (e.g. 12 data engineers in Porto we could reskill)
@@ -466,10 +466,10 @@ Memo to stand up [Capability] in [Location] within [Timeline]: role mix, pool si
 
 - **id:** `exec-ai-impact-onepager`
 - **What you get:** A one-page leadership view of how AI is reshaping hiring in your industry: AI-related job postings, their growth and share of all postings, which functions and peers lead, Draup's automation label for your key roles with reskilling options, and three moves to make.
-- **Use it when:** When the board or CEO asks "what does AI mean for our workforce?" and wants one page. Use "Automation exposure for a role mix" for a role-by-role skills view, "AI hiring in my industry or company" for the hiring detail behind this page, and "Redeployment memo for roles at risk" once a role is earmarked for automation.
+- **Use it when:** The board or CEO asks "what does AI mean for our workforce?" and wants one page. Use "Automation exposure for a role mix" for a role-by-role skills view, "AI hiring in my industry or company" for the hiring detail behind this page, and "Redeployment memo for roles at risk" once a role is earmarked for automation.
 - **Best for:** CHRO & HR Leadership, L&D & Skills, Workforce Planner & People Analytics
 - **Time:** 6–10 min
-- **Inputs:** Industry (e.g. Insurance); Key roles (e.g. Underwriter, Claims Adjuster, Actuarial Analyst, Customer Service Representative); Our company (optional) (e.g. northwindhealth.com); Peers (optional) (e.g. chubb.com, thehartford.com, travelers.com); AI terms (optional) (e.g. default list in the prompt)
+- **Inputs:** Industry (e.g. Insurance); Key roles (e.g. Underwriter, Claims Adjuster, Actuarial Analyst, Customer Service Representative); Our company (optional) (e.g. northwindhealth.com); Peers (optional) (e.g. chubb.com, thehartford.com, travelers.com); AI terms (optional) (e.g. default list in the prompt); Context (optional) (e.g. we employ 2,000 claims staff)
 
 ### Detailed prompt
 
@@ -630,7 +630,7 @@ Talent risk register for [Our company]: rate scarcity of [Critical roles] in [Ma
 - **id:** `exec-answer-to-slide`
 - **What you get:** One presentation-ready slide from any earlier answer: an action title, five bullets, one table of up to 5 rows, a source line and speaker notes, with the key numbers re-checked against Draup before they go on the page.
 - **Use it when:** After any prompt in this library, when you need to present the result to leaders. Use "Board brief on a talent market" when you need a full one-page brief rather than a single slide, "Answer a leader's talent question" when you don't have an answer yet, and "Board Q&A prep for a talent paper" to prepare for the questions the slide will draw.
-- **Best for:** CHRO & HR Leadership, Workforce Planner & People Analytics, Talent Acquisition Leader, HR Business Partner
+- **Best for:** CHRO & HR Leadership, Workforce Planner & People Analytics, Talent Acquisition Leader, HR Business Partner, Staffing & RPO Firms
 - **Time:** 2–4 min
 - **Inputs:** Source answer (e.g. the answer above, or paste it); Audience (e.g. executive committee); Message (optional) (e.g. we should staff the new data team in Lisbon); Format (optional) (e.g. 16:9 slide text for PowerPoint)
 
@@ -706,7 +706,7 @@ Turn [Source answer] into one slide for [Audience]: action title with the key nu
 
 - **id:** `exec-leader-question`
 - **What you get:** A decision-ready answer to an ad-hoc question from your CEO or board ("why can't we hire X?", "should we move Y?"), using only the Draup lookups the question needs: a direct answer, the three numbers behind it, two or three options and a reply you can send.
-- **Use it when:** When a senior leader asks a talent question by email or in a meeting and you need a sound answer in minutes. Use "Turn any answer into a slide" afterwards to present it, and "Why is this role hard to hire?" when you want the full diagnosis of one role.
+- **Use it when:** A senior leader asks a talent question by email or in a meeting and you need a sound answer in minutes. Use "Turn any answer into a slide" afterwards to present it, and "Why is this role hard to hire?" when you want the full diagnosis of one role.
 - **Best for:** CHRO & HR Leadership, Talent Acquisition Leader, HR Business Partner, Workforce Planner & People Analytics
 - **Time:** 2–4 min
 - **Inputs:** Question (e.g. Why is it taking us so long to hire cyber security analysts in Dallas, and should we look elsewhere?); Who asked (e.g. CEO); Our facts (optional) (e.g. 6 open reqs for 5 months; we offer USD 95K base); Reply format (optional) (e.g. short email)
@@ -787,7 +787,7 @@ Answer [Who asked]'s question "[Question]" with Draup: pick the 2–4 measures i
 - **Use it when:** At the start of each month as a pre-read for the CHRO, HR leadership team or people committee. Use "Quarterly talent report on rivals" for a deeper look at named competitors, "Layoff tracker for an industry or region" for layoffs alone, and "Enterprise talent risk register" when the pulse shows a risk that needs an owner.
 - **Best for:** CHRO & HR Leadership, Talent Acquisition Leader, HR Business Partner
 - **Time:** 2–4 min
-- **Inputs:** Industry (e.g. Automotive); Main country (e.g. Germany); Key roles (e.g. Embedded Software Engineer, Electrical Engineer, Supply Chain Analyst); Peers to watch (optional) (e.g. Bosch, Continental, ZF); Window (optional) (e.g. last 30 days)
+- **Inputs:** Industry (e.g. Automotive); Main country (e.g. Germany); Key roles (e.g. Embedded Software Engineer, Electrical Engineer, Supply Chain Analyst); Peers to watch (optional) (e.g. Bosch, Continental, ZF); Window (optional) (e.g. last 30 days); Context (optional) (e.g. we are opening a plant in Saxony)
 
 ### Detailed prompt
 
@@ -806,7 +806,7 @@ STEPS
 1. Resolve the industry, country and roles to Draup's exact names and say which were used.
 2. News in the window for the industry and country: layoffs, and centre setups or expansions (add both categories yourself). Merge stories about the same company and event into one row, keeping the earliest date and the most specific number; drop rows where the tagged company is not the actor (e.g. a dealer or supplier story tagged to a carmaker).
 3. For each key role: monthly job postings in the country for the last 15 complete months (re-sort by date). Compare the latest month with the same month a year ago, and the latest 3 months with the same 3 months a year ago.
-4. If I named peers to watch, add one news lookup for them by name (any category, same window) and mark their rows; put stories from other parts of the industry (e.g. health insurers when we are a property insurer, or one-person broker offices) after the peer rows, and leave them out of the month's call unless I say they compete with us for talent.
+4. If I named peers to watch, add one news lookup for them by name (any category, same window) and mark their rows; put stories from other parts of the industry (e.g. dealer or parts-supplier stories when we are a carmaker) after the peer rows, and leave them out of the month's call unless I say they compete with us for talent.
 5. Call the month (editable defaults), checking in this order: Loosening if industry companies announced cuts and demand for most key roles is down more than 10% on the 3-month comparison; Tightening if centre openings outnumber cuts or demand for most key roles is up more than 10%; otherwise Mixed. A role with no postings in either window doesn't count towards "most".
 6. Write three implications: hiring (where freed-up talent may come from), retention (who is opening sites near our people), pay (pressure up or down).
 
@@ -862,7 +862,7 @@ Monthly pulse for [Industry] in [Main country]: deduplicated layoffs and site op
 
 - **id:** `exec-peer-scorecard`
 - **What you get:** A fixed-layout quarterly scorecard of you against 2–3 peers: tracked hiring rate, exit rate and workforce growth, job postings with their year-on-year change, and Draup's employer-brand score with its review count, ranked where ranking is fair, with three "so what" lines.
-- **Use it when:** Every quarter, as the standing people-KPI page in a board or people-committee pack, with the same peers and layout each time. Use "Quarterly talent report on rivals" for the quarter's events and the talent flow between you and named rivals, and "Hiring and attrition rates vs rivals" for a deeper rates analysis corrected for internal and acquisition moves, and "Assemble the quarterly board talent pack" to combine a shorter scorecard with the market call and risk ratings in one pack.
+- **Use it when:** Every quarter, as the standing people-KPI page in a board or people-committee pack, with the same peers and layout each time. Use "Quarterly talent report on rivals" for the quarter's events and the talent flow between you and named rivals, "Hiring and attrition rates vs rivals" for a deeper rates analysis corrected for internal and acquisition moves, and "Assemble the quarterly board talent pack" to combine a shorter scorecard with the market call and risk ratings in one pack.
 - **Best for:** CHRO & HR Leadership, Workforce Planner & People Analytics, HR Business Partner
 - **Time:** 6–10 min
 - **Inputs:** Our company (e.g. northwindhealth.com); Peers (e.g. cvshealth.com, elevancehealth.com, centene.com); Previous scorecard (optional) (e.g. paste last quarter's table); Context (optional) (e.g. our HR system shows 9% voluntary attrition)
@@ -958,7 +958,7 @@ INPUTS (edit these)
 - Context (optional): [e.g. "our HR system shows 31% women in engineering"]
 
 STEPS
-1. Resolve the place. Find each company by website; if the name returned is a subsidiary, fuzzy match or different organisation, retry once by name, show both and ask me; drop any peer that is us. Use Draup's exact company names from then on.
+1. Resolve the place. Find each company by website; if the name returned is a subsidiary, loose name match or different organisation, retry once by name, show both and ask me; drop any peer that is us. Use Draup's exact company names from then on.
 2. Market: per title, Draup profiles in the place by inferred gender (women, men, unknown).
 3. Us: the same counts for each title, for people currently at our company.
 4. Peers: the same counts for the headline role only; offer the other titles afterwards.
@@ -1030,7 +1030,7 @@ Act as my total-rewards adviser writing a paper for the remuneration committee. 
 INPUTS (edit these)
 - Critical roles: [up to 5, e.g. Actuarial Analyst, Underwriter, Cyber Security Analyst, Data Scientist, Claims Adjuster]
 - Locations: [1–2 cities or countries, e.g. Toronto, Montreal]
-- Our pay: [per role and location: range midpoint or median base pay, and headcount, e.g. "Actuarial Analyst, Toronto: CAD 78,000 midpoint, 40 staff"]
+- Our pay: [per role and location: range midpoint or median base pay, and headcount, e.g. "Actuarial Analyst, Toronto: CAD 78,000 range midpoint, 40 staff"]
 - Context (optional): [e.g. "market-adjustment budget is 1.5% of base payroll"]
 
 STEPS
@@ -1170,7 +1170,7 @@ Prepare me for directors' questions on [Paper] for [Audience]: the 8 likeliest q
 
 - **id:** `exec-redeployment-memo`
 - **What you get:** A leadership memo backing a redeploy-first decision for a role being automated or cut: Draup's automation label for it, 2–3 lateral destination roles with their labels, demand trend and the employers hiring them, peer layoffs in your industry, and a recommendation with the next step.
-- **Use it when:** When the business plans to automate, offshore or cut a role (branch tellers, claims processing, data entry) and HR wants leadership to back redeployment before exits. Use "Destination roles for an exposed role" to rank destinations by shared skills, and "Reskilling path between two roles" for the learning plan once a destination is chosen; use "Workforce reduction brief for the board" when the board must approve the reduction itself.
+- **Use it when:** The business plans to automate, offshore or cut a role (branch tellers, claims processing, data entry) and HR wants leadership to back redeployment before exits. Use "Destination roles for an exposed role" to rank destinations by shared skills, and "Reskilling path between two roles" for the learning plan once a destination is chosen; use "Workforce reduction brief for the board" when the board must approve the reduction itself.
 - **Best for:** CHRO & HR Leadership, HR Business Partner, L&D & Skills, Workforce Planner & People Analytics
 - **Time:** 4–6 min
 - **Inputs:** Role at risk (e.g. Bank Teller); Headcount affected (e.g. 180 across 40 branches); Country (e.g. United States of America); Industry (e.g. Banking & Financial Services); Candidate destinations (optional) (e.g. Banking Associate, Retail Banking Specialist); Context (optional) (e.g. branch automation completes in 9 months)
@@ -1331,7 +1331,7 @@ QBR pack for [Client]: postings this quarter vs last and a year ago, postings fo
 - **Use it when:** Every quarter, before the HRBP's review with a business-unit or function leader. Use "Enterprise talent risk register" for the company-wide view for an audit or risk committee, "Quarterly centre report for leadership" when the unit is a site rather than a function, and "Talent flow for one function" for a one-off deep dive into a function's flows without the market and pay sections.
 - **Best for:** HR Business Partner, CHRO & HR Leadership
 - **Time:** 6–10 min
-- **Inputs:** Our company (e.g. northwindhealth.com); Business unit (e.g. Quality and Regulatory); Critical roles (e.g. Quality Engineer, Regulatory Affairs Specialist, Validation Engineer); Main country (e.g. United States of America); Industry peers (optional) (e.g. Boston Scientific, Stryker, Abbott Laboratories); Our pay (optional) (e.g. Quality Engineer USD 101,000)
+- **Inputs:** Our company (e.g. northwindhealth.com); Business unit (e.g. Quality and Regulatory); Critical roles (e.g. Quality Engineer, Regulatory Affairs Specialist, Validation Engineer); Main country (e.g. United States of America); Industry peers (optional) (e.g. Boston Scientific, Stryker, Abbott Laboratories); Our pay (optional) (e.g. Quality Engineer USD 101,000); Context (optional) (e.g. reorganised in March)
 
 ### Detailed prompt
 
@@ -1408,7 +1408,7 @@ Quarterly talent review for [Business unit] at [Our company]: hires, exits and n
 
 - **id:** `exec-country-entry-brief`
 - **What you get:** A one-page brief on whether you can staff up to 4 roles in a new country: pool, hiring difficulty and base pay per role with a rating, where in the country the people are, who you would compete with, labour-market basics, 90 days of layoff and centre news, and an overall verdict.
-- **Use it when:** When leadership asks "we're entering [country], can we staff it?" and wants one page before any city is chosen. Use "Location decision memo" once you are choosing between 2–3 cities, "Board brief on a talent market" to compare up to 3 countries for one role family, and "Country risk screen" when the question is political, economic or regulatory risk rather than talent.
+- **Use it when:** Leadership asks "we're entering [country], can we staff it?" and wants one page before any city is chosen. Use "Location decision memo" once you are choosing between 2–3 cities, "Board brief on a talent market" to compare up to 3 countries for one role family, and "Country risk screen" when the question is political, economic or regulatory risk rather than talent.
 - **Best for:** CHRO & HR Leadership, Location Strategy & GCC, Workforce Planner & People Analytics
 - **Time:** 6–10 min
 - **Inputs:** Country (e.g. Mexico); Roles and headcount (e.g. 60 Software Development Engineers, 40 Customer Service Representatives, 15 Accountants, 10 Mechanical Engineers); Timeline (e.g. fully staffed within 18 months); Comparison location (optional) (e.g. United States of America); Must-haves (optional) (e.g. English-speaking support staff)
@@ -1513,7 +1513,7 @@ STEPS
 5. Top 10 companies we lost people to, without our own units and one-way bulk flows.
 6. Hiring difficulty for the critical roles in the country.
 7. Monthly postings for the critical roles together, last 15 complete months: latest 3 months vs the same 3 a year ago.
-8. News, 90 days: one lookup for the industry in the country (layoffs, centre setups and expansions) and one for us and the peers by name (any category: cuts, acquisitions, leadership changes, openings). Stories from other parts of the industry (e.g. health insurers when we are a property insurer) go after ours and count towards the market rating only if I say they compete with us for talent.
+8. News, 90 days: one lookup for the industry in the country (layoffs, centre setups and expansions) and one for us and the peers by name (any category: cuts, acquisitions, leadership changes, openings). Stories from other parts of the industry (e.g. property insurers when we are a health insurer) go after ours and count towards the market rating only if I say they compete with us for talent.
 9. Ratings (editable defaults; first match wins; missing = Unknown, never Low):
    - Scarcity: any critical role High or Very High = High; Moderate = Medium; else Low.
    - Exit trend: our exit rate up 10%+ on the prior year (relative) = High; down 10%+ = Low; else Medium.
@@ -1571,10 +1571,10 @@ Quarterly board talent pack for [Our company] vs [Peers] in [Main country]: one 
 
 - **id:** `exec-reduction-board-brief`
 - **What you get:** A board brief for a planned reduction: how easily the local job market can absorb each affected role (postings, share, employers hiring, pay), how peers handled recent reductions as reported, your employer-brand exposure, and the conditions the board should set.
-- **Use it when:** When the board or ExCo must approve a planned reduction or site closure and wants the external picture first. Use "Where can our affected staff find work?" for the detailed outplacement map with adjacent roles, "Redeployment memo for roles at risk" to make the case for moving people internally first, and "Layoff tracker for an industry or region" for layoffs across a market.
+- **Use it when:** The board or ExCo must approve a planned reduction or site closure and wants the external picture first. Use "Where can our affected staff find work?" for the detailed outplacement map with adjacent roles, "Redeployment memo for roles at risk" to make the case for moving people internally first, and "Layoff tracker for an industry or region" for layoffs across a market.
 - **Best for:** CHRO & HR Leadership, HR Business Partner, Workforce Planner & People Analytics
 - **Time:** 6–10 min
-- **Inputs:** Our company (e.g. contosoretail.com); Affected roles and places (e.g. 120 Customer Service Representatives in Manchester, 40 Accountants in Leeds); Industry and country (e.g. Banking & Financial Services, United Kingdom); Peers for precedent (optional) (e.g. Barclays, Lloyds Banking Group, NatWest Group); News window (optional) (e.g. 180 days); Context (optional) (e.g. voluntary scheme first; consultation starts in February)
+- **Inputs:** Our company (e.g. woodgrovebank.com); Affected roles and places (e.g. 120 Customer Service Representatives in Manchester, 40 Accountants in Leeds); Industry and country (e.g. Banking & Financial Services, United Kingdom); Peers for precedent (optional) (e.g. Barclays, Lloyds Banking Group, NatWest Group); News window (optional) (e.g. 180 days); Context (optional) (e.g. voluntary scheme first; consultation starts in February)
 
 ### Detailed prompt
 
@@ -1582,7 +1582,7 @@ Quarterly board talent pack for [Our company] vs [Peers] in [Main country]: one 
 Act as my HR strategy lead writing a board brief on a planned workforce reduction. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Our company: [website, e.g. contosoretail.com — skip if you ran the start-here prompt]
+- Our company: [website, e.g. woodgrovebank.com — skip if you ran the start-here prompt]
 - Affected roles and places: [up to 3 pairs with numbers, e.g. 120 Customer Service Representatives in Manchester, 40 Accountants in Leeds]
 - Industry and country: [e.g. Banking & Financial Services, United Kingdom]
 - Peers for precedent (optional): [up to 3, e.g. Barclays, Lloyds Banking Group, NatWest Group]
@@ -1650,7 +1650,7 @@ Board brief on reducing [Affected roles and places] at [Our company]: local post
 
 - **id:** `exec-flex-policy-evidence`
 - **What you get:** An evidence page for a hybrid or remote policy decision: the explicitly remote share of job ads at you and up to 3 peers, the market floor for your key roles, and Draup's Work Design & Flexibility employee score for each company, with a read-out and three implications.
-- **Use it when:** When ExCo debates an office-attendance or remote policy and asks what peers offer. Use "Contract, part-time and remote mix" for the work mix of one role across markets, "Remote employers competing for a role" to see who advertises remote roles nationally, and "Employer brand vs three rivals" for the full brand comparison.
+- **Use it when:** ExCo debates an office-attendance or remote policy and asks what peers offer. Use "Contract, part-time and remote mix" for the work mix of one role across markets, "Remote employers competing for a role" to see who advertises remote roles nationally, and "Employer brand vs three rivals" for the full brand comparison.
 - **Best for:** CHRO & HR Leadership, HR Business Partner, Talent Acquisition Leader
 - **Time:** 4–6 min
 - **Inputs:** Our company (e.g. fabrikam.com); Peers (e.g. siemens.com, abb.com, schneider-electric.com); Country (e.g. Germany); Key roles (e.g. Software Development Engineer, Data Analyst, Project Manager); Policy under discussion (optional) (e.g. four office days a week from January); Context (optional) (e.g. engineering exits rose after the last office mandate)
@@ -1729,7 +1729,7 @@ Hybrid and remote evidence for [Our company] vs [Peers] in [Country]: explicitly
 - **Use it when:** Before an annual operating-plan or headcount-budget discussion, or when the board or CFO asks "are we carrying more people than our peers?". Use "Board workforce scorecard against peers" for hiring, exit and brand measures, and "How fast are peers growing this function?" when the question is one function's growth rather than the whole company.
 - **Best for:** CHRO & HR Leadership, Workforce Planner & People Analytics, HR Business Partner
 - **Time:** 2–4 min
-- **Inputs:** Our company (e.g. northwindhealth.com); Peers (e.g. chubb.com, thehartford.com); Context (optional) (e.g. our HR system shows 38,500 employees incl. contractors; we sold a regional unit in January)
+- **Inputs:** Our company (e.g. northwindhealth.com); Peers (e.g. cvshealth.com, elevancehealth.com); Context (optional) (e.g. our HR system shows 38,500 employees incl. contractors; we sold a regional unit in January)
 
 ### Detailed prompt
 
@@ -1738,7 +1738,7 @@ Act as my people-analytics lead preparing a board page on workforce productivity
 
 INPUTS (edit these)
 - Our company: [website, e.g. northwindhealth.com — skip if you ran the start-here prompt]
-- Peers: [up to 2 websites in the first pass, e.g. chubb.com, thehartford.com — skip if you saved talent competitors; offer a third peer at the end]
+- Peers: [up to 2 websites in the first pass, e.g. cvshealth.com, elevancehealth.com — skip if you saved talent competitors; offer a third peer at the end]
 - Context (optional): [e.g. "our HR system shows 38,500 employees incl. contractors; we sold a regional unit in January"]
 
 STEPS
@@ -1782,7 +1782,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-Compare revenue and EBITDA per employee for [our company] and [up to 2 peers], with each company's revenue growth against its tracked workforce growth, and say who is adding people faster than revenue.
+Compare revenue and EBITDA per employee for [Our company] and [Peers] (up to 2), with each company's revenue growth against its tracked workforce growth, and say who is adding people faster than revenue.
 ```
 
 ### Follow-ups
@@ -1858,7 +1858,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-Write a quarterly market update for my [desk roles] desk in [market] for [clients or candidates]: postings vs last year and last quarter, top in-house hirers, base pay, difficulty, 3 takeaways, Heating/Mixed/Cooling. Plain words, sourced.
+Write a quarterly market update for my [Desk roles] desk in [Market] for [Audience]: postings vs last year and last quarter, top in-house hirers, base pay, difficulty, 3 takeaways, Heating/Mixed/Cooling. Plain words, sourced.
 ```
 
 ### Follow-ups
@@ -1898,7 +1898,7 @@ INPUTS (edit these)
 STEPS
 1. Resolve the place and roles; map job families to the nearest Draup role, flagging approximate matches. Over 4 roles: take the 4 with most hires and offer to continue.
 2. Per role, one lookup: monthly postings in the place from the start of the same quarter last year to the end of this quarter, re-sorted by month. Market change = this quarter vs the same quarter last year; also vs the previous quarter. Print windows.
-3. Hiring difficulty for all roles in one lookup (0–10; ×10 if it comes back as 0–1), band and top driver.
+3. Hiring difficulty for all roles in one lookup (on Draup's 0–10 scale), band and top driver.
 4. For the 2 roles with the highest agency share: the quarter's postings, job portals excluded, all industries summed (unassigned included), and the same for Draup's "Recruitment & Staffing Services" sub-industry. Market staffing share = staffing ÷ all, shown as "at least X% of postings, not hires": staffing firms without an industry tag sit in the unassigned bucket, so print that bucket's share too.
 5. Our change vs the same quarter last year; under 10% (3 points for shares) = "steady" (editable defaults).
 6. Days-to-fill read (first match wins; editable defaults):

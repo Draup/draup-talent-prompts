@@ -1,4 +1,4 @@
-[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
 
 # Same role, two markets
 
@@ -20,7 +20,7 @@
 
 ## 2. Copy the detailed prompt
 
-Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude or ChatGPT with Draup for Talent switched on.
+Copy it with the button in the box's top-right corner, replace the `[bracketed]` parts, and paste into Claude, ChatGPT or Microsoft Copilot with Draup for Talent switched on.
 
 ```text
 Act as my global job-architecture analyst. Use Draup for Talent for every fact.
@@ -33,7 +33,7 @@ INPUTS (edit these)
 
 STEPS
 1. Resolve the role and both places. Compare like with like (two countries or two cities); if I mix them, say so. Write countries in full.
-2. For each market (last 12 months, job boards left out), pull: total postings for the role (the sum of every industry bucket), the top 20 skills, the top 10 job titles, and the minimum experience asked (distribution, median, and how many postings state one).
+2. For each market (last 12 months, job boards left out), pull: total postings for the role (the total across all industries), the top 20 skills, the top 10 job titles, and the minimum experience asked (distribution, median, and how many postings state one).
 3. Work out shares: postings naming the skill ÷ that market's total postings. A skill missing from one market's top 20 is "below top 20 (under X%)", X being that market's 20th skill's share; compare it as X and say so.
 4. Classify each skill, first match wins (editable defaults): Thin market = under 50 postings in a market (for a city, retry the country; if still thin, say the comparison is weak and draw no verdicts); Role name = repeats the role's own name; Stronger in A = at least 10 points higher in A and at least 1.5 times B's share; Stronger in B = the mirror; Global core = 20%+ in both; Local only = in one market's top 20 and below the other's; Shared = the rest.
 5. Titles: the 3 most common titles in each market, and whether the same wording or level words are used.
@@ -106,15 +106,8 @@ Run "Skills by level for one role" in the market with the larger gap in experien
 - [Two cities head to head](../../prompts/04-location-strategy/head-to-head.md): A side-by-side verdict on two finalist cities for one team: talent pool and growth, base pay, hiring difficulty, postings per month and crowding, and living costs, with the winner per factor and overall.
 - [Compare an industry in two countries](../../prompts/14-industry-outlook/two-countries.md): One industry side by side in two countries: job postings and their change against each country's market, the departments hiring most, the biggest posters and employers in each, and the companies present in both, so you can see where the industry's talent market is deeper or moving faster.
 
-<details>
-<summary>Under the hood: Draup tools this prompt typically uses</summary>
-
-`search_talent_entities_v3`, `extract_entities`, `talent_demand_visualize_core_skills_v3`, `talent_demand_visualize_job_title_v3`, `talent_demand_visualize_min_experience`, `talent_demand_visualize_verticals_v3`
-
-Status: **tested live**. Prompt id: `skills-two-markets`.
-
-</details>
+*Tested live with Draup for Talent.*
 
 ---
 
-[Back to Skills and job architecture](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Glossary](../../guides/glossary.md)
+[Back to Skills and job architecture](README.md) · [Home](../../README.md) · [Connect Draup](../../guides/connect.md) · [Use as a skill](../../guides/use-as-a-skill.md) · [All prompts](../../README.md#find-prompts-by-job) · [Playbooks](../../playbooks/README.md) · [Getting started](../../guides/getting-started.md) · [Glossary](../../guides/glossary.md)
