@@ -439,16 +439,19 @@ function card(p){
 }
 
 const reEsc = s=>s.replace(/[.*+?^${}()|[\]\\]/g,"\\$&");
-const SYN = {pay:["pay","salary","salaries","compensation","comp","base pay","offer"],gcc:["gcc","capability centre","capability center","centre","center","hub"],attrition:["attrition","leavers","losing","talent flow","exits"],rival:["rival","competitor","competitors","talent competitor"],evp:["evp","employer brand","brand"],dei:["dei","diversity","gender","women"],campus:["campus","graduate","graduates","university","universities","early careers","intern"],boolean:["boolean","search string","sourcing string"],difficulty:["difficulty","hard to hire","hard-to-fill","hdi","scarce"],supply:["supply","talent pool","pool size","headcount"],rpo:["rpo","staffing","agency","contingent","contractor"],layoff:["layoff","layoffs","job cuts","redundancies"],skills:["skills","reskilling","upskilling","job architecture"]};
+const SYN = {pay:["pay","salary","salaries","compensation","base pay"],gcc:["gcc","capability centre","capability center","centre","center","hub"],attrition:["attrition","leavers","losing","talent flow","exits"],rival:["rival","competitor","competitors","talent competitor"],evp:["evp","employer brand","brand"],dei:["dei","diversity","gender","women"],campus:["campus","graduate","graduates","university","universities","early careers","intern"],boolean:["boolean","search string","sourcing string"],difficulty:["difficulty","hard to hire","hard-to-fill","hdi","scarce"],supply:["supply","talent pool","pool size","headcount"],rpo:["rpo","staffing","agency","contingent","contractor"],layoff:["layoff","layoffs","job cuts","redundancies"],layoffs:["layoff","layoffs","job cuts","redundancies"],salary:["pay","salary","salaries","compensation","base pay"],skills:["skills","reskilling","upskilling","job architecture"]};
 function termRes(t){ const alts = SYN[t]||[t]; return alts.map(a=>new RegExp((a.length<=3?"\\b"+reEsc(a)+"\\b":"\\b"+reEsc(a)), "i")); }
 function score(p, terms){
   const fields = [[p.title,10],[p.outcome,5],[CAT[p.category].name+" "+p.when+" "+p.quick,3],[p.inputs.map(x=>x.name+" "+x.example).join(" ")+" "+p.tools.join(" ")+" "+p.data.map(d=>M.data[d]?.name||d).join(" "),2],[p.prompt+" "+p.tips.join(" ")+" "+p.followups.join(" "),1]];
-  let total=0;
+  let total=0, hits=0, strong=0;
   for(const t of terms){
     const res = termRes(t); let best=0;
     for(const [txt,w] of fields){ if(res.some(re=>re.test(txt))) best=Math.max(best,w); }
-    if(!best) return 0; total+=best;
+    if(res.some(re=>re.test(CAT[p.category].name))) best+=6;
+    if(best){ hits++; total+=best; if(best>=5) strong++; }
   }
+  if(!hits || (terms.length>1 && hits < Math.ceil(terms.length/2)) || !strong) return 0;
+  total += hits*4;
   if(p.category==="setup" && total < 10*terms.length) total = total/4;
   return total;
 }
@@ -481,11 +484,11 @@ function render(){
 
 $("#pbs").innerHTML = PB.map(pb=>{
   const steps = pb.steps.map(s=>({s, p:P.find(x=>x.id===s.prompt_id)})).filter(x=>x.p);
-  return `<article class="pb"><h3>${esc(pb.title)}</h3><p class="goal">${esc(pb.goal)}</p><div class="pmeta">${esc(pb.time||"")} · ${steps.length} steps · ${pb.for.map(roleName).map(esc).join(", ")}</div>
+  return `<article class="pb"><h3>${esc(pb.title)}</h3><p class="goal">${esc(pb.goal)}</p><div class="pmeta">${esc(pb.time||"")} · ${steps.length} steps · ${(pb.for||pb.who||[]).map(roleName).map(esc).join(", ")}</div>
   <ol>${steps.map(({p})=>`<li><button class="linkbtn" data-go="${p.id}">${esc(p.title)}</button></li>`).join("")}</ol>
   <details><summary>Show each step: why, what to look for, quick prompt</summary>
-  ${steps.map(({s,p},n)=>{const i=P.indexOf(p);return `<div class="pbstep"><b>${n+1}. ${esc(p.title)}</b><p>${esc(s.why||"")}</p><p><b style="display:inline">Look for:</b> ${esc(s.what_to_look_for||"")}</p><pre>${hl(p.quick)}</pre><button class="copy" data-copy="quick" data-i="${i}" aria-label="Copy quick prompt for step ${n+1}">Copy quick prompt</button> <button class="linkbtn" data-go="${p.id}" style="margin-left:8px;font-size:13px">Open full prompt</button></div>`}).join("")}
-  <p style="font-size:13.5px"><b>You finish with:</b> ${esc(pb.finish||"")}</p></details></article>`;
+  ${steps.map(({s,p},n)=>{const i=P.indexOf(p);return `<div class="pbstep"><b>${n+1}. ${esc(p.title)}</b><p>${esc(s.why||"")}</p>${s.what_to_look_for?`<p><b style="display:inline">Look for:</b> ${esc(s.what_to_look_for)}</p>`:""}<pre>${hl(p.quick)}</pre><button class="copy" data-copy="quick" data-i="${i}" aria-label="Copy quick prompt for step ${n+1}">Copy quick prompt</button> <button class="linkbtn" data-go="${p.id}" style="margin-left:8px;font-size:13px">Open full prompt</button></div>`}).join("")}
+  <p style="font-size:13.5px"><b>You finish with:</b> ${esc(pb.finish||pb.outcome||"")}</p></details></article>`;
 }).join("");
 
 const pdf = f=>`${raw}/raw/main/pdf/${f}`;
