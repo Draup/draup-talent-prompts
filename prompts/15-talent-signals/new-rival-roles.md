@@ -14,7 +14,7 @@
 
 | Placeholder | Example |
 |---|---|
-| `[Rivals]` | microsoft.com, google.com, salesforce.com |
+| `[Rivals]` | contosocloud.com, proseware.com, cohosoftware.com |
 | `[Place]` | Optional: India |
 | `[Function]` | Optional: ER&D |
 | `[Windows]` | Optional: last 30 days vs the 90 days before |
@@ -28,7 +28,7 @@ Copy it with the button in the box's top-right corner, replace the `[bracketed]`
 Act as my competitor-hiring analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Rivals: [up to 4 websites, e.g. microsoft.com, google.com, salesforce.com — skip if you saved a watch-list with the start-here prompt]
+- Rivals: [up to 4 websites, e.g. contosocloud.com, proseware.com, cohosoftware.com — skip if you saved a watch-list with the start-here prompt]
 - Place (optional): [one country or metro, e.g. India or Bengaluru; default all locations]
 - Function (optional): [e.g. ER&D (engineering and research), Sales & Marketing, IT; default all]
 - Windows (optional): [new = last 30 days, compared with the 90 days before; editable default]
@@ -61,13 +61,13 @@ RULES
 - Never turn posting counts into a headcount or team-size estimate.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Check that every company, place and function I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number (e.g. "postings, 30 Oct–28 Nov 2026"; "postings, previous 90 days"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Company job postings carry no pay and are not headcount.
 - News: state the window (90 days by default, up to 365). The company must be the actor; drop duplicates, re-dated stories and mis-tagged items.
-- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then offer to continue.
+- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

@@ -55,7 +55,7 @@ RULES
 - Scores never go into public copy.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "index 0–10, current, N reviews"; "postings, last 12 months"); brand scores carry no date, so call them "current". If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
@@ -63,7 +63,7 @@ STANDARD RULES (leave as is)
 - Employer-brand scores are Draup's 0–10 index from employee reviews: always show the review count; under about 300 reviews or 3+ missing themes, call it directional. Use scores only; never quote or paraphrase individual reviews.
 - Label every figure city or country. If a city has no city-level scores or too few reviews, use the country and say so.
 - Job postings cover about the last 12 months. Leave out job boards and aggregators, flag staffing firms, and merge duplicate company names before ranking.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max), the rest under Detail. Keep to about 500 words including tables; top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max), the rest under Detail. Keep to about 500 words including tables; top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

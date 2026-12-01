@@ -14,7 +14,7 @@
 
 | Placeholder | Example |
 |---|---|
-| `[Rival]` | mastercard.com |
+| `[Rival]` | cohobank.com |
 | `[Location]` | Optional: India |
 | `[Function]` | Optional: ER&D |
 | `[Context]` | Optional: their ads are everywhere in our city this month |
@@ -27,7 +27,7 @@ Copy it with the button in the box's top-right corner, replace the `[bracketed]`
 Act as my competitive recruiting analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Rival: [website, e.g. mastercard.com]
+- Rival: [website, e.g. cohobank.com]
 - Location (optional): [country or metro, e.g. India; default: global]
 - Function (optional): [e.g. ER&D, Sales & Marketing, IT; default: all]
 - Context (optional): [e.g. "their ads are everywhere in our city this month"]
@@ -55,13 +55,13 @@ RULES
 - Rising titles with fewer than 20 postings are early signals, not trends (editable default).
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company, function and place to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check every company, function and place came back: a missing row means an unrecognised name or no data, not zero; say which, retry once, else write "Not in Draup".
 - Put the window and the unit on every number (e.g. "postings, Jan–Mar [year]"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Job postings cover about the last 12 months unless I give dates. Growth = this window vs the same window a year earlier, from two explicit windows. Company job postings carry no pay.
-- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then offer to continue.
+- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

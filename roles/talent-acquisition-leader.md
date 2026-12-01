@@ -4,7 +4,7 @@
 
 Plan hiring, unblock hard-to-fill roles and beat talent competitors.
 
-277 prompts, grouped by job.
+278 prompts, grouped by job.
 
 Work at a staffing or RPO firm? See [Prompts for Staffing & RPO Firms](staffing-rpo-firms.md).
 

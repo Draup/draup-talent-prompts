@@ -15,8 +15,8 @@
 | Placeholder | Example |
 |---|---|
 | `[Our company]` | woodgrovebank.com |
-| `[Our suppliers]` | Randstad, Kforce, Insight Global, Robert Half, TEKsystems |
-| `[Peers]` | pnc.com, usbank.com |
+| `[Our suppliers]` | Tailspin Talent, Kforce, Insight Global, Robert Half, TEKsystems |
+| `[Peers]` | margiesbank.com, northwindpay.com |
 | `[Main role–market pairs]` | Business Analyst in Pittsburgh; Registered Nurse in Houston |
 | `[Context]` | Optional: cutting from 8 suppliers to 4 at the managed-service renewal |
 
@@ -29,8 +29,8 @@ Act as my contingent-workforce analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
 - Our company: [website, e.g. woodgrovebank.com — skip if you ran the start-here prompt]
-- Our suppliers: [up to 8 staffing, recruitment or RPO firms we use, e.g. Randstad, Kforce, Insight Global, Robert Half, TEKsystems]
-- Peers: [2 company websites, e.g. pnc.com, usbank.com]
+- Our suppliers: [up to 8 staffing, recruitment or RPO firms we use, e.g. Tailspin Talent, Kforce, Insight Global, Robert Half, TEKsystems]
+- Peers: [2 company websites, e.g. margiesbank.com, northwindpay.com]
 - Main role–market pairs: [1–2 roles and markets where we use agencies most, e.g. Business Analyst in Pittsburgh; Registered Nurse in Houston]
 - Context (optional): [e.g. "cutting from 8 suppliers to 4 at the managed-service renewal"]
 
@@ -55,14 +55,14 @@ RULES (editable defaults)
 - Missing from our engagements = "not seen in Draup", never "not used".
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check that every company, supplier, role and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators, and merge duplicate company names before ranking. Growth = this 12 months vs the previous 12, from two explicit windows.
 - Outsourcing engagements are Draup-derived records of work with vendors, not contracts: use engagement counts and vendor names, not headcount.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

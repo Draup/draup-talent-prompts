@@ -25,7 +25,7 @@ INPUTS (edit these)
 STEPS
 1. Resolve Role and Place to Draup's exact names and say which were used (e.g. Hyderabad → Hyderabad Area, India). If Draup holds two close roles, use the one that matches my title and name the other.
 2. Pull Draup's talent-size estimate for the role in the place: estimate, 95% range, projected supply growth, relative standard error, profiles behind it and the refresh month.
-3. If Place is a city or metro, pull the same estimate for its country. Work out the place's share of the national pool and compare the two growth figures.
+3. If Place is a city or metro, pull the same estimate for its country in a separate lookup (a city and its country in one lookup return a single figure). Work out the place's share of the national pool and compare the two growth figures.
 4. Pull the experience mix for the role in the place: % of Draup profiles by years of total experience, median experience and median tenure at current employer. Group the years into 0–2, 3–5, 6–10, 11–15 and 16+.
 5. If I gave a Hiring need, express it as a share of the estimate and of the bottom of the 95% range.
 
@@ -44,7 +44,7 @@ RULES
 - Under about 100 profiles, call the experience mix directional.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "people, Draup estimate"; "% a year"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
@@ -52,7 +52,7 @@ STANDARD RULES (leave as is)
 - Talent size is Draup's modelled estimate: show the 95% range and projected supply growth (yearly average over the next 3 years).
 - Seniority breakdowns are shares of Draup profiles, not of the estimated talent pool; never mix profile counts with talent size.
 - Label every figure city-level or country-level.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables under Detail. Keep to about 400 words including tables; top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables under Detail. Keep to about 400 words including tables; top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -116,14 +116,14 @@ RULES
 - If a role's industry mix has a low confidence rating, call its split indicative. Call experience medians resting on under about 100 profiles directional.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "people, Draup estimate"; "% a year"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Check that every role and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which, retry once with Draup's closest spelling or nearest role, and if still missing write "Not in Draup".
 - Talent size is Draup's modelled estimate: show the 95% range and projected supply growth (yearly average over the next 3 years). Skill or experience filters shrink the pool and remove the growth figure: say which filters were applied.
 - Experience breakdowns are shares of Draup profiles, not of the estimated talent pool; never mix profile counts with talent size.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables under Detail. Keep to about 450 words including tables; top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables under Detail. Keep to about 450 words including tables; top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -186,7 +186,7 @@ RULES
 - Treat growth differences under 1 percentage point, and sizes with overlapping ranges, as similar (editable default). Call a place's experience mix directional if it rests on fewer than about 100 profiles (editable default).
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "people, Draup estimate"; "% a year"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
@@ -194,7 +194,7 @@ STANDARD RULES (leave as is)
 - Talent size is Draup's modelled estimate: show the 95% range and projected supply growth (yearly average over the next 3 years).
 - Experience breakdowns are shares of Draup profiles, not of the estimated talent pool; never mix profile counts with talent size.
 - Label every figure city-level or country-level; if a city has no city-level data, use the country and say so.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables under Detail. Keep to about 450 words including tables; top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables under Detail. Keep to about 450 words including tables; top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -258,14 +258,14 @@ RULES
 - Never add different roles into one headcount: people move between these titles.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "people, Draup estimate"; "% a year"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Check that every role and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which, retry once with Draup's closest spelling or nearest role, and if still missing write "Not in Draup".
 - Talent size is Draup's modelled estimate: show the 95% range and projected supply growth (yearly average over the next 3 years).
 - Label every figure city-level or country-level; if a city has no city-level data, use the country and say so.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables under Detail. Keep to about 450 words including tables; top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables under Detail. Keep to about 450 words including tables; top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -331,14 +331,14 @@ RULES
 - Pay is not comparable if it is low confidence, repeats exactly across several metros, or sits over 40% from the country median (editable default): write "not comparable" under Pay vs no. 1 and name no alternative from it. If the largest metro's own pay is not comparable, compare metros with the country median instead and say so.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "people, Draup estimate"; "median annual base pay, EUR"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Check that every role and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which, retry once with Draup's closest spelling or nearest role, and if still missing write "Not in Draup".
 - Talent size is Draup's modelled estimate: show the 95% range and projected supply growth (yearly average over the next 3 years).
 - Pay is annual base pay in local currency: show the currency, the USD equivalent using Draup's own exchange rate, the 10th–90th percentile range and Draup's confidence level. Base pay only: not bonus, equity or total compensation.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables under Detail. Keep to about 450 words including tables; top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables under Detail. Keep to about 450 words including tables; top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -403,14 +403,14 @@ RULES
 - Band estimates come from the same model as the total; present them as an estimated split, never as independent counts, and never mix them with profile counts.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "people, Draup estimate"; "years of total experience"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Check that every role and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which, retry once with Draup's closest spelling or nearest role, and if still missing write "Not in Draup".
 - Talent size is Draup's modelled estimate: show the 95% range and projected supply growth (yearly average over the next 3 years). Skill or experience filters shrink the pool and remove the growth figure: say which filters were applied.
 - Seniority breakdowns are shares of Draup profiles, not of the estimated talent pool; never mix profile counts with talent size.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables under Detail. Keep to about 400 words including tables; top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables under Detail. Keep to about 400 words including tables; top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -475,14 +475,14 @@ RULES
 - Use one band for every place.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "people, Draup estimate"; "years of total experience"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Check that every role and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which, retry once with Draup's closest spelling or nearest role, and if still missing write "Not in Draup".
 - Talent size is Draup's modelled estimate: show the 95% range. Experience filters shrink the pool and remove the growth figure: say which band was applied.
 - Label every figure city-level or country-level; if a city has no city-level data, use the country and say so.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables under Detail. Keep to about 400 words including tables; top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables under Detail. Keep to about 400 words including tables; top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -548,14 +548,14 @@ RULES
 - A Not sized cell never counts as the easiest cell.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "people, Draup estimate"; "years of total experience"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Check that every role and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which, retry once with Draup's closest spelling or nearest role, and if still missing write "Not in Draup".
 - Talent size is Draup's modelled estimate: show the 95% range. Experience filters shrink the pool and remove the growth figure: say which bands were applied.
 - Label every figure city-level or country-level.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables under Detail. Keep to about 450 words including tables; top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables under Detail. Keep to about 450 words including tables; top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -619,14 +619,14 @@ RULES
 - Employer lists count each company's whole local workforce: present them as places to look, never as counts of the role.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "% of talent, Draup estimate"; "postings, last 12 months"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Check that the role and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say so, retry once with Draup's closest spelling or nearest role, and if still missing write "Not in Draup".
 - Industry talent figures are Draup's modelled estimates with no range or growth figure; say so.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators and flag staffing firms. Separate IT-services and consulting employers from companies hiring for themselves.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables under Detail. Keep to about 450 words including tables; top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables under Detail. Keep to about 450 words including tables; top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -692,14 +692,14 @@ RULES
 - Draup's mix blends where people work now with where postings are: call it an estimate of where the talent sits, not a count of past industry experience.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "people, Draup estimate"; "% of the role's talent"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Check that every role, industry and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which, retry once with Draup's closest spelling or nearest role, and if still missing write "Not in Draup".
 - Talent size is Draup's modelled estimate: show the 95% range; industry splits carry no range or growth, so say so.
 - Label every figure city-level or country-level; if a city has no city-level data, use the country and say so.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables under Detail. Keep to about 450 words including tables; top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables under Detail. Keep to about 450 words including tables; top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -764,13 +764,13 @@ RULES
 - Skills filter Draup profiles and postings, not proven proficiency: call the result "people listing these skills".
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "people, Draup estimate"; "% of base pool"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Check that every role, skill and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which, retry once with Draup's closest spelling or nearest role, and if still missing write "Not in Draup".
 - Talent size is Draup's modelled estimate: show the 95% range and projected supply growth (yearly average over the next 3 years). Skill or experience filters shrink the pool and remove the growth figure: say which filters were applied.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables under Detail. Keep to about 400 words including tables; top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables under Detail. Keep to about 400 words including tables; top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -834,14 +834,14 @@ RULES
 - A country row is a benchmark line, not ranked. With only one place, compare it with its country instead of a group average.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "postings, last 12 months"; "people, Draup estimate"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Check that every role and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which, retry once with Draup's closest spelling or nearest role, and if still missing write "Not in Draup".
 - Talent size is Draup's modelled estimate: show the 95% range and projected supply growth (yearly average over the next 3 years).
 - Job postings cover about the last 12 months unless I give dates. Growth = this 12 months vs the previous 12, from two explicit windows.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables under Detail. Keep to about 400 words including tables; top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables under Detail. Keep to about 400 words including tables; top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -912,14 +912,14 @@ RULES
 - Never add different roles into one headcount.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "people, Draup estimate"; "% a year"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Check that every role and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which, retry once with Draup's closest spelling or nearest role, and if still missing write "Not in Draup".
 - Talent size is Draup's modelled estimate: show the 95% range and projected supply growth (yearly average over the next 3 years).
 - Label every figure city-level or country-level; if a city has no city-level data, use the country and say so.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables under Detail. Keep to about 450 words including tables; top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables under Detail. Keep to about 450 words including tables; top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -988,14 +988,14 @@ RULES
 - Never add pools across roles or places.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "people, Draup estimate"; "% a year, projected"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Check that every role and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which, retry once with Draup's closest spelling or nearest role, and if still missing write "Not in Draup".
 - Talent size is Draup's modelled estimate: show the 95% range and projected supply growth (yearly average over the next 3 years). Skill or experience filters shrink the pool and remove the growth figure: say which filters were applied.
 - Label every figure city-level or country-level.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables under Detail. Keep to about 450 words including tables; top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables under Detail. Keep to about 450 words including tables; top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1063,7 +1063,7 @@ RULES
 - Call the result "people listing the skill", not proven proficiency.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "people listing the skill, Draup estimate"; "median annual base pay, USD"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
@@ -1071,7 +1071,7 @@ STANDARD RULES (leave as is)
 - Talent size is Draup's modelled estimate: show the 95% range. Skill filters shrink the pool and remove the growth figure: say which were applied.
 - Pay is annual base pay in local currency: show the currency, the USD equivalent using Draup's own exchange rate, the 10th–90th percentile range and Draup's confidence level. Base pay only: not bonus, equity or total compensation.
 - Label every figure city-level or country-level.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables under Detail. Keep to about 450 words including tables; top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables under Detail. Keep to about 450 words including tables; top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1137,7 +1137,7 @@ RULES
 - Call the result "people listing the skill", not proven proficiency.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "people listing the skill, Draup estimate"; "median annual base pay, USD"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
@@ -1145,7 +1145,7 @@ STANDARD RULES (leave as is)
 - Talent size is Draup's modelled estimate: show the 95% range and projected supply growth (yearly average over the next 3 years). Skill filters shrink the pool and remove the growth figure: say which were applied.
 - Pay is annual base pay in local currency: show the currency, the USD equivalent using Draup's own exchange rate, the 10th–90th percentile range and Draup's confidence level. Base pay only: not bonus, equity or total compensation.
 - Label every figure country-level.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables under Detail. Keep to about 450 words including tables; top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables under Detail. Keep to about 450 words including tables; top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version

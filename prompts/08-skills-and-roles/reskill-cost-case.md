@@ -21,6 +21,7 @@
 | `[Training cost per person]` | PLN 18,000 |
 | `[Months to proficiency]` | 6 |
 | `[Cost per external hire]` | Optional: 20% of first-year base |
+| `[Context]` | Optional: "Contoso Retail's finance centre" |
 
 ## 2. Copy the detailed prompt
 
@@ -68,16 +69,16 @@ RULES
 - Show the Build total at half and double my months to proficiency.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used.
 - Check that every role, skill and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which, retry once with the closest spelling or nearest role, then write "Not in Draup".
 - Put the window and the unit on every number (e.g. "postings, last 12 months"; "median annual base pay, PLN"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Pay is annual base pay in local currency: show the currency, the USD equivalent using Draup's own exchange rate, the 10th–90th percentile range and Draup's confidence level. Show how many salaries each figure rests on; under 30 is "indicative only".
 - Talent size is Draup's modelled estimate: show the 95% range and projected supply growth (yearly average over the next 3 years).
-- Hiring difficulty is Draup's relative 0–10 score (higher = harder): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+, explained by its drivers.
+- Hiring difficulty is Draup's relative 0–10 score (higher = harder; Draup returns it as 0–1, so multiply by 10 first): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+, explained by its drivers.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators. Growth = this 12 months vs the previous 12, from two explicit windows.
-- Keep to about 500 words including tables, at most 2 tables up front (5 columns, 10 rows). Show the top results first, then offer to continue.
+- Keep to about 500 words including tables, at most 2 tables up front (5 columns, 10 rows). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

@@ -58,17 +58,17 @@ RULES
 - If the step 2 tracked workforce is under a third of the site workforce, mark flow rows "directional" and never call Red on them alone.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name first and say which name was used; never silently drop an item.
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - A role, place or company missing from an answer means Draup didn't recognise it or has no data there, not zero: say which, retry once with the nearest name, else write "Not in Draup".
 - Talent flow counts job moves, not people, over the 12 months ending about 3 months ago: print the window. No percentages on fewer than 30 moves.
 - Site figures are Draup-tracked site workforce, not official headcount.
-- Hiring difficulty is Draup's relative 0–10 score (higher = harder): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+. Explain it with its drivers.
+- Hiring difficulty is Draup's relative 0–10 score (higher = harder; Draup returns it as 0–1, so multiply by 10 first): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+. Explain it with its drivers.
 - Pay is annual base pay in local currency, with USD at Draup's own exchange rate, the 10th–90th percentile and confidence. Base pay only: not bonus, equity or total compensation. Under 30 salaries = indicative only; Low confidence or 10th = 90th percentile = placeholder: say so.
 - News: state the window; the company must be the actor; numbers "as reported". Never output individuals' names from news.
-- Keep to about 500 words including tables. Show the top results first, then offer to continue.
+- Keep to about 500 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

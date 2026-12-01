@@ -17,7 +17,7 @@ Open the full prompt: [Who we lose to and hire from](../prompts/05-talent-compet
 Quick version:
 
 ```text
-From Draup talent flow for [Company] (optional [Location], [Job families]): top 10 companies we lose people to and top 10 we hire from, latest tracked 12 months, own subsidiaries removed, net per company, coverage check, one retention action.
+From Draup talent flow for [Company] (found by website; if a brand or subsidiary also matches, use the parent and tell me which you used), filtered to [Location] and [Job families]: top 10 companies we lose people to and top 10 we hire from, with hires, exits and net per company. Print the 12-month window; counts are job moves, not people. Put our own parent and subsidiaries on a separate "Internal moves" line. Add coverage (people Draup tracks ÷ reported headcount). If the filters leave under 100 exits, say the list is too thin to rank and offer to widen the filters or run our largest subsidiary. End with one retention action.
 ```
 
 ## Step 2. Head-to-head with one rival

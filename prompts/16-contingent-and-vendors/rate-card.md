@@ -61,14 +61,14 @@ RULES
 - One place per card; for a multi-city bid, run one card per place and compare in USD.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role and place to Draup's exact name and say which was used. A missing row means Draup didn't recognise the name or has no data there, not zero: retry once with the closest spelling or nearest role, else write "Not in Draup".
 - Put the unit on every number (e.g. "target bill rate, CAD per hour"). Never fill gaps from memory or outside sources.
 - Pay is annual base pay in local currency: show the currency, USD at Draup's exchange rate, the 10th–90th range and Draup's confidence level. Base pay only: not bonus, equity or total compensation.
 - Pay for an experience band is a modelled median with no range or salary count of its own; don't pair it with the all-experience range.
 - Show the salaries behind each figure; under 30 is indicative only. Identical medians across roles, a 10th equal to the 90th, or Low confidence mark a placeholder: never rank on it.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 450 words including tables; top results first, then offer to continue.
+- Keep to about 450 words including tables; top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

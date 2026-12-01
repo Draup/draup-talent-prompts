@@ -55,15 +55,15 @@ RULES
 - Use respectful language about source countries and the people who move.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role and country to Draup's exact name and say which was used. A missing row means Draup didn't recognise the name or has no data there, not zero: retry once with the closest spelling or nearest role, else write "Not in Draup"; never silently drop an item.
 - Put the window and unit on every number. No data: write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 550 words; top results first, then offer to continue.
+- Keep to about 550 words; top results first, then end with one line saying exactly what I get if I reply "continue".
 - Pay is annual base in local currency with USD at Draup's own rate, the 10th–90th percentile range and Draup's confidence. Base pay only: not bonus, equity or total compensation.
 - Pay for an experience band is a modelled median with no range of its own; don't pair it with the all-experience range.
 - Talent size is Draup's modelled estimate: show the 95% range and projected supply growth (yearly average over the next 3 years).
-- Hiring difficulty is Draup's relative 0–10 score (higher = harder): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+; explain it with its drivers; scores within 0.3 points are a tie.
+- Hiring difficulty is Draup's relative 0–10 score (higher = harder; Draup returns it as 0–1, so multiply by 10 first): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+; explain it with its drivers; scores within 0.3 points are a tie.
 - Unemployment and governance are country figures describing the place, not the talent pool.
 ```
 

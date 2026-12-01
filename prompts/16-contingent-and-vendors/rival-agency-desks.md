@@ -14,7 +14,7 @@
 
 | Placeholder | Example |
 |---|---|
-| `[Rival firm]` | roberthalf.com |
+| `[Rival firm]` | litwarestaffing.com |
 | `[Country]` | Canada |
 | `[Metros to check]` | Toronto, Calgary, Vancouver |
 | `[Our desks]` | Optional: finance and accounting, IT contract, nursing |
@@ -29,7 +29,7 @@ Copy it with the button in the box's top-right corner, replace the `[bracketed]`
 Act as my competitive-intelligence analyst at a staffing firm. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Rival firm: [website, e.g. roberthalf.com]
+- Rival firm: [website, e.g. litwarestaffing.com]
 - Country: [one, e.g. Canada]
 - Metros to check: [up to 3 in that country, e.g. Toronto, Calgary, Vancouver]
 - Our desks (optional): [e.g. finance and accounting, IT contract, nursing — skip if you ran the start-here prompt]
@@ -61,12 +61,12 @@ RULES
 - Check your Draup licence before using Draup figures in client-facing material.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Check that every company and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Job postings: growth comes from two explicit windows; leave out the partial current month; merge duplicate titles before ranking.
-- Keep to about 450 words including tables, with at most 2 tables up front. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables, with at most 2 tables up front. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

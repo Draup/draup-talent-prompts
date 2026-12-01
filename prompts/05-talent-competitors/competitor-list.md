@@ -15,7 +15,7 @@
 | Placeholder | Example |
 |---|---|
 | `[Company]` | contosoretail.com |
-| `[Rivals we already watch]` | Optional: walmart.com, amazon.com, kroger.com |
+| `[Rivals we already watch]` | Optional: litwaregoods.com, relecloud.com, vanarsdel.com |
 | `[Job family]` | Optional: Software Developers |
 | `[Location]` | Optional: United States of America |
 | `[Context]` | Optional: leadership benchmarks us against grocery chains only |
@@ -29,7 +29,7 @@ Act as my talent-intelligence lead. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
 - Company: [our website, e.g. contosoretail.com — skip if you ran the start-here prompt]
-- Rivals we already watch (optional): [up to 3 websites, e.g. walmart.com, amazon.com, kroger.com]
+- Rivals we already watch (optional): [up to 3 websites, e.g. litwaregoods.com, relecloud.com, vanarsdel.com]
 - Job family (optional): [e.g. Software Developers; default: all]
 - Location (optional): [e.g. United States of America; default: all]
 - Context (optional): [e.g. "leadership benchmarks us against grocery chains only"]
@@ -58,13 +58,13 @@ RULES
 - If coverage is under 30%, say the list likely misses frontline roles or business units Draup keeps as separate profiles; offer to add our largest flagged subsidiary.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company, job family and place to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "hires, job moves, 12 months to [month]"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Check every company, place and job family came back: a missing row means an unrecognised name or no data, not zero; say which, retry once, else write "Not in Draup".
 - Talent flow counts job moves, not people, over the 12 months ending about 3 months ago: print the window. Drop the company's own subsidiaries and parent before naming talent competitors. Coverage = people Draup tracks ÷ reported headcount, both unfiltered and labelled ("about full" above 100%); warn under 30%. Place filters and metro rows keep only moves with a recorded location: say what share of all exits they hold. No percentages on fewer than 30 moves.
-- Keep to about 500 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then offer to continue.
+- Keep to about 500 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

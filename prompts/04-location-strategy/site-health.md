@@ -52,14 +52,14 @@ RULES
 - Never name people quoted in news.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, city and company to Draup's exact name before pulling data and say which was used. Check each came back in every answer: a missing row means Draup didn't recognise the name or has no data there, not zero; say which, retry once with the closest spelling, nearest role or wider area holding the city, then write "Not in Draup". Never silently drop an item.
 - Put the window and unit on every number (e.g. "postings, last 12 months"; "median annual base pay, INR"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 - Pay is annual base pay in local currency: show the currency, the USD equivalent using Draup's own exchange rate and Draup's confidence level. Base pay only: not bonus, equity or total compensation.
 - Talent size is Draup's modelled estimate: show the 95% range and projected supply growth (yearly average over the next 3 years), or "Not in Draup" if none comes back.
-- Hiring difficulty is Draup's relative 0–10 score (higher = harder): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+. Explain it with its drivers.
+- Hiring difficulty is Draup's relative 0–10 score (higher = harder; Draup returns it as 0–1, so multiply by 10 first): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+. Explain it with its drivers.
 - Job postings cover about the last 12 months unless I give dates. City counts include every posting company; company rankings drop job boards and aggregators, flag staffing firms and merge duplicate names.
 - News: state the window (90 days by default, up to 365). The company must be the actor; drop duplicates, re-dated stories and mis-tagged items. Job-cut numbers are "as reported"; if sources conflict, say so.
 ```

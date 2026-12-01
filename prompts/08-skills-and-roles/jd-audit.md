@@ -57,14 +57,14 @@ RULES
 - Question does not mean cut: ask the hiring manager what the item buys first.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used.
 - Check that every role, skill, place and company I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which, retry once with the closest spelling or nearest role, then write "Not in Draup".
 - Put the window and the unit on every number (e.g. "postings, last 12 months"; "share of postings, %"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Take a role's skills from job postings (counted) or Draup's skill list for the role (ordered); never from the role description's skill list.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators and flag staffing firms.
-- Keep to about 600 words including tables, with at most 2 tables up front (5 columns, 10 rows). Show the top results first, then offer to continue.
+- Keep to about 600 words including tables, with at most 2 tables up front (5 columns, 10 rows). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

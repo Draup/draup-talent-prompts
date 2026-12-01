@@ -66,7 +66,7 @@ INDEX
 - Staffing, RPO and search firms: "Find clients for my staffing desk" (agency); "Client hiring brief for a staffing pitch" (agency); "A client's hardest roles to fill" (agency); "How much hiring runs through agencies"; "Hourly equivalents for frontline roles"; "Stand-in roles for titles Draup doesn't name".
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve any role or place to Draup's exact name and say which name was used; if nothing matches, retry once with Draup's closest spelling, then write "Not in Draup".
 - Keep to about 300 words including the table. Show the five first, then offer more.
 ```

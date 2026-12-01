@@ -15,7 +15,7 @@
 | Placeholder | Example |
 |---|---|
 | `[Our company]` | northwindtelecom.com |
-| `[Peers]` | vodafone.com, bt.com, telekom.com |
+| `[Peers]` | contosotelecom.com, thephonecompany.com, thephonecompany.net |
 | `[Country or city]` | Optional: United Kingdom |
 | `[Context]` | Optional: our cloud academy launched last year |
 
@@ -28,7 +28,7 @@ Act as my learning-culture analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
 - Our company: [website, e.g. northwindtelecom.com — skip if you ran the start-here prompt]
-- Peers: [up to 3 websites, e.g. vodafone.com, bt.com, telekom.com — skip if you ran the start-here prompt]
+- Peers: [up to 3 websites, e.g. contosotelecom.com, thephonecompany.com, thephonecompany.net — skip if you ran the start-here prompt]
 - Country or city (optional): [one academy location, e.g. United Kingdom]
 - Context (optional): [e.g. "our cloud academy launched last year"]
 
@@ -64,13 +64,13 @@ RULES
 - Scores reflect all reviewers, not only learners. A review count under a quarter of the set's largest may cover only part of the company: directional.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "index 0–10, current, N reviews"); brand scores carry no date, so call them "current". If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Check every company and place came back in each answer. A missing one means Draup didn't recognise it or has no data there, not zero: say which, retry once with Draup's closest spelling, else write "Not in Draup".
 - Employer-brand scores are Draup's 0–10 index from employee reviews: always show the review count; under about 300 reviews or 3+ missing themes, call it directional. Use scores only; never quote or paraphrase individual reviews.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

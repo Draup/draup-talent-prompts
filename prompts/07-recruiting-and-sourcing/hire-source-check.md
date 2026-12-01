@@ -16,7 +16,7 @@
 |---|---|
 | `[Role]` | Data Engineer |
 | `[City]` | London |
-| `[Our hires by previous employer]` | Capgemini 4; Accenture 3; Barclays 3; HSBC 2; a startup 5; unknown 4 |
+| `[Our hires by previous employer]` | Fabrikam Services 4; Contoso Services 3; Contoso Bank 3; Adatum Bank 2; a startup 5; unknown 4 |
 | `[Our company]` | Optional: contosoretail.com |
 | `[Context]` | Optional: we avoid consultancies |
 
@@ -30,7 +30,7 @@ Act as my sourcing strategist. Use Draup for Talent for every fact.
 INPUTS (edit these)
 - Role: [a role we hire often, e.g. Data Engineer]
 - City: [metro area, e.g. London]
-- Our hires by previous employer: [last 12 months, ATS company counts, no names, e.g. "Capgemini 4; Accenture 3; Barclays 3; HSBC 2; a startup 5; unknown 4"]
+- Our hires by previous employer: [last 12 months, ATS company counts, no names, e.g. "Fabrikam Services 4; Contoso Services 3; Contoso Bank 3; Adatum Bank 2; a startup 5; unknown 4"]
 - Our company (optional): [website, e.g. contosoretail.com — skip if you ran the start-here prompt]
 - Context (optional): [e.g. "we avoid consultancies"]
 
@@ -66,13 +66,13 @@ RULES
 - A staffing firm or consultancy on our list may be the route, not the employer: flag it.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, place and company to Draup's exact name and say which was used; a missing row is not zero: retry once with the closest spelling, else write "Not in Draup"; never silently drop an item.
 - Put the window and unit on every number. No data: write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - People data is aggregate only (counts by employer); never individuals' names or profiles. Profile counts are not the talent pool.
 - Talent flow counts job moves over 12 months ending about 3 months ago: print the window; no percentages on fewer than 30 moves.
-- Keep to about 500 words, at most 2 tables before Gaps; top results first, then offer to continue.
+- Keep to about 500 words, at most 2 tables before Gaps; top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

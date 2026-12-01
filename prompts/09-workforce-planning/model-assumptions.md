@@ -16,7 +16,7 @@
 |---|---|
 | `[Role-location lines]` | Data Engineer \| London; Cyber Security Analyst \| Krakow |
 | `[Our company website]` | woodgrovebank.com — skip if you ran the start-here prompt |
-| `[Peer website]` | Optional: natwestgroup.com |
+| `[Peer website]` | Optional: humongousbank.com |
 | `[Function for exit rates]` | Optional: Cyber Security, IT Security |
 | `[Context]` | Optional: feeds our 2027–2029 plan model |
 
@@ -30,7 +30,7 @@ Act as my workforce-planning analyst. Use Draup for Talent for every fact.
 INPUTS (edit these)
 - Role-location lines: [up to 3 in the first pass, Role | Location, e.g. "Data Engineer | London; Cyber Security Analyst | Krakow"]
 - Our company website: [e.g. woodgrovebank.com — skip if you ran the start-here prompt]
-- Peer website (optional): [one, e.g. natwestgroup.com]
+- Peer website (optional): [one, e.g. humongousbank.com]
 - Function for exit rates (optional): [job families that make up the function, e.g. "Cyber Security, IT Security"; default: company-wide only]
 - Context (optional): [e.g. "feeds our 2027–2029 model"]
 
@@ -58,14 +58,14 @@ RULES
 - Data strength (first match wins): Placeholder = Low pay confidence, a 10th percentile equal to the median or the 90th, or identical medians across places; Thin = pool under 300 or no growth figure; Indicative = under 30 salaries; OK = the rest.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Check every role, place and company came back in each answer: a missing row means an unrecognised name or no data there, never zero. Say which, retry once with Draup's closest spelling or nearest role, else write "Not in Draup"; never silently drop an item.
 - Put the window and the unit on every number (e.g. "postings, Nov 2025–Oct 2026"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Talent size is Draup's modelled estimate: show the 95% range and projected supply growth (yearly average over the next 3 years).
 - Pay is annual base pay: local currency, USD at Draup's rate, 10th–90th percentile, confidence and salary count. Base pay only: not bonus, equity or total compensation.
 - Talent flow counts job moves, not people, over the 12 months ending about 3 months ago: print the window.
-- Keep to about 550 words including tables. Show the top results first, then offer to continue.
+- Keep to about 550 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

@@ -14,7 +14,7 @@
 
 | Placeholder | Example |
 |---|---|
-| `[Company]` | bayer.com |
+| `[Company]` | litwarelabs.com |
 | `[Announced cut]` | Optional: management layers cut (illustrative) |
 | `[Our roles]` | Optional: sales managers, regulatory affairs specialists |
 | `[News window]` | Optional: 12 months |
@@ -28,7 +28,7 @@ Copy it with the button in the box's top-right corner, replace the `[bracketed]`
 Act as my restructuring analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Company: [website, e.g. bayer.com]
+- Company: [website, e.g. litwarelabs.com]
 - Announced cut (optional): [with the month, e.g. "management layers cut (illustrative)"; default: latest in the news]
 - Our roles (optional): [e.g. sales managers, regulatory affairs specialists]
 - News window (optional): [default 12 months]
@@ -63,14 +63,14 @@ RULES
 - Postings that fell before the reference month: say when (earlier cut or seasonal).
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company, function and place to Draup's exact name before pulling data, and say which name was used. Check each came back: a missing row means an unrecognised name or no data, not zero; retry once with Draup's closest spelling, else write "Not in Draup"; never silently drop an item.
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Company job postings cover about the last 12 months; the first and last months are partial; they carry no pay.
 - Talent flow counts job moves, not people, and runs to about 3 months ago: print the window and never report months after it. No percentages on fewer than 30 moves.
 - News: state the window (12 months here). The company must be the actor; drop duplicates, re-dated and mis-tagged items. Job-cut numbers are "as reported"; if sources conflict, say so.
-- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then offer to continue.
+- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

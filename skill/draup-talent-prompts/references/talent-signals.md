@@ -9,7 +9,7 @@ Layoffs, centre openings, leadership moves and M&A, with a weekly sweep and sign
 - **Use it when:** Every Monday, or before a TA leadership stand-up. Use the full sweep for every item across up to 8 competitors, and phone-screen mode when you track up to 4 rivals and want news and hiring numbers in one read. Use "What's new since last week" once you have last week's sweep, "Hiring pace alerts for my watch-list" for a monthly, function-level pace check, "Talent news on one company" for a deeper 90-day read of one company, "Leadership shake-ups at my watch-list" for a quarter's pattern of leadership changes, and "This week's talent moves in my city" when you watch one metro rather than a list of companies.
 - **Best for:** Talent Acquisition Leader, Recruiter & Sourcer, CHRO & HR Leadership
 - **Time:** 2–4 min
-- **Inputs:** Competitors (e.g. novartis.com, astrazeneca.com, sanofi.com, pfizer.com); Mode (optional) (e.g. phone screen, hiring pace in United States of America, Sales & Marketing); Window (optional) (e.g. last 14 days); Our locations (optional) (e.g. Boston, Hyderabad, Barcelona); Context (optional) (e.g. we are Northwind Health, competing for clinical research talent)
+- **Inputs:** Competitors (e.g. relebio.com, lamnapharma.com, southridgebio.com, tailspinbio.com); Mode (optional) (e.g. phone screen, hiring pace in United States of America, Sales & Marketing); Window (optional) (e.g. last 14 days); Our locations (optional) (e.g. Boston, Hyderabad, Barcelona); Context (optional) (e.g. we are Northwind Health, competing for clinical research talent)
 
 ### Detailed prompt
 
@@ -17,7 +17,7 @@ Layoffs, centre openings, leadership moves and M&A, with a weekly sweep and sign
 Act as my talent-market intelligence analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Competitors: [up to 8 websites, e.g. novartis.com, astrazeneca.com, sanofi.com, pfizer.com — skip if you ran the start-here prompt]
+- Competitors: [up to 8 websites, e.g. relebio.com, lamnapharma.com, southridgebio.com, tailspinbio.com — skip if you ran the start-here prompt]
 - Mode (optional): [full sweep (default), or phone screen with hiring pace in a place and function, e.g. United States of America, Sales & Marketing]
 - Window (optional): [default last 14 days; up to 30]
 - Our locations (optional): [e.g. Boston, Hyderabad, Barcelona]
@@ -25,9 +25,9 @@ INPUTS (edit these)
 
 STEPS
 1. Find each competitor by website and pick the parent, not a subsidiary or sister company. If the name returned isn't the company I meant, retry once by name.
-2. Search Draup news for the window in two passes, naming the competitors in each question: (a) layoffs, centre setups and expansions; (b) leadership changes, mergers and acquisitions (5 companies per batch). Rephrase once if a pass is empty.
+2. Search Draup news for the window in two passes, naming the competitors in each question: (a) layoffs, centre setups and expansions; (b) leadership changes, mergers and acquisitions (5 companies per batch). Rephrase once if a pass is empty or brings back nothing of its own kind (for example no leadership or deal item in pass b).
 3. Keep items where the competitor is the actor, named in the headline or highlights. Drop roundups, commentary, product launches, interviews, board seats and re-reported events; re-tag mis-filed items; merge outlets (earliest capture date). Under 3 items left (editable default): widen once to 30 days and say so.
-4. Tag each item: Talent release (layoffs, restructuring, closures), Talent competition (new site, hiring plan), Leadership change (VP, function, business-unit or country head) or Deal (acquisitions: state the talent effect; property or financing: "no talent effect"). Status: confirmed (company or filing), reported (unnamed sources) or unverified (anonymous posts). Mark the last 7 days "New". An item "touches us" when it names one of Our locations or a function we hire for (editable default).
+4. Tag each item: Talent release (layoffs, restructuring, closures), Talent competition (new site, hiring plan), Leadership change (VP, function, business-unit or country head) or Deal (acquisitions and outsourcing contracts, including staff transfers: state the talent effect; property or financing: "no talent effect"). Status: confirmed (company or filing), reported (unnamed sources) or unverified (anonymous posts). Mark the last 7 days "New". An item "touches us" when it names one of Our locations or a function we hire for (editable default).
 5. Phone screen only: pick each rival's top item (touching us first, then confirmed release or site, talent deal, leadership change). Hiring pace: monthly job postings (last 12 complete months), last 3 months vs the 3 before: Rising +15% or more, Falling −15% or less, else Steady (editable defaults); "spike" if the latest month tops the average plus one standard deviation; a fall after an earlier spike month is "back to normal", not Falling. Watch level, first match wins: Act = a confirmed release or new site that touches us; Watch = any other release or site, Falling, a C-level change or a deal; Quiet = the rest.
 
 OUTPUT
@@ -44,13 +44,13 @@ RULES
 - Multi-year targets carry their year.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company, place and function to Draup's exact name and say which was used. A missing row means Draup didn't recognise the name or has no data, not zero: retry once with the closest spelling, else write "Not in Draup".
 - Put the window and unit on every number (e.g. "jobs cut, as reported, captured 16 Nov"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - News: state the window (14 days here, up to 365). The company must be the actor; drop duplicates, re-dated and mis-tagged items. Job cuts are "as reported"; if sources conflict, say so.
 - Leadership news is counts only; never output individuals' names, profiles or contact details.
-- Keep to about 450 words (350 in phone screen) including tables, at most 2 tables up front (5 columns, 10 rows). Show top results first, then offer to continue.
+- Keep to about 450 words (350 in phone screen) including tables, at most 2 tables up front (5 columns, 10 rows). Show top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -81,7 +81,7 @@ Weekly Draup sweep of [Competitors], last [14] days: layoffs, new sites, leaders
 - **Use it when:** Monthly, in the first week of the month, for your talent competitors or key clients. Use "What's behind a rival's hiring surge" for a deep dive on one company, and "Weekly talent sweep of my competitors" for weekly news (its phone-screen mode adds a quick pace read for up to 4 rivals).
 - **Best for:** Talent Acquisition Leader, Workforce Planner & People Analytics, Recruiter & Sourcer
 - **Time:** 2–4 min
-- **Inputs:** Companies (e.g. astrazeneca.com, novartis.com, cognizant.com); Location (optional) (e.g. India); Function (optional) (e.g. Sales & Marketing); Context (optional) (e.g. we hire field sales staff in the US)
+- **Inputs:** Companies (e.g. lamnapharma.com, relebio.com, litwareservices.com); Location (optional) (e.g. India); Function (optional) (e.g. Sales & Marketing); Context (optional) (e.g. we hire field sales staff in the US)
 
 ### Detailed prompt
 
@@ -89,7 +89,7 @@ Weekly Draup sweep of [Competitors], last [14] days: layoffs, new sites, leaders
 Act as my hiring-market monitor. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Companies: [up to 6 websites (the first pass checks 4, then offers the rest), e.g. astrazeneca.com, novartis.com, cognizant.com — skip if you saved a watch-list with the start-here prompt]
+- Companies: [up to 6 websites (the first pass checks 4, then offers the rest), e.g. lamnapharma.com, relebio.com, litwareservices.com — skip if you saved a watch-list with the start-here prompt]
 - Location (optional): [a country or metro, e.g. India; default all locations]
 - Function (optional): [e.g. Sales & Marketing, ER&D (engineering and research, where most software engineers sit), IT, Finance & Accounting, Human Resources; default all]
 - Context (optional): [e.g. "we hire field sales staff in the US"]
@@ -119,13 +119,13 @@ RULES
 - Under 30 postings a month on average, show counts only: no percentages, no Surge, Slowdown or trend label; write "too few to call".
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company, function and place to Draup's exact name and say which was used. A missing row means Draup didn't recognise the name or has no data, not zero: retry once with Draup's closest spelling; if still missing, write "Not in Draup".
 - Put the window and the unit on every number (e.g. "job postings, Oct 2026"; "postings, Aug–Oct vs May–Jul"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Company job postings cover the last 12 months, carry no pay and are not headcount. Growth uses complete months from two explicit windows.
 - News: state the window (90 days by default, up to 365). The company must be the actor; drop duplicates, re-dated stories and mis-tagged items. Job-cut numbers are "as reported"; if sources conflict, say so.
-- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then offer to continue.
+- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -155,7 +155,7 @@ Monthly Draup pace check for [Companies] (optional [Location], [Function]): last
 - **Use it when:** Monthly, or when you sense a rival is building something new, because new job titles often show up before any news story. Use "Hiring pace alerts for my watch-list" for overall posting volume against each rival's normal, and "Weekly talent sweep of my competitors" for announced events such as cuts, sites and deals.
 - **Best for:** Talent Acquisition Leader, Recruiter & Sourcer, CHRO & HR Leadership
 - **Time:** 2–4 min
-- **Inputs:** Rivals (e.g. microsoft.com, google.com, salesforce.com); Place (optional) (e.g. India); Function (optional) (e.g. ER&D); Windows (optional) (e.g. last 30 days vs the 90 days before); Context (optional) (e.g. we are building a cloud security team in Hyderabad)
+- **Inputs:** Rivals (e.g. contosocloud.com, proseware.com, cohosoftware.com); Place (optional) (e.g. India); Function (optional) (e.g. ER&D); Windows (optional) (e.g. last 30 days vs the 90 days before); Context (optional) (e.g. we are building a cloud security team in Hyderabad)
 
 ### Detailed prompt
 
@@ -163,7 +163,7 @@ Monthly Draup pace check for [Companies] (optional [Location], [Function]): last
 Act as my competitor-hiring analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Rivals: [up to 4 websites, e.g. microsoft.com, google.com, salesforce.com — skip if you saved a watch-list with the start-here prompt]
+- Rivals: [up to 4 websites, e.g. contosocloud.com, proseware.com, cohosoftware.com — skip if you saved a watch-list with the start-here prompt]
 - Place (optional): [one country or metro, e.g. India or Bengaluru; default all locations]
 - Function (optional): [e.g. ER&D (engineering and research), Sales & Marketing, IT; default all]
 - Windows (optional): [new = last 30 days, compared with the 90 days before; editable default]
@@ -196,13 +196,13 @@ RULES
 - Never turn posting counts into a headcount or team-size estimate.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Check that every company, place and function I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number (e.g. "postings, 30 Oct–28 Nov 2026"; "postings, previous 90 days"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Company job postings carry no pay and are not headcount.
 - News: state the window (90 days by default, up to 365). The company must be the actor; drop duplicates, re-dated stories and mis-tagged items.
-- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then offer to continue.
+- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -270,13 +270,13 @@ RULES
 - Use respectful wording ("affected employees").
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company, industry and place to Draup's exact name and say which was used. A missing row means Draup didn't recognise the name or has no data, not zero: retry once with Draup's closest spelling; if still missing, write "Not in Draup".
 - Put the window and the unit on every number (e.g. "jobs cut, as reported, captured Oct 2026"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - News: state the window (90 days by default, up to 365). The company must be the actor; drop duplicates, re-dated stories and mis-tagged items. Job-cut numbers are "as reported"; if sources conflict, say so.
 - Company job postings carry no pay and are not headcount.
-- Keep to about 500 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then offer to continue.
+- Keep to about 500 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -345,13 +345,13 @@ RULES
 - Never name people quoted in articles.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company, industry and place to Draup's exact name and say which was used. A missing row means Draup didn't recognise the name or has no data, not zero: retry once with the closest spelling, else write "Not in Draup".
 - Put the window and unit on every number (e.g. "job postings in Hyderabad, monthly average, May–Oct 2026"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - News: state the window (6 months here, up to 365 days). The company must be the actor; drop duplicates, re-dated and mis-tagged items. Seat and job numbers are "as reported"; if sources conflict, say so.
 - Company job postings carry no pay and are not headcount.
-- Keep to about 500 words including tables, at most 2 tables up front (5 columns, 10 rows). Show top results first, then offer to continue.
+- Keep to about 500 words including tables, at most 2 tables up front (5 columns, 10 rows). Show top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -382,7 +382,7 @@ Draup scan of new or expanded capability, technology and shared-services centres
 - **Use it when:** Before you pitch candidates from or to a company (or your own employer before a hiring push, to see what candidates are reading), brief a hiring manager about a rival, or prepare for an executive interview. Use "Weekly talent sweep of my competitors" to scan several companies at once, and "Recruit from one target company" for a full sourcing plan.
 - **Best for:** Recruiter & Sourcer, Talent Acquisition Leader, HR Business Partner
 - **Time:** 2–4 min
-- **Inputs:** Company (e.g. infosys.com); Window (optional) (e.g. last 90 days); Focus (optional) (e.g. engineering talent in Hyderabad); Context (optional) (e.g. we are recruiting senior delivery managers from IT services firms)
+- **Inputs:** Company (e.g. wingtipservices.com); Window (optional) (e.g. last 90 days); Focus (optional) (e.g. engineering talent in Hyderabad); Context (optional) (e.g. we are recruiting senior delivery managers from IT services firms)
 
 ### Detailed prompt
 
@@ -390,7 +390,7 @@ Draup scan of new or expanded capability, technology and shared-services centres
 Act as my talent-intelligence researcher. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Company: [website, e.g. infosys.com]
+- Company: [website, e.g. wingtipservices.com]
 - Window (optional): [default the last 90 days; up to 365]
 - Focus (optional): [a function, skill or city, e.g. engineering talent in Hyderabad]
 - Context (optional): [e.g. "we are recruiting senior delivery managers from IT services firms"]
@@ -418,14 +418,14 @@ RULES
 - An item based only on anonymous forum or social-media posts is "unverified": label it, keep it out of the bottom line, and show any company denial beside it.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company and place to Draup's exact name and say which was used. A missing row means Draup didn't recognise the name or has no data, not zero: retry once with Draup's closest spelling; if still missing, write "Not in Draup".
 - Put the window and the unit on every number (e.g. "job postings, Oct 2026"; "seats, as reported"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - News: state the window (90 days by default, up to 365). The company must be the actor; drop duplicates, re-dated stories and mis-tagged items. Job-cut numbers are "as reported"; if sources conflict, say so.
 - Leadership news is reported as counts by level, function and direction only. Never output individuals' names, profiles or contact details; never infer gender, ethnicity, age or other protected traits.
 - Company job postings carry no pay and are not headcount.
-- Keep to about 400 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then offer to continue.
+- Keep to about 400 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -494,14 +494,14 @@ RULES
 - Under 30 matching profiles at the company in Place, say the pool is thin (editable default).
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, title, company and place to Draup's exact name and say which was used. A missing row means Draup didn't recognise the name or has no data, not zero: retry once with Draup's closest spelling or nearest role; if still missing, write "Not in Draup".
 - Put the window and the unit on every number (e.g. "matching profiles, current"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - News: state the window (90 days by default, up to 365). The company must be the actor; drop duplicates, re-dated stories and mis-tagged items. Job-cut numbers are "as reported"; if sources conflict, say so.
 - People data is aggregate only: counts by employer, title or location. Never output individuals' names, profiles or contact details; never infer gender, ethnicity, nationality, age or other protected traits. Never divide a count from one list by a count from another.
 - Company job postings carry no pay and are not headcount.
-- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then offer to continue.
+- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -530,7 +530,7 @@ Turn this news into actions with Draup: [News item]. Confirm it, classify it, si
 - **Use it when:** Monthly, or when a big deal hits your sector. Use "Talent risk after a rival's acquisition" instead for a deep, before-and-after look at one deal that closed at least 6 months ago.
 - **Best for:** CHRO & HR Leadership, Talent Acquisition Leader, Recruiter & Sourcer
 - **Time:** 2–4 min
-- **Inputs:** Industry or watch-list (e.g. Life Sciences, or sanofi.com, pfizer.com, novartis.com); Window (optional) (e.g. last 90 days); Talent we want (optional) (e.g. clinical development and medical affairs); Context (optional) (e.g. we are Northwind Health, a mid-size specialty pharma)
+- **Inputs:** Industry or watch-list (e.g. Life Sciences, or southridgebio.com, tailspinbio.com, relebio.com); Window (optional) (e.g. last 90 days); Talent we want (optional) (e.g. clinical development and medical affairs); Context (optional) (e.g. we are Northwind Health, a mid-size specialty pharma)
 
 ### Detailed prompt
 
@@ -538,7 +538,7 @@ Turn this news into actions with Draup: [News item]. Confirm it, classify it, si
 Act as my M&A talent analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Industry or watch-list: [an industry, e.g. Life Sciences, or up to 5 company websites, e.g. sanofi.com, pfizer.com, novartis.com]
+- Industry or watch-list: [an industry, e.g. Life Sciences, or up to 5 company websites, e.g. southridgebio.com, tailspinbio.com, relebio.com]
 - Window (optional): [default the last 90 days; up to 365]
 - Talent we want (optional): [e.g. clinical development and medical affairs]
 - Context (optional): [e.g. "we are Northwind Health, a mid-size specialty pharma"]
@@ -571,13 +571,13 @@ RULES
 - Never name advisers, executives or other people from articles.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company and industry to Draup's exact name and say which was used. A missing row means Draup didn't recognise the name or has no data, not zero: retry once with Draup's closest spelling; if still missing, write "Not in Draup".
 - Put the window and the unit on every number (e.g. "job postings, Aug–Oct vs May–Jul 2026"; "deal value, USD, as reported"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - News: state the window (90 days by default, up to 365). The company must be the actor; drop duplicates, re-dated stories and mis-tagged items. Figures are "as reported"; if sources conflict, say so.
 - Company headcount comes in two forms (reported headcount vs people Draup tracks): say which one you show and never compare across them. Company job postings carry no pay.
-- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then offer to continue.
+- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -643,13 +643,13 @@ RULES
 - A layoff at a hirer explains a fall only if dated inside the windows.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role and place to Draup's exact name and say which was used. A missing row means Draup didn't recognise the name or has no data, not zero: retry once with Draup's closest spelling or nearest role; if still missing, write "Not in Draup".
 - Put the window and the unit on every number (e.g. "job postings, Oct 2026"; "postings, 30 Aug–27 Nov 2026"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators, flag staffing firms, and merge duplicate company names before ranking. Separate IT-services and consulting employers from companies hiring for themselves. Growth comes from two explicit windows.
 - News: state the window (90 days by default, up to 365). The company must be the actor; drop duplicates, re-dated stories and mis-tagged items. Job-cut numbers are "as reported"; if sources conflict, say so.
-- Keep to about 400 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then offer to continue.
+- Keep to about 400 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -716,13 +716,13 @@ RULES
 - Check your Draup licence before using Draup figures in client-facing material.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, company and place to Draup's exact name and say which was used. A missing row means Draup didn't recognise the name or has no data, not zero: retry once with Draup's closest spelling or nearest role; if still missing, write "Not in Draup".
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators, flag staffing firms, and merge duplicate company names before ranking. Growth comes from two explicit windows.
 - News: state the window (60 days by default here, up to 365). The company must be the actor; drop duplicates, re-dated stories and mis-tagged items. Figures are "as reported"; if sources conflict, say so.
-- Keep to about 500 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show top results first, then offer to continue.
+- Keep to about 500 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -751,7 +751,7 @@ Draup prospect list for our staffing firm in [Market] for [Roles we place]: comp
 - **Use it when:** Quarterly, or before a talent strategy review. Use "Leader moves in my function at rivals" instead to count leader moves in one function (HR and talent acquisition, for example) from Draup's leadership-profile data, and "Weekly talent sweep of my competitors" for this week's items across all signal types.
 - **Best for:** CHRO & HR Leadership, Talent Acquisition Leader, HR Business Partner
 - **Time:** 2–4 min
-- **Inputs:** Companies (e.g. tcs.com, infosys.com, wipro.com, cognizant.com, hcltech.com); Window (optional) (e.g. last 90 days); Functions to watch (optional) (e.g. technology, HR, finance and business-unit heads); Context (optional) (e.g. we compete with these firms for delivery and engineering talent)
+- **Inputs:** Companies (e.g. southridgeservices.com, wingtipservices.com, treyservices.com, litwareservices.com, proseware-services.com); Window (optional) (e.g. last 90 days); Functions to watch (optional) (e.g. technology, HR, finance and business-unit heads); Context (optional) (e.g. we compete with these firms for delivery and engineering talent)
 
 ### Detailed prompt
 
@@ -759,7 +759,7 @@ Draup prospect list for our staffing firm in [Market] for [Roles we place]: comp
 Act as my leadership-intelligence analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Companies: [up to 8 websites, e.g. tcs.com, infosys.com, wipro.com, cognizant.com, hcltech.com — skip if you saved talent competitors with the start-here prompt]
+- Companies: [up to 8 websites, e.g. southridgeservices.com, wingtipservices.com, treyservices.com, litwareservices.com, proseware-services.com — skip if you saved talent competitors with the start-here prompt]
 - Window (optional): [default the last 90 days; up to 365]
 - Functions to watch (optional): [default C-level, technology, HR and talent, finance, sales, and business-unit or country heads]
 - Context (optional): [e.g. "we compete with these firms for delivery and engineering talent"]
@@ -786,14 +786,14 @@ RULES
 - If any search hit the 20-item cap, call that company's counts "at least".
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company to Draup's exact name and say which was used. A missing row means Draup didn't recognise the name or has no data, not zero: retry once with Draup's closest spelling; if still missing, write "Not in Draup".
 - Put the window and the unit on every number (e.g. "senior changes, 30 Aug–28 Nov 2026"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - A company with no items is listed as "no announced changes found", not dropped.
 - News: state the window (90 days by default, up to 365). The company must be the actor; drop duplicates, re-dated stories and mis-tagged items. If sources conflict, say so.
 - Leadership news is aggregate only: counts by level, function and direction. Never output individuals' names, profiles or contact details; never infer gender, ethnicity, age or other protected traits.
-- Keep to about 400 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then offer to continue.
+- Keep to about 400 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -822,7 +822,7 @@ Draup count of senior leadership changes at [Companies], last [90] days: appoint
 - **Use it when:** Every Monday after your first sweep, when you already have last week's "Weekly talent sweep of my competitors" (either mode). Use that prompt instead for a fresh full list, and "Is this layoff rumour real?" to dig into one disputed item.
 - **Best for:** Talent Acquisition Leader, Recruiter & Sourcer, CHRO & HR Leadership
 - **Time:** 2–4 min
-- **Inputs:** Last week's sweep (e.g. the signals table from last Monday's sweep, pasted); Competitors (optional) (e.g. microsoft.com, google.com, amazon.com, salesforce.com); Since (optional) (e.g. the date of last week's sweep); Our locations (optional) (e.g. Seattle, Dublin, Bengaluru); Context (optional) (e.g. we compete for cloud engineers and enterprise sellers)
+- **Inputs:** Last week's sweep (e.g. the signals table from last Monday's sweep, pasted); Competitors (optional) (e.g. contosocloud.com, proseware.com, relecloud.com, cohosoftware.com); Since (optional) (e.g. the date of last week's sweep); Our locations (optional) (e.g. Seattle, Dublin, Bengaluru); Context (optional) (e.g. we compete for cloud engineers and enterprise sellers)
 
 ### Detailed prompt
 
@@ -831,7 +831,7 @@ Act as my talent-market intelligence analyst. Use Draup for Talent for every fac
 
 INPUTS (edit these)
 - Last week's sweep: [paste last week's answer from "Weekly talent sweep of my competitors" (either mode), or its signals table]
-- Competitors (optional): [up to 8 websites, e.g. microsoft.com, google.com, amazon.com, salesforce.com; default the companies in the pasted sweep]
+- Competitors (optional): [up to 8 websites, e.g. contosocloud.com, proseware.com, relecloud.com, cohosoftware.com; default the companies in the pasted sweep]
 - Since (optional): [default the date of the pasted sweep, or 7 days ago]
 - Our locations (optional): [e.g. Seattle, Dublin, Bengaluru]
 - Context (optional): [e.g. "we compete for cloud engineers and enterprise sellers"]
@@ -863,13 +863,13 @@ RULES
 - A figure carried by one outlet only is "single source".
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company to Draup's exact name and say which was used; list companies with no new items as "nothing new". A missing row means Draup didn't recognise the name, not zero: retry once with Draup's closest spelling; if still missing, write "Not in Draup".
 - Put the window and the unit on every number (e.g. "jobs cut, as reported, captured 24 Nov"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - News: state the window (since the pasted sweep; 7 days by default here). The company must be the actor; drop duplicates, re-dated stories and mis-tagged items. Job-cut numbers are "as reported"; if sources conflict, say so.
 - Leadership news is reported as counts by level, function and direction only. Never output individuals' names, profiles or contact details.
-- Keep to about 350 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then offer to continue.
+- Keep to about 350 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -898,7 +898,7 @@ Here is last week's talent sweep: [Last week's sweep]. Using Draup news since th
 - **Use it when:** A forum post, social claim or candidate rumour about cuts at a rival lands and someone asks whether to act. Use "Turn a news item into actions" instead once the news is confirmed, and "Talent news on one company" for the full 90-day picture of the company.
 - **Best for:** Talent Acquisition Leader, Recruiter & Sourcer, CHRO & HR Leadership
 - **Time:** 2–4 min
-- **Inputs:** Claim (e.g. Anonymous post claims cuts in a rival's platform engineering teams); Company (e.g. microsoft.com); Function or team (optional) (e.g. ER&D); Place (optional) (e.g. Seattle); Window (optional) (e.g. last 30 days); Context (optional) (e.g. we hire platform engineers in Seattle)
+- **Inputs:** Claim (e.g. Anonymous post claims cuts in a rival's platform engineering teams); Company (e.g. contosocloud.com); Function or team (optional) (e.g. ER&D); Place (optional) (e.g. Seattle); Window (optional) (e.g. last 30 days); Context (optional) (e.g. we hire platform engineers in Seattle)
 
 ### Detailed prompt
 
@@ -907,7 +907,7 @@ Act as my talent-intelligence fact-checker. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
 - Claim: [paste it, e.g. "Anonymous post claims cuts in a rival's platform engineering teams"]
-- Company: [website, e.g. microsoft.com]
+- Company: [website, e.g. contosocloud.com]
 - Function or team (optional): [e.g. ER&D (engineering and research), Sales & Marketing; default all]
 - Place (optional): [a metro or country, e.g. Seattle; default all locations]
 - Window (optional): [default the last 30 days, as rumours are recent; up to 365]
@@ -941,13 +941,13 @@ RULES
 - Never name the poster, journalists or employees.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve the company, place and function to Draup's exact names and say which were used. A missing row means Draup didn't recognise the name or has no data, not zero: retry once with Draup's closest spelling; if still missing, write "Not in Draup".
 - Put the window and the unit on every number (e.g. "roles, claimed"; "job postings, Aug–Oct 2026"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - News: state the window (30 days by default here, up to 365). The company must be the actor; drop duplicates, re-dated stories and mis-tagged items. Job-cut numbers are "as reported"; if sources conflict, say so.
 - Company job postings carry no pay and are not headcount.
-- Keep to about 400 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then offer to continue.
+- Keep to about 400 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -976,7 +976,7 @@ Check this layoff claim with Draup: [Claim] at [Company]. Sort the evidence by s
 - **Use it when:** Quarterly, before an EVP or retention review, or when candidates start citing a rival's policy. Use "Weekly talent sweep of my competitors" instead for layoffs, sites, leaders and deals, and "Turn brand strengths into recruiting messages" to turn the result into messaging.
 - **Best for:** CHRO & HR Leadership, Talent Acquisition Leader, HR Business Partner
 - **Time:** 2–4 min
-- **Inputs:** Rivals (e.g. microsoft.com, google.com, amazon.com, salesforce.com); Window (optional) (e.g. last 90 days); Our policies (optional) (e.g. hybrid, 3 office days; campus hiring steady; visa sponsorship offered); Context (optional) (e.g. we hire cloud engineers in Seattle and Bengaluru)
+- **Inputs:** Rivals (e.g. contosocloud.com, proseware.com, relecloud.com, cohosoftware.com); Window (optional) (e.g. last 90 days); Our policies (optional) (e.g. hybrid, 3 office days; campus hiring steady; visa sponsorship offered); Context (optional) (e.g. we hire cloud engineers in Seattle and Bengaluru)
 
 ### Detailed prompt
 
@@ -984,7 +984,7 @@ Check this layoff claim with Draup: [Claim] at [Company]. Sort the evidence by s
 Act as my people-policy intelligence analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Rivals: [up to 5 company websites, e.g. microsoft.com, google.com, amazon.com, salesforce.com — skip if you saved talent competitors with the start-here prompt]
+- Rivals: [up to 5 company websites, e.g. contosocloud.com, proseware.com, relecloud.com, cohosoftware.com — skip if you saved talent competitors with the start-here prompt]
 - Window (optional): [default the last 90 days; up to 180 for office-attendance rules]
 - Our policies (optional): [e.g. "hybrid, 3 office days; campus hiring steady; visa sponsorship offered"]
 - Context (optional): [e.g. "we hire cloud engineers in Seattle and Bengaluru"]
@@ -1011,13 +1011,13 @@ RULES
 - Use neutral wording; never call a rival's staff unhappy on the strength of one article.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company to Draup's exact name and say which was used; list rivals with no kept item as "no policy news found". A missing row means Draup didn't recognise the name, not zero: retry once with Draup's closest spelling; if still missing, write "Not in Draup".
 - Put the window and the unit on every number (e.g. "office days per week, as reported, captured 21 Nov 2026"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - News: state the window (90 days by default, up to 365). The company must be the actor; drop duplicates, re-dated stories and mis-tagged items. Figures are "as reported"; if sources conflict, say so.
 - Never output individuals' names, quotes or profiles from articles.
-- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then offer to continue.
+- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1082,13 +1082,13 @@ RULES
 - Show multi-year job targets with their year, never as immediate hiring.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every hub, function and company to Draup's exact name and say which was used. A missing row means Draup didn't recognise the name or has no data, not zero: retry once with Draup's closest spelling; if still missing, write "Not in Draup".
 - Put the window and the unit on every number (e.g. "job postings in Austin, Aug–Oct 2026"; "round size, USD, as reported"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - News: state the window (90 days by default, up to 365). The company must be the actor; drop duplicates, re-dated stories and mis-tagged items. Figures are "as reported"; if sources conflict, say so.
 - Company job postings carry no pay and are not headcount.
-- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then offer to continue.
+- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1158,13 +1158,13 @@ RULES
 - Use respectful wording ("affected employees").
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every place, function and company to Draup's exact name and say which was used. A missing row means Draup didn't recognise the name or has no data, not zero: retry once with Draup's closest spelling; if still missing, write "Not in Draup".
 - Put the window and the unit on every number (e.g. "jobs, as reported, captured 14–28 Nov 2026"; "postings in Bengaluru, Aug–Oct 2026"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - News: state the window (7 days by default here, up to 14). The company must be the actor; drop duplicates, re-dated stories and mis-tagged items. Figures are "as reported"; if sources conflict, say so.
 - Company job postings carry no pay and are not headcount.
-- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then offer to continue.
+- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1232,13 +1232,13 @@ RULES
 - Wage figures in news are "as reported"; never treat them as Draup pay data.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Check that every role, place and company I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - News: state the window. The employer must be a party; drop duplicates, re-dated stories and mis-tagged items. If sources conflict, say so.
 - Job postings: growth comes from two explicit windows; merge a group's hospital brands with the parent.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version

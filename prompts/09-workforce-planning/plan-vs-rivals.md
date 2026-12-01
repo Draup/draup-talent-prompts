@@ -15,7 +15,7 @@
 | Placeholder | Example |
 |---|---|
 | `[Hiring plan]` | Warehouse Associate \| Columbus, Ohio \| 300; Data Engineer \| Dallas \| 30 |
-| `[Rivals]` | lowes.com, bestbuy.com, walmart.com |
+| `[Rivals]` | fourthcoffee.com, northwindtraders.com, litwaregoods.com |
 | `[Context]` | Optional: we are Contoso Retail; the Columbus hires are for a new distribution centre |
 
 ## 2. Copy the detailed prompt
@@ -27,7 +27,7 @@ Act as my competitive workforce analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
 - Hiring plan: [up to 2 lines in the first pass, Role | Location | Planned hires in the next 12 months, e.g. "Warehouse Associate | Columbus, Ohio | 300; Data Engineer | Dallas | 30"]
-- Rivals: [up to 3 websites, e.g. lowes.com, bestbuy.com, walmart.com — skip if you ran the start-here prompt]
+- Rivals: [up to 3 websites, e.g. fourthcoffee.com, northwindtraders.com, litwaregoods.com — skip if you ran the start-here prompt]
 - Context (optional): [e.g. "we are Contoso Retail; the Columbus hires are for a new distribution centre"]
 
 STEPS
@@ -56,12 +56,12 @@ RULES
 - If a rival's postings look thin for its size, or drop to 0 in window 2 after a non-zero window 1, say they may now sit under a subsidiary, unit or brand name and offer one retry.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, city and company to Draup's exact name first and say which was used. A missing row in any answer means an unrecognised name or no data there, never zero: say which, retry once with Draup's closest spelling or nearest role, else write "Not in Draup"; never silently drop an item.
 - Put the window and the unit on every number (e.g. "postings, Nov 2025–Oct 2026"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Job postings: state both windows. Leave out job boards and aggregators, flag staffing firms, merge duplicate company names before ranking, and separate IT-services and consulting employers from in-house employers. Growth = window 2 vs window 1. Company postings carry no pay.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

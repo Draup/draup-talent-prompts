@@ -4,7 +4,7 @@
 
 Size supply and demand, test hiring plans and make build-buy-borrow calls.
 
-204 prompts, grouped by job.
+205 prompts, grouped by job.
 
 **First:** [connect Draup for Talent](../guides/connect.md), then run [Tell your AI your hiring context](../prompts/00-start-here/about-me.md) once per chat so every answer is tailored to your hiring context.
 

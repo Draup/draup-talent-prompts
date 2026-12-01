@@ -34,7 +34,7 @@ INPUTS (edit these)
 
 STEPS
 1. Resolve the location and roles to Draup's exact names. Map internal titles to the closest Draup role and flag approximate matches; if two roles fit one high-volume title, size both and keep the plausible pool. Over 10 roles: do the 10 with most openings first and offer to continue.
-2. Pull Draup's hiring-difficulty score for all the roles in the location in one lookup. Show it on the 0–10 scale (×10 if it comes back as 0–1) with its band. Keep the highest of its six driver scores as the main driver; if the same driver tops every role, say so once and show the second-highest instead.
+2. Pull Draup's hiring-difficulty score for all the roles in the location in one lookup. Show it on the 0–10 scale (×10 if it comes back as 0–1) with its band. Keep the highest of its driver scores (talent pool size, supply relative to demand, employer competition, demand growth, talent pool growth, adjacent-skill supply) as the main driver; if the same driver tops every role, say so once and show the second-highest instead.
 3. Pull the talent pool for all the roles in one lookup: size, 95% range, projected supply growth per year.
 4. Rank hardest first and group: Very High and High = Hard; Moderate = Medium; Low = Easy. Scores within 0.3 are tied (editable default): tied roles get the harder one's approach.
 5. Effort split (editable default): weight = openings × score; share recruiter time by weight. If I gave Recruiters, show shares as recruiter equivalents.
@@ -54,13 +54,13 @@ RULES
 - Mark a score "low confidence" when its pool is under 50, masked, under 10 times my openings for a stand-in role, or its 95% range exceeds ±15% of the estimate (editable default).
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "postings, last 12 months"; "median annual base pay, INR"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 - Check that every role and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
-- Hiring difficulty is Draup's relative 0–10 score (higher = harder): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+. Explain it with its drivers (supply relative to demand, competition from other employers, demand growth, talent pool growth, adjacent-skill supply). Check one location at a time.
+- Hiring difficulty is Draup's relative 0–10 score (higher = harder; Draup returns it as 0–1, so multiply by 10 first): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+. Explain it with its drivers (supply relative to demand, competition from other employers, demand growth, talent pool growth, adjacent-skill supply). Check one location at a time. A driver score of 2.4 (0.24 as returned) is Draup's floor value: write "at floor" and never name it as a top driver or as a difference between places.
 - Talent size is Draup's modelled estimate: show the 95% range and projected supply growth (yearly average over the next 3 years).
 ```
 

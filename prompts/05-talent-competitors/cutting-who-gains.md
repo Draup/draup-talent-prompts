@@ -14,7 +14,7 @@
 
 | Placeholder | Example |
 |---|---|
-| `[Rivals]` | centene.com, humana.com, molinahealthcare.com |
+| `[Rivals]` | adatumhealth.org, alpineskihealth.org, southridgehealth.org |
 | `[Our company]` | northwindhealth.com |
 | `[Job family]` | Optional: Business Intelligence & Analytics |
 | `[News window]` | Optional: last 90 days |
@@ -28,7 +28,7 @@ Copy it with the button in the box's top-right corner, replace the `[bracketed]`
 Act as my recruiting-intelligence analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Rivals: [up to 3 websites, e.g. centene.com, humana.com, molinahealthcare.com — skip if you saved talent competitors]
+- Rivals: [up to 3 websites, e.g. adatumhealth.org, alpineskihealth.org, southridgehealth.org — skip if you saved talent competitors]
 - Our company: [website, e.g. northwindhealth.com — skip if you ran the start-here prompt]
 - Job family (optional): [e.g. Business Intelligence & Analytics; default: all]
 - News window (optional): [default: last 90 days; up to 365]
@@ -57,14 +57,14 @@ RULES
 - Never present a plan, product or member cut as a job cut.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company and job family to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check every company and job family came back: a missing row means an unrecognised name or no data, not zero; say which, retry once, else write "Not in Draup".
 - Put the window and the unit on every number (e.g. "exits, job moves, 12 months to [month]"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Talent flow counts job moves, not people, over the 12 months ending about 3 months ago: print the window. Drop the company's own subsidiaries and parent before naming talent competitors. No location filter: it keeps only moves with a recorded location. No percentages on fewer than 30 moves.
 - News: state the window (90 days by default, up to 365). The company must be the actor; drop duplicates, re-dated stories and mis-tagged items. Job-cut numbers are "as reported"; if sources conflict, say so.
-- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then offer to continue.
+- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

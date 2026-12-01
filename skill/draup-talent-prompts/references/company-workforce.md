@@ -9,7 +9,7 @@ The talent profile of any company: hiring, sites, function headcount, HR priorit
 - **Use it when:** Before a business review, a client meeting or a talent-competitor discussion, when you need the whole picture of one employer in two minutes. Use "What a company is hiring for now" when you only need its open roles, "Who we lose to and hire from" for talent-flow detail, and "Workforce moves at two peer companies" to set two employers side by side.
 - **Best for:** HR Business Partner, Talent Acquisition Leader, CHRO & HR Leadership
 - **Time:** 4–6 min
-- **Inputs:** Company (e.g. novartis.com); Why I'm looking (e.g. a business unit I support benchmarks against them); Location (optional) (e.g. Switzerland); Context (optional) (e.g. we compete with them for clinical data talent)
+- **Inputs:** Company (e.g. relebio.com); Why I'm looking (e.g. a business unit I support benchmarks against them); Location (optional) (e.g. Switzerland); Context (optional) (e.g. we compete with them for clinical data talent)
 
 ### Detailed prompt
 
@@ -17,7 +17,7 @@ The talent profile of any company: hiring, sites, function headcount, HR priorit
 Act as my talent-intelligence analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Company: [website, e.g. novartis.com]
+- Company: [website, e.g. relebio.com]
 - Why I'm looking: [e.g. "a business unit I support benchmarks against them"]
 - Location (optional): [country or metro, e.g. Switzerland; default: global]
 - Context (optional): [e.g. "we compete with them for clinical data talent"]
@@ -36,7 +36,7 @@ OUTPUT
 - Bottom line: 2 sentences: growing, steady or shrinking; hiring for what, where; what it means for my reason for looking.
 - Recommended next step: one action with an owner and a date, and the number behind it.
 - "At a glance": Measure | Value | Window or basis. Rows: reported headcount; people Draup tracks (coverage %); postings and metros (12 months); hires / exits / net (flow window); Talent Opportunity Index; employer-brand score (reviews).
-- "Where the hiring is": Function | Postings (12 months) | Direction. Top 6.
+- "Where the hiring is": Function | Postings (12 months) | Direction. Top 6, then one line giving their share of all postings (many postings carry no function).
 - "Where it adds people": one line, top 6 metros as hires / exits / net.
 - "HR agenda": up to 3 bullets: priority, source, date.
 - Gaps: no pay, internal transfers or unposted roles; what to check internally.
@@ -49,15 +49,15 @@ RULES
 - Coverage under 30%: name subsidiaries that may hold the rest; offer to run the largest.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company, function and place to Draup's exact name before pulling data, and say which name was used. Check each came back: a missing row means an unrecognised name or no data, not zero; retry once with Draup's closest spelling, else write "Not in Draup"; never silently drop an item.
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Label headcount as reported or people Draup tracks; use the pair only for coverage. Company job postings carry no pay; they cover about the last 12 months and the first and last months are partial.
-- Talent flow counts job moves, not people, over the 12 months ending about 3 months ago: print the window and never report months after it. Warn if coverage is under 30%. No percentages on fewer than 30 moves.
+- Talent flow counts job moves, not people, over the 12 months ending about 3 months ago: print the window and never report months after it. If the last one or two months show hires under half the window's monthly average, they are still filling in: mark them incomplete and keep them out of the growing, steady or shrinking call. Warn if coverage is under 30%. No percentages on fewer than 30 moves.
 - Employer-brand scores are Draup's 0-10 index from employee reviews: always show the review count; under about 300 reviews or with missing sub-scores, call it directional. Use scores only; never quote or paraphrase individual reviews.
 - Priority quarters follow the company's fiscal calendar.
-- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then offer to continue.
+- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -87,7 +87,7 @@ One-page Draup talent profile of [Company] (optionally in [Location]): reported 
 - **Use it when:** A leader asks what two peers are doing with their workforces, before a people-strategy review or a briefing on a sector's moves. Use "One-page company talent profile" for one company in more depth, "Quarterly talent report on rivals" for a recurring quarter-close report that includes moves between each rival and you, and "Hiring and attrition rates vs rivals" for a rates-only benchmark.
 - **Best for:** HR Business Partner, CHRO & HR Leadership, Workforce Planner & People Analytics
 - **Time:** 6–10 min
-- **Inputs:** Companies (e.g. hsbc.com, barclays.com); Why I'm looking (e.g. briefing HR leadership on peers); News window (optional) (e.g. 90 days); Context (optional) (e.g. we compete with both in Pune)
+- **Inputs:** Companies (e.g. proseware-bank.com, fabrikambank.com); Why I'm looking (e.g. briefing HR leadership on peers); News window (optional) (e.g. 90 days); Context (optional) (e.g. we compete with both in Pune)
 
 ### Detailed prompt
 
@@ -95,7 +95,7 @@ One-page Draup talent profile of [Company] (optionally in [Location]): reported 
 Act as my HR business-partnering analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Companies: [2 websites, e.g. hsbc.com, barclays.com]
+- Companies: [2 websites, e.g. proseware-bank.com, fabrikambank.com]
 - Why I'm looking: [e.g. "briefing HR leadership on peers"]
 - News window (optional): [default 90 days]
 - Context (optional): [e.g. "we compete with both in Pune"]
@@ -128,16 +128,16 @@ RULES
 - Compare percentages and directions, not raw counts, and only functions in both top 6 lists.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company and function to Draup's exact name before pulling data, and say which name was used. Check each came back: a missing row means an unrecognised name or no data, not zero; retry once with Draup's closest spelling, else write "Not in Draup"; never silently drop an item.
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Label headcount as reported or people Draup tracks; use the pair only for coverage.
-- Talent flow counts job moves, not people, over the 12 months ending about 3 months ago: print the window and never report months after it. Warn if coverage is under 30%. No percentages on fewer than 30 moves.
+- Talent flow counts job moves, not people, over the 12 months ending about 3 months ago: print the window and never report months after it. If the last one or two months show hires under half the window's monthly average, they are still filling in: mark them incomplete and keep them out of the growing, steady or shrinking call. Warn if coverage is under 30%. No percentages on fewer than 30 moves.
 - Company postings cover about 12 months; edge months are partial; no pay.
 - News: state the window; job-cut numbers are "as reported".
 - Priority quarters follow the fiscal calendar; date a quarter by its last month.
-- Keep to about 500 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then offer to continue.
+- Keep to about 500 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -167,7 +167,7 @@ Compare workforce moves at [Companies]: hires, exits and net (latest flow window
 - **Use it when:** A company's job ads are suddenly everywhere, before targeting its people, or to understand a client's or rival's open roles. Use "Spot a hiring freeze or spike" to judge whether its hiring is speeding up or stopping, and "Decode a company's job ads" to read the ads for one role in depth.
 - **Best for:** Talent Acquisition Leader, Recruiter & Sourcer, HR Business Partner
 - **Time:** 2–4 min
-- **Inputs:** Company (e.g. target.com); Country (optional) (e.g. India); Function (optional) (e.g. IT); Context (optional) (e.g. they opened a tech hub near our office)
+- **Inputs:** Company (e.g. fabrikamgoods.com); Country (optional) (e.g. India); Function (optional) (e.g. IT); Context (optional) (e.g. they opened a tech hub near our office)
 
 ### Detailed prompt
 
@@ -175,7 +175,7 @@ Compare workforce moves at [Companies]: hires, exits and net (latest flow window
 Act as my recruiting-intelligence analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Company: [website, e.g. target.com]
+- Company: [website, e.g. fabrikamgoods.com]
 - Country (optional): [e.g. India; default: all countries]
 - Function (optional): [e.g. IT, Sales & Marketing, Supply Chain; default: all]
 - Context (optional): [e.g. "they opened a tech hub near our office"]
@@ -204,13 +204,13 @@ RULES
 - Site workforce is Draup-tracked and often undercounts the HQ; use it to label sites, never as headcount.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company, function and place to Draup's exact name before pulling data, and say which name was used. Check each came back: a missing row means an unrecognised name or no data, not zero; retry once with Draup's closest spelling, else write "Not in Draup"; never silently drop an item.
 - Put the window and the unit on every number (e.g. "postings, last 3 complete months"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Job postings cover about the last 12 months unless I give dates; the first and last months are partial. Merge duplicate titles before ranking. Company job postings carry no pay.
 - Site figures are Draup-tracked site workforce, not official headcount.
-- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then offer to continue.
+- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -239,7 +239,7 @@ What is [Company] hiring for now (optional [Country], [Function])? Top 10 merged
 - **Use it when:** You hear a company has paused hiring or is on a hiring spree, or before planning a campaign around a rival's slowdown. Use "What a company is hiring for now" for the roles and places behind its hiring, "What's behind a rival's hiring surge" for one surge, "Is a rival growing or shrinking?" for a 24-month hires-and-exits view, and "What a peer's restructuring really cuts" when cuts have already been announced.
 - **Best for:** Talent Acquisition Leader, Workforce Planner & People Analytics, HR Business Partner, CHRO & HR Leadership
 - **Time:** 2–4 min
-- **Inputs:** Company (e.g. intel.com); Function (optional) (e.g. ER&D (engineering and R&D)); Country (optional) (e.g. United States of America); News window (optional) (e.g. 12 months); Context (optional) (e.g. we want to know whether to keep sourcing from them this quarter)
+- **Inputs:** Company (e.g. adatum.com); Function (optional) (e.g. ER&D (engineering and R&D)); Country (optional) (e.g. United States of America); News window (optional) (e.g. 12 months); Context (optional) (e.g. we want to know whether to keep sourcing from them this quarter)
 
 ### Detailed prompt
 
@@ -247,7 +247,7 @@ What is [Company] hiring for now (optional [Country], [Function])? Top 10 merged
 Act as my workforce-market analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Company: [website, e.g. intel.com]
+- Company: [website, e.g. adatum.com]
 - Function (optional): [e.g. ER&D (engineering and R&D); default: all]
 - Country (optional): [e.g. United States of America; default: all]
 - News window (optional): [default 12 months]
@@ -280,14 +280,14 @@ RULES
 - If postings and flow disagree, name the conflict in the verdict.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company, function and place to Draup's exact name before pulling data, and say which name was used. Check each came back: a missing row means an unrecognised name or no data, not zero; retry once with Draup's closest spelling, else write "Not in Draup"; never silently drop an item.
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Job postings cover about the last 12 months unless I give dates. Company job postings carry no pay.
 - Talent flow counts job moves, not people, and runs to about 3 months ago: print the window and never report months after it. No percentages on fewer than 30 moves.
 - News: state the window (12 months unless I change it); drop duplicates, re-dated and mis-tagged items; job-cut numbers are "as reported"; flag conflicts.
-- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then offer to continue.
+- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -316,7 +316,7 @@ Is [Company] freezing or spiking its hiring (optional [Function], [Country])? Mo
 - **Use it when:** A leader asks how AI or a strategy shift is changing a company's workforce, or before planning your own shift in job mix. Use "How fast are peers growing this function?" to compare one job family across several companies, "What's on a company's HR agenda" for what the company says it is doing, and "Map our shift to future roles" to plan your own reskill-or-hire moves.
 - **Best for:** Workforce Planner & People Analytics, HR Business Partner, CHRO & HR Leadership, L&D & Skills
 - **Time:** 4–6 min
-- **Inputs:** Company (e.g. barclays.com); Job families to include (optional) (e.g. AI and data, operations); Why I'm looking (e.g. leadership wants to know how AI is changing a peer's workforce); Context (optional) (e.g. we are planning our own operations-to-technology shift)
+- **Inputs:** Company (e.g. fabrikambank.com); Job families to include (optional) (e.g. AI and data, operations); Why I'm looking (e.g. leadership wants to know how AI is changing a peer's workforce); Context (optional) (e.g. we are planning our own operations-to-technology shift)
 
 ### Detailed prompt
 
@@ -324,7 +324,7 @@ Is [Company] freezing or spiking its hiring (optional [Function], [Country])? Mo
 Act as my workforce-planning analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Company: [website, e.g. barclays.com]
+- Company: [website, e.g. fabrikambank.com]
 - Job families to include (optional): [e.g. "AI and data", "operations"; default: 8 from Draup's list]
 - Why I'm looking: [e.g. "how AI is changing a peer"]
 - Context (optional): [e.g. "planning our own operations-to-technology shift"]
@@ -356,14 +356,14 @@ RULES
 - Shares use tracked people for both numbers, same month; never reported headcount.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company and job family to Draup's exact name before pulling data, and say which name was used. Check each came back: a missing row means an unrecognised name or no data, not zero; retry once with Draup's closest spelling, else write "Not in Draup"; never silently drop an item.
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Talent flow counts job moves, not people, and runs to about 3 months ago: print the window and never report months after it. Warn if coverage is under 30%. No percentages on fewer than 30 moves.
 - Label headcount as reported or people Draup tracks; use the pair only for coverage.
 - Company postings cover about the last 12 months (first and last months partial) and carry no pay.
-- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then offer to continue.
+- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -392,7 +392,7 @@ How is [Company]'s job mix shifting? For 8 main job families: tracked people 24 
 - **Use it when:** Benchmarking how a peer organises one function across sites, or designing a shared-service or capability centre. Use "Map a company's sites and new locations" for all functions together, and "Compare HR teams across peers" to compare HR across several companies.
 - **Best for:** HR Business Partner, Workforce Planner & People Analytics, Location Strategy & GCC
 - **Time:** 2–4 min
-- **Inputs:** Company (e.g. astrazeneca.com); Function (e.g. Finance & Accounting); Context (optional) (e.g. we're designing a finance shared-service centre)
+- **Inputs:** Company (e.g. lamnapharma.com); Function (e.g. Finance & Accounting); Context (optional) (e.g. we're designing a finance shared-service centre)
 
 ### Detailed prompt
 
@@ -400,7 +400,7 @@ How is [Company]'s job mix shifting? For 8 main job families: tracked people 24 
 Act as my HR business-partnering analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Company: [website, e.g. astrazeneca.com]
+- Company: [website, e.g. lamnapharma.com]
 - Function: [one of IT, R&D, Sales & Marketing, Customer Support & Service, Finance & Accounting, Human Resources, Supply Chain, Procurement, Legal; e.g. Finance & Accounting]
 - Context (optional): [e.g. "we're designing a finance shared-service centre"]
 
@@ -432,14 +432,14 @@ RULES
 - If the function returns no sites, try the closest function name once (e.g. R&D vs ER&D) and stop if it is still empty.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company, function and place to Draup's exact name before pulling data, and say which name was used. Check each came back: a missing row means an unrecognised name or no data, not zero; retry once with Draup's closest spelling, else write "Not in Draup"; never silently drop an item.
 - Put the window and the unit on every number (e.g. "tracked site workforce, current"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Company headcount comes in two forms (reported headcount vs people Draup tracks): say which one you show and never compare across them. Site figures are Draup-tracked site workforce, not official headcount. Company job postings carry no pay.
 - Outsourcing engagements are Draup-derived records of work with vendors, not contracts: use engagement counts and vendor names, not headcount.
 - Label every location figure city or country; if a source names only a country, say so.
-- Keep to about 400 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then offer to continue.
+- Keep to about 400 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -468,7 +468,7 @@ Where does [Company]'s [Function] team sit? Tracked headcount, sites and globali
 - **Use it when:** Quarterly, or when a company's or rival's expansion makes the news. Use "Where a company's function team sits" for one function's sites with headcount, "Which cities a rival is growing in" for hires and exits by metro only, "Who I'd compete with in a city" when you start from a city rather than from companies, and "Is a company moving work offshore?" for a country-level shift.
 - **Best for:** Location Strategy & GCC, Talent Acquisition Leader, HR Business Partner, CHRO & HR Leadership
 - **Time:** 4–6 min
-- **Inputs:** Companies (e.g. se.com, abb.com); Function (optional) (e.g. ER&D (engineering and R&D)); Region (optional) (e.g. India); Our cities (optional) (e.g. Bengaluru, Barcelona, Nashville); News window (optional) (e.g. 12 months)
+- **Inputs:** Companies (e.g. proseware-industrial.com, adventure-works.com); Function (optional) (e.g. ER&D (engineering and R&D)); Region (optional) (e.g. India); Our cities (optional) (e.g. Bengaluru, Barcelona, Nashville); News window (optional) (e.g. 12 months)
 
 ### Detailed prompt
 
@@ -476,7 +476,7 @@ Where does [Company]'s [Function] team sit? Tracked headcount, sites and globali
 Act as my location-strategy analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Companies: [1–3 websites, e.g. se.com, abb.com]
+- Companies: [1–3 websites, e.g. proseware-industrial.com, adventure-works.com]
 - Function (optional): [e.g. IT, ER&D, Finance & Accounting; default all]
 - Region (optional): [country or region, e.g. India; default: worldwide]
 - Our cities (optional): [e.g. Bengaluru, Barcelona — skip if you ran the start-here prompt]
@@ -510,13 +510,14 @@ RULES
 - A company with fewer than 300 hires in the window (in my region, if given) has a partial site picture: say so.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company and place to Draup's exact name and say which was used. A missing row means an unrecognised name or no data, not zero: retry once, else write "Not in Draup"; never drop an item silently.
 - Window and unit on every number. Empty or odd step: say so, try one fallback; never fill gaps from memory or outside sources, never a blank template.
 - Talent flow counts job moves, not people, over the 12 months ending about 3 months ago: print the window. Moves within the company's own group don't count. No percentages under 30 moves.
 - Site figures are Draup-tracked site workforce, not official headcount; never compare the two.
 - News: state the window. The company must be the actor and the place in the text must match the tag; drop duplicates, re-dated and mis-tagged items. Job numbers are "as reported"; flag conflicts.
 - Keep to about 450 words (550 for 3 companies), 2 tables up front; top results first, then offer more.
+- End with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -546,7 +547,7 @@ Map the sites of [Companies] (1–3; optional [Function], [Region]): top metros 
 - **Use it when:** A bank, insurer or other peer is rumoured to be moving roles to India, Poland or Mexico, or before a location or retention review. Use "Map a company's sites and new locations" for the metro-level footprint of up to 3 companies against your cities, "Where a company's people are, by country" if you don't yet know which countries to test, and "Nearshore options for a high-cost home team" to choose where your own team should go.
 - **Best for:** HR Business Partner, Location Strategy & GCC, Workforce Planner & People Analytics, CHRO & HR Leadership
 - **Time:** 4–6 min
-- **Inputs:** Company (e.g. barclays.com); Home country (e.g. United Kingdom); Offshore countries (e.g. India, Poland); News window (optional) (e.g. 12 months); Context (optional) (e.g. our operations analysts keep getting offers from their India centres)
+- **Inputs:** Company (e.g. fabrikambank.com); Home country (e.g. United Kingdom); Offshore countries (e.g. India, Poland); News window (optional) (e.g. 12 months); Context (optional) (e.g. our operations analysts keep getting offers from their India centres)
 
 ### Detailed prompt
 
@@ -554,7 +555,7 @@ Map the sites of [Companies] (1–3; optional [Function], [Region]): top metros 
 Act as my workforce-location analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Company: [website, e.g. barclays.com]
+- Company: [website, e.g. fabrikambank.com]
 - Home country: [e.g. United Kingdom]
 - Offshore countries: [1-2, e.g. India, Poland]
 - News window (optional): [default 12 months]
@@ -587,7 +588,7 @@ RULES
 - Judge the shift on hires and postings together; a change in exits alone is not a move.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company and country to Draup's exact name before pulling data, and say which name was used. Check each came back: a missing row means an unrecognised name or no data, not zero; retry once with Draup's closest spelling, else write "Not in Draup"; never silently drop an item.
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
@@ -595,7 +596,7 @@ STANDARD RULES (leave as is)
 - Company job postings cover about the last 12 months; the first and last months are partial; they carry no pay.
 - News: state the window (12 months unless I change it). The company must be the actor and the place in the text must match the tag; drop duplicates, re-dated stories and mis-tagged items. Job numbers are "as reported"; if sources conflict, say so.
 - Label every location figure city or country.
-- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then offer to continue.
+- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -624,7 +625,7 @@ Is [Company] moving work from [Home country] to [Offshore countries]? Share of h
 - **Use it when:** Before an HR technology selection, when benchmarking a peer's HR systems, or when an HR-tech, RPO or staffing firm prepares for an account. Use "What's on a company's HR agenda" for what the HR team is trying to achieve, and "Compare HR teams across peers" for HR team size and sites.
 - **Best for:** CHRO & HR Leadership, HR Business Partner, Talent Acquisition Leader
 - **Time:** 2–4 min
-- **Inputs:** Company (e.g. starbucks.com); Focus area (optional) (e.g. recruiting); Products to check (optional) (e.g. Workday, SAP SuccessFactors, Eightfold); Context (optional) (e.g. we're replacing our ATS and want to see what peers run)
+- **Inputs:** Company (e.g. contosoconsumer.com); Focus area (optional) (e.g. recruiting); Products to check (optional) (e.g. Workday, SAP SuccessFactors, Eightfold); Context (optional) (e.g. we're replacing our ATS and want to see what peers run)
 
 ### Detailed prompt
 
@@ -632,7 +633,7 @@ Is [Company] moving work from [Home country] to [Offshore countries]? Share of h
 Act as my HR technology analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Company: [website, e.g. starbucks.com]
+- Company: [website, e.g. contosoconsumer.com]
 - Focus area (optional): [core HR, recruiting, learning, payroll and time, pay and benefits, engagement; default: all]
 - Products to check (optional): [vendor or product names, e.g. Workday, SAP SuccessFactors, Eightfold]
 - Context (optional): [e.g. "we're replacing our ATS and want to see what peers run"]
@@ -667,12 +668,12 @@ RULES
 - Don't infer a product from a vendor's name alone (e.g. a payroll vendor's consulting arm).
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company, product and vendor to Draup's exact name before pulling data, and say which name was used. Check each came back: a missing row means an unrecognised name or no data, not zero; retry once with Draup's closest spelling, else write "Not in Draup"; never silently drop an item.
 - Put the window and the unit on every number (e.g. "last seen Nov [year]"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Outsourcing engagements are Draup-derived records of work with vendors, not contracts: use engagement counts and vendor names, not headcount.
-- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then offer to continue.
+- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -701,7 +702,7 @@ Map [Company]'s HR tech stack (optional [Focus area]): likely main platform per 
 - **Use it when:** Before a people-strategy offsite, when a peer announces an HR programme, or to anticipate a client's HR needs. Use "A company's HR tech stack" for the systems behind the agenda, "What a company's strategy means for talent" for the whole business strategy, not just HR, and "How a company's job mix is shifting" to see which job families are actually growing or shrinking.
 - **Best for:** HR Business Partner, CHRO & HR Leadership, Talent Acquisition Leader
 - **Time:** 2–4 min
-- **Inputs:** Company (e.g. starbucks.com); Lens (optional) (e.g. retention); Why I'm looking (optional) (e.g. benchmark for our people strategy); Context (optional) (e.g. they compete with us for store managers)
+- **Inputs:** Company (e.g. contosoconsumer.com); Lens (optional) (e.g. retention); Why I'm looking (optional) (e.g. benchmark for our people strategy); Context (optional) (e.g. they compete with us for store managers)
 
 ### Detailed prompt
 
@@ -709,7 +710,7 @@ Map [Company]'s HR tech stack (optional [Focus area]): likely main platform per 
 Act as my HR strategy analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Company: [website, e.g. starbucks.com]
+- Company: [website, e.g. contosoconsumer.com]
 - Lens (optional): [e.g. retention, reskilling, talent acquisition, rewards; default: all]
 - Why I'm looking (optional): [e.g. "benchmark for our people strategy"]
 - Context (optional): [e.g. "they compete with us for store managers"]
@@ -737,13 +738,13 @@ RULES
 - Label workforce reduction or realignment priorities plainly, and give any job numbers as reported.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company, function and industry to Draup's exact name before pulling data, and say which name was used. Check each came back: a missing row means an unrecognised name or no data, not zero; retry once with Draup's closest spelling, else write "Not in Draup"; never silently drop an item.
 - Put the window and the unit on every number (e.g. "earnings call, [fiscal quarter]"; "postings, last 12 months"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Priority quarters follow the company's fiscal calendar; say when a quarter label runs ahead of the calendar year.
 - Job postings cover about the last 12 months; the first and last months are partial. Company job postings carry no pay.
-- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then offer to continue.
+- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -772,7 +773,7 @@ What's on [Company]'s HR agenda (optional [Lens])? Up to 8 HR priorities with th
 - **Use it when:** Redesigning your HR operating model, building a case for HR shared services or a capability centre, or benchmarking recruiting outsourcing. Use "Where a company's function team sits" to look at one company's HR footprint in more depth.
 - **Best for:** CHRO & HR Leadership, HR Business Partner, Workforce Planner & People Analytics
 - **Time:** 4–6 min
-- **Inputs:** Companies (e.g. jpmorganchase.com, citigroup.com, hsbc.com); Focus (optional) (e.g. where HR shared services sit); Context (optional) (e.g. we're moving HR operations to a capability centre)
+- **Inputs:** Companies (e.g. tailspinbank.com, litwarebank.com, proseware-bank.com); Focus (optional) (e.g. where HR shared services sit); Context (optional) (e.g. we're moving HR operations to a capability centre)
 
 ### Detailed prompt
 
@@ -780,7 +781,7 @@ What's on [Company]'s HR agenda (optional [Lens])? Up to 8 HR priorities with th
 Act as my HR operating-model analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Companies: [2-4 websites, e.g. jpmorganchase.com, citigroup.com, hsbc.com; add your own company if Draup covers it]
+- Companies: [2-4 websites, e.g. tailspinbank.com, litwarebank.com, proseware-bank.com; add your own company if Draup covers it]
 - Focus (optional): [e.g. "where HR shared services sit", "recruiting outsourcing"; default: all]
 - Context (optional): [e.g. "we're moving HR operations to a capability centre"]
 
@@ -809,14 +810,14 @@ RULES
 - Use "Human Resources" exactly as the function name.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company and place to Draup's exact name before pulling data, and say which name was used. Check each came back: a missing row means an unrecognised name or no data, not zero; retry once with Draup's closest spelling, else write "Not in Draup"; never silently drop an item.
 - Put the window and the unit on every number (e.g. "tracked HR headcount, current"; "HR postings, last 12 months"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Company headcount comes in two forms (reported headcount vs people Draup tracks): say which one you show and never compare across them. Site figures are Draup-tracked site workforce, not official headcount. Company job postings carry no pay.
 - Job postings cover about the last 12 months.
 - Outsourcing engagements are Draup-derived records of work with vendors, not contracts: use engagement counts and vendor names, not headcount.
-- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then offer to continue.
+- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -845,7 +846,7 @@ Compare HR teams at [Companies]: tracked HR headcount, HR sites, top 5 HR sites 
 - **Use it when:** A deal is rumoured or announced, before integration planning, or when a partner company is up for sale. Use "Is a deal's integration under way?" in the first 12 months after closing, "Talent risk after a rival's acquisition" 6-24 months after a deal closes to track whether the target's people are leaving, and "A company's acquisitions and talent impact" to screen all of an acquirer's recent deals.
 - **Best for:** CHRO & HR Leadership, HR Business Partner, Workforce Planner & People Analytics
 - **Time:** 6–10 min
-- **Inputs:** Acquirer (e.g. novartis.com); Target (e.g. aviditybiosciences.com); Deal stage (optional) (e.g. closed); Context (optional) (e.g. a peer's deal; which of the target's people may come to market?)
+- **Inputs:** Acquirer (e.g. relebio.com); Target (e.g. adatumbio.com); Deal stage (optional) (e.g. closed); Context (optional) (e.g. a peer's deal; which of the target's people may come to market?)
 
 ### Detailed prompt
 
@@ -853,8 +854,8 @@ Compare HR teams at [Companies]: tracked HR headcount, HR sites, top 5 HR sites 
 Act as my M&A people-integration analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Acquirer: [website, e.g. novartis.com]
-- Target: [website or name, e.g. aviditybiosciences.com]
+- Acquirer: [website, e.g. relebio.com]
+- Target: [website or name, e.g. adatumbio.com]
 - Deal stage (optional): [e.g. closed]
 - Context (optional): [e.g. "a peer's deal; which of the target's people may come to market?"]
 
@@ -885,14 +886,14 @@ RULES (editable defaults)
 - Overall: High with 2+ Highs; Medium with 1 High or 3+ Mediums; otherwise Low. An area with no data is "unknown", never Low.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company, function and place to Draup's exact name before pulling data, and say which name was used. Check each came back: a missing row means an unrecognised name or no data, not zero; retry once with Draup's closest spelling, else write "Not in Draup"; never silently drop an item.
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Label headcount as reported or people Draup tracks; use the pair only for coverage. Company job postings carry no pay.
 - Talent flow counts job moves, not people, over the 12 months ending about 3 months ago: print the window. Warn if coverage (tracked ÷ reported) is under 30%. No percentages on fewer than 30 moves.
 - Employer-brand scores are Draup's 0-10 index from employee reviews: always show the review count; under about 300 reviews or with missing sub-scores, call it directional. Use scores only; never quote or paraphrase individual reviews.
-- Keep to about 500 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then offer to continue.
+- Keep to about 500 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -921,7 +922,7 @@ People due diligence for [Acquirer] buying [Target]: momentum, capability and lo
 - **Use it when:** A peer or client keeps buying companies whose people you hire, before a talent-competitor review, or to see whether an acquirer keeps or loses acquired teams. Use "Talent risk after a rival's acquisition" for a deep before-and-after on one deal, "Deals that move talent in my market" for deals across an industry, "People due diligence for a deal" before a deal closes, and "Is a deal's integration under way?" for one deal closed in the last 12 months.
 - **Best for:** HR Business Partner, CHRO & HR Leadership, Talent Acquisition Leader
 - **Time:** 4–6 min
-- **Inputs:** Company (e.g. novartis.com); Period (e.g. 3 years); Why I'm looking (e.g. a peer keeps buying firms we recruit from); Context (optional) (e.g. we hire RNA scientists)
+- **Inputs:** Company (e.g. relebio.com); Period (e.g. 3 years); Why I'm looking (e.g. a peer keeps buying firms we recruit from); Context (optional) (e.g. we hire RNA scientists)
 
 ### Detailed prompt
 
@@ -929,7 +930,7 @@ People due diligence for [Acquirer] buying [Target]: momentum, capability and lo
 Act as my M&A talent analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Company: [website of the acquirer, e.g. novartis.com]
+- Company: [website of the acquirer, e.g. relebio.com]
 - Period: [1 year or 3 years; default 3 years]
 - Why I'm looking: [e.g. "a peer keeps buying firms we recruit from"]
 - Context (optional): [e.g. "we hire RNA scientists"]
@@ -963,14 +964,14 @@ RULES
 - Moves to the acquirer are integration, not attrition.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company to Draup's exact name before pulling data, and say which name was used. Check each came back: a missing row means an unrecognised name or no data, not zero; retry once with Draup's closest spelling, else write "Not in Draup"; never silently drop an item.
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Talent flow counts job moves, not people, and runs to about 3 months ago: print the window and never report months after it. No percentages on fewer than 30 moves.
 - A flow of hundreds one way and almost none back is usually a transfer, spin-out or layoff wave: flag it and keep it out of the outside-employer list.
 - Label headcount as reported or people Draup tracks; never compare across them.
-- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then offer to continue.
+- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -999,7 +1000,7 @@ List [Company]'s acquisitions in the last [Period] with size and intent; for the
 - **Use it when:** Before writing outreach to a company's people, calibrating your own job description against a rival, or briefing a hiring manager. Use "Recruit from one target company" (profile-only mode) for who already does the role there, and "Compare our role with rivals' postings" to compare several companies at once.
 - **Best for:** Recruiter & Sourcer, Talent Acquisition Leader, HR Business Partner
 - **Time:** 2–4 min
-- **Inputs:** Company (e.g. goldmansachs.com); Role (e.g. Data Engineer); Location (optional) (e.g. India); Context (optional) (e.g. we compete with them for lakehouse engineers in Bengaluru)
+- **Inputs:** Company (e.g. relecloudbank.com); Role (e.g. Data Engineer); Location (optional) (e.g. India); Context (optional) (e.g. we compete with them for lakehouse engineers in Bengaluru)
 
 ### Detailed prompt
 
@@ -1007,7 +1008,7 @@ List [Company]'s acquisitions in the last [Period] with size and intent; for the
 Act as my recruiting researcher. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Company: [website, e.g. goldmansachs.com]
+- Company: [website, e.g. relecloudbank.com]
 - Role: [e.g. Data Engineer]
 - Location (optional): [country or metro, e.g. India; default: all]
 - Context (optional): [e.g. "we compete with them for lakehouse engineers in Bengaluru"]
@@ -1036,13 +1037,13 @@ RULES
 - Leave out equal-opportunity statements and other boilerplate when summarising ads.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company, role and place to Draup's exact name before pulling data, and say which name was used. Check each came back: a missing row means an unrecognised name or no data, not zero; retry once with Draup's closest spelling, else write "Not in Draup"; never silently drop an item.
 - Put the window and the unit on every number (e.g. "postings, last 12 months"; "share of the company's postings for the role"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Job postings cover about the last 12 months unless I give dates. Company job postings carry no pay.
 - Take a role's skills from job postings (counted); never from a role description's skill list.
-- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then offer to continue.
+- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1071,7 +1072,7 @@ Decode [Company]'s job ads for [Role] (optional [Location]): postings and titles
 - **Use it when:** Before a pitch, proposal or account plan for a client you don't yet serve. Use "Grow an existing client account" for a client you already recruit for, "A client's hardest roles to fill" for difficulty scores, "Which prospect to pitch first" to choose between several prospects, "Recruiting vendors across my target accounts" to compare vendor benches across targets, and "One-page company talent profile" for a neutral overview of the employer.
 - **Best for:** Talent Acquisition Leader, Recruiter & Sourcer, Staffing & RPO Firms
 - **Time:** 4–6 min
-- **Inputs:** Target client (e.g. gehealthcare.com); What we place (e.g. field service engineers and biomedical technicians); Pitch type (e.g. project RPO); Our delivery countries (optional) (e.g. United States of America, India); Our firm (optional) (e.g. Tailspin Talent Partners); Context (optional) (e.g. we have a warm contact in their service operations team)
+- **Inputs:** Target client (e.g. wingtiphealth.com); What we place (e.g. field service engineers and biomedical technicians); Pitch type (e.g. project RPO); Our delivery countries (optional) (e.g. United States of America, India); Our firm (optional) (e.g. Tailspin Talent Partners); Context (optional) (e.g. we have a warm contact in their service operations team)
 
 ### Detailed prompt
 
@@ -1079,7 +1080,7 @@ Decode [Company]'s job ads for [Role] (optional [Location]): postings and titles
 Act as my business-development researcher at a staffing firm. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Target client: [website, e.g. gehealthcare.com]
+- Target client: [website, e.g. wingtiphealth.com]
 - What we place: [e.g. field service engineers — skip if you ran the start-here prompt]
 - Pitch type: [staffing (default), project RPO or full RPO]
 - Our delivery countries (optional): [e.g. United States of America, India]
@@ -1114,7 +1115,7 @@ RULES
 - Layoffs in functions we place lead the Bottom line.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company, function and place to Draup's exact name and say which was used. A missing row means an unrecognised name or no data, not zero: retry once, else write "Not in Draup"; never drop an item silently.
 - Window and unit on every number. Empty or odd step: say so, try one fallback; never fill gaps from memory or outside sources, never a blank template.
 - Postings cover about 12 months; edge months are partial; postings carry no pay.
@@ -1122,6 +1123,7 @@ STANDARD RULES (leave as is)
 - Leadership moves are counts only: no names or profiles.
 - News: last 90 days, company as actor (empty? retry without the company filter), no duplicates or re-dated stories; cuts "as reported".
 - Keep to about 450 words (RPO 500), 2 tables up front; top results first, then offer more.
+- End with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1192,13 +1194,13 @@ RULES
 - If "ours" plus the top 5 open groups fell over 30% year on year (editable default), lead with that and pitch fewer, harder roles.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company, role and place to Draup's exact name and say which was used. A missing row means an unrecognised name or no data, not zero: retry once with the nearest name, else write "Not in Draup"; never drop an item silently.
 - Put the window and unit on every number. If a step is empty or odd, say so and try one fallback; never fill gaps from memory or outside sources.
 - Postings cover about 12 months; edge months are partial; they carry no pay.
-- Hiring difficulty is Draup's relative 0–10 score (higher = harder): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+, with its main driver; one location per lookup.
+- Hiring difficulty is Draup's relative 0–10 score (higher = harder; Draup returns it as 0–1, so multiply by 10 first): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+, with its main driver; one location per lookup.
 - Outsourcing engagements are Draup-derived records, not contracts: use counts and vendor names, not headcount.
-- Keep to about 500 words, 2 tables up front. Show the top results first, then offer to continue.
+- Keep to about 500 words, 2 tables up front. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1228,7 +1230,7 @@ Grow [Client]: its top 25 posted titles in [Territory], which we already fill ([
 - **Use it when:** You have a short list of named prospects and must choose where to spend the next pitch. Use "Find clients for my staffing desk" to discover prospects across a territory, and "Client hiring brief for a staffing pitch" once you have picked one.
 - **Best for:** Talent Acquisition Leader, Recruiter & Sourcer, Staffing & RPO Firms
 - **Time:** 4–6 min
-- **Inputs:** Prospects (e.g. kroger.com, target.com, albertsons.com); What we place (e.g. maintenance technicians and warehouse supervisors); Territory (optional) (e.g. United States of America); Context (optional) (e.g. we already place drivers in the Midwest)
+- **Inputs:** Prospects (e.g. vanarsdel.com, fabrikamgoods.com, wideworldimporters.com); What we place (e.g. maintenance technicians and warehouse supervisors); Territory (optional) (e.g. United States of America); Context (optional) (e.g. we already place drivers in the Midwest)
 
 ### Detailed prompt
 
@@ -1236,7 +1238,7 @@ Grow [Client]: its top 25 posted titles in [Territory], which we already fill ([
 Act as my business-development analyst at a staffing firm. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Prospects: [2–3 websites, e.g. kroger.com, target.com, albertsons.com]
+- Prospects: [2–3 websites, e.g. vanarsdel.com, fabrikamgoods.com, wideworldimporters.com]
 - What we place: [e.g. maintenance technicians and warehouse supervisors — skip if you ran the start-here prompt]
 - Territory (optional): [e.g. United States of America; default: all]
 - Context (optional): [e.g. "we already place drivers in the Midwest"]
@@ -1270,7 +1272,7 @@ RULES
 - If every prospect has under 10 matching postings, show the largest prospect's 10 most common titles and ask me to fix the key words.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company and place to Draup's exact name before pulling data, and say which name was used. Check each came back: a missing row means an unrecognised name or no data, not zero; retry once with Draup's closest spelling, else write "Not in Draup"; never silently drop an item.
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
@@ -1278,7 +1280,7 @@ STANDARD RULES (leave as is)
 - Outsourcing engagements are Draup-derived records of work with vendors, not contracts: use engagement counts and vendor names, not headcount.
 - News: state the window (90 days here). The company must be the actor (empty? retry unfiltered); drop duplicates, re-dated and mis-tagged items. Job numbers are "as reported".
 - Priority quarters follow the company's fiscal calendar.
-- Keep to about 450 words including tables; at most 2 tables up front. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables; at most 2 tables up front. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1344,7 +1346,7 @@ RULES
 - Pay on under 30 salaries or Low confidence is indicative only; identical medians across roles, or a 10th percentile equal to the 90th, are placeholders, not rates.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company, role and place to Draup's exact name before pulling data, and say which name was used. Check each came back: a missing row means an unrecognised name or no data, not zero; retry once with Draup's closest spelling or nearest role, else write "Not in Draup"; never silently drop an item.
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
@@ -1352,7 +1354,7 @@ STANDARD RULES (leave as is)
 - Job postings cover about the last 12 months and carry no pay. Leave out job boards and aggregators, flag staffing firms, and merge duplicate company names before ranking.
 - News: state the window (12 months here). The company must be the actor (empty? retry unfiltered); drop duplicates, re-dated and mis-tagged items. Job numbers are "as reported".
 - Priority quarters follow the company's fiscal calendar.
-- Keep to about 450 words including tables; at most 2 tables up front. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables; at most 2 tables up front. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1424,7 +1426,7 @@ RULES
 - Don't count the client's own subsidiaries or in-house recruiting units as vendors.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company, job family and function to Draup's exact name before pulling data, and say which name was used. Check each came back: a missing row means an unrecognised name or no data, not zero; retry once with Draup's closest spelling, else write "Not in Draup"; never silently drop an item.
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
@@ -1433,7 +1435,7 @@ STANDARD RULES (leave as is)
 - Outsourcing engagements are Draup-derived records of work with vendors, not contracts: use engagement counts and vendor names, not headcount.
 - News: state the window (12 months here). The company must be the actor (empty? retry unfiltered); drop duplicates, re-dated and mis-tagged items.
 - Priority quarters follow the company's fiscal calendar.
-- Keep to about 450 words including tables; at most 2 tables up front. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables; at most 2 tables up front. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1499,13 +1501,13 @@ RULES
 - If a role's two years differ by more than half in total volume, say so: the trend then matters more than the peaks.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company, title and place to Draup's exact name before pulling data, and say which name was used. Check each came back: a missing row means an unrecognised name or no data, not zero; retry once with Draup's closest spelling, else write "Not in Draup"; never silently drop an item.
 - Put the window and the unit on every number (e.g. "postings a month, Nov 2024 – Oct 2026"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Company job postings carry no pay; seasonality comes from explicit date windows.
 - News: state the window (12 months here). The company must be the actor (empty? retry unfiltered); drop duplicates, re-dated and mis-tagged items. Job numbers are "as reported".
-- Keep to about 400 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then offer to continue.
+- Keep to about 400 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1534,7 +1536,7 @@ STANDARD RULES (leave as is)
 - **Use it when:** A peer or rival announces job cuts or a restructuring and a leader asks what it really means for your people and hiring. Use "Spot a hiring freeze or spike" to test whether a company has paused or ramped hiring without a known announcement, "Workforce moves at two peer companies" to set two peers side by side, and "Is a deal's integration under way?" when the cuts follow an acquisition.
 - **Best for:** HR Business Partner, CHRO & HR Leadership, Workforce Planner & People Analytics, Talent Acquisition Leader
 - **Time:** 4–6 min
-- **Inputs:** Company (e.g. bayer.com); Announced cut (optional) (e.g. management layers cut (illustrative)); Our roles (optional) (e.g. sales managers, regulatory affairs specialists); News window (optional) (e.g. 12 months); Context (optional) (e.g. leaders ask if their people will come to market)
+- **Inputs:** Company (e.g. litwarelabs.com); Announced cut (optional) (e.g. management layers cut (illustrative)); Our roles (optional) (e.g. sales managers, regulatory affairs specialists); News window (optional) (e.g. 12 months); Context (optional) (e.g. leaders ask if their people will come to market)
 
 ### Detailed prompt
 
@@ -1542,7 +1544,7 @@ STANDARD RULES (leave as is)
 Act as my restructuring analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Company: [website, e.g. bayer.com]
+- Company: [website, e.g. litwarelabs.com]
 - Announced cut (optional): [with the month, e.g. "management layers cut (illustrative)"; default: latest in the news]
 - Our roles (optional): [e.g. sales managers, regulatory affairs specialists]
 - News window (optional): [default 12 months]
@@ -1577,14 +1579,14 @@ RULES
 - Postings that fell before the reference month: say when (earlier cut or seasonal).
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company, function and place to Draup's exact name before pulling data, and say which name was used. Check each came back: a missing row means an unrecognised name or no data, not zero; retry once with Draup's closest spelling, else write "Not in Draup"; never silently drop an item.
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Company job postings cover about the last 12 months; the first and last months are partial; they carry no pay.
 - Talent flow counts job moves, not people, and runs to about 3 months ago: print the window and never report months after it. No percentages on fewer than 30 moves.
 - News: state the window (12 months here). The company must be the actor; drop duplicates, re-dated and mis-tagged items. Job-cut numbers are "as reported"; if sources conflict, say so.
-- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then offer to continue.
+- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1613,7 +1615,7 @@ Decode [Company]'s announced cuts: reported jobs and dates, function postings be
 - **Use it when:** You need to know where a peer or client's workforce sits and which countries it is building in, before a location review or a GCC benchmark. Use "Is a company moving work offshore?" once you know which home and offshore countries to test, "Map a company's sites and new locations" for metro-level sites against your cities, and "Where a company's function team sits" for one function's sites.
 - **Best for:** Location Strategy & GCC, HR Business Partner, Workforce Planner & People Analytics, CHRO & HR Leadership
 - **Time:** 2–4 min
-- **Inputs:** Company (e.g. unilever.com); Countries to watch (optional) (e.g. India, Poland); Context (optional) (e.g. we are choosing a second hub and want to see where peers are building)
+- **Inputs:** Company (e.g. adatumgoods.com); Countries to watch (optional) (e.g. India, Poland); Context (optional) (e.g. we are choosing a second hub and want to see where peers are building)
 
 ### Detailed prompt
 
@@ -1621,7 +1623,7 @@ Decode [Company]'s announced cuts: reported jobs and dates, function postings be
 Act as my workforce-location analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Company: [website, e.g. unilever.com]
+- Company: [website, e.g. adatumgoods.com]
 - Countries to watch (optional): [e.g. India, Poland; default: the company's top countries]
 - Context (optional): [e.g. "choosing a second hub; where are peers building?"]
 
@@ -1652,14 +1654,14 @@ RULES
 - If a country's people tracked move 10% or more in a single month, treat it as a likely transfer, acquisition or re-tagging: name the month, and measure that country from the month after, saying so.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company and country to Draup's exact name before pulling data, and say which name was used. Check each came back: a missing row means an unrecognised name or no data, not zero; retry once with Draup's closest spelling, else write "Not in Draup"; never silently drop an item.
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Talent flow counts job moves, not people, and runs to about 3 months ago: print both 12-month windows and never report months after them. Warn if coverage is under 30%. No percentages on fewer than 30 moves.
 - Label headcount as reported or people Draup tracks; never compare across them.
 - Label every location figure city or country.
-- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then offer to continue.
+- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1688,7 +1690,7 @@ Where are [Company]'s people by country? Top 5 countries by hires, each one's sh
 - **Use it when:** A peer or client closed an acquisition in the last year and you want to know whether the target's hiring and people are being folded into the acquirer, before targeting its people or pitching integration support. Use "People due diligence for a deal" before the deal closes, "Talent risk after a rival's acquisition" 6-24 months on for a full leaver analysis, and "A company's acquisitions and talent impact" to screen all of an acquirer's deals.
 - **Best for:** HR Business Partner, Talent Acquisition Leader, CHRO & HR Leadership
 - **Time:** 2–4 min
-- **Inputs:** Acquirer (e.g. salesforce.com); Target (e.g. informatica.com); Deal month (e.g. Nov 2025); Our angle (optional) (e.g. we recruit from the target's engineering team); Context (optional) (e.g. we want to time outreach to the target's engineers)
+- **Inputs:** Acquirer (e.g. cohosoftware.com); Target (e.g. litwareinc.com); Deal month (e.g. Nov 2025); Our angle (optional) (e.g. we recruit from the target's engineering team); Context (optional) (e.g. we want to time outreach to the target's engineers)
 
 ### Detailed prompt
 
@@ -1696,8 +1698,8 @@ Where are [Company]'s people by country? Top 5 countries by hires, each one's sh
 Act as my integration-watch analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Acquirer: [website, e.g. salesforce.com]
-- Target: [website, e.g. informatica.com]
+- Acquirer: [website, e.g. cohosoftware.com]
+- Target: [website, e.g. litwareinc.com]
 - Deal month: [closing month, else announcement month, e.g. Nov 2025]
 - Our angle (optional): [e.g. "we recruit from the target's engineering team"]
 - Context (optional): [e.g. "we want to time outreach to the target's engineers"]
@@ -1730,7 +1732,7 @@ RULES
 - A one-way move of hundreds in one or two months is usually a staff transfer: report its month and size.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company to Draup's exact name before pulling data, and say which name was used. Check each came back: a missing row means an unrecognised name or no data, not zero; retry once with Draup's closest spelling, else write "Not in Draup"; never silently drop an item.
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
@@ -1738,7 +1740,7 @@ STANDARD RULES (leave as is)
 - Talent flow counts job moves, not people, and runs to about 3 months ago: print the window and never report months after it. No percentages on fewer than 30 moves.
 - People data is aggregate only: never output individuals' names, profiles or contact details. Never infer ethnicity, nationality, age or other protected traits.
 - News: state the window (deal month to today). The company must be the actor; drop duplicates, re-dated and mis-tagged items. Job-cut numbers are "as reported"; if sources conflict, say so.
-- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then offer to continue.
+- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1812,13 +1814,13 @@ RULES
 - Never name individuals from news items; describe the role instead (e.g. "head of the client's capability centre resigned").
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role and company to Draup's exact name and say which was used. A missing client row means an unrecognised name or no data, not zero: retry once with Draup's closest spelling, else write "Not in Draup"; never silently drop an item.
 - Put the window and unit on every number. Never fill gaps from memory or outside sources.
 - Leave out job boards and merge duplicate company names before counting.
 - News: state the window (90 days here). The company must be the actor; drop duplicates, re-dated and mis-tagged items. Job-cut numbers are "as reported".
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1849,7 +1851,7 @@ For my clients [Clients], compare postings for [Roles we place for them] in the 
 - **Use it when:** At the annual academy or L&D strategy refresh, before choosing a learning platform or delivery partner, or when leadership asks what peers are doing on reskilling. Use "What's on a company's HR agenda" for one company's full HR priorities, "A company's HR tech stack" for every HR system at one company, and "How our people rate learning vs peers" for employees' view of learning.
 - **Best for:** L&D & Skills, CHRO & HR Leadership, HR Business Partner
 - **Time:** 4–6 min
-- **Inputs:** Peers (e.g. vodafone.com, bt.com, telekom.com); Our company (optional) (e.g. contosotelecom.com); Focus (optional) (e.g. reskilling for cloud and AI); Context (optional) (e.g. choosing a learning platform next year)
+- **Inputs:** Peers (e.g. contosotelecom.com, thephonecompany.com, thephonecompany.net); Our company (optional) (e.g. contosotelecom.com); Focus (optional) (e.g. reskilling for cloud and AI); Context (optional) (e.g. choosing a learning platform next year)
 
 ### Detailed prompt
 
@@ -1857,7 +1859,7 @@ For my clients [Clients], compare postings for [Roles we place for them] in the 
 Act as my learning-strategy analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Peers: [up to 3 company websites, e.g. vodafone.com, bt.com, telekom.com — skip if you ran the start-here prompt]
+- Peers: [up to 3 company websites, e.g. contosotelecom.com, thephonecompany.com, thephonecompany.net — skip if you ran the start-here prompt]
 - Our company (optional): [website, e.g. contosotelecom.com, to set us beside the peers]
 - Focus (optional): [e.g. reskilling for cloud and AI; default: all learning]
 - Context (optional): [e.g. "choosing a learning platform next year"]
@@ -1886,14 +1888,14 @@ RULES
 - Count a vendor once per company.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company to Draup's exact name before pulling data, and say which name was used.
 - Date every item (e.g. "news, Sep 2026"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Check that every company I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling, and if it is still missing write "Not in Draup".
 - Outsourcing engagements are Draup-derived records of work with vendors, not contracts: use engagement counts and vendor names, not headcount or spend.
 - Company financial and priority labels follow the company's fiscal calendar: translate fiscal quarters to calendar months.
-- Keep to about 500 words including tables. Show the top results first, then offer to continue.
+- Keep to about 500 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version

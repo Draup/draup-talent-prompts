@@ -24,9 +24,9 @@ INPUTS (edit these)
 STEPS
 1. Resolve [Role] and [Market] to Draup's exact names (a metro such as "Bengaluru Area, India", or a full country name); say which you used. If the role is only suggested, confirm postings come back.
 2. Volume and momentum: pull monthly postings for the 24 most recent complete months and re-sort them by date. Sum the last 12 and the 12 before for growth; compare the latest 3 months with the same 3 a year earlier.
-3. Who is hiring: pull employers for the last 12 months with job portals excluded, twice: the top 10 whose main industry in Draup is IT Services, Professional Services or Product Engineering Services, and the top 15 excluding those industries. Merge legal-entity and named-site variants of one company. Check untagged employers by name (often staffing or consulting firms); flag wrong-looking industry tags.
+3. Who is hiring: pull employers for the last 12 months with job portals excluded, twice: the top 25 whose main industry in Draup is IT Services, Professional Services or Product Engineering Services (recruitment agencies carry the Professional Services tag and can fill the first 10), and the top 15 excluding those industries. Merge legal-entity and named-site variants of one company. Check untagged employers by name (often staffing or consulting firms); flag wrong-looking industry tags.
 4. Skills: pull the top 12 skills and the industry breakdown for the same filters. Sum every industry row, unassigned included, for the total; show each skill as a share of it.
-5. Experience (last 12 months, also for step 6): pull the minimum-experience distribution. Report Draup's median and the shares at 0–2, 3–5, 6–9 and 10+ years; ignore values above 20 years as parsing noise.
+5. Experience (last 12 months, also for step 6): pull the minimum-experience distribution. Report Draup's median and the shares at 0–2, 3–5, 6–9 and 10+ years as shares of postings that state experience, and say what share of all postings that is; ignore values above 20 years as parsing noise.
 6. Work mix: pull the work-type and location-type splits. Give work-type shares of postings stating a type, plus the share stating none; report only the explicitly remote share.
 
 OUTPUT
@@ -45,14 +45,14 @@ RULES
 - Use step 2 for volume and growth and step 4's total for shares; counts are postings, not hires.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check that every role, skill and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number (e.g. "postings, last 12 months"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators, flag staffing firms, and merge duplicate company names before ranking. Separate IT-services and consulting employers from companies hiring for themselves. Growth = this 12 months vs the previous 12, from two explicit windows.
 - Treat remote and hybrid shares as "at least X% explicitly remote"; don't report education requirements from postings.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -119,13 +119,13 @@ RULES
 - Staffing firms post for unnamed clients: never name one as the real competitor behind a role.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check that every role, place and company I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number (e.g. "postings, last 12 months"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators, flag staffing firms, and merge duplicate company names before ranking. Separate IT-services and consulting employers from companies hiring for themselves. Growth = this window vs the previous one, from two explicit windows.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -192,13 +192,13 @@ RULES
 - Report the unassigned industry row in the cross-check but leave it out of the risers and fallers.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check that every role, skill and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number (e.g. "postings, last 12 months"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators, flag staffing firms, and merge duplicate company names before ranking. Separate IT-services and consulting employers from companies hiring for themselves. Growth = this 12 months vs the previous 12, from two explicit windows.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 400 words including tables. Show the top results first, then offer to continue.
+- Keep to about 400 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -261,13 +261,13 @@ RULES
 - The first pass covers 5 cities (14–16 lookups); offer to run more.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check that every role and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number (e.g. "postings, last 12 months"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators, flag staffing firms, and merge duplicate company names before ranking. Separate IT-services and consulting employers from companies hiring for themselves. Growth = this 12 months vs the previous 12, from two explicit windows.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -333,13 +333,13 @@ RULES
 - Area totals include staffing reposts; only the employer lists exclude job boards.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check that every role and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number (e.g. "postings, last 12 months"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators, flag staffing firms, and merge duplicate company names before ranking. Growth = this 12 months vs the previous 12, from two explicit windows.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -403,13 +403,13 @@ RULES
 - Employers within 10% of each other are a tie: name both. Never sum roles into one total.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role and place to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check that every role and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number (e.g. "postings, last 12 months"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators, flag staffing firms, and merge duplicate company names before ranking. Separate IT-services and consulting employers from companies hiring for themselves. Growth = this 12 months vs the previous 12, from two explicit windows.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -474,13 +474,13 @@ RULES
 - Employers within 10% of each other are a tie: name both.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check that every role and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number (e.g. "postings with ICU in the title, last 12 months"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators, flag staffing firms, and merge duplicate company names before ranking. Growth = this 12 months vs the previous 12, from two explicit windows.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -546,14 +546,14 @@ RULES
 - Compare levels only when a band has at least 200 postings (editable default); level shares cover only postings that state an experience requirement.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check that every role, skill and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number (e.g. "share of postings, last 12 months"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators before counting.
 - Take a role's skills from job postings (counted) or Draup's skill list for the role (ordered); never from the role description's skill list.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -617,13 +617,13 @@ RULES
 - Supplier industries (IT services and consulting) deploy talent to clients; keep them separate when recommending employers to recruit from.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check that every skill, role and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number (e.g. "postings, last 12 months"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators, flag staffing firms, and merge duplicate company names before ranking. Separate IT-services and consulting employers from companies hiring for themselves. Growth = this 12 months vs the previous 12, from two explicit windows.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -688,14 +688,14 @@ RULES
 - Never write "X% are remote" or quote a hybrid share: only "at least X% explicitly remote".
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check that every role, skill and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number (e.g. "share of postings stating a type, last 12 months"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators, flag staffing firms, and merge duplicate company names before ranking. Growth = this 12 months vs the previous 12, from two explicit windows.
 - Treat remote and hybrid shares as "at least X% explicitly remote"; don't report education requirements from postings.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 400 words including tables. Show the top results first, then offer to continue.
+- Keep to about 400 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -763,14 +763,14 @@ RULES
 - Use the "All pairs" row, never summed pair shares.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check that every role, place and company I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number (e.g. "agency share of postings, last 12 months"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators, flag staffing firms, and merge duplicate company names before ranking. Growth = this 12 months vs the previous 12, from two explicit windows.
 - Outsourcing engagements are Draup-derived records of work with vendors, not contracts: use engagement counts and vendor names, not headcount.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -838,15 +838,15 @@ RULES
 - Pay on under 30 salaries, Low confidence, or 10th percentile = 90th: indicative only; Fee size "unknown".
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check that every role and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards, merge duplicate company names, and compute growth from two explicit 12-month windows.
-- Hiring difficulty is Draup's relative 0–10 score (higher = harder): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+. Explain it with its drivers.
+- Hiring difficulty is Draup's relative 0–10 score (higher = harder; Draup returns it as 0–1, so multiply by 10 first): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+. Explain it with its drivers.
 - Pay is annual base pay in local currency with its USD equivalent (Draup's exchange rate), 10th–90th percentile range and confidence level. Base pay only: not bonus, equity or total compensation.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -913,14 +913,14 @@ RULES
 - Never add terms together: one posting can mention several.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check that every role and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number (e.g. "share of postings mentioning nights, last 12 months"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators, flag staffing firms, and merge duplicate company names before ranking. Growth = this 12 months vs the previous 12, from two explicit windows.
 - Benefit lists are raw text: use benefit names only and merge near-duplicates.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -984,14 +984,14 @@ RULES
 - Shares are of postings that state a minimum; say so under the table.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check that every role, skill and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number (e.g. "share of postings stating a minimum, last 12 months"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - Job postings cover about the last 12 months unless I give dates.
 - Don't report education requirements from postings.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 400 words including tables. Show the top results first, then offer to continue.
+- Keep to about 400 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1059,14 +1059,14 @@ RULES
 - Under 300 postings in total (editable default): call the ranking directional.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check that every role, skill and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number (e.g. "mentions in postings, last 12 months"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - Job postings cover about the last 12 months unless I give dates.
 - Certification, tool and benefit lists are raw text: merge spelling variants and drop junk before ranking the top 10.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 400 words including tables. Show the top results first, then offer to continue.
+- Keep to about 400 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1134,14 +1134,14 @@ RULES
 - Under 300 postings in total (editable default): call shares directional.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check that every role, skill and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number (e.g. "share of postings, last 12 months"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - Job postings cover about the last 12 months unless I give dates.
 - Certification, tool and benefit lists are raw text: merge spelling variants and drop junk before ranking the top 10.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 400 words including tables. Show the top results first, then offer to continue.
+- Keep to about 400 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1161,7 +1161,7 @@ Top 15 software tools named in [Role] postings in [Market], last 12 months: merg
 
 - Give the tools your own team uses in "Tools to check": a niche tool in your stack is a training need, not a hiring filter.
 - AI assistants (chat and coding tools) are starting to appear in postings for non-engineering roles; a small share now can be an early signal.
-- Vendor-level rows ("Microsoft", "Google") tell you little; the product rows are what candidates put on their CVs.
+- Vendor-level rows ("Microsoft", "Proseware") tell you little; the product rows are what candidates put on their CVs.
 
 ## AI hiring in my industry or company
 
@@ -1170,7 +1170,7 @@ Top 15 software tools named in [Role] postings in [Market], last 12 months: merg
 - **Use it when:** Answering board or CHRO questions on AI talent, benchmarking a company's AI hiring against its industry, or planning AI upskilling. Use "Which industries hire for a skill" to see AI demand across all industries, "AI skills in non-tech job postings" for AI terms by department, and "Skills employers ask for in postings" for the skills in one AI role; use "AI skills asked for in my roles" for the AI share inside your own roles.
 - **Best for:** CHRO & HR Leadership, Talent Acquisition Leader, Workforce Planner & People Analytics, L&D & Skills
 - **Time:** 4–6 min
-- **Inputs:** Industry (e.g. Insurance); Market (e.g. United States of America); Company (optional) (e.g. a peer, e.g. thehartford.com); AI terms (optional) (e.g. Generative AI, Machine Learning, LLM, Agentic AI); Context (optional) (e.g. the board asked how our AI hiring compares with peers such as The Hartford)
+- **Inputs:** Industry (e.g. Insurance); Market (e.g. United States of America); Company (optional) (e.g. a peer, e.g. fabrikaminsurance.com); AI terms (optional) (e.g. Generative AI, Machine Learning, LLM, Agentic AI); Context (optional) (e.g. the board asked how our AI hiring compares with peers such as The Hartford)
 
 ### Detailed prompt
 
@@ -1180,7 +1180,7 @@ Act as my AI-workforce analyst. Use Draup for Talent for every fact.
 INPUTS (edit these)
 - Industry: [e.g. Insurance]
 - Market: [a country or metro, e.g. United States of America]
-- Company (optional): [website of a peer or your own company, e.g. thehartford.com as a peer]
+- Company (optional): [website of a peer or your own company, e.g. fabrikaminsurance.com as a peer]
 - AI terms (optional): [default: Artificial Intelligence, Generative AI, GenAI, Agentic AI, AI Agent, Machine Learning, Large Language Model, LLM, Natural Language Processing, Computer Vision, MLOps, Prompt Engineering]
 - Context (optional): [e.g. "the board wants our AI hiring vs peers"]
 
@@ -1208,14 +1208,14 @@ RULES
 - Show AI share to one decimal; never round under 1% to zero.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every industry, place and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check that every industry, place and company I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number (e.g. "AI-mentioning postings, last 12 months"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators, flag staffing firms, and merge duplicate company names before ranking. Separate IT-services and consulting employers from companies hiring for themselves. Growth = this 12 months vs the previous 12, from two explicit windows.
 - Company job postings carry no pay; never infer AI salaries.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1244,7 +1244,7 @@ AI hiring in [Industry] in [Market]: postings mentioning AI terms, their share o
 - **Use it when:** Before an intake meeting or when writing your own job ad, to see how other employers pitch and scope the role. Use "Skills employers ask for in postings" for counted, market-wide skills, "Who is hiring this role most" to choose which employers to read, and "Decode a company's job ads" to go deep on one company.
 - **Best for:** Recruiter & Sourcer, Talent Acquisition Leader, HR Business Partner
 - **Time:** 4–6 min
-- **Inputs:** Role (e.g. Product Manager); Market (e.g. Bengaluru); Employers (optional) (e.g. target.com, visa.com); Context (optional) (e.g. our product managers own B2B payments products)
+- **Inputs:** Role (e.g. Product Manager); Market (e.g. Bengaluru); Employers (optional) (e.g. fabrikamgoods.com, contosocredit.com); Context (optional) (e.g. our product managers own B2B payments products)
 
 ### Detailed prompt
 
@@ -1254,7 +1254,7 @@ Act as my recruiting researcher. Use Draup for Talent for every fact.
 INPUTS (edit these)
 - Role: [one role, e.g. Product Manager]
 - Market: [one city, metro or country, e.g. Bengaluru]
-- Employers (optional): [up to 3 websites, e.g. target.com, visa.com; default: Draup's top 3 employers hiring for themselves]
+- Employers (optional): [up to 3 websites, e.g. fabrikamgoods.com, contosocredit.com; default: Draup's top 3 employers hiring for themselves]
 - Context (optional): [e.g. "our product managers own B2B payments products"]
 
 STEPS
@@ -1281,13 +1281,13 @@ RULES
 - One description per employer (editable default: up to 2 if I ask for more depth).
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check that every role, place and company I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number (e.g. "postings, last 12 months"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators, flag staffing firms, and merge duplicate company names before ranking. Separate IT-services and consulting employers from companies hiring for themselves.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 500 words including tables. Show the top results first, then offer to continue.
+- Keep to about 500 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1358,13 +1358,13 @@ RULES
 - Never invent titles that aren't in the list.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check that every role, skill and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number (e.g. "postings, last 12 months"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators before counting.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 400 words including tables. Show the top results first, then offer to continue.
+- Keep to about 400 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1428,13 +1428,13 @@ RULES
 - For an agency reading: staffing firms in the employer list compete for the same desks; say how many of the top 10 they are.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check that every place and industry I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number (e.g. "postings, last 12 months"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators, flag staffing firms, and merge duplicate company names before ranking. Separate IT-services and consulting employers from companies hiring for themselves. Growth = this 12 months vs the previous 12, from two explicit windows.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1498,13 +1498,13 @@ RULES
 - Never put a metro and a country in the same grid, and never add roles into one city total: Draup's roles overlap.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check that every role and city I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number (e.g. "postings, last 12 months"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators, flag staffing firms, and merge duplicate company names before ranking. Growth = this 12 months vs the previous 12, from two explicit windows.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1535,7 +1535,7 @@ Demand grid for [Roles] (up to 4) × [Cities] (up to 3): postings last 12 months
 - **Use it when:** Your monthly or quarterly read on whether named rivals are hiring for the same people you are. Use "Is a rival targeting our team?" to dig into one rival with job moves and cities, "Who is hiring this role most" for every employer posting one role, "What a company is hiring for now" for all of one rival's roles, and "Quarterly talent report on rivals" for a leadership one-pager.
 - **Best for:** Talent Acquisition Leader, Recruiter & Sourcer, Workforce Planner & People Analytics
 - **Time:** 2–4 min
-- **Inputs:** Rivals (e.g. target.com, homedepot.com, walmart.com); Roles (e.g. Data Engineer, Data Analyst, Software Development Engineer); Market (e.g. United States of America); My company (optional) (e.g. Contoso Retail); Context (optional) (e.g. our data team keeps losing finalists to big-box retailers)
+- **Inputs:** Rivals (e.g. fabrikamgoods.com, wingtiptoys.com, litwaregoods.com); Roles (e.g. Data Engineer, Data Analyst, Software Development Engineer); Market (e.g. United States of America); My company (optional) (e.g. Contoso Retail); Context (optional) (e.g. our data team keeps losing finalists to big-box retailers)
 
 ### Detailed prompt
 
@@ -1543,7 +1543,7 @@ Demand grid for [Roles] (up to 4) × [Cities] (up to 3): postings last 12 months
 Act as my competitive-hiring analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Rivals: [up to 3 websites or names, e.g. target.com, homedepot.com, walmart.com]
+- Rivals: [up to 3 websites or names, e.g. fabrikamgoods.com, wingtiptoys.com, litwaregoods.com]
 - Roles: [up to 3, e.g. Data Engineer, Data Analyst, Software Development Engineer]
 - Market: [one metro or full country name, e.g. United States of America]
 - My company (optional): [website or name, e.g. Contoso Retail — skip if you ran the start-here prompt]
@@ -1573,14 +1573,14 @@ RULES
 - Inside the grid, never sum a rival's roles into one figure.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check that every role, place and company I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number (e.g. "postings, last 12 months"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - Job postings cover about the last 12 months unless I give dates. Merge duplicate company names and a company's separately listed units before comparing. Growth = this 12 months vs the previous 12, from two explicit windows.
 - Company job postings carry no pay.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 400 words including tables. Show the top results first, then offer to continue.
+- Keep to about 400 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1647,13 +1647,13 @@ RULES
 - Staffing and IT-services firms often post for clients: never name one as the end employer.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check that every role, skill and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number (e.g. "share of postings mentioning an AI term, last 12 months"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators, flag staffing firms, and merge duplicate company names before ranking. Separate IT-services and consulting employers from companies hiring for themselves. Growth = this 12 months vs the previous 12, from two explicit windows.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 400 words including tables. Show the top results first, then offer to continue.
+- Keep to about 400 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1722,14 +1722,14 @@ RULES
 - Staffing firms post for unnamed clients: never name one as the competitor.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check that every role, country and company I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number (e.g. "explicitly remote postings, last 12 months"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators, flag staffing firms, and merge duplicate company names before ranking. Separate IT-services and consulting employers from companies hiring for themselves. Growth = this 12 months vs the previous 12, from two explicit windows.
 - Treat remote and hybrid shares as "at least X% explicitly remote"; don't report education requirements from postings.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 400 words including tables. Show the top results first, then offer to continue.
+- Keep to about 400 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1794,14 +1794,14 @@ RULES
 - Missing window: signal "unknown"; never drop the role.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check that every role and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number (e.g. "share of postings stating a minimum, last 12 months"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - Job postings cover about the last 12 months unless I give dates. Growth = this 12 months vs the previous 12, from two explicit windows.
 - Don't report education requirements from postings.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 400 words including tables. Show the top results first, then offer to continue.
+- Keep to about 400 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1870,11 +1870,11 @@ RULES
 - Posting counts and talent estimates are different measures: compare shares only, never divide one count by the other.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling; never silently drop an item.
 - Put the window and the unit on every number (e.g. "postings, last 12 months"; "median annual base pay, EUR"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 - Check that every role, place and company I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which, retry once with the closest spelling or nearest role, and if still missing write "Not in Draup".
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators, flag staffing firms, and merge duplicate company names before ranking. Separate IT-services and consulting employers from companies hiring for themselves.
 - Talent size is Draup's modelled estimate: show the pool's 95% range where given.
@@ -1942,15 +1942,15 @@ RULES
 - Difficulty within 0.3 is a tie: don't call one role "the hardest".
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role and place to Draup's exact name before pulling data and say which name was used; never silently drop an item.
 - Check that every role and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which, retry once with the closest spelling or nearest role, and if still missing write "Not in Draup".
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - Leave out job boards and aggregators, flag staffing firms, and merge duplicate company names before ranking. Separate IT-services, engineering and consulting employers from companies hiring for themselves.
-- Hiring difficulty is Draup's relative 0–10 score (higher = harder): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+. Explain it with its top drivers, one location at a time.
+- Hiring difficulty is Draup's relative 0–10 score (higher = harder; Draup returns it as 0–1, so multiply by 10 first): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+. Explain it with its top drivers, one location at a time.
 - Pay is annual base pay in local currency (with USD at Draup's exchange rate), 10th–90th range and confidence. Base pay only: not bonus, equity or total compensation.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version

@@ -14,7 +14,7 @@
 
 | Placeholder | Example |
 |---|---|
-| `[Company]` | unilever.com |
+| `[Company]` | adatumgoods.com |
 | `[Countries to watch]` | Optional: India, Poland |
 | `[Context]` | Optional: we are choosing a second hub and want to see where peers are building |
 
@@ -26,7 +26,7 @@ Copy it with the button in the box's top-right corner, replace the `[bracketed]`
 Act as my workforce-location analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Company: [website, e.g. unilever.com]
+- Company: [website, e.g. adatumgoods.com]
 - Countries to watch (optional): [e.g. India, Poland; default: the company's top countries]
 - Context (optional): [e.g. "choosing a second hub; where are peers building?"]
 
@@ -57,14 +57,14 @@ RULES
 - If a country's people tracked move 10% or more in a single month, treat it as a likely transfer, acquisition or re-tagging: name the month, and measure that country from the month after, saying so.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company and country to Draup's exact name before pulling data, and say which name was used. Check each came back: a missing row means an unrecognised name or no data, not zero; retry once with Draup's closest spelling, else write "Not in Draup"; never silently drop an item.
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Talent flow counts job moves, not people, and runs to about 3 months ago: print both 12-month windows and never report months after them. Warn if coverage is under 30%. No percentages on fewer than 30 moves.
 - Label headcount as reported or people Draup tracks; never compare across them.
 - Label every location figure city or country.
-- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then offer to continue.
+- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

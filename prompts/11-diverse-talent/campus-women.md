@@ -61,7 +61,7 @@ RULES
 - Early-career check: under 30 profiles in a group (editable default), counts only. A gap under 3 points (editable default) is "about the same".
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, city and title to Draup's exact name before pulling data and say which was used; never silently drop an item.
 - Put the window and the unit on every number (e.g. "STEM graduates, latest academic year"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
@@ -69,6 +69,7 @@ STANDARD RULES (leave as is)
 - University data is graduate completions for the latest year shown, using US field names (non-US mapping can be off). Research-index rankings are indicative; never rank on them alone.
 - People data is aggregate only; never output individuals' names or profiles. Gender is inferred, with an unknown share; never infer ethnicity, age or other protected traits. Splits are shares of Draup profiles, not of the talent pool.
 - Phone-first: at most 2 tables up front (5 columns, 10 rows max). Keep to about 450 words including tables. Offer to continue.
+- End with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

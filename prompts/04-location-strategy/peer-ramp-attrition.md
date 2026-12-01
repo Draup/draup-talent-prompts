@@ -15,7 +15,7 @@
 | Placeholder | Example |
 |---|---|
 | `[Cities]` | Hyderabad, Pune |
-| `[Peers]` | metlife.com, chubb.com, zurich.com |
+| `[Peers]` | woodgroveinsurance.com, contosoinsurance.com, litwareinsurance.com |
 | `[Our plan]` | Optional: 500 people in 18 months |
 | `[Context]` | Optional: finance wants an attrition assumption for the business case |
 
@@ -28,7 +28,7 @@ Act as my capability-centre benchmarking analyst. Use Draup for Talent for every
 
 INPUTS (edit these)
 - Cities: [1–2 candidate or chosen cities, e.g. Hyderabad, Pune]
-- Peers: [up to 3 company websites with a centre there, e.g. metlife.com, chubb.com, zurich.com]
+- Peers: [up to 3 company websites with a centre there, e.g. woodgroveinsurance.com, contosoinsurance.com, litwareinsurance.com]
 - Our plan (optional): [headcount and months to reach it, e.g. "500 people in 18 months"]
 - Context (optional): [e.g. "finance needs an attrition assumption"]
 
@@ -55,11 +55,11 @@ RULES
 - "Faster than any peer" is a caution, not a stop.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every city and company to Draup's exact name and say which was used; check each came back (a missing row means not recognised or no data, not zero): retry once with the closest spelling, then write "Not in Draup". Never silently drop an item.
 - Put the window and the unit on every number (e.g. "tracked people, Aug 2026"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 450 words including tables; top results first, then offer to continue.
+- Keep to about 450 words including tables; top results first, then end with one line saying exactly what I get if I reply "continue".
 - Talent flow counts job moves, not people: print the window.
 - Never compare people Draup tracks with reported headcount.
 - Label every location figure city or country.

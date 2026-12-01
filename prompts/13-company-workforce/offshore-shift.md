@@ -14,7 +14,7 @@
 
 | Placeholder | Example |
 |---|---|
-| `[Company]` | barclays.com |
+| `[Company]` | fabrikambank.com |
 | `[Home country]` | United Kingdom |
 | `[Offshore countries]` | India, Poland |
 | `[News window]` | Optional: 12 months |
@@ -28,7 +28,7 @@ Copy it with the button in the box's top-right corner, replace the `[bracketed]`
 Act as my workforce-location analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Company: [website, e.g. barclays.com]
+- Company: [website, e.g. fabrikambank.com]
 - Home country: [e.g. United Kingdom]
 - Offshore countries: [1-2, e.g. India, Poland]
 - News window (optional): [default 12 months]
@@ -61,7 +61,7 @@ RULES
 - Judge the shift on hires and postings together; a change in exits alone is not a move.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company and country to Draup's exact name before pulling data, and say which name was used. Check each came back: a missing row means an unrecognised name or no data, not zero; retry once with Draup's closest spelling, else write "Not in Draup"; never silently drop an item.
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
@@ -69,7 +69,7 @@ STANDARD RULES (leave as is)
 - Company job postings cover about the last 12 months; the first and last months are partial; they carry no pay.
 - News: state the window (12 months unless I change it). The company must be the actor and the place in the text must match the tag; drop duplicates, re-dated stories and mis-tagged items. Job numbers are "as reported"; if sources conflict, say so.
 - Label every location figure city or country.
-- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then offer to continue.
+- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

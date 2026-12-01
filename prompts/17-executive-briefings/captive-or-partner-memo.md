@@ -18,7 +18,7 @@
 | `[Team]` | 40 Accounts Payable Administrators, 15 General Ledger Accountants |
 | `[City]` | Krakow |
 | `[Timeline]` | live within 9 months |
-| `[Peers]` | Optional: hsbc.com, ubs.com |
+| `[Peers]` | Optional: proseware-bank.com, litwarepay.com |
 | `[Context]` | Optional: a partner already runs our payroll |
 
 ## 2. Copy the detailed prompt
@@ -33,7 +33,7 @@ INPUTS (edit these)
 - Team: [up to 3 roles with headcount, e.g. 40 Accounts Payable Administrators, 15 General Ledger Accountants]
 - City: [e.g. Krakow]
 - Timeline: [e.g. live within 9 months]
-- Peers (optional): [up to 2 websites, e.g. hsbc.com, ubs.com]
+- Peers (optional): [up to 2 websites, e.g. proseware-bank.com, litwarepay.com]
 - Context (optional): [e.g. "a partner already runs our payroll"]
 
 STEPS
@@ -59,16 +59,16 @@ RULES
 - Peers' choices are context, not proof.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name first and say which name was used; never silently drop an item.
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - A role, place or company missing from an answer means Draup didn't recognise it or has no data there, not zero: say which, retry once with the nearest name, else write "Not in Draup".
 - Talent size is Draup's modelled estimate: show the 95% range and projected supply growth (yearly average, next 3 years).
-- Hiring difficulty is Draup's relative 0–10 score (higher = harder): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+. Explain it with its drivers.
+- Hiring difficulty is Draup's relative 0–10 score (higher = harder; Draup returns it as 0–1, so multiply by 10 first): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+. Explain it with its drivers.
 - Pay is annual base pay in local currency, with USD at Draup's own exchange rate, the 10th–90th percentile and confidence. Base pay only: not bonus, equity or total compensation. Under 30 salaries = indicative only; Low confidence or 10th = 90th percentile = placeholder: use the country figure, labelled.
 - Outsourcing engagements are Draup-derived records of work with vendors, not contracts: use engagement counts and vendor names, not headcount. Site figures are Draup-tracked, not official headcount.
-- Keep to about 550 words including tables. Show the top results first, then offer to continue.
+- Keep to about 550 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

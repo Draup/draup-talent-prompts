@@ -15,7 +15,7 @@
 | Placeholder | Example |
 |---|---|
 | `[Our company]` | northwindhealth.com |
-| `[Peers]` | cvshealth.com, elevancehealth.com, centene.com |
+| `[Peers]` | litwarehealth.com, cityhospitalgroup.org, adatumhealth.org |
 | `[Previous scorecard]` | Optional: paste last quarter's table |
 | `[Context]` | Optional: our HR system shows 9% voluntary attrition |
 
@@ -28,7 +28,7 @@ Act as my people-analytics lead building the board's standing workforce scorecar
 
 INPUTS (edit these)
 - Our company: [website, e.g. northwindhealth.com — skip if you ran the start-here prompt]
-- Peers: [2–3 websites, e.g. cvshealth.com, elevancehealth.com, centene.com — skip if you saved talent competitors]
+- Peers: [2–3 websites, e.g. litwarehealth.com, cityhospitalgroup.org, adatumhealth.org — skip if you saved talent competitors]
 - Previous scorecard (optional): [paste last quarter's table to show movement]
 - Context (optional): [e.g. "our HR system shows 9% voluntary attrition"]
 
@@ -58,7 +58,7 @@ RULES
 - Keep our HR-system figure (from Context) out of the table; mention it once with the Gaps caveat.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company to Draup's exact name first and say which name was used.
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
@@ -66,7 +66,7 @@ STANDARD RULES (leave as is)
 - Talent flow counts job moves, not people, over the 12 months ending about 3 months ago: print the window. Show coverage (people tracked at the whole company ÷ reported headcount); warn under 30%. No percentages on fewer than 30 moves.
 - Company headcount comes in two forms (reported vs people Draup tracks): label each figure and use the pair only for coverage.
 - Employer-brand scores are Draup's 0–10 index from employee reviews: always show the review count; under about 300 reviews or with missing sub-scores, call it directional. Use scores only; never quote or paraphrase individual reviews.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

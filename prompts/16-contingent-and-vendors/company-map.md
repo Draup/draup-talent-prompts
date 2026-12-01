@@ -14,7 +14,7 @@
 
 | Placeholder | Example |
 |---|---|
-| `[Company]` | pfizer.com |
+| `[Company]` | tailspinbio.com |
 | `[Function focus]` | Optional: HR and recruiting |
 | `[Delivery city]` | Optional: Bengaluru |
 | `[Context]` | Optional: consolidating IT vendors next year |
@@ -27,7 +27,7 @@ Copy it with the button in the box's top-right corner, replace the `[bracketed]`
 Act as my vendor-intelligence analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Company: [website, e.g. pfizer.com; your own company works too, e.g. northwindhealth.com]
+- Company: [website, e.g. tailspinbio.com; your own company works too, e.g. northwindhealth.com]
 - Function focus (optional): [e.g. HR and recruiting, IT; default: its top outsourced work]
 - Delivery city (optional): [e.g. Bengaluru]
 - Context (optional): [e.g. "consolidating IT vendors next year"]
@@ -58,13 +58,13 @@ RULES
 - Never show outsourced headcount (a modelled estimate). Engagements are active and undated: no trend claims.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check that every company, workload and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - Outsourcing engagements are Draup-derived records of work with vendors, not contracts: use engagement counts and vendor names, not headcount.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

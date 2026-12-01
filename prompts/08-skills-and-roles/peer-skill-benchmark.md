@@ -14,9 +14,10 @@
 
 | Placeholder | Example |
 |---|---|
-| `[Companies]` | barclays.com, lloydsbankinggroup.com, natwestgroup.com |
+| `[Companies]` | fabrikambank.com, wingtipbank.com, humongousbank.com |
 | `[Skill set]` | SQL, Python, Machine Learning, Artificial Intelligence, Data Engineering |
 | `[Location]` | United Kingdom |
+| `[Context]` | Optional: "Woodgrove Bank's board wants to know if our data-skills build is keeping pace" |
 
 ## 2. Copy the detailed prompt
 
@@ -26,7 +27,7 @@ Copy it with the button in the box's top-right corner, replace the `[bracketed]`
 Act as my capability-benchmarking analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Companies: [2–3 peers by website, e.g. barclays.com, lloydsbankinggroup.com, natwestgroup.com; add your own company if Draup tracks it]
+- Companies: [2–3 peers by website, e.g. fabrikambank.com, wingtipbank.com, humongousbank.com; add your own company if Draup tracks it]
 - Skill set: [3–5 skills, e.g. SQL, Python, Machine Learning, Artificial Intelligence, Data Engineering]
 - Location: [country or city, e.g. United Kingdom; default: global]
 - Context (optional): [e.g. "Woodgrove Bank's board wants to know if our data-skills build is keeping pace"]
@@ -53,14 +54,14 @@ RULES
 - If one skill clearly drives most of a company's skill-set postings, say so: a broad skill such as SQL can mask a weak position in the rest of the set.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used.
 - Check that every role, skill, place and company I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which, retry once with the closest spelling or nearest role, then write "Not in Draup".
 - Put the window and the unit on every number (e.g. "postings, last 12 months"; "median annual base pay, INR"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators, flag staffing firms, and merge duplicate company names before ranking. Growth = this 12 months vs the previous 12, from two explicit windows.
 - Company postings carry no pay, and company headcount is not used here: shares come from postings only.
-- Keep to about 500 words including tables, with at most 2 tables up front (5 columns, 10 rows). Show the top results first, then offer to continue.
+- Keep to about 500 words including tables, with at most 2 tables up front (5 columns, 10 rows). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

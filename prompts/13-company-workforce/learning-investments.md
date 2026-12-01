@@ -14,7 +14,7 @@
 
 | Placeholder | Example |
 |---|---|
-| `[Peers]` | vodafone.com, bt.com, telekom.com |
+| `[Peers]` | contosotelecom.com, thephonecompany.com, thephonecompany.net |
 | `[Our company]` | Optional: contosotelecom.com |
 | `[Focus]` | Optional: reskilling for cloud and AI |
 | `[Context]` | Optional: choosing a learning platform next year |
@@ -27,7 +27,7 @@ Copy it with the button in the box's top-right corner, replace the `[bracketed]`
 Act as my learning-strategy analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Peers: [up to 3 company websites, e.g. vodafone.com, bt.com, telekom.com — skip if you ran the start-here prompt]
+- Peers: [up to 3 company websites, e.g. contosotelecom.com, thephonecompany.com, thephonecompany.net — skip if you ran the start-here prompt]
 - Our company (optional): [website, e.g. contosotelecom.com, to set us beside the peers]
 - Focus (optional): [e.g. reskilling for cloud and AI; default: all learning]
 - Context (optional): [e.g. "choosing a learning platform next year"]
@@ -56,14 +56,14 @@ RULES
 - Count a vendor once per company.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company to Draup's exact name before pulling data, and say which name was used.
 - Date every item (e.g. "news, Sep 2026"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Check that every company I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling, and if it is still missing write "Not in Draup".
 - Outsourcing engagements are Draup-derived records of work with vendors, not contracts: use engagement counts and vendor names, not headcount or spend.
 - Company financial and priority labels follow the company's fiscal calendar: translate fiscal quarters to calendar months.
-- Keep to about 500 words including tables. Show the top results first, then offer to continue.
+- Keep to about 500 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

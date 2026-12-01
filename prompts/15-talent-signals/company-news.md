@@ -14,7 +14,7 @@
 
 | Placeholder | Example |
 |---|---|
-| `[Company]` | infosys.com |
+| `[Company]` | wingtipservices.com |
 | `[Window]` | Optional: last 90 days |
 | `[Focus]` | Optional: engineering talent in Hyderabad |
 | `[Context]` | Optional: we are recruiting senior delivery managers from IT services firms |
@@ -27,7 +27,7 @@ Copy it with the button in the box's top-right corner, replace the `[bracketed]`
 Act as my talent-intelligence researcher. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Company: [website, e.g. infosys.com]
+- Company: [website, e.g. wingtipservices.com]
 - Window (optional): [default the last 90 days; up to 365]
 - Focus (optional): [a function, skill or city, e.g. engineering talent in Hyderabad]
 - Context (optional): [e.g. "we are recruiting senior delivery managers from IT services firms"]
@@ -55,14 +55,14 @@ RULES
 - An item based only on anonymous forum or social-media posts is "unverified": label it, keep it out of the bottom line, and show any company denial beside it.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company and place to Draup's exact name and say which was used. A missing row means Draup didn't recognise the name or has no data, not zero: retry once with Draup's closest spelling; if still missing, write "Not in Draup".
 - Put the window and the unit on every number (e.g. "job postings, Oct 2026"; "seats, as reported"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - News: state the window (90 days by default, up to 365). The company must be the actor; drop duplicates, re-dated stories and mis-tagged items. Job-cut numbers are "as reported"; if sources conflict, say so.
 - Leadership news is reported as counts by level, function and direction only. Never output individuals' names, profiles or contact details; never infer gender, ethnicity, age or other protected traits.
 - Company job postings carry no pay and are not headcount.
-- Keep to about 400 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then offer to continue.
+- Keep to about 400 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

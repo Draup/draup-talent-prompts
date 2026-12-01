@@ -16,7 +16,7 @@
 |---|---|
 | `[Industry]` | Insurance |
 | `[Market]` | United States of America |
-| `[Company]` | Optional: a peer, e.g. thehartford.com |
+| `[Company]` | Optional: a peer, e.g. fabrikaminsurance.com |
 | `[AI terms]` | Optional: Generative AI, Machine Learning, LLM, Agentic AI |
 | `[Context]` | Optional: the board asked how our AI hiring compares with peers such as The Hartford |
 
@@ -30,7 +30,7 @@ Act as my AI-workforce analyst. Use Draup for Talent for every fact.
 INPUTS (edit these)
 - Industry: [e.g. Insurance]
 - Market: [a country or metro, e.g. United States of America]
-- Company (optional): [website of a peer or your own company, e.g. thehartford.com as a peer]
+- Company (optional): [website of a peer or your own company, e.g. fabrikaminsurance.com as a peer]
 - AI terms (optional): [default: Artificial Intelligence, Generative AI, GenAI, Agentic AI, AI Agent, Machine Learning, Large Language Model, LLM, Natural Language Processing, Computer Vision, MLOps, Prompt Engineering]
 - Context (optional): [e.g. "the board wants our AI hiring vs peers"]
 
@@ -58,14 +58,14 @@ RULES
 - Show AI share to one decimal; never round under 1% to zero.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every industry, place and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check that every industry, place and company I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number (e.g. "AI-mentioning postings, last 12 months"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators, flag staffing firms, and merge duplicate company names before ranking. Separate IT-services and consulting employers from companies hiring for themselves. Growth = this 12 months vs the previous 12, from two explicit windows.
 - Company job postings carry no pay; never infer AI salaries.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

@@ -14,7 +14,7 @@
 
 | Placeholder | Example |
 |---|---|
-| `[Rival]` | astrazeneca.com |
+| `[Rival]` | lamnapharma.com |
 | `[Location]` | Optional: United States of America |
 | `[Job family]` | Optional: Software Developers |
 | `[Months]` | Optional: 24 |
@@ -28,7 +28,7 @@ Copy it with the button in the box's top-right corner, replace the `[bracketed]`
 Act as my competitive talent analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Rival: [website, e.g. astrazeneca.com]
+- Rival: [website, e.g. lamnapharma.com]
 - Location (optional): [country or metro, e.g. United States of America; default: all]
 - Job family (optional): [e.g. Software Developers; default: all]
 - Months (optional): [e.g. 24; up to 36]
@@ -58,14 +58,14 @@ RULES
 - If coverage is under 30%, keep the direction but drop size claims.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company, job family and place to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check every company, job family and place came back: a missing row means an unrecognised name or no data, not zero; say which, retry once, else write "Not in Draup".
 - Put the window and the unit on every number (e.g. "exits, job moves, Mar [year]"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Talent flow counts job moves, not people, and runs to about 3 months ago: print the window and never use months after it. Drop the company's own subsidiaries and parent before naming talent competitors. Coverage = people Draup tracks ÷ reported headcount, both unfiltered and labelled ("about full" above 100%); warn under 30%. A place filter keeps only moves with a recorded location: say what share of all exits it holds. No percentages on fewer than 30 moves.
 - News: state the window (90 days by default, up to 365). The company must be the actor; drop duplicates, re-dated stories and mis-tagged items. Job-cut numbers are "as reported"; if sources conflict, say so.
-- Keep to about 500 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then offer to continue.
+- Keep to about 500 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

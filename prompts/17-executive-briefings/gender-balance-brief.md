@@ -17,7 +17,7 @@
 | `[Our company]` | fabrikam.com |
 | `[Job titles]` | software engineer, data analyst, finance manager |
 | `[Place]` | United Kingdom |
-| `[Peers]` | Optional: unilever.com, gsk.com |
+| `[Peers]` | Optional: adatumgoods.com, fabrikamlabs.com |
 | `[Goal]` | Optional: 40% women in these roles by 2028 |
 | `[Context]` | Optional: our HR system shows 31% women in engineering |
 
@@ -32,7 +32,7 @@ INPUTS (edit these)
 - Our company: [website, e.g. fabrikam.com — skip if you ran the start-here prompt]
 - Job titles: [up to 3, as people write them on profiles, e.g. software engineer, data analyst, finance manager; the first is the headline role]
 - Place: [country or city, e.g. United Kingdom]
-- Peers (optional): [up to 2 websites, e.g. unilever.com, gsk.com — skip if you saved talent competitors]
+- Peers (optional): [up to 2 websites, e.g. adatumgoods.com, fabrikamlabs.com — skip if you saved talent competitors]
 - Goal (optional): [e.g. 40% women in these roles by 2028]
 - Context (optional): [e.g. "our HR system shows 31% women in engineering"]
 
@@ -62,14 +62,14 @@ RULES
 - Keep our HR-system figure (from Context) out of the tables; mention it once, in Gaps.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve the place and every company to Draup's exact name first and say which name was used.
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - A title, place or company missing from an answer means Draup didn't recognise it or has no data there, not zero: say which, retry once with Draup's closest spelling, else write "Not in Draup".
 - People data is aggregate only: counts by employer, title, location or experience. Never output individuals' names, profiles or contact details. Gender is inferred from profiles and has an unknown share; never infer ethnicity, nationality, age or other protected traits.
 - Gender figures are shares of Draup profiles, not of the estimated talent pool; never divide a count from one list by a count from another.
-- Keep to about 500 words including tables. Show the top results first, then offer to continue.
+- Keep to about 500 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

@@ -62,6 +62,7 @@ RULES
 - Never name or describe individual employees; team-level figures only.
 
 STANDARD RULES (leave as is)
+- If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Bracketed example still showing: use my saved context or ask me first.
 - Check the role, city and company came back in each answer. A missing row means Draup didn't recognise the name or has no data, not zero: say which, retry once with the closest spelling or nearest role, else write "Not in Draup".
 - Put the window and unit on every number; no data = "Not in Draup", never memory or outside sources. Empty or odd step: say so, try one fallback.
@@ -70,7 +71,7 @@ STANDARD RULES (leave as is)
 - Postings: last 12 months; job boards out, staffing flagged, duplicates merged.
 - Talent flow counts job moves, not people: print the window. No percentages on fewer than 30 moves.
 - Brand scores are Draup's 0–10 index from employee reviews: show the review count (under about 300 = directional; gaps under 0.5 = tie); scores only, never quote reviews.
-- Keep to about 550 words including tables; top results first, then offer to continue.
+- Keep to about 550 words including tables; top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

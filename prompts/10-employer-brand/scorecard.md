@@ -45,7 +45,7 @@ OUTPUT
 - "Scorecard": Pillar | Score (0–10) | Strongest theme | Weakest theme | Thin themes. 5 rows, sorted by score.
 - "Where to act": Box | Themes (score, weight). 4 rows; In line under Detail.
 - Place view (if asked): index, reviews, share of company reviews (over 20%: say the company figure leans on it), and up to 3 themes 0.3+ points away from company level.
-- Gaps: what Draup lacks (history, scores by job family or level, reasons) and what to check internally (engagement survey, exit interviews, offer-decline reasons).
+- Gaps: what Draup lacks (review dates, so the scores are all-time and can rest on reviews many years old; history; scores by job family or level; reasons) and what to check internally (engagement survey, exit interviews, offer-decline reasons).
 - Detail: all 18 themes: Theme | Pillar | Score | Weight | Solid or Thin.
 
 RULES
@@ -55,13 +55,13 @@ RULES
 - Index 0 or no reviews: write "Not in Draup" and stop.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "index 0–10, current, N reviews"); brand scores carry no date, so call them "current". If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Check that every company and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling, and if it is still missing write "Not in Draup".
 - Employer-brand scores are Draup's 0–10 index from employee reviews: always show the review count; under about 300 reviews or 3+ missing themes, call it directional. Use scores only; never quote or paraphrase individual reviews.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max), the rest under Detail. Keep to about 450 words including tables; top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max), the rest under Detail. Keep to about 450 words including tables; top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

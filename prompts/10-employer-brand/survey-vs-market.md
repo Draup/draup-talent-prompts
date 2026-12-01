@@ -15,7 +15,7 @@
 | Placeholder | Example |
 |---|---|
 | `[Our company]` | woodgrovebank.com |
-| `[Peers]` | travelers.com, allstate.com, thehartford.com |
+| `[Peers]` | adatuminsurance.com, humongousinsurance.com, fabrikaminsurance.com |
 | `[Survey results]` | Career growth 58% favourable (norm 66%); Pay fairness 52% (60%); Job security 61% (65%) |
 | `[Scale]` | Optional: % favourable |
 | `[Context]` | Optional: the board asks how we compare outside |
@@ -29,7 +29,7 @@ Act as my people-insights lead preparing our engagement survey readout. Use Drau
 
 INPUTS (edit these)
 - Our company: [website, e.g. woodgrovebank.com — skip if you ran the start-here prompt]
-- Peers: [2–3 websites, e.g. travelers.com, allstate.com, thehartford.com — skip if you ran the start-here prompt]
+- Peers: [2–3 websites, e.g. adatuminsurance.com, humongousinsurance.com, fabrikaminsurance.com — skip if you ran the start-here prompt]
 - Survey results: [up to 8 themes, each with our score and our benchmark, e.g. "Career growth 58% favourable (norm 66%); Pay fairness 52% (60%); Job security 61% (65%)"]
 - Scale (optional): ["% favourable" (default) or "1–5 mean"]
 - Context (optional): [e.g. "the board asks how we compare outside"]
@@ -63,12 +63,12 @@ RULES
 - If our company has under 300 reviews, call every outside view directional; if under 50, stop after step 2 and say the outside view isn't reliable (editable defaults).
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company to Draup's exact name before pulling data and say which name was used; if nothing matches, retry once with Draup's closest spelling; never silently drop one.
 - Check every company came back in each answer. A missing one means Draup didn't recognise it or has no data, not zero: say which, retry once with Draup's closest spelling, else write "Not in Draup".
 - Put the window and the unit on every number (e.g. "index 0–10, current, N reviews"); brand scores carry no date, so call them "current". No data = "Not in Draup"; never fill gaps from memory or outside sources; if a step comes back empty or odd, say so and try one fallback.
 - Employer-brand scores are Draup's 0–10 index from employee reviews: always show the review count; under about 300 reviews or 3+ missing themes, call it directional. Scores within 0.3 are a tie. Use scores only; never quote or paraphrase reviews.
-- Keep to about 500 words including tables. Show the top results first, then offer to continue.
+- Keep to about 500 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

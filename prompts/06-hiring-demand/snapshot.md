@@ -33,9 +33,9 @@ INPUTS (edit these)
 STEPS
 1. Resolve [Role] and [Market] to Draup's exact names (a metro such as "Bengaluru Area, India", or a full country name); say which you used. If the role is only suggested, confirm postings come back.
 2. Volume and momentum: pull monthly postings for the 24 most recent complete months and re-sort them by date. Sum the last 12 and the 12 before for growth; compare the latest 3 months with the same 3 a year earlier.
-3. Who is hiring: pull employers for the last 12 months with job portals excluded, twice: the top 10 whose main industry in Draup is IT Services, Professional Services or Product Engineering Services, and the top 15 excluding those industries. Merge legal-entity and named-site variants of one company. Check untagged employers by name (often staffing or consulting firms); flag wrong-looking industry tags.
+3. Who is hiring: pull employers for the last 12 months with job portals excluded, twice: the top 25 whose main industry in Draup is IT Services, Professional Services or Product Engineering Services (recruitment agencies carry the Professional Services tag and can fill the first 10), and the top 15 excluding those industries. Merge legal-entity and named-site variants of one company. Check untagged employers by name (often staffing or consulting firms); flag wrong-looking industry tags.
 4. Skills: pull the top 12 skills and the industry breakdown for the same filters. Sum every industry row, unassigned included, for the total; show each skill as a share of it.
-5. Experience (last 12 months, also for step 6): pull the minimum-experience distribution. Report Draup's median and the shares at 0–2, 3–5, 6–9 and 10+ years; ignore values above 20 years as parsing noise.
+5. Experience (last 12 months, also for step 6): pull the minimum-experience distribution. Report Draup's median and the shares at 0–2, 3–5, 6–9 and 10+ years as shares of postings that state experience, and say what share of all postings that is; ignore values above 20 years as parsing noise.
 6. Work mix: pull the work-type and location-type splits. Give work-type shares of postings stating a type, plus the share stating none; report only the explicitly remote share.
 
 OUTPUT
@@ -54,14 +54,14 @@ RULES
 - Use step 2 for volume and growth and step 4's total for shares; counts are postings, not hires.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check that every role, skill and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number (e.g. "postings, last 12 months"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators, flag staffing firms, and merge duplicate company names before ranking. Separate IT-services and consulting employers from companies hiring for themselves. Growth = this 12 months vs the previous 12, from two explicit windows.
 - Treat remote and hybrid shares as "at least X% explicitly remote"; don't report education requirements from postings.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

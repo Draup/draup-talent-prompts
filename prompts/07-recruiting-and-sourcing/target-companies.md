@@ -39,7 +39,7 @@ STEPS
 2. Pull the current employers of people in Draup's talent-pool profiles who hold [Role] in [City], with the experience band if given. Work with the top 30: merge variants and duplicate entries for one company; drop "self-employed", "confidential", freelance and junk rows and excluded companies.
 3. Classify each of the top 15: in-house (hires for itself), IT services or consulting, or staffing/RPO. Check Draup's company profile for up to 5 you can't place; write "unclear" rather than guess. Flag likely mix-ups with a similarly named company (e.g. a small firm based abroad with many local profiles) and leave them out of the ranking.
 4. Pull the companies posting [Role] in [City] in the last 12 months (top 25, job boards excluded; drop staffing firms and aggregators that slip through). Mark each of the top 15 employers "hiring now" with its posting count, or "not in top 25 posters".
-5. Build a "Start here" list of 5: in-house employers with 30+ matching profiles (editable default; fewer than 5? take the largest in-house employers and say so), largest first, with "not hiring now" ahead of "hiring now" at similar size (editable default: they compete with you for the same people). Group parent and subsidiary brands of one group.
+5. Build a "Start here" list of 5: in-house employers with 30+ matching profiles (editable default; fewer than 5? take the largest in-house employers and say so), largest first, with "not hiring now" ahead of "hiring now" when their profile counts are within 20% of each other (editable default: they compete with you for the same people). Group parent and subsidiary brands of one group.
 
 OUTPUT
 - Bottom line: 2 sentences: where [Role] talent in [City] is concentrated, and the best place to start.
@@ -55,11 +55,11 @@ RULES
 - If IT-services and consulting firms fill most of the top 10, say so in the bottom line and still name the largest in-house employers.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "postings, last 12 months"; "matching profiles, current"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 - Check that every role, place and company I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
 - People data is aggregate only: counts by employer, school, title, location or experience. Never output individuals' names, profiles or contact details. Never divide a count from one list by a count from another. Never infer ethnicity, nationality, age or other protected traits.
 - Employer counts are Draup profiles, not the estimated talent pool; never mix them with talent size.

@@ -15,7 +15,7 @@
 | Placeholder | Example |
 |---|---|
 | `[My company]` | northwindhealth.com |
-| `[Target employers]` | deloitte.com, accenture.com |
+| `[Target employers]` | northwindservices.com, contososervices.com |
 | `[Role]` | Data Engineer |
 | `[City]` | Hyderabad |
 | `[My pay range]` | Optional: INR 2,200,000–2,800,000 annual base |
@@ -31,7 +31,7 @@ Act as my recruitment marketing partner. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
 - My company: [website, e.g. northwindhealth.com — skip if you ran the start-here prompt]
-- Target employers: [2–3 websites you recruit from, e.g. deloitte.com, accenture.com]
+- Target employers: [2–3 websites you recruit from, e.g. northwindservices.com, contososervices.com]
 - Role: [the job you are filling, e.g. Data Engineer]
 - City: [metro area, e.g. Hyderabad]
 - My pay range (optional): [annual base, local currency, e.g. INR 2,200,000–2,800,000]
@@ -60,11 +60,11 @@ RULES
 - If my pay range sits below the market median, don't lead with pay.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "employer-brand score, 0–10, with review count"; "median annual base pay, INR"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 500 words including tables. Show the top results first, then offer to continue.
+- Keep to about 500 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 - Check that every company, role and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
 - Employer-brand scores are Draup's 0–10 index from employee reviews: always show the review count; under about 300 reviews or with missing sub-scores, call it directional. Use scores only; never quote or paraphrase individual reviews or the job titles in them.
 - Pay is annual base pay in local currency: show the currency, the USD equivalent using Draup's own exchange rate, the 10th–90th percentile range and Draup's confidence level. Base pay only: not bonus, equity or total compensation.

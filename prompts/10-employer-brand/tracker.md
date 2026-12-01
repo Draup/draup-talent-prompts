@@ -15,7 +15,7 @@
 | Placeholder | Example |
 |---|---|
 | `[Our company]` | fabrikam.com · agency: your client's website |
-| `[Peers]` | siemens.com, bosch.com, abb.com (up to 5; the first pass runs 3) |
+| `[Peers]` | cohoindustrial.com, fabrikammotors.com, adventure-works.com (up to 5; the first pass runs 3) |
 | `[Last snapshot]` | Optional: paste the table this prompt gave you last quarter |
 | `[Context]` | Optional: for the Q1 people report |
 
@@ -28,7 +28,7 @@ Act as my employer-brand reporting analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
 - Our company: [website, e.g. fabrikam.com; agency: the client employer — skip if you ran the start-here prompt]
-- Peers: [up to 5 websites, e.g. siemens.com, bosch.com, abb.com; the first pass runs 3 — skip if you ran the start-here prompt]
+- Peers: [up to 5 websites, e.g. cohoindustrial.com, fabrikammotors.com, adventure-works.com; the first pass runs 3 — skip if you ran the start-here prompt]
 - Last snapshot (optional): [paste the tracker table this prompt gave you last time]
 - Context (optional): [e.g. "for the Q1 people report"]
 
@@ -54,13 +54,13 @@ RULES
 - Say "improved" or "declined" only for an Up or Down label; smaller moves are "no meaningful change".
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "index 0–10, current, N reviews"); brand scores carry no date, so call them "current" and date the snapshot today. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Check that every company I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling, and if it is still missing write "Not in Draup".
 - Employer-brand scores are Draup's 0–10 index from employee reviews: always show the review count; under about 300 reviews or 3+ missing themes, call it directional. Use scores only; never quote or paraphrase individual reviews.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max), the rest under Detail. Keep to about 400 words including tables; top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max), the rest under Detail. Keep to about 400 words including tables; top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

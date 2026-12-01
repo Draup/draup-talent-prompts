@@ -9,7 +9,7 @@ Role definitions, rising and fading skills, job architecture, reskilling paths a
 - **Use it when:** You are creating or refreshing a role in your job architecture, briefing a hiring manager, or checking what a title really means in a new market. Use "Draft a job description from postings" when you need a ready-to-edit job ad, "Rising and fading skills for a role" when the question is how the skill mix is changing, and "Same role, two markets" to compare two countries.
 - **Best for:** L&D & Skills, HR Business Partner, Talent Acquisition Leader
 - **Time:** 2–4 min
-- **Inputs:** Role (e.g. Product Owner); Location (e.g. Toronto); Our title or definition (optional) (e.g. Digital Product Owner, band 7, plus a pasted summary)
+- **Inputs:** Role (e.g. Product Owner); Location (e.g. Toronto); Our title or definition (optional) (e.g. Digital Product Owner, band 7, plus a pasted summary); Context (optional) (e.g. "new role for our Toronto digital hub")
 
 ### Detailed prompt
 
@@ -47,14 +47,14 @@ RULES
 - If the role was matched to a near name, say so in the Bottom line.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used.
 - Check that every role, skill, place and company I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which, retry once with the closest spelling or nearest role, then write "Not in Draup".
 - Put the window and the unit on every number (e.g. "postings, last 12 months"; "median annual base pay, INR"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Take a role's skills from job postings (counted) or Draup's skill list for the role (ordered); never from the role description's skill list. Show the automation label as a label, never as a ranking number.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators and flag staffing firms.
-- Keep to about 550 words including tables, with at most 2 tables up front (5 columns, 10 rows). Show the top results first, then offer to continue.
+- Keep to about 550 words including tables, with at most 2 tables up front (5 columns, 10 rows). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -83,7 +83,7 @@ Profile the [Role] role in [Location] from Draup: definition, responsibilities, 
 - **Use it when:** You are writing one global job description or competency profile with local variants, moving work between countries, or opening a second hub. Use "Compare our role with rivals' postings" to compare against named companies, "Draft a job description from postings" to write one market's ad, and "Two cities head to head" to compare whole cities for a site decision.
 - **Best for:** L&D & Skills, HR Business Partner, Talent Acquisition Leader
 - **Time:** 2–4 min
-- **Inputs:** Role (e.g. Cyber Security Analyst); Market A (e.g. United Kingdom); Market B (e.g. India)
+- **Inputs:** Role (e.g. Cyber Security Analyst); Market A (e.g. United Kingdom); Market B (e.g. India); Context (optional) (e.g. "Northwind Health is moving security monitoring to a second hub")
 
 ### Detailed prompt
 
@@ -119,14 +119,14 @@ RULES
 - If one market's top skills look generic or thin next to the other's, say the extraction may differ and treat gaps as directional.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used.
 - Check that every role, skill, place and company I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which, retry once with the closest spelling or nearest role, then write "Not in Draup".
 - Put the window and the unit on every number (e.g. "postings, last 12 months"; "share of postings, %"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Take a role's skills from job postings (counted) or Draup's skill list for the role (ordered); never from the role description's skill list.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators and flag staffing firms.
-- Keep to about 550 words including tables, with at most 2 tables up front (5 columns, 10 rows). Show the top results first, then offer to continue.
+- Keep to about 550 words including tables, with at most 2 tables up front (5 columns, 10 rows). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -155,7 +155,7 @@ Compare [Role] job postings in [Market A] and [Market B] (last 12 months): skill
 - **Use it when:** You are refreshing a learning curriculum, a skills framework or an interview scorecard and need evidence of what is changing. Use "Define a role from market data" for a one-off snapshot of the role, "Learning priorities for a job family" to plan across several roles, and "AI skills in non-tech job postings" when the question is about AI across many functions.
 - **Best for:** L&D & Skills, HR Business Partner, Talent Acquisition Leader
 - **Time:** 2–4 min
-- **Inputs:** Role (e.g. Data Analyst); Location (e.g. United Kingdom); Window end (optional) (e.g. end of last month)
+- **Inputs:** Role (e.g. Data Analyst); Location (e.g. United Kingdom); Window end (optional) (e.g. end of last month); Context (optional) (e.g. "refreshing our analyst academy curriculum for next year")
 
 ### Detailed prompt
 
@@ -194,14 +194,14 @@ RULES
 - A fading broad label (e.g. "Data Analysis") often means postings now name specific tools: say so before suggesting content cuts.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used.
 - Check that every role, skill, place and company I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which, retry once with the closest spelling or nearest role, then write "Not in Draup".
 - Put the window and the unit on every number (e.g. "postings, last 12 months"; "median annual base pay, INR"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Take a role's skills from job postings (counted) or Draup's skill list for the role (ordered); never from the role description's skill list. Show the automation label as a label, never as a ranking number.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators and flag staffing firms. Growth = this 12 months vs the previous 12, from two explicit windows.
-- Keep to about 500 words including tables, with at most 2 tables up front (5 columns, 10 rows). Show the top results first, then offer to continue.
+- Keep to about 500 words including tables, with at most 2 tables up front (5 columns, 10 rows). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -230,7 +230,7 @@ For [Role] in [Location], compare the top 50 skills in job postings, last 12 mon
 - **Use it when:** You are benchmarking your job architecture against a peer, preparing a skills-based org redesign, or tracking a competitor's capability build-out. Use "Compare our role with rivals' postings" to compare one role across several companies, and "Define a role from market data" for the market-wide view of a single role.
 - **Best for:** L&D & Skills, HR Business Partner, Workforce Planner & People Analytics
 - **Time:** 4–6 min
-- **Inputs:** Company (e.g. unilever.com); Functions (optional) (e.g. Sales & Marketing, ER&D)
+- **Inputs:** Company (e.g. adatumgoods.com); Functions (optional) (e.g. Sales & Marketing, ER&D); Context (optional) (e.g. "we're redesigning Fabrikam Manufacturing's R&D job families")
 
 ### Detailed prompt
 
@@ -238,7 +238,7 @@ For [Role] in [Location], compare the top 50 skills in job postings, last 12 mon
 Act as my organisation-design analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Company: [website, e.g. unilever.com]
+- Company: [website, e.g. adatumgoods.com]
 - Functions (optional): [up to 3, e.g. Sales & Marketing, ER&D (engineering and R&D); default: the company's top 3 by postings]
 - Context (optional): [e.g. "we're redesigning Fabrikam Manufacturing's R&D job families"]
 
@@ -265,14 +265,14 @@ RULES
 - Function shares use the sum across all functions returned; say if some postings carry no function.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used.
 - Check that every role, skill, place and company I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which, retry once with the closest spelling or nearest role, then write "Not in Draup".
 - Put the window and the unit on every number (e.g. "postings, last 12 months"; "median annual base pay, INR"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Company job postings show hiring activity, not headcount, and carry no pay: never present posting counts as team size or headcount.
 - Take a role's skills from job postings (counted) or Draup's skill list for the role (ordered); never from the role description's skill list. Show the automation label as a label, never as a ranking number.
-- Keep to about 600 words including tables, with at most 2 tables up front (5 columns, 10 rows). Show the top results first, then offer to continue.
+- Keep to about 600 words including tables, with at most 2 tables up front (5 columns, 10 rows). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -301,7 +301,7 @@ Map [Company]'s job architecture from its last 12 months of postings: postings b
 - **Use it when:** You maintain a job catalogue or job architecture and want early warning of roles your industry is starting to hire for. Use "Map a company's roles and skills" to see one named company's role structure, and "Rising and fading skills for a role" when the question is how one existing role's skills are changing.
 - **Best for:** L&D & Skills, HR Business Partner, Talent Acquisition Leader
 - **Time:** 4–6 min
-- **Inputs:** Industry (e.g. Insurance); Location (e.g. United Kingdom); Function (optional) (e.g. IT)
+- **Inputs:** Industry (e.g. Insurance); Location (e.g. United Kingdom); Function (optional) (e.g. IT); Context (optional) (e.g. "Contoso Retail is refreshing its job catalogue for next year")
 
 ### Detailed prompt
 
@@ -340,13 +340,13 @@ RULES
 - A title missing from one window's top 150 is "below top 150", never zero. List titles with 100+ Previous postings now below the Recent top 150 as "dropped out", apart from Fading. If nothing is New, say so.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used.
 - Check that every role, skill, place and company I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which, retry once with the closest spelling or nearest role, then write "Not in Draup".
 - Put the window and the unit on every number (e.g. "postings, last 12 months"; "median annual base pay, INR"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators, flag staffing firms, and merge duplicate company names before ranking. Growth = this 12 months vs the previous 12, from two explicit windows.
-- Keep to about 500 words including tables, with at most 2 tables up front (5 columns, 10 rows). Show the top results first, then offer to continue.
+- Keep to about 500 words including tables, with at most 2 tables up front (5 columns, 10 rows). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -375,7 +375,7 @@ For [Industry] in [Location] (optionally one [Function]), compare job titles in 
 - **Use it when:** Before you rewrite a role profile or job ad, when offers keep going to a rival, or when a hiring manager insists on a skill nobody else asks for. Use "Map a company's roles and skills" for one company's whole job architecture, "Audit our job description against the market" to redline a full job description without named rivals, and "Draft a job description from postings" to write the new ad.
 - **Best for:** Talent Acquisition Leader, HR Business Partner, L&D & Skills
 - **Time:** 2–4 min
-- **Inputs:** Role (e.g. Brand Manager); Our spec (e.g. brand strategy, consumer insight, P&L ownership, media planning, agency management); Rivals (e.g. pg.com, loreal.com, unilever.com); Location (optional) (e.g. global)
+- **Inputs:** Role (e.g. Brand Manager); Our spec (e.g. brand strategy, consumer insight, P&L ownership, media planning, agency management); Rivals (e.g. contosobeauty.com, vanarsdelhome.com, adatumgoods.com); Location (optional) (e.g. global); Context (optional) (e.g. "our offers keep losing to consumer-goods majors")
 
 ### Detailed prompt
 
@@ -385,7 +385,7 @@ Act as my talent-intelligence analyst. Use Draup for Talent for every fact.
 INPUTS (edit these)
 - Role: [e.g. Brand Manager]
 - Our spec: [paste your skills list or job ad, e.g. brand strategy, consumer insight, P&L ownership, media planning, agency management]
-- Rivals: [2–3 company websites, e.g. pg.com, loreal.com, unilever.com — skip if you ran the start-here prompt and saved talent competitors]
+- Rivals: [2–3 company websites, e.g. contosobeauty.com, vanarsdelhome.com, adatumgoods.com — skip if you ran the start-here prompt and saved talent competitors]
 - Location (optional): [country or city; default: global]
 - Context (optional): [e.g. "our offers keep losing to consumer-goods majors"]
 
@@ -412,14 +412,14 @@ RULES
 - A rival's own products in its postings are Distinctive, never Add.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used.
 - Check that every role, skill, place and company I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which, retry once with the closest spelling or nearest role, then write "Not in Draup".
 - Put the window and the unit on every number (e.g. "postings, last 12 months"; "median annual base pay, INR"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Take a role's skills from job postings (counted) or Draup's skill list for the role (ordered); never from the role description's skill list.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators, flag staffing firms, and merge duplicate company names before ranking.
-- Keep to about 500 words including tables, with at most 2 tables up front (5 columns, 10 rows). Show the top results first, then offer to continue.
+- Keep to about 500 words including tables, with at most 2 tables up front (5 columns, 10 rows). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -448,7 +448,7 @@ Compare our [Role] spec ([Our spec]) with the skills in [Rivals]' postings and t
 - **Use it when:** You are making the case for a capability programme (data, AI, cloud, cyber) and need a peer benchmark, or a leader asks "are our peers hiring for this more than we are?". Use "Compare our role with rivals' postings" to compare one role's skills across companies, and "AI skills in non-tech job postings" to see AI terms across departments rather than companies.
 - **Best for:** L&D & Skills, CHRO & HR Leadership, Workforce Planner & People Analytics, HR Business Partner
 - **Time:** 4–6 min
-- **Inputs:** Companies (e.g. barclays.com, lloydsbankinggroup.com, natwestgroup.com); Skill set (e.g. SQL, Python, Machine Learning, Artificial Intelligence, Data Engineering); Location (e.g. United Kingdom)
+- **Inputs:** Companies (e.g. fabrikambank.com, wingtipbank.com, humongousbank.com); Skill set (e.g. SQL, Python, Machine Learning, Artificial Intelligence, Data Engineering); Location (e.g. United Kingdom); Context (optional) (e.g. "Woodgrove Bank's board wants to know if our data-skills build is keeping pace")
 
 ### Detailed prompt
 
@@ -456,7 +456,7 @@ Compare our [Role] spec ([Our spec]) with the skills in [Rivals]' postings and t
 Act as my capability-benchmarking analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Companies: [2–3 peers by website, e.g. barclays.com, lloydsbankinggroup.com, natwestgroup.com; add your own company if Draup tracks it]
+- Companies: [2–3 peers by website, e.g. fabrikambank.com, wingtipbank.com, humongousbank.com; add your own company if Draup tracks it]
 - Skill set: [3–5 skills, e.g. SQL, Python, Machine Learning, Artificial Intelligence, Data Engineering]
 - Location: [country or city, e.g. United Kingdom; default: global]
 - Context (optional): [e.g. "Woodgrove Bank's board wants to know if our data-skills build is keeping pace"]
@@ -483,14 +483,14 @@ RULES
 - If one skill clearly drives most of a company's skill-set postings, say so: a broad skill such as SQL can mask a weak position in the rest of the set.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used.
 - Check that every role, skill, place and company I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which, retry once with the closest spelling or nearest role, then write "Not in Draup".
 - Put the window and the unit on every number (e.g. "postings, last 12 months"; "median annual base pay, INR"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators, flag staffing firms, and merge duplicate company names before ranking. Growth = this 12 months vs the previous 12, from two explicit windows.
 - Company postings carry no pay, and company headcount is not used here: shares come from postings only.
-- Keep to about 500 words including tables, with at most 2 tables up front (5 columns, 10 rows). Show the top results first, then offer to continue.
+- Keep to about 500 words including tables, with at most 2 tables up front (5 columns, 10 rows). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -519,7 +519,7 @@ For [Companies] in [Location], show the share of each company's job postings ask
 - **Use it when:** You are planning an internal mobility or redeployment programme (e.g. moving network engineers into cloud roles) or testing whether reskilling beats hiring. Use "Which of our roles reskill best" when several current roles could feed one target, "Career ladder for a job family" for moves up within one family, "Which roles need this skill" when you start from a skill rather than a role, and "Behavioural skills for a role move" for the non-technical side of the same move.
 - **Best for:** L&D & Skills, HR Business Partner, Workforce Planner & People Analytics
 - **Time:** 4–6 min
-- **Inputs:** From role (e.g. Network Engineer); To role (e.g. Cloud Engineer); Location (e.g. India); People in scope (optional) (e.g. 60 network engineers in Pune and Chennai)
+- **Inputs:** From role (e.g. Network Engineer); To role (e.g. Cloud Engineer); Location (e.g. India); People in scope (optional) (e.g. 60 network engineers in Pune and Chennai); Context (optional) (e.g. "data-centre work moves to the cloud over two years")
 
 ### Detailed prompt
 
@@ -557,7 +557,7 @@ RULES
 - Under 100 postings for either role in the location, use the country and say so (editable default).
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used.
 - Check that both roles and the place came back in each answer; a missing row means Draup didn't recognise the name or has no data there, not zero: retry once with the closest spelling or nearest role, then write "Not in Draup".
 - Put the window and the unit on every number (e.g. "postings, last 12 months"; "median annual base pay, INR"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
@@ -566,7 +566,7 @@ STANDARD RULES (leave as is)
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators and flag staffing firms.
 - Pay is annual base pay in local currency: show the currency, the USD equivalent using Draup's own exchange rate, the 10th–90th percentile range and Draup's confidence level. Base pay only: not bonus, equity or total compensation.
 - Talent size is Draup's modelled estimate: show the 95% range and projected supply growth (yearly average over the next 3 years).
-- Keep to about 600 words including tables, with at most 2 tables up front (5 columns, 10 rows). Show the top results first, then offer to continue.
+- Keep to about 600 words including tables, with at most 2 tables up front (5 columns, 10 rows). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -596,7 +596,7 @@ Reskilling path from [From role] to [To role] in [Location]: shared skills, gap 
 - **Use it when:** You have one role to fill from inside (e.g. business analysts or data analysts) and several teams that could supply people. Use "Reskilling path between two roles" once you have picked the feeder and need the full skill bridge, pay and pool sizes, "Rank our people for a reskilling cohort" to pick individuals once the team is chosen, and "Destination roles for an exposed role" when you start from one role that is going away and need somewhere to move its people.
 - **Best for:** L&D & Skills, HR Business Partner, Workforce Planner & People Analytics
 - **Time:** 4–6 min
-- **Inputs:** Target role (e.g. Business Analyst); Current roles (e.g. Claims Assessor, Business Operations Analyst, Reconciliation Specialist); Location (e.g. United Kingdom); People per current role (optional) (e.g. Claims Assessor 80, Business Operations Analyst 25, Reconciliation Specialist 40)
+- **Inputs:** Target role (e.g. Business Analyst); Current roles (e.g. Claims Assessor, Business Operations Analyst, Reconciliation Specialist); Location (e.g. United Kingdom); People per current role (optional) (e.g. Claims Assessor 80, Business Operations Analyst 25, Reconciliation Specialist 40); Context (optional) (e.g. "staffing Northwind Health's new process team from operations")
 
 ### Detailed prompt
 
@@ -634,14 +634,14 @@ RULES
 - Only identical Draup skill names count as Shared; near-synonyms (e.g. "Data Analysis" and "Data Analytics") are Adjacent.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used.
 - Check that every role, skill, place and company I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which, retry once with the closest spelling or nearest role, then write "Not in Draup".
 - Put the window and the unit on every number (e.g. "postings, last 12 months"; "median annual base pay, INR"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Take a role's skills from job postings (counted) or Draup's skill list for the role (ordered); never from the role description's skill list.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators and flag staffing firms.
-- Keep to about 550 words including tables, with at most 2 tables up front (5 columns, 10 rows). Show the top results first, then offer to continue.
+- Keep to about 550 words including tables, with at most 2 tables up front (5 columns, 10 rows). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -707,7 +707,7 @@ RULES
 - Check your Draup licence before publishing Draup data externally.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used.
 - Check that every role, skill, place and company I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which, retry once with the closest spelling or nearest role, then write "Not in Draup".
 - Put the window and the unit on every number (e.g. "postings, last 12 months"; "median annual base pay, INR"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
@@ -715,7 +715,7 @@ STANDARD RULES (leave as is)
 - Take a role's skills from job postings (counted) or Draup's skill list for the role (ordered); never from the role description's skill list.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators and flag staffing firms.
 - Soft-skill lists are raw extractions: drop items that aren't real soft skills (e.g. language wording). Don't report education requirements from postings.
-- Keep to about 700 words including tables, with at most 2 tables up front (5 columns, 10 rows). Show the top results first, then offer to continue.
+- Keep to about 700 words including tables, with at most 2 tables up front (5 columns, 10 rows). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -782,14 +782,14 @@ RULES
 - Question does not mean cut: ask the hiring manager what the item buys first.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used.
 - Check that every role, skill, place and company I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which, retry once with the closest spelling or nearest role, then write "Not in Draup".
 - Put the window and the unit on every number (e.g. "postings, last 12 months"; "share of postings, %"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Take a role's skills from job postings (counted) or Draup's skill list for the role (ordered); never from the role description's skill list.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators and flag staffing firms.
-- Keep to about 600 words including tables, with at most 2 tables up front (5 columns, 10 rows). Show the top results first, then offer to continue.
+- Keep to about 600 words including tables, with at most 2 tables up front (5 columns, 10 rows). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -819,7 +819,7 @@ Audit our [Role] job description for [Location] against Draup job postings from 
 - **Use it when:** You are setting an annual learning or certification budget, designing a certification incentive, or deciding whether to sponsor a certification or hire for it. Use "Most requested certifications for a role" when you only need the demand ranking, "Rising and fading skills for a role" for skills rather than credentials, "Reskilling path between two roles" when people are changing roles, and "Learning priorities for a job family" for a whole learning plan.
 - **Best for:** L&D & Skills, HR Business Partner, Talent Acquisition Leader
 - **Time:** 4–6 min
-- **Inputs:** Team roles (e.g. Project Manager, Scrum Master); Location (e.g. United Arab Emirates); Budget or headcount (optional) (e.g. 40 people, about USD 60,000)
+- **Inputs:** Team roles (e.g. Project Manager, Scrum Master); Location (e.g. United Arab Emirates); Budget or headcount (optional) (e.g. 40 people, about USD 60,000); Context (optional) (e.g. "we're moving our project office to agile delivery")
 
 ### Detailed prompt
 
@@ -853,7 +853,7 @@ RULES
 - Call profile lists "current profiles" (no time window).
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used.
 - Check that every role, skill, place and company I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which, retry once with the closest spelling or nearest role, then write "Not in Draup".
 - Put the window and the unit on every number (e.g. "postings, last 12 months"; "median annual base pay, INR"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
@@ -861,7 +861,7 @@ STANDARD RULES (leave as is)
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators and flag staffing firms.
 - Certification lists are raw text: merge spelling variants and drop junk before ranking.
 - People data is aggregate only: counts by employer, school, title, location or experience. Never output individuals' names, profiles or contact details. Never infer ethnicity, nationality, age or other protected traits. Keep the top 10–15 rows and merge spelling variants; never divide a count from one list by a count from another.
-- Keep to about 600 words including tables, with at most 2 tables up front (5 columns, 10 rows). Show the top results first, then offer to continue.
+- Keep to about 600 words including tables, with at most 2 tables up front (5 columns, 10 rows). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -890,7 +890,7 @@ For [Team roles] in [Location], rank certifications by demand in job postings (l
 - **Use it when:** You are preparing an AI and automation workforce briefing, prioritising reskilling budgets, or sanity-checking an outside automation estimate. Use "Destination roles for an exposed role" to find where a flagged role's people could move, "Reskilling path between two roles" once you know the destination, and "AI skills in non-tech job postings" to see AI showing up inside roles rather than replacing them.
 - **Best for:** L&D & Skills, Workforce Planner & People Analytics, HR Business Partner, CHRO & HR Leadership
 - **Time:** 4–6 min
-- **Inputs:** Roles (e.g. Customer Service Agent, Accountant, Data Entry Operator, Financial Analyst); Location (e.g. Philippines); Headcount per role (optional) (e.g. Customer Service Agent 420, Accountant 85, Data Entry Operator 60)
+- **Inputs:** Roles (e.g. Customer Service Agent, Accountant, Data Entry Operator, Financial Analyst); Location (e.g. Philippines); Headcount per role (optional) (e.g. Customer Service Agent 420, Accountant 85, Data Entry Operator 60); Context (optional) (e.g. "the board wants an automation view of our Manila shared-services centre")
 
 ### Detailed prompt
 
@@ -927,14 +927,14 @@ RULES
 - If a role has under 100 postings in either window, mark its trend "low volume" and don't flag on it (editable default).
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used.
 - Check that every role, skill, place and company I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which, retry once with the closest spelling or nearest role, then write "Not in Draup".
 - Put the window and the unit on every number (e.g. "postings, last 12 months"; "median annual base pay, INR"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Show the automation label as a label, never as a ranking number.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators and flag staffing firms. Growth = this 12 months vs the previous 12, from two explicit windows.
-- Keep to about 550 words including tables, with at most 2 tables up front (5 columns, 10 rows). Show the top results first, then offer to continue.
+- Keep to about 550 words including tables, with at most 2 tables up front (5 columns, 10 rows). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -963,7 +963,7 @@ Group [Roles] by Draup's automation label (labels only, no scores) and add each 
 - **Use it when:** A role is shrinking or flagged as exposed (e.g. tellers, data entry, claims processing) and you need realistic places to move its people. Use "Automation exposure for a role mix" first to find which roles are exposed, "Which of our roles reskill best" when you start from one target role and several sources, and "Reskilling path between two roles" for the full plan once a destination is chosen.
 - **Best for:** L&D & Skills, HR Business Partner, Workforce Planner & People Analytics
 - **Time:** 4–6 min
-- **Inputs:** Exposed role (e.g. Bank Teller); Location (e.g. India); Candidate destinations (optional) (e.g. Banking Relationship Manager, Retail Banking Specialist); People in scope (optional) (e.g. 300 tellers across 40 branches)
+- **Inputs:** Exposed role (e.g. Bank Teller); Location (e.g. India); Candidate destinations (optional) (e.g. Banking Relationship Manager, Retail Banking Specialist); People in scope (optional) (e.g. 300 tellers across 40 branches); Context (optional) (e.g. "branch transactions are moving to self-service")
 
 ### Detailed prompt
 
@@ -1001,14 +1001,14 @@ RULES
 - If a role's most-named skill appears in fewer than 30 postings, mark it "thin evidence" and don't rank it above a candidate with real evidence (editable default).
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used.
 - Check that every role, skill, place and company I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which, retry once with the closest spelling or nearest role, then write "Not in Draup".
 - Put the window and the unit on every number (e.g. "postings, last 12 months"; "median annual base pay, INR"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Take a role's skills from job postings (counted) or Draup's skill list for the role (ordered); never from the role description's skill list.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators and flag staffing firms.
-- Keep to about 500 words including tables, with at most 2 tables up front (5 columns, 10 rows). Show the top results first, then offer to continue.
+- Keep to about 500 words including tables, with at most 2 tables up front (5 columns, 10 rows). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1037,7 +1037,7 @@ For [Exposed role] in [Location], find up to 3 destination roles with a less exp
 - **Use it when:** You are building an AI-literacy programme, updating competency frameworks for non-technical roles, or briefing leaders on how AI expectations are reaching their teams. Use "AI skills to add to each role" for AI skills in two named roles, "Rising and fading skills for a role" for the full skill shift in one role, and "Automation exposure for a role mix" for which roles are most exposed.
 - **Best for:** L&D & Skills, HR Business Partner, CHRO & HR Leadership, Talent Acquisition Leader
 - **Time:** 4–6 min
-- **Inputs:** Location (e.g. United Kingdom); Function to drill into (e.g. Human Resources); Industry or company (optional) (e.g. Banking & Financial Services); AI terms (optional) (e.g. Generative AI, GenAI, Artificial Intelligence, Machine Learning, LLM, Copilot, ChatGPT)
+- **Inputs:** Location (e.g. United Kingdom); Function to drill into (e.g. Human Resources); Industry or company (optional) (e.g. Banking & Financial Services); AI terms (optional) (e.g. Generative AI, GenAI, Artificial Intelligence, Machine Learning, LLM, Copilot, ChatGPT); Context (optional) (e.g. "designing an AI-literacy programme for Northwind Health's corporate functions")
 
 ### Detailed prompt
 
@@ -1074,14 +1074,14 @@ RULES
 - A function missing from one window's top 20 is "not in top 20" for that window, never zero.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used.
 - Check that every role, skill, place and company I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which, retry once with the closest spelling or nearest role, then write "Not in Draup".
 - Put the window and the unit on every number (e.g. "postings, last 12 months"; "median annual base pay, INR"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Take skills from job postings (counted), never from a role description's skill list.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators and flag staffing firms. Growth = this 12 months vs the previous 12, from two explicit windows.
-- Keep to about 500 words including tables, with at most 2 tables up front (5 columns, 10 rows). Show the top results first, then offer to continue.
+- Keep to about 500 words including tables, with at most 2 tables up front (5 columns, 10 rows). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1110,7 +1110,7 @@ In [Location], show the share of job postings mentioning AI terms by business fu
 - **Use it when:** You are deciding who should take a new skills programme (e.g. SAP S/4HANA or Power BI), building a learning pathway, or scoping a skills-based hiring pool. Use "Reskilling path between two roles" when you start from a role, and "Rising and fading skills for a role" to see whether a skill is growing within one role.
 - **Best for:** L&D & Skills, Talent Acquisition Leader, Recruiter & Sourcer
 - **Time:** 2–4 min
-- **Inputs:** Skill (e.g. SAP S/4HANA); Location (e.g. Germany); Industry (optional) (e.g. Industrial)
+- **Inputs:** Skill (e.g. SAP S/4HANA); Location (e.g. Germany); Industry (optional) (e.g. Industrial); Context (optional) (e.g. "Fabrikam Manufacturing moves to S/4HANA next year: who needs training first?")
 
 ### Detailed prompt
 
@@ -1145,13 +1145,13 @@ RULES
 - Under 100 total postings, widen to the country or global and say so (editable default).
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used.
 - Check that every role, skill, place and company I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which, retry once with the closest spelling or nearest role, then write "Not in Draup".
 - Put the window and the unit on every number (e.g. "postings, last 12 months"; "median annual base pay, INR"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators, flag staffing firms, and merge duplicate company names before ranking. Separate IT-services and consulting employers from companies hiring for themselves. Growth = this 12 months vs the previous 12, from two explicit windows.
-- Keep to about 500 words including tables, with at most 2 tables up front (5 columns, 10 rows). Show the top results first, then offer to continue.
+- Keep to about 500 words including tables, with at most 2 tables up front (5 columns, 10 rows). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1180,7 +1180,7 @@ For the skill [Skill] in [Location], show job postings from the last 12 months b
 - **Use it when:** You are starting a skills-based organisation project, cleaning up a skills framework or connecting your learning catalogue to market language. Use "Which roles need this skill" to go deep on one skill, "Rising and fading skills for a role" to see which skills are growing within a role, and "Is our curriculum still current?" to check course modules against posting trends.
 - **Best for:** L&D & Skills, HR Business Partner, Workforce Planner & People Analytics
 - **Time:** 4–6 min
-- **Inputs:** Our skills (e.g. Stakeholder engagement, Data storytelling, Process automation, SQL, Customer empathy); Location (e.g. India)
+- **Inputs:** Our skills (e.g. Stakeholder engagement, Data storytelling, Process automation, SQL, Customer empathy); Location (e.g. India); Context (optional) (e.g. "Fabrikam Manufacturing's new operations skills framework")
 
 ### Detailed prompt
 
@@ -1216,14 +1216,14 @@ RULES
 - Work 5 items per pass, then offer to continue with the next 5.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used.
 - Check that every role, skill, place and company I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which, retry once with the closest spelling or nearest role, then write "Not in Draup".
 - Put the window and the unit on every number (e.g. "postings, last 12 months"; "median annual base pay, INR"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Take a skill's demand from job postings (counted); never from a role description's skill list.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators and flag staffing firms.
-- Keep to about 500 words including tables, with at most 2 tables up front (5 columns, 10 rows). Show the top results first, then offer to continue.
+- Keep to about 500 words including tables, with at most 2 tables up front (5 columns, 10 rows). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1252,7 +1252,7 @@ Map our skills list [Our skills] to Draup's skill names (exact, close, partial o
 - **Use it when:** You are designing a new squad, planning cross-training, or building one learning plan for several roles in a team. Use "Reskilling path between two roles" for one move between two roles, "Map our skills list to the market" to match your own framework's wording, "Map a company's roles and skills" to see how a named company groups its roles, and "Learning priorities for a job family" for a trend-based learning plan.
 - **Best for:** L&D & Skills, HR Business Partner, Workforce Planner & People Analytics
 - **Time:** 4–6 min
-- **Inputs:** Roles (e.g. Product Manager, UI/UX Designer, Software Test Engineer, Site Reliability Engineer); Location (e.g. Toronto); Team purpose (optional) (e.g. Contoso Retail's checkout and payments squad)
+- **Inputs:** Roles (e.g. Product Manager, UI/UX Designer, Software Test Engineer, Site Reliability Engineer); Location (e.g. Toronto); Team purpose (optional) (e.g. Contoso Retail's checkout and payments squad); Context (optional) (e.g. "we can hire two people this year and cross-train the rest")
 
 ### Detailed prompt
 
@@ -1289,14 +1289,14 @@ RULES
 - With 4 roles the matrix has 5 columns; if I add a fifth role, split the matrix into two tables.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used.
 - Check that every role, skill, place and company I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which, retry once with the closest spelling or nearest role, then write "Not in Draup".
 - Put the window and the unit on every number (e.g. "postings, last 12 months"; "share of postings, %"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Take a role's skills from job postings (counted) or Draup's skill list for the role (ordered); never from the role description's skill list.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators and flag staffing firms.
-- Keep to about 600 words including tables, with at most 2 tables up front (5 columns, 10 rows). Show the top results first, then offer to continue.
+- Keep to about 600 words including tables, with at most 2 tables up front (5 columns, 10 rows). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1325,7 +1325,7 @@ Build a skills matrix for [Roles] in [Location] from job postings (last 12 month
 - **Use it when:** You are building or levelling a job family from several distinct roles, designing career paths for a function, or explaining promotion steps to employees. Use "Skills by level for one role" to level one role by experience, "Reskilling path between two roles" for a move across families, "Map a company's roles and skills" to see how one company structures its roles, and "Draft pay ranges for a job family" for pay ranges by grade.
 - **Best for:** L&D & Skills, HR Business Partner, Total Rewards & Compensation
 - **Time:** 4–6 min
-- **Inputs:** Anchor role (e.g. Financial Analyst); Location (e.g. London); Roles to include (optional) (e.g. FP&A Analyst, Finance Business Partner, FP&A Manager, FP&A Director)
+- **Inputs:** Anchor role (e.g. Financial Analyst); Location (e.g. London); Roles to include (optional) (e.g. FP&A Analyst, Finance Business Partner, FP&A Manager, FP&A Director); Context (optional) (e.g. "levelling Northwind Health's finance family into 5 grades")
 
 ### Detailed prompt
 
@@ -1361,7 +1361,7 @@ RULES
 - Experience comes from postings and pay from salary data: never combine them into one figure.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used.
 - Check that every role, skill, place and company I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which, retry once with the closest spelling or nearest role, then write "Not in Draup".
 - Put the window and the unit on every number (e.g. "postings, last 12 months"; "median annual base pay, INR"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
@@ -1369,7 +1369,7 @@ STANDARD RULES (leave as is)
 - Pay is annual base pay in local currency: show the currency, the USD equivalent using Draup's own exchange rate, the 10th–90th percentile range and Draup's confidence level. Base pay only: not bonus, equity or total compensation.
 - Take a role's skills from job postings (counted) or Draup's skill list for the role (ordered); never from the role description's skill list.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators and flag staffing firms.
-- Keep to about 600 words including tables, with at most 2 tables up front (5 columns, 10 rows). Show the top results first, then offer to continue.
+- Keep to about 600 words including tables, with at most 2 tables up front (5 columns, 10 rows). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1398,7 +1398,7 @@ Build a career ladder around [Anchor role] in [Location]: up to 5 roles from its
 - **Use it when:** You are writing levelled job descriptions, a levelling guide or a competency framework for one role, or Draup's related roles for a family are specialisms rather than levels. Use "Career ladder for a job family" to compare pay across distinct roles, "How much experience postings ask for" for the experience bar alone, and "Skills employers want from juniors" for entry-level hiring.
 - **Best for:** L&D & Skills, HR Business Partner, Talent Acquisition Leader
 - **Time:** 2–4 min
-- **Inputs:** Role (e.g. Data Scientist); Location (e.g. Bengaluru); Level bands (optional) (e.g. 0–2, 3–5, 6–9, 10+ years)
+- **Inputs:** Role (e.g. Data Scientist); Location (e.g. Bengaluru); Level bands (optional) (e.g. 0–2, 3–5, 6–9, 10+ years); Context (optional) (e.g. "Fabrikam Manufacturing is splitting one data science grade into four levels")
 
 ### Detailed prompt
 
@@ -1434,14 +1434,14 @@ RULES
 - If I change the bands, keep them non-overlapping and apply the same bands to every pull.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used.
 - Check that every role, skill, place and company I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which, retry once with the closest spelling or nearest role, then write "Not in Draup".
 - Put the window and the unit on every number (e.g. "postings, last 12 months"; "share of postings, %"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Take a role's skills from job postings (counted) or Draup's skill list for the role (ordered); never from the role description's skill list.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators and flag staffing firms.
-- Keep to about 550 words including tables, with at most 2 tables up front (5 columns, 10 rows). Show the top results first, then offer to continue.
+- Keep to about 550 words including tables, with at most 2 tables up front (5 columns, 10 rows). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1470,7 +1470,7 @@ For [Role] in [Location], compare job postings (last 12 months) asking for 0–2
 - **Use it when:** You are building next year's learning plan or curriculum budget for a job family and need one evidence-based priority list. Use "Rising and fading skills for a role" to go deep on a single role, "Which certifications to fund" for a full fund-or-hire verdict on credentials, and "Build or buy each skill" when the question is whether to train or hire for specific skills.
 - **Best for:** L&D & Skills, HR Business Partner
 - **Time:** 4–6 min
-- **Inputs:** Roles in the job family (e.g. Accountant, Financial Analyst, Payroll Analyst); Location (e.g. Canada); Certification role (optional) (e.g. Accountant); Team skill counts (optional) (e.g. Accountant 40 people: Payroll Processing 12, Enterprise Resource Planning 18, Variance Analysis 25)
+- **Inputs:** Roles in the job family (e.g. Accountant, Financial Analyst, Payroll Analyst); Location (e.g. Canada); Certification role (optional) (e.g. Accountant); Team skill counts (optional) (e.g. Accountant 40 people: Payroll Processing 12, Enterprise Resource Planning 18, Variance Analysis 25); Context (optional) (e.g. "Northwind Health's finance academy")
 
 ### Detailed prompt
 
@@ -1514,14 +1514,14 @@ RULES
 - A fading broad label (e.g. "Data Analysis") often means postings now name tools: say so before Stop.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used.
 - Check that every role, skill and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which, retry once with the closest spelling or nearest role, then write "Not in Draup".
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Take a role's skills from job postings (counted), never from the role description's skill list. Show the automation label as a label, never as a ranking number.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators. Growth = this 12 months vs the previous 12, from two explicit windows.
-- Keep to about 600 words including tables, at most 2 tables up front. Show the top results first, then offer to continue.
+- Keep to about 600 words including tables, at most 2 tables up front. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1552,7 +1552,7 @@ For [Roles in the job family] in [Location], compare skills in job postings, las
 - **Use it when:** You know the role and want to decide skill by skill whether to train your people, hire for the skill or bring in contractors. Use "Build, buy or borrow a capability" when the decision is about a whole role and a headcount, "Size a niche skill combination" when you need people who hold several skills at once, and "Learning priorities for a job family" for an annual learning plan across roles.
 - **Best for:** L&D & Skills, Workforce Planner & People Analytics, HR Business Partner
 - **Time:** 4–6 min
-- **Inputs:** Role (e.g. Data Engineer); Location (e.g. Germany); Skills (e.g. Databricks, Apache Kafka, Terraform, Microsoft Fabric)
+- **Inputs:** Role (e.g. Data Engineer); Location (e.g. Germany); Skills (e.g. Databricks, Apache Kafka, Terraform, Microsoft Fabric); Context (optional) (e.g. "25 data engineers)
 
 ### Detailed prompt
 
@@ -1594,7 +1594,7 @@ RULES
 - Compare shares only: never set a skill-filtered estimate against a posting count.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used.
 - Check that every role, skill and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which, retry once with the closest spelling or nearest role, then write "Not in Draup".
 - Put the window and the unit on every number (e.g. "% of postings, last 12 months"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
@@ -1602,7 +1602,7 @@ STANDARD RULES (leave as is)
 - Talent size is Draup's modelled estimate: show the 95% range and projected supply growth (yearly average over the next 3 years). Skill filters shrink the pool and remove the growth figure: say which filters were applied.
 - Take a role's skills from job postings (counted) or Draup's skill list (ordered), never from the role description's skill list.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators. Growth = this 12 months vs the previous 12, from two explicit windows.
-- Keep to about 550 words including tables, at most 2 tables up front. Show the top results first, then offer to continue.
+- Keep to about 550 words including tables, at most 2 tables up front. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1633,7 +1633,7 @@ For [Role] in [Location], check each of [Skills]: share of the talent pool listi
 - **Use it when:** You are running the annual review of an academy or learning catalogue and want to know which modules to refresh, retire or add. Use "Learning priorities for a job family" when you have no catalogue yet and want a priority list from scratch, and "Map our skills list to the market" to translate a skills framework into market wording without trends.
 - **Best for:** L&D & Skills, HR Business Partner
 - **Time:** 4–6 min
-- **Inputs:** Audience roles (e.g. Financial Analyst); Location (e.g. United Kingdom); Modules and the skills each teaches (e.g. FP&A Foundations: Financial Planning, Variance Analysis; Excel for Finance: Microsoft Excel, VBA; Planning Systems: Oracle Hyperion, Anaplan)
+- **Inputs:** Audience roles (e.g. Financial Analyst); Location (e.g. United Kingdom); Modules and the skills each teaches (e.g. FP&A Foundations: Financial Planning, Variance Analysis; Excel for Finance: Microsoft Excel, VBA; Planning Systems: Oracle Hyperion, Anaplan); Context (optional) (e.g. "finance academy, refreshed every April")
 
 ### Detailed prompt
 
@@ -1677,14 +1677,14 @@ RULES
 - A fading broad label while its tools rise (e.g. "Data Analysis" down, Power BI up) is "renamed, not gone": say so before Retire.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used.
 - Check that every role, skill and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which, retry once with the closest spelling or nearest role, then write "Not in Draup".
 - Put the window and the unit on every number (e.g. "postings, last 12 months"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Take a role's skills from job postings (counted), never from the role description's skill list.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators. Growth = this 12 months vs the previous 12, from two explicit windows.
-- Keep to about 550 words including tables, at most 2 tables up front (5 columns, 10 rows). Show the top results first, then offer to continue.
+- Keep to about 550 words including tables, at most 2 tables up front (5 columns, 10 rows). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1714,7 +1714,7 @@ For [Audience roles] in [Location], map the skills in each of my [Modules and th
 - **Use it when:** You have picked the target role and the team to draw from, and now need to choose individuals for the first reskilling cohort. Use "Which of our roles reskill best" to choose which team to draw from in the first place, and "Reskilling path between two roles" for the full skill bridge, pay and pool sizes between two roles.
 - **Best for:** L&D & Skills, HR Business Partner
 - **Time:** 2–4 min
-- **Inputs:** Target role (e.g. Risk Analyst); Location (e.g. United Kingdom); People and their skills (e.g. E104: Microsoft Excel, Auditing, Internal Controls, Power BI; E117: Customer Service, Microsoft Office, Complaints Handling); Cohort size (optional) (e.g. 8 seats)
+- **Inputs:** Target role (e.g. Risk Analyst); Location (e.g. United Kingdom); People and their skills (e.g. E104: Microsoft Excel, Auditing, Internal Controls, Power BI; E117: Customer Service, Microsoft Office, Complaints Handling); Cohort size (optional) (e.g. 8 seats); Context (optional) (e.g. "Northwind Health operations staff moving into risk")
 
 ### Detailed prompt
 
@@ -1756,7 +1756,7 @@ RULES
 - Readiness opens a conversation; it is not a selection decision: say so once.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used.
 - Check that every role, skill and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which, retry once with the closest spelling or nearest role, then write "Not in Draup".
 - Put the window and the unit on every number (e.g. "postings, last 12 months"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
@@ -1764,7 +1764,7 @@ STANDARD RULES (leave as is)
 - Take a role's skills from job postings (counted) or Draup's skill list for the role (ordered); never from the role description's skill list.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators.
 - People data stays aggregate and anonymous: work only with the codes given and never ask for or output names or contact details.
-- Keep to about 500 words including tables, at most 2 tables up front (5 columns, 10 rows). Show the top results first, then offer to continue.
+- Keep to about 500 words including tables, at most 2 tables up front (5 columns, 10 rows). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1793,7 +1793,7 @@ Score each of [People and their skills] (employee codes only) against the top 25
 - **Use it when:** Finance asks whether reskilling people into a role is cheaper than hiring for it, and you have a training cost and a time-to-proficiency estimate. Use "Build, buy or borrow a capability" for the sourcing mix with vendors and adjacent roles, and "Reskilling path between two roles" for the skills bridge behind the training cost.
 - **Best for:** L&D & Skills, Workforce Planner & People Analytics, HR Business Partner
 - **Time:** 2–4 min
-- **Inputs:** Target role (e.g. Data Analyst); Feeder role (optional) (e.g. Accounts Payable Specialist); Location (e.g. Poland); Seats to fill (e.g. 12 in the next 12 months); Training cost per person (e.g. PLN 18,000); Months to proficiency (e.g. 6); Cost per external hire (optional) (e.g. 20% of first-year base)
+- **Inputs:** Target role (e.g. Data Analyst); Feeder role (optional) (e.g. Accounts Payable Specialist); Location (e.g. Poland); Seats to fill (e.g. 12 in the next 12 months); Training cost per person (e.g. PLN 18,000); Months to proficiency (e.g. 6); Cost per external hire (optional) (e.g. 20% of first-year base); Context (optional) (e.g. "Contoso Retail's finance centre")
 
 ### Detailed prompt
 
@@ -1839,16 +1839,16 @@ RULES
 - Show the Build total at half and double my months to proficiency.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used.
 - Check that every role, skill and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which, retry once with the closest spelling or nearest role, then write "Not in Draup".
 - Put the window and the unit on every number (e.g. "postings, last 12 months"; "median annual base pay, PLN"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Pay is annual base pay in local currency: show the currency, the USD equivalent using Draup's own exchange rate, the 10th–90th percentile range and Draup's confidence level. Show how many salaries each figure rests on; under 30 is "indicative only".
 - Talent size is Draup's modelled estimate: show the 95% range and projected supply growth (yearly average over the next 3 years).
-- Hiring difficulty is Draup's relative 0–10 score (higher = harder): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+, explained by its drivers.
+- Hiring difficulty is Draup's relative 0–10 score (higher = harder; Draup returns it as 0–1, so multiply by 10 first): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+, explained by its drivers.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators. Growth = this 12 months vs the previous 12, from two explicit windows.
-- Keep to about 500 words including tables, at most 2 tables up front (5 columns, 10 rows). Show the top results first, then offer to continue.
+- Keep to about 500 words including tables, at most 2 tables up front (5 columns, 10 rows). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1878,7 +1878,7 @@ For [Seats to fill] [Target role] seats in [Location], compare first-year cost p
 - **Use it when:** You are updating role profiles, competency frameworks or learning paths for specific roles and need to know which AI skills to add. Use "AI skills in non-tech job postings" to compare AI mentions across whole functions, and "Rising and fading skills for a role" for every skill shift in one role, not only AI.
 - **Best for:** L&D & Skills, HR Business Partner, Talent Acquisition Leader
 - **Time:** 2–4 min
-- **Inputs:** Roles (e.g. Marketing Manager, Financial Analyst); Location (e.g. United States of America); AI terms (optional) (e.g. Generative AI, ChatGPT, Copilot, Prompt Engineering)
+- **Inputs:** Roles (e.g. Marketing Manager, Financial Analyst); Location (e.g. United States of America); AI terms (optional) (e.g. Generative AI, ChatGPT, Copilot, Prompt Engineering); Context (optional) (e.g. "updating Contoso Retail's role profiles and learning paths for 2027")
 
 ### Detailed prompt
 
@@ -1919,14 +1919,14 @@ RULES
 - If IT-services, consulting and staffing employers hold over half a role's AI-term postings but under a third of its postings (editable default), show both AI shares, base the verdict on the one without them and say why: their postings often carry AI wording from company descriptions.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used.
 - Check that every role, skill and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which, retry once with the closest spelling or nearest role, then write "Not in Draup".
 - Put the window and the unit on every number (e.g. "postings, last 12 months"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Take a role's skills from job postings (counted), never from the role description's skill list.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators. Growth = this 12 months vs the previous 12, from two explicit windows.
-- Keep to about 500 words including tables, at most 2 tables up front (5 columns, 10 rows). Show the top results first, then offer to continue.
+- Keep to about 500 words including tables, at most 2 tables up front (5 columns, 10 rows). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1955,7 +1955,7 @@ For [Roles] in [Location], show the share of job postings mentioning AI, last 12
 - **Use it when:** You are designing or refreshing a learning path for a role your industry shapes in its own way (e.g. cloud engineers at telecoms, data scientists at banks). Use "Same role, two markets" to compare two locations instead of two industries, "Compare our role with rivals' postings" for named competitors, and "Is our curriculum still current?" to rate existing modules.
 - **Best for:** L&D & Skills, HR Business Partner, Talent Acquisition Leader
 - **Time:** 2–4 min
-- **Inputs:** Role (e.g. Cloud Engineer); Our industry (e.g. Telecommunications); Location (optional) (e.g. United Kingdom)
+- **Inputs:** Role (e.g. Cloud Engineer); Our industry (e.g. Telecommunications); Location (optional) (e.g. United Kingdom); Context (optional) (e.g. "our academy buys vendor courses and builds telecom modules in-house")
 
 ### Detailed prompt
 
@@ -1998,13 +1998,13 @@ RULES
 - If the industry is a big share of the role's market (over 40%, editable default), say the comparison is muted and lifts will look small.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Check the role, industry and place came back in each answer. A missing row means an unrecognised name or no data, not zero: say which, retry once with Draup's closest spelling or nearest role, else write "Not in Draup".
 - Put the window and the unit on every number (e.g. "% of postings, last 12 months"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Take a role's skills from job postings (counted); never from the role description's skill list.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators.
-- Keep to about 550 words including tables, at most 2 tables up front. Show the top results first, then offer to continue.
+- Keep to about 550 words including tables, at most 2 tables up front. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -2077,15 +2077,15 @@ RULES
 - A one-way flow of hundreds of moves to one company is likely a transfer: flag it, exclude it from overlap.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Check both roles, the place and the company came back; a missing row means an unrecognised name or no data, not zero: retry once, else "Not in Draup".
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never use memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Pay is annual base pay in local currency: show the currency, the USD equivalent using Draup's exchange rate, the 10th–90th percentile and confidence. Base pay only: not bonus, equity or total compensation.
-- Hiring difficulty is Draup's relative 0–10 score (higher = harder): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+.
+- Hiring difficulty is Draup's relative 0–10 score (higher = harder; Draup returns it as 0–1, so multiply by 10 first): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+.
 - Talent size is Draup's modelled estimate: show the 95% range and projected supply growth (yearly average over the next 3 years).
 - Talent flow counts job moves, not people, over the 12 months ending about 3 months ago: print the window. No percentages on fewer than 30 moves.
-- Keep to about 600 words including tables. Show the top results first, then offer to continue.
+- Keep to about 600 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -2115,7 +2115,7 @@ My cohort moves from [Feeder role] to [Destination role] in [Location]. Show the
 - **Use it when:** Before annual promotion calibration or a levelling review, or when leaders feel titles are inflating. Use "Turn our job levels into experience bands" to map your levels to market experience bands, "Career ladder for a job family" for pay and skills by rung, and "Skills by level for one role" for what employers ask for at each experience level.
 - **Best for:** HR Business Partner, Total Rewards & Compensation, L&D & Skills
 - **Time:** 2–4 min
-- **Inputs:** Our company (e.g. fabrikam.com); Peers (e.g. aptiv.com, valeo.com); Title family (e.g. software engineer); Levels (e.g. Engineer = no level word; Senior = senior; Lead = lead or principal); Early-promotion marks (optional) (e.g. Senior under 5 years, Lead under 8 years); Place (optional) (e.g. United States of America)
+- **Inputs:** Our company (e.g. fabrikam.com); Peers (e.g. litwareindustrial.com, alpineindustrial.com); Title family (e.g. software engineer); Levels (e.g. Engineer = no level word; Senior = senior; Lead = lead or principal); Early-promotion marks (optional) (e.g. Senior under 5 years, Lead under 8 years); Place (optional) (e.g. United States of America); Context (optional) (e.g. "we promote to Senior after about 4 years")
 
 ### Detailed prompt
 
@@ -2124,7 +2124,7 @@ Act as my job-architecture and talent-review analyst. Use Draup for Talent for e
 
 INPUTS (edit these)
 - Our company: [website, e.g. fabrikam.com — skip if you ran the start-here prompt]
-- Peers: [up to 2 websites, e.g. aptiv.com, valeo.com — skip if you saved talent competitors]
+- Peers: [up to 2 websites, e.g. litwareindustrial.com, alpineindustrial.com — skip if you saved talent competitors]
 - Title family: [the core words of the job title, e.g. "software engineer"]
 - Levels: [up to 3, lowest first, each with the title word that marks it, e.g. "Engineer = no level word; Senior = senior; Lead = lead or principal"]
 - Early-promotion marks (optional): [years below which a level counts as early, e.g. Senior under 5, Lead under 8; default as in the example]
@@ -2155,11 +2155,11 @@ RULES
 - Use the figures for calibration discussion, not individual promotion decisions.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Check every company and place came back in each answer: a missing row means an unrecognised name or no data, not zero; say which, retry once with Draup's closest spelling, else write "Not in Draup".
 - Put the unit on every number; no data = "Not in Draup", never memory or outside sources. Empty or odd step: say so, try one fallback.
 - People data is aggregate only: counts by employer, title, location or experience; never individuals' names, profiles or contact details; never infer protected traits.
-- Keep to about 450 words including tables, with at most 2 tables up front. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables, with at most 2 tables up front. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -2231,13 +2231,13 @@ RULES
 - Higher destination difficulty raises value and retention risk: say both.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Check that every role and place came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which, retry once with the closest spelling or nearest role, else write "Not in Draup".
 - Put the window and the unit on every number (e.g. "postings, last 12 complete months"; "median annual base pay, INR"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Pay is annual base pay in local currency: show the currency, the USD equivalent using Draup's own exchange rate, the 10th–90th percentile range and Draup's confidence level. Base pay only: not bonus, equity or total compensation.
-- Hiring difficulty is Draup's relative 0–10 score (higher = harder): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+. Check one location at a time.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Hiring difficulty is Draup's relative 0–10 score (higher = harder; Draup returns it as 0–1, so multiply by 10 first): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+. Check one location at a time.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -2266,7 +2266,7 @@ Check my reskilling pathways [Pathways] in [Location]: pay step-up, destination 
 - **Use it when:** You are designing the non-technical modules of a reskilling pathway or a manager's coaching plan for people changing roles (e.g. network operations into site reliability). Use "Reskilling path between two roles" for the technical skill bridge between the same two roles, and "Skills employers ask for in postings" for one role's skills without a comparison.
 - **Best for:** L&D & Skills, HR Business Partner
 - **Time:** 2–4 min
-- **Inputs:** From role (e.g. Network Operations Engineer); To role (e.g. Site Reliability Engineer (SRE)); Location (e.g. United Kingdom); Our industry (optional) (e.g. Telecommunications)
+- **Inputs:** From role (e.g. Network Operations Engineer); To role (e.g. Site Reliability Engineer (SRE)); Location (e.g. United Kingdom); Our industry (optional) (e.g. Telecommunications); Context (optional) (e.g. "40 NOC engineers start the cloud pathway in March")
 
 ### Detailed prompt
 
@@ -2309,13 +2309,13 @@ RULES
 - These are what employers ask for, not traits of the people in either role: never describe a group's personality.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used.
 - Check that every role, skill and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators.
-- Keep to about 500 words including tables, at most 2 tables up front (5 columns, 10 rows). Show the top results first, then offer to continue.
+- Keep to about 500 words including tables, at most 2 tables up front (5 columns, 10 rows). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -2344,7 +2344,7 @@ Compare the behavioural skills in job postings for [From role] and [To role] in 
 - **Use it when:** You are setting up or expanding an internal academy and must decide who teaches: hire instructors, use internal experts or bring in a training provider. Use "How peers invest in learning" to see which learning partners peer companies actually use, and "Build or buy each skill" when the question is the learners' skills rather than the faculty.
 - **Best for:** L&D & Skills, HR Business Partner, Talent Acquisition Leader
 - **Time:** 4–6 min
-- **Inputs:** Location (e.g. United Kingdom); Subject skills (e.g. Kubernetes, Amazon Web Services (AWS), Microsoft Azure); Practitioner role (e.g. Site Reliability Engineer (SRE)); Delivery roles (e.g. Technical Instructor, Instructional Designer); Seats needed (optional) (e.g. 3 subject trainers, 2 designers)
+- **Inputs:** Location (e.g. United Kingdom); Subject skills (e.g. Kubernetes, Amazon Web Services (AWS), Microsoft Azure); Practitioner role (e.g. Site Reliability Engineer (SRE)); Delivery roles (e.g. Technical Instructor, Instructional Designer); Seats needed (optional) (e.g. 3 subject trainers, 2 designers); Context (optional) (e.g. "cloud academy opens in Q2")
 
 ### Detailed prompt
 
@@ -2387,7 +2387,7 @@ RULES
 - Under 30 salaries behind a median is indicative only and never decides a route.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used.
 - Check that every role, skill and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
@@ -2395,7 +2395,7 @@ STANDARD RULES (leave as is)
 - Pay is annual base pay in local currency: show the currency, the USD equivalent using Draup's own exchange rate, the 10th–90th percentile range and Draup's confidence level. Base pay only: not bonus, equity or total compensation.
 - Talent size is Draup's modelled estimate: show the 95% range and projected supply growth (yearly average over the next 3 years). Skill filters shrink the pool and remove the growth figure: say which filters were applied.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators, flag staffing firms, and merge duplicate company names before ranking.
-- Keep to about 550 words including tables, at most 2 tables up front. Show the top results first, then offer to continue.
+- Keep to about 550 words including tables, at most 2 tables up front. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version

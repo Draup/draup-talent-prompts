@@ -58,7 +58,7 @@ RULES
 - One place per run; never mix currencies.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role and place to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Put the unit on every number (e.g. "median annual base pay, GBP"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
@@ -67,6 +67,7 @@ STANDARD RULES (leave as is)
 - Show the salaries behind each figure; under 30 = indicative only. Low confidence or a 10th equal to the 90th = placeholder: say so, list it last, never rank on it.
 - Experience-band pay is a modelled median with no range of its own; don't pair it with the all-experience range.
 - Keep to about 450 words including tables.
+- End with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

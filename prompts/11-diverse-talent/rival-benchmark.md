@@ -17,7 +17,7 @@
 | `[Job title]` | data scientist |
 | `[Title variants]` | Optional: applied scientist |
 | `[Place]` | Bengaluru |
-| `[Companies]` | accenture.com, paypal.com |
+| `[Companies]` | contososervices.com, treybank.com |
 | `[Our company]` | Optional: northwindhealth.com |
 | `[Experience band]` | Optional: 5+ years |
 
@@ -32,7 +32,7 @@ INPUTS (edit these)
 - Job title: [as people write it on profiles, e.g. data scientist]
 - Title variants (optional): [up to 2, e.g. applied scientist]
 - Place: [city, metro area or country, e.g. Bengaluru]
-- Companies: [up to 2 peers by website, e.g. accenture.com, paypal.com]
+- Companies: [up to 2 peers by website, e.g. contososervices.com, treybank.com]
 - Our company (optional): [our website, e.g. northwindhealth.com — skip if you ran the start-here prompt]
 - Experience band (optional): [total years, e.g. 5+ years; default: all]
 
@@ -57,14 +57,14 @@ RULES
 - Treat gaps under 3 points as "in line with the market", or under 6 points below 150 profiles (editable defaults). This is internal benchmarking: don't word it as a public claim about named companies.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling or nearest role and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "Draup profiles, current"; "% of known gender"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Check that every company and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
 - Gender and employer breakdowns are shares of Draup profiles, not of official headcount or the estimated talent pool; never mix profile counts with talent size.
 - People data is aggregate only: counts by employer. Never output individuals' names, profiles or contact details. Gender is inferred from profiles and has an unknown share; never infer ethnicity, nationality, age or other protected traits.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables go under Detail. Keep to about 400 words including tables. Show the top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables go under Detail. Keep to about 400 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

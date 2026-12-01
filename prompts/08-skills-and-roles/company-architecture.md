@@ -14,8 +14,9 @@
 
 | Placeholder | Example |
 |---|---|
-| `[Company]` | unilever.com |
+| `[Company]` | adatumgoods.com |
 | `[Functions]` | Optional: Sales & Marketing, ER&D |
+| `[Context]` | Optional: "we're redesigning Fabrikam Manufacturing's R&D job families" |
 
 ## 2. Copy the detailed prompt
 
@@ -25,7 +26,7 @@ Copy it with the button in the box's top-right corner, replace the `[bracketed]`
 Act as my organisation-design analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Company: [website, e.g. unilever.com]
+- Company: [website, e.g. adatumgoods.com]
 - Functions (optional): [up to 3, e.g. Sales & Marketing, ER&D (engineering and R&D); default: the company's top 3 by postings]
 - Context (optional): [e.g. "we're redesigning Fabrikam Manufacturing's R&D job families"]
 
@@ -52,14 +53,14 @@ RULES
 - Function shares use the sum across all functions returned; say if some postings carry no function.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used.
 - Check that every role, skill, place and company I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which, retry once with the closest spelling or nearest role, then write "Not in Draup".
 - Put the window and the unit on every number (e.g. "postings, last 12 months"; "median annual base pay, INR"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Company job postings show hiring activity, not headcount, and carry no pay: never present posting counts as team size or headcount.
 - Take a role's skills from job postings (counted) or Draup's skill list for the role (ordered); never from the role description's skill list. Show the automation label as a label, never as a ranking number.
-- Keep to about 600 words including tables, with at most 2 tables up front (5 columns, 10 rows). Show the top results first, then offer to continue.
+- Keep to about 600 words including tables, with at most 2 tables up front (5 columns, 10 rows). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

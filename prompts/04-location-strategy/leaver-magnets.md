@@ -15,7 +15,7 @@
 | Placeholder | Example |
 |---|---|
 | `[City]` | Hyderabad |
-| `[Peer centres]` | wellsfargo.com, jpmorganchase.com, hsbc.com |
+| `[Peer centres]` | woodgrovebank.com, tailspinbank.com, proseware-bank.com |
 | `[Job family]` | Optional: Software Developers |
 | `[Our company]` | Optional: northwindhealth.com |
 | `[Context]` | Optional: we open a 300-person technology and claims centre here next year |
@@ -29,7 +29,7 @@ Act as my location and retention analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
 - City: [one city, e.g. Hyderabad]
-- Peer centres: [up to 3 company websites with a centre in the city, e.g. wellsfargo.com, jpmorganchase.com, hsbc.com]
+- Peer centres: [up to 3 company websites with a centre in the city, e.g. woodgrovebank.com, tailspinbank.com, proseware-bank.com]
 - Job family (optional): [e.g. Software Developers; default: all]
 - Our company (optional): [website, e.g. northwindhealth.com — skip if you ran the start-here prompt]
 - Context (optional): [e.g. "we open a 300-person centre here next year"]
@@ -58,11 +58,11 @@ RULES
 - Never divide a destination count by another peer's total.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "exits, job moves, 12 months to Aug 2026"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 400 words including tables. Show the top results first, then offer to continue.
+- Keep to about 400 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 - Check that every role, place and company I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling, nearest role or wider area holding the city, then write "Not in Draup".
 - Talent flow counts job moves, not people, over the 12 months ending about 3 months ago: print the window. Drop the company's own subsidiaries and parent. No percentages on fewer than 30 moves.
 - People data is aggregate only: counts by employer. Never output individuals' names, profiles or contact details. Never infer ethnicity, nationality, age or other protected traits.

@@ -17,6 +17,7 @@
 | `[Roles]` | Marketing Manager, Financial Analyst |
 | `[Location]` | United States of America |
 | `[AI terms]` | Optional: Generative AI, ChatGPT, Copilot, Prompt Engineering |
+| `[Context]` | Optional: "updating Contoso Retail's role profiles and learning paths for 2027" |
 
 ## 2. Copy the detailed prompt
 
@@ -59,14 +60,14 @@ RULES
 - If IT-services, consulting and staffing employers hold over half a role's AI-term postings but under a third of its postings (editable default), show both AI shares, base the verdict on the one without them and say why: their postings often carry AI wording from company descriptions.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used.
 - Check that every role, skill and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which, retry once with the closest spelling or nearest role, then write "Not in Draup".
 - Put the window and the unit on every number (e.g. "postings, last 12 months"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Take a role's skills from job postings (counted), never from the role description's skill list.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators. Growth = this 12 months vs the previous 12, from two explicit windows.
-- Keep to about 500 words including tables, at most 2 tables up front (5 columns, 10 rows). Show the top results first, then offer to continue.
+- Keep to about 500 words including tables, at most 2 tables up front (5 columns, 10 rows). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

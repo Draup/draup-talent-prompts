@@ -57,13 +57,13 @@ RULES
 - A one-way flow with any company (30+ moves one way, under a tenth back; editable default) usually means a transfer, joint venture, insourced function, acquisition or layoff wave: list it under "Flag, not attrition" and ask me. Between our own profiles: a reorganisation or re-filed name.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company, brand and website to Draup's exact name and say which name was used. After a website lookup, check it is the company I meant; if not, retry once by name, show both and ask me.
 - Check every website, brand and name came back: a missing row means an unrecognised name or no data, not zero; say which, retry once, else write "Not in Draup".
 - Put the window and unit on every number (e.g. "exits, 12 months to [month]"). No data: write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Talent flow counts job moves, not people, over the 12 months ending about 3 months ago: print the window. Coverage = people tracked at the whole company ÷ whole-group headcount ("about full" above 100%); warn under 30%. No percentages on fewer than 30 moves.
-- Keep to about 420 words, at most 2 tables up front (5 columns, 10 rows). Top results first, then offer to continue.
+- Keep to about 420 words, at most 2 tables up front (5 columns, 10 rows). Top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

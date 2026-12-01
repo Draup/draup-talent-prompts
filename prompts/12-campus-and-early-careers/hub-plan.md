@@ -54,7 +54,7 @@ RULES
 - Entry-level share counts only postings stating 0–2 years: call it "at least X%". Ratios are "indicative", never forecasts.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
@@ -64,7 +64,7 @@ STANDARD RULES (leave as is)
 - Job postings cover about the last 12 months; merge duplicate employer names.
 - Pay is annual base pay in local currency: show the currency, the USD equivalent using Draup's own exchange rate, the 10th–90th percentile range and Draup's confidence level. Base pay only: not bonus, equity or total compensation.
 - Pay for an experience band is a modelled median with no range of its own; don't pair it with the all-experience range.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max). Keep to about 550 words including tables. Show the top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max). Keep to about 550 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

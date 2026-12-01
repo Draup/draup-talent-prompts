@@ -14,7 +14,7 @@
 
 | Placeholder | Example |
 |---|---|
-| `[Rival]` | nvidia.com |
+| `[Rival]` | northwindsoftware.com |
 | `[Our site]` | Bengaluru |
 | `[Our company]` | fabrikam.com |
 | `[Headline]` | Optional: Rival opens a 2,000-seat engineering centre in Bengaluru |
@@ -30,7 +30,7 @@ Copy it with the button in the box's top-right corner, replace the `[bracketed]`
 Act as my site talent-risk analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Rival: [website, e.g. nvidia.com]
+- Rival: [website, e.g. northwindsoftware.com]
 - Our site: [metro, e.g. Bengaluru]
 - Our company: [website, e.g. fabrikam.com — skip if you ran the start-here prompt]
 - Headline (optional): [paste it, e.g. "Rival opens a 2,000-seat engineering centre in Bengaluru"]
@@ -61,7 +61,7 @@ RULES
 - Never divide site exits by whole-company headcount.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company, place and job family to Draup's exact name and say which was used. If nothing matches, retry once with Draup's closest spelling; never silently drop an item.
 - Check every name came back: a missing row means no match or no data, not zero; retry once, else write "Not in Draup".
 - Put the window and unit on every number; never fill gaps from memory or outside sources.
@@ -69,7 +69,7 @@ STANDARD RULES (leave as is)
 - News: state the window. The company must be the actor; drop duplicates, re-dated stories and mis-tagged items. Numbers are "as reported"; if sources conflict, say so.
 - Compare posting periods from explicit windows. Company job postings carry no pay.
 - Talent flow counts job moves, not people, over the 12 months ending about 3 months ago: print the window. Metro rows hold only located moves. No percentages on fewer than 30 moves.
-- Keep to about 400 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then offer to continue.
+- Keep to about 400 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

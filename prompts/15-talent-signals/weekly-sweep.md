@@ -14,7 +14,7 @@
 
 | Placeholder | Example |
 |---|---|
-| `[Competitors]` | novartis.com, astrazeneca.com, sanofi.com, pfizer.com |
+| `[Competitors]` | relebio.com, lamnapharma.com, southridgebio.com, tailspinbio.com |
 | `[Mode]` | Optional: phone screen, hiring pace in United States of America, Sales & Marketing |
 | `[Window]` | Optional: last 14 days |
 | `[Our locations]` | Optional: Boston, Hyderabad, Barcelona |
@@ -28,7 +28,7 @@ Copy it with the button in the box's top-right corner, replace the `[bracketed]`
 Act as my talent-market intelligence analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Competitors: [up to 8 websites, e.g. novartis.com, astrazeneca.com, sanofi.com, pfizer.com — skip if you ran the start-here prompt]
+- Competitors: [up to 8 websites, e.g. relebio.com, lamnapharma.com, southridgebio.com, tailspinbio.com — skip if you ran the start-here prompt]
 - Mode (optional): [full sweep (default), or phone screen with hiring pace in a place and function, e.g. United States of America, Sales & Marketing]
 - Window (optional): [default last 14 days; up to 30]
 - Our locations (optional): [e.g. Boston, Hyderabad, Barcelona]
@@ -36,9 +36,9 @@ INPUTS (edit these)
 
 STEPS
 1. Find each competitor by website and pick the parent, not a subsidiary or sister company. If the name returned isn't the company I meant, retry once by name.
-2. Search Draup news for the window in two passes, naming the competitors in each question: (a) layoffs, centre setups and expansions; (b) leadership changes, mergers and acquisitions (5 companies per batch). Rephrase once if a pass is empty.
+2. Search Draup news for the window in two passes, naming the competitors in each question: (a) layoffs, centre setups and expansions; (b) leadership changes, mergers and acquisitions (5 companies per batch). Rephrase once if a pass is empty or brings back nothing of its own kind (for example no leadership or deal item in pass b).
 3. Keep items where the competitor is the actor, named in the headline or highlights. Drop roundups, commentary, product launches, interviews, board seats and re-reported events; re-tag mis-filed items; merge outlets (earliest capture date). Under 3 items left (editable default): widen once to 30 days and say so.
-4. Tag each item: Talent release (layoffs, restructuring, closures), Talent competition (new site, hiring plan), Leadership change (VP, function, business-unit or country head) or Deal (acquisitions: state the talent effect; property or financing: "no talent effect"). Status: confirmed (company or filing), reported (unnamed sources) or unverified (anonymous posts). Mark the last 7 days "New". An item "touches us" when it names one of Our locations or a function we hire for (editable default).
+4. Tag each item: Talent release (layoffs, restructuring, closures), Talent competition (new site, hiring plan), Leadership change (VP, function, business-unit or country head) or Deal (acquisitions and outsourcing contracts, including staff transfers: state the talent effect; property or financing: "no talent effect"). Status: confirmed (company or filing), reported (unnamed sources) or unverified (anonymous posts). Mark the last 7 days "New". An item "touches us" when it names one of Our locations or a function we hire for (editable default).
 5. Phone screen only: pick each rival's top item (touching us first, then confirmed release or site, talent deal, leadership change). Hiring pace: monthly job postings (last 12 complete months), last 3 months vs the 3 before: Rising +15% or more, Falling −15% or less, else Steady (editable defaults); "spike" if the latest month tops the average plus one standard deviation; a fall after an earlier spike month is "back to normal", not Falling. Watch level, first match wins: Act = a confirmed release or new site that touches us; Watch = any other release or site, Falling, a C-level change or a deal; Quiet = the rest.
 
 OUTPUT
@@ -55,13 +55,13 @@ RULES
 - Multi-year targets carry their year.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company, place and function to Draup's exact name and say which was used. A missing row means Draup didn't recognise the name or has no data, not zero: retry once with the closest spelling, else write "Not in Draup".
 - Put the window and unit on every number (e.g. "jobs cut, as reported, captured 16 Nov"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - News: state the window (14 days here, up to 365). The company must be the actor; drop duplicates, re-dated and mis-tagged items. Job cuts are "as reported"; if sources conflict, say so.
 - Leadership news is counts only; never output individuals' names, profiles or contact details.
-- Keep to about 450 words (350 in phone screen) including tables, at most 2 tables up front (5 columns, 10 rows). Show top results first, then offer to continue.
+- Keep to about 450 words (350 in phone screen) including tables, at most 2 tables up front (5 columns, 10 rows). Show top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

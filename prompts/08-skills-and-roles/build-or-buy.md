@@ -17,6 +17,7 @@
 | `[Role]` | Data Engineer |
 | `[Location]` | Germany |
 | `[Skills]` | Databricks, Apache Kafka, Terraform, Microsoft Fabric |
+| `[Context]` | Optional: "25 data engineers |
 
 ## 2. Copy the detailed prompt
 
@@ -60,7 +61,7 @@ RULES
 - Compare shares only: never set a skill-filtered estimate against a posting count.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used.
 - Check that every role, skill and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which, retry once with the closest spelling or nearest role, then write "Not in Draup".
 - Put the window and the unit on every number (e.g. "% of postings, last 12 months"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
@@ -68,7 +69,7 @@ STANDARD RULES (leave as is)
 - Talent size is Draup's modelled estimate: show the 95% range and projected supply growth (yearly average over the next 3 years). Skill filters shrink the pool and remove the growth figure: say which filters were applied.
 - Take a role's skills from job postings (counted) or Draup's skill list (ordered), never from the role description's skill list.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators. Growth = this 12 months vs the previous 12, from two explicit windows.
-- Keep to about 550 words including tables, at most 2 tables up front. Show the top results first, then offer to continue.
+- Keep to about 550 words including tables, at most 2 tables up front. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

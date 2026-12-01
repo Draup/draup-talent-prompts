@@ -56,7 +56,7 @@ RULES
 - Keep every number as Draup or the pasted answer gives it.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling or nearest role and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "% of Draup profiles, current"; "women hires, expected"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
@@ -64,6 +64,7 @@ STANDARD RULES (leave as is)
 - Gender breakdowns are shares of Draup profiles, not of the estimated talent pool; never mix profile counts with talent size, and never multiply the talent estimate by a gender share.
 - People data is aggregate only: counts and shares. Never output individuals' names, profiles or contact details. Gender is inferred from profiles and has an unknown share; never infer ethnicity, nationality, age or other protected traits.
 - Keep to about 400 words including tables.
+- End with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

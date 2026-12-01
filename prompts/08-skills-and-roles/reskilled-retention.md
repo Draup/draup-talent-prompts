@@ -65,15 +65,15 @@ RULES
 - A one-way flow of hundreds of moves to one company is likely a transfer: flag it, exclude it from overlap.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Check both roles, the place and the company came back; a missing row means an unrecognised name or no data, not zero: retry once, else "Not in Draup".
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never use memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Pay is annual base pay in local currency: show the currency, the USD equivalent using Draup's exchange rate, the 10th–90th percentile and confidence. Base pay only: not bonus, equity or total compensation.
-- Hiring difficulty is Draup's relative 0–10 score (higher = harder): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+.
+- Hiring difficulty is Draup's relative 0–10 score (higher = harder; Draup returns it as 0–1, so multiply by 10 first): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+.
 - Talent size is Draup's modelled estimate: show the 95% range and projected supply growth (yearly average over the next 3 years).
 - Talent flow counts job moves, not people, over the 12 months ending about 3 months ago: print the window. No percentages on fewer than 30 moves.
-- Keep to about 600 words including tables. Show the top results first, then offer to continue.
+- Keep to about 600 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

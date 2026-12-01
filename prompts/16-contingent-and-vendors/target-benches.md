@@ -14,7 +14,7 @@
 
 | Placeholder | Example |
 |---|---|
-| `[Target companies]` | amgen.com, gilead.com, biogen.com |
+| `[Target companies]` | treyresearch.net, contosobio.com, northwindpharma.com |
 | `[Our firm]` | Optional: Tailspin Talent Partners |
 | `[Rivals to watch]` | Optional: Cielo, Alexander Mann Solutions |
 | `[Context]` | Optional: we sell project RPO for clinical and manufacturing hiring |
@@ -27,7 +27,7 @@ Copy it with the button in the box's top-right corner, replace the `[bracketed]`
 Act as my RPO and staffing account strategist. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Target companies: [up to 5 websites, e.g. amgen.com, gilead.com, biogen.com]
+- Target companies: [up to 5 websites, e.g. treyresearch.net, contosobio.com, northwindpharma.com]
 - Our firm (optional): [e.g. Tailspin Talent Partners — skip if you ran the start-here prompt]
 - Rivals to watch (optional): [up to 3 RPO or staffing firms, e.g. Cielo, Alexander Mann Solutions]
 - Context (optional): [e.g. "we sell project RPO for clinical and manufacturing hiring"]
@@ -55,13 +55,13 @@ RULES (editable defaults)
 - Shares are of recruiting engagements found at that company, not of its hiring or headcount: say so. Never compare engagement counts with job postings.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check that every company and firm I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - Outsourcing engagements are Draup-derived records of work with vendors, not contracts: use engagement counts and vendor names, not headcount.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

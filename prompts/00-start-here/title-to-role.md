@@ -57,13 +57,13 @@ RULES
 - If no candidate fits, say so, name the nearest as "Partial" and suggest "Stand-in roles for titles Draup doesn't name" (or "Score a niche role Draup doesn't name" for a difficulty read).
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill and place to Draup's exact name and say which name was used. Check each came back: a missing row means an unrecognised name or no data there, not zero; say which, retry once with Draup's closest spelling or nearest role, else write "Not in Draup"; never silently drop an item.
 - Put the window and the unit on every number (e.g. "postings, last 12 months"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Talent size is Draup's modelled estimate: show the 95% range and projected supply growth (yearly average over the next 3 years).
 - Take a role's skills from Draup's skill list for the role, never from the role description's skill list.
-- At most 2 tables up front (5 columns, 10 rows); the rest under Detail. Keep to about 400 words; top results first, then offer to continue.
+- At most 2 tables up front (5 columns, 10 rows); the rest under Detail. Keep to about 400 words; top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

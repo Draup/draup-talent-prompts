@@ -4,7 +4,7 @@
 
 Know where the people are, who to target, what to pay and how to pitch.
 
-136 prompts, grouped by job.
+137 prompts, grouped by job.
 
 Work at a staffing or RPO firm? See [Prompts for Staffing & RPO Firms](staffing-rpo-firms.md).
 

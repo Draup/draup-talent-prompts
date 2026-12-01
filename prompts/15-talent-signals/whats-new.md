@@ -15,7 +15,7 @@
 | Placeholder | Example |
 |---|---|
 | `[Last week's sweep]` | the signals table from last Monday's sweep, pasted |
-| `[Competitors]` | Optional: microsoft.com, google.com, amazon.com, salesforce.com |
+| `[Competitors]` | Optional: contosocloud.com, proseware.com, relecloud.com, cohosoftware.com |
 | `[Since]` | Optional: the date of last week's sweep |
 | `[Our locations]` | Optional: Seattle, Dublin, Bengaluru |
 | `[Context]` | Optional: we compete for cloud engineers and enterprise sellers |
@@ -29,7 +29,7 @@ Act as my talent-market intelligence analyst. Use Draup for Talent for every fac
 
 INPUTS (edit these)
 - Last week's sweep: [paste last week's answer from "Weekly talent sweep of my competitors" (either mode), or its signals table]
-- Competitors (optional): [up to 8 websites, e.g. microsoft.com, google.com, amazon.com, salesforce.com; default the companies in the pasted sweep]
+- Competitors (optional): [up to 8 websites, e.g. contosocloud.com, proseware.com, relecloud.com, cohosoftware.com; default the companies in the pasted sweep]
 - Since (optional): [default the date of the pasted sweep, or 7 days ago]
 - Our locations (optional): [e.g. Seattle, Dublin, Bengaluru]
 - Context (optional): [e.g. "we compete for cloud engineers and enterprise sellers"]
@@ -61,13 +61,13 @@ RULES
 - A figure carried by one outlet only is "single source".
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company to Draup's exact name and say which was used; list companies with no new items as "nothing new". A missing row means Draup didn't recognise the name, not zero: retry once with Draup's closest spelling; if still missing, write "Not in Draup".
 - Put the window and the unit on every number (e.g. "jobs cut, as reported, captured 24 Nov"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - News: state the window (since the pasted sweep; 7 days by default here). The company must be the actor; drop duplicates, re-dated stories and mis-tagged items. Job-cut numbers are "as reported"; if sources conflict, say so.
 - Leadership news is reported as counts by level, function and direction only. Never output individuals' names, profiles or contact details.
-- Keep to about 350 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then offer to continue.
+- Keep to about 350 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

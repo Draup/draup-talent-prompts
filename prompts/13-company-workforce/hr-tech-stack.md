@@ -14,7 +14,7 @@
 
 | Placeholder | Example |
 |---|---|
-| `[Company]` | starbucks.com |
+| `[Company]` | contosoconsumer.com |
 | `[Focus area]` | Optional: recruiting |
 | `[Products to check]` | Optional: Workday, SAP SuccessFactors, Eightfold |
 | `[Context]` | Optional: we're replacing our ATS and want to see what peers run |
@@ -27,7 +27,7 @@ Copy it with the button in the box's top-right corner, replace the `[bracketed]`
 Act as my HR technology analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Company: [website, e.g. starbucks.com]
+- Company: [website, e.g. contosoconsumer.com]
 - Focus area (optional): [core HR, recruiting, learning, payroll and time, pay and benefits, engagement; default: all]
 - Products to check (optional): [vendor or product names, e.g. Workday, SAP SuccessFactors, Eightfold]
 - Context (optional): [e.g. "we're replacing our ATS and want to see what peers run"]
@@ -62,12 +62,12 @@ RULES
 - Don't infer a product from a vendor's name alone (e.g. a payroll vendor's consulting arm).
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company, product and vendor to Draup's exact name before pulling data, and say which name was used. Check each came back: a missing row means an unrecognised name or no data, not zero; retry once with Draup's closest spelling, else write "Not in Draup"; never silently drop an item.
 - Put the window and the unit on every number (e.g. "last seen Nov [year]"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Outsourcing engagements are Draup-derived records of work with vendors, not contracts: use engagement counts and vendor names, not headcount.
-- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then offer to continue.
+- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

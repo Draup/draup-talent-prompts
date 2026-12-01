@@ -15,7 +15,7 @@
 | Placeholder | Example |
 |---|---|
 | `[Our company]` | northwindhealth.com · agency: your client's website |
-| `[Rival]` | Optional: hcahealthcare.com (blank = the employer we lose most people to in the metro) |
+| `[Rival]` | Optional: fourthcoffeehealth.org (blank = the employer we lose most people to in the metro) |
 | `[Role]` | Registered Nurse |
 | `[Metro area]` | Charlotte |
 | `[Context]` | Optional: nurse exits to the rival doubled this year |
@@ -29,7 +29,7 @@ Act as my total-rewards and employer-brand advisor. Use Draup for Talent for eve
 
 INPUTS (edit these)
 - Our company: [website, e.g. northwindhealth.com — skip if you ran the start-here prompt]
-- Rival (optional): [one website, e.g. hcahealthcare.com; blank = our top local destination]
+- Rival (optional): [one website, e.g. fourthcoffeehealth.org; blank = our top local destination]
 - Role: [e.g. Registered Nurse]
 - Metro area: [one metro, not a country, e.g. Charlotte]
 - Context (optional): [e.g. "exits to the rival doubled"]
@@ -56,7 +56,7 @@ RULES
 - Under 30 moves with the Rival: counts only. Write "consistent with", never "because".
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
@@ -64,7 +64,7 @@ STANDARD RULES (leave as is)
 - Pay is annual base pay in local currency: show the currency, the USD equivalent using Draup's own exchange rate, the 10th–90th percentile range and Draup's confidence level. Base pay only: not bonus, equity or total compensation. Show how many salaries each employer figure rests on; under 30 is indicative only.
 - Employer-brand scores are Draup's 0–10 index from employee reviews: always show the review count; under about 300 reviews or 3+ missing themes, call it directional. Use scores only; never quote or paraphrase individual reviews.
 - Talent flow counts job moves, not people, over the 12 months ending about 3 months ago: print the window. No percentages on fewer than 30 moves.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max). Keep to about 450 words including tables; top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max). Keep to about 450 words including tables; top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

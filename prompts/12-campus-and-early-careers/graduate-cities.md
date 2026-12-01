@@ -58,14 +58,14 @@ RULES
 - Label regions, states and counties as such. Flag implausibly small counts for large cities as coverage gaps. Outside the US, for technical fields also check "Engineering" graduates.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, field and place to Draup's exact name and say which was used. A missing row means Draup didn't recognise the name or has no data, not zero: retry once with Draup's closest spelling or nearest role, else write "Not in Draup"; never silently drop an item.
 - Put the window and unit on every number. Never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - University data is graduate completions (not a talent pool) using US field-of-study names, usually without a year (latest 2023/24 where shown); non-US field mapping can be off.
 - Pay is annual base pay in local currency, with the USD equivalent at Draup's own exchange rate and Draup's confidence level. Base pay only: not bonus, equity or total compensation. Experience-band pay has no range of its own.
 - The posting index is relative: rank on it only; never quote it as a count or mix it with other totals.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max). Keep to about 500 words including tables. Show the top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max). Keep to about 500 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

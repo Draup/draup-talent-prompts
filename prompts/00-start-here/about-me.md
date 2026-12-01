@@ -19,7 +19,7 @@
 | `[Organisation and industry]` | Northwind Health, 12 US hospitals |
 | `[Critical roles]` | Registered Nurse, Medical Coder, Pharmacist |
 | `[Locations]` | Phoenix, Dallas, Tucson |
-| `[Talent competitors]` | hcahealthcare.com, bannerhealth.com · agency (companies you recruit from): accenture.com, infosys.com |
+| `[Talent competitors]` | fourthcoffeehealth.org, humongoushealth.com · agency (companies you recruit from): contososervices.com, wingtipservices.com |
 | `[Currency]` | USD |
 | `[Pay policy]` | Optional: median for nurses, above median for data roles |
 | `[How we hire]` | Optional: in-house recruiters plus travel-nurse agencies · agency: contract and permanent placements |
@@ -38,7 +38,7 @@ ABOUT ME (edit these; optional lines can stay blank)
 - Organisation and industry: [e.g. Northwind Health, 12 US hospitals]
 - Critical roles (up to 8): [e.g. Registered Nurse, Medical Coder]
 - Locations (up to 6 cities or countries): [e.g. Phoenix, Dallas, Tucson]
-- Talent competitors (up to 6 websites; agencies: companies you recruit from): [e.g. hcahealthcare.com, bannerhealth.com]
+- Talent competitors (up to 6 websites; agencies: companies you recruit from): [e.g. fourthcoffeehealth.org, humongoushealth.com]
 - Currency: [e.g. USD]
 - Pay policy (optional): [e.g. above median for data roles]
 - How we hire (optional): [e.g. in-house recruiters plus travel-nurse agencies]

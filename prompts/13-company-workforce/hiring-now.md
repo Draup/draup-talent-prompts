@@ -14,7 +14,7 @@
 
 | Placeholder | Example |
 |---|---|
-| `[Company]` | target.com |
+| `[Company]` | fabrikamgoods.com |
 | `[Country]` | Optional: India |
 | `[Function]` | Optional: IT |
 | `[Context]` | Optional: they opened a tech hub near our office |
@@ -27,7 +27,7 @@ Copy it with the button in the box's top-right corner, replace the `[bracketed]`
 Act as my recruiting-intelligence analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Company: [website, e.g. target.com]
+- Company: [website, e.g. fabrikamgoods.com]
 - Country (optional): [e.g. India; default: all countries]
 - Function (optional): [e.g. IT, Sales & Marketing, Supply Chain; default: all]
 - Context (optional): [e.g. "they opened a tech hub near our office"]
@@ -56,13 +56,13 @@ RULES
 - Site workforce is Draup-tracked and often undercounts the HQ; use it to label sites, never as headcount.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company, function and place to Draup's exact name before pulling data, and say which name was used. Check each came back: a missing row means an unrecognised name or no data, not zero; retry once with Draup's closest spelling, else write "Not in Draup"; never silently drop an item.
 - Put the window and the unit on every number (e.g. "postings, last 3 complete months"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Job postings cover about the last 12 months unless I give dates; the first and last months are partial. Merge duplicate titles before ranking. Company job postings carry no pay.
 - Site figures are Draup-tracked site workforce, not official headcount.
-- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then offer to continue.
+- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

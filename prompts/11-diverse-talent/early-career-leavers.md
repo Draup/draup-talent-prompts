@@ -55,12 +55,12 @@ RULES
 - If current staff sit 3+ points below the market (editable default), say intake may matter too. With no title, the market row mixes all occupations: rerun with our main graduate title before concluding.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Put the basis and unit on every number (e.g. "% of known gender, Draup profiles, 0–4 years"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Resolve the place and company to Draup's exact names and say which were used. Check both came back in each answer: a missing row means Draup didn't recognise the name or has no data there, not zero; retry once with the closest spelling, then write "Not in Draup"; never silently drop an item.
 - Shares are of Draup profiles, not official headcount or the estimated talent pool. People data is aggregate only. Never output individuals' names, profiles or contact details. Gender is inferred and has an unknown share; never infer ethnicity, nationality, age or other protected traits.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max). Keep to about 400 words including tables. Show the top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max). Keep to about 400 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

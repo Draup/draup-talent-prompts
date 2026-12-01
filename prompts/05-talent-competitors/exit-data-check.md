@@ -15,7 +15,7 @@
 | Placeholder | Example |
 |---|---|
 | `[Our company]` | contosoretail.com |
-| `[Our leaver destinations]` | Microsoft 22; Accenture 15; Amazon 12; a startup 14; unknown 60 |
+| `[Our leaver destinations]` | Microsoft 22; Contoso Services 15; Relecloud 12; a startup 14; unknown 60 |
 | `[Our leavers in that period]` | 480 |
 | `[Period of our data]` | Sep 2025 – Aug 2026 |
 | `[Scope]` | Optional: India |
@@ -30,7 +30,7 @@ Act as my people-analytics partner. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
 - Our company: [website, e.g. contosoretail.com — skip if you ran the start-here prompt]
-- Our leaver destinations: [paste company counts from our HR system, no names or codes, e.g. "Microsoft 22; Accenture 15; Amazon 12; a startup 14; unknown 60"]
+- Our leaver destinations: [paste company counts from our HR system, no names or codes, e.g. "Microsoft 22; Contoso Services 15; Relecloud 12; a startup 14; unknown 60"]
 - Our leavers in that period: [total, e.g. 480]
 - Period of our data: [e.g. Sep 2025 – Aug 2026]
 - Scope (optional): [one country or 1–2 job families, matching our data, e.g. India; default: whole company]
@@ -60,13 +60,13 @@ RULES
 - A staffing or IT-services firm on our list can be the route to an end client that Draup shows instead: flag it, don't call it a mismatch.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company, place and job family to Draup's exact name and say which was used. If nothing matches, retry once with Draup's closest spelling; never silently drop an item.
 - Check every company I listed came back: a missing row means an unrecognised name or no recorded moves, not zero; say which, retry once, else write "Not seen by Draup".
 - Put the window and the unit on every number (e.g. "exits, job moves, 12 months to [month]"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Talent flow counts job moves, not people: print the window. Coverage = people Draup tracks ÷ reported headcount, both unfiltered ("about full" above 100%); warn under 30%. Place filters keep only moves with a recorded location: say what share of all exits they hold. No percentages on fewer than 30 moves.
-- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then offer to continue.
+- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

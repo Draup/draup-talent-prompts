@@ -119,7 +119,7 @@ Your Draup account team provisions tokens and OAuth clients. Tell them which pro
 Paste this into a new chat:
 
 ```text
-Use Draup for Talent: what does microsoft.com do, how big is it, and what are its top three stated priorities? Date every fact.
+Use Draup for Talent: how many Data Engineers are there in Bengaluru, and what is the median base pay? Say where each number comes from.
 ```
 
 Your assistant should look Microsoft up in Draup and answer with dated facts. If it answers from general knowledge instead, see the next section.

@@ -57,11 +57,11 @@ RULES
 - Small counts are normal here: say so, and never compute a share on under 20 profiles.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, place and employer to Draup's exact name before pulling data, and say which name was used.
 - Put the unit on every number ("Draup profiles, current"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 - Check that every role, place and branch I asked about came back. A missing row means Draup didn't recognise the name or has no data there, not zero: retry once with Draup's closest spelling, else write "Not in Draup".
 - People data is aggregate only: counts by employer, location or title. Never output individuals' names, profiles or contact details; never infer ethnicity, nationality, age, disability or other protected traits. Keep the top 10–15 rows and merge spelling variants.
 - Location and employer breakdowns are shares of Draup profiles, not of the estimated talent pool; never mix profile counts with talent size.

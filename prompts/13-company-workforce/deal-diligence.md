@@ -14,8 +14,8 @@
 
 | Placeholder | Example |
 |---|---|
-| `[Acquirer]` | novartis.com |
-| `[Target]` | aviditybiosciences.com |
+| `[Acquirer]` | relebio.com |
+| `[Target]` | adatumbio.com |
 | `[Deal stage]` | Optional: closed |
 | `[Context]` | Optional: a peer's deal; which of the target's people may come to market? |
 
@@ -27,8 +27,8 @@ Copy it with the button in the box's top-right corner, replace the `[bracketed]`
 Act as my M&A people-integration analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Acquirer: [website, e.g. novartis.com]
-- Target: [website or name, e.g. aviditybiosciences.com]
+- Acquirer: [website, e.g. relebio.com]
+- Target: [website or name, e.g. adatumbio.com]
 - Deal stage (optional): [e.g. closed]
 - Context (optional): [e.g. "a peer's deal; which of the target's people may come to market?"]
 
@@ -59,14 +59,14 @@ RULES (editable defaults)
 - Overall: High with 2+ Highs; Medium with 1 High or 3+ Mediums; otherwise Low. An area with no data is "unknown", never Low.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company, function and place to Draup's exact name before pulling data, and say which name was used. Check each came back: a missing row means an unrecognised name or no data, not zero; retry once with Draup's closest spelling, else write "Not in Draup"; never silently drop an item.
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Label headcount as reported or people Draup tracks; use the pair only for coverage. Company job postings carry no pay.
 - Talent flow counts job moves, not people, over the 12 months ending about 3 months ago: print the window. Warn if coverage (tracked ÷ reported) is under 30%. No percentages on fewer than 30 moves.
 - Employer-brand scores are Draup's 0-10 index from employee reviews: always show the review count; under about 300 reviews or with missing sub-scores, call it directional. Use scores only; never quote or paraphrase individual reviews.
-- Keep to about 500 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then offer to continue.
+- Keep to about 500 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

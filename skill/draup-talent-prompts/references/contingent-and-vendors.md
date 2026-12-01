@@ -9,7 +9,7 @@ Staffing, RPO and IT-services vendors, outsourced work, contract mix and vendor 
 - **Use it when:** Before benchmarking your own vendor footprint, planning a vendor consolidation, or meeting a peer's or client's procurement or HR team. Use "Compare how peers use vendors" to put several companies side by side, "Staffing suppliers a company uses" when you only care about staffing and contingent-labour firms, and "Vendor dependency and exit risk" to test how much one workload rests on a single vendor.
 - **Best for:** Workforce Planner & People Analytics, CHRO & HR Leadership, Talent Acquisition Leader, Location Strategy & GCC
 - **Time:** 2–4 min
-- **Inputs:** Company (e.g. pfizer.com); Function focus (optional) (e.g. HR and recruiting); Delivery city (optional) (e.g. Bengaluru); Context (optional) (e.g. consolidating IT vendors next year)
+- **Inputs:** Company (e.g. tailspinbio.com); Function focus (optional) (e.g. HR and recruiting); Delivery city (optional) (e.g. Bengaluru); Context (optional) (e.g. consolidating IT vendors next year)
 
 ### Detailed prompt
 
@@ -17,7 +17,7 @@ Staffing, RPO and IT-services vendors, outsourced work, contract mix and vendor 
 Act as my vendor-intelligence analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Company: [website, e.g. pfizer.com; your own company works too, e.g. northwindhealth.com]
+- Company: [website, e.g. tailspinbio.com; your own company works too, e.g. northwindhealth.com]
 - Function focus (optional): [e.g. HR and recruiting, IT; default: its top outsourced work]
 - Delivery city (optional): [e.g. Bengaluru]
 - Context (optional): [e.g. "consolidating IT vendors next year"]
@@ -48,13 +48,13 @@ RULES
 - Never show outsourced headcount (a modelled estimate). Engagements are active and undated: no trend claims.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check that every company, workload and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - Outsourcing engagements are Draup-derived records of work with vendors, not contracts: use engagement counts and vendor names, not headcount.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -83,7 +83,7 @@ Map [Company]'s outside vendors from Draup: top 10 by active engagements with ty
 - **Use it when:** You review your contingent-labour supplier base, benchmark a peer's, or (for agencies) see who already supplies a target. Use "Which vendors a company uses" for every vendor type including IT-services firms, "Vet a staffing, RPO or IT vendor" to check one firm in depth, "How much hiring runs through agencies" for agencies active in a job market rather than at one company, and "How much contract labour a company uses" for evidence of contract hiring in its postings.
 - **Best for:** Workforce Planner & People Analytics, Talent Acquisition Leader, CHRO & HR Leadership
 - **Time:** 4–6 min
-- **Inputs:** Company (e.g. jpmorganchase.com); Our supplier list (optional) (e.g. Randstad, Kforce, Insight Global); Delivery city (optional) (e.g. Hyderabad); Our firm (optional, agencies) (e.g. Tailspin Talent Partners); Context (optional) (e.g. moving contractors to a managed-service provider next year)
+- **Inputs:** Company (e.g. tailspinbank.com); Our supplier list (optional) (e.g. Tailspin Talent, Kforce, Insight Global); Delivery city (optional) (e.g. Hyderabad); Our firm (optional, agencies) (e.g. Tailspin Talent Partners); Context (optional) (e.g. moving contractors to a managed-service provider next year)
 
 ### Detailed prompt
 
@@ -91,8 +91,8 @@ Map [Company]'s outside vendors from Draup: top 10 by active engagements with ty
 Act as my contingent-workforce analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Company: [website, e.g. jpmorganchase.com; your own company works too, e.g. northwindhealth.com]
-- Our supplier list (optional): [staffing firms we use today, e.g. Randstad, Kforce, Insight Global]
+- Company: [website, e.g. tailspinbank.com; your own company works too, e.g. northwindhealth.com]
+- Our supplier list (optional): [staffing firms we use today, e.g. Tailspin Talent, Kforce, Insight Global]
 - Delivery city (optional): [e.g. Hyderabad]
 - Our firm (optional, agencies): [e.g. Tailspin Talent Partners]
 - Context (optional): [e.g. "moving contractors to a managed-service provider next year"]
@@ -123,13 +123,13 @@ RULES (editable defaults)
 - A firm on our list that Draup does not show is "not seen in Draup", never "not used".
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check that every company and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - Outsourcing engagements are Draup-derived records of work with vendors, not contracts: use engagement counts and vendor names, not headcount.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -159,7 +159,7 @@ List the staffing, recruitment and RPO firms [Company] uses from Draup: top 10 b
 - **Use it when:** You need evidence for a vendor strategy, an RPO or MSP decision, or a board question such as "do our peers outsource recruiting?". Use "Which vendors a company uses" for the full picture of one company, "Outsourcing landscape in an industry" for the whole industry rather than named peers, and "Shortlist vendors for an RFP" when you need names to invite rather than a benchmark.
 - **Best for:** Workforce Planner & People Analytics, CHRO & HR Leadership, Talent Acquisition Leader
 - **Time:** 4–6 min
-- **Inputs:** Our company (optional) (e.g. northwindhealth.com); Peers (e.g. pfizer.com, merck.com, astrazeneca.com); Workload to compare (e.g. Talent Acquisition); Context (optional) (e.g. moving to a single RPO partner?)
+- **Inputs:** Our company (optional) (e.g. northwindhealth.com); Peers (e.g. tailspinbio.com, proselabs.com, lamnapharma.com); Workload to compare (e.g. Talent Acquisition); Context (optional) (e.g. moving to a single RPO partner?)
 
 ### Detailed prompt
 
@@ -168,7 +168,7 @@ Act as my workforce-sourcing benchmark analyst. Use Draup for Talent for every f
 
 INPUTS (edit these)
 - Our company (optional): [website, e.g. northwindhealth.com — skip if you ran the start-here prompt]
-- Peers: [2–4 company websites, e.g. pfizer.com, merck.com, astrazeneca.com; 3 if you give ours]
+- Peers: [2–4 company websites, e.g. tailspinbio.com, proselabs.com, lamnapharma.com; 3 if you give ours]
 - Workload to compare: [one Draup workload, e.g. Talent Acquisition]
 - Context (optional): [e.g. "moving to a single RPO partner?"]
 
@@ -196,14 +196,14 @@ RULES
 - Never show outsourced headcount (a modelled estimate). Engagements are active and undated: no trend claims.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check that every company and workload I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number (e.g. "engagements per 1,000 reported employees, as of today"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - Outsourcing engagements are Draup-derived records of work with vendors, not contracts: use engagement counts and vendor names, not headcount.
 - Company headcount comes in two forms (reported headcount vs people Draup tracks): say which one you show and never compare across them.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -232,7 +232,7 @@ Benchmark vendor use for [Our company] and [Peers]: active vendor engagements pe
 - **Use it when:** A board, regulator or risk team asks about third-party concentration, before renewing a dominant vendor, or when a vendor shows signs of trouble. Use "Vet a staffing, RPO or IT vendor" for a full scorecard on one vendor, "Shortlist vendors for an RFP" to build a longlist from scratch, and "Which vendors a company uses" for the whole vendor map.
 - **Best for:** Workforce Planner & People Analytics, CHRO & HR Leadership, Talent Acquisition Leader
 - **Time:** 4–6 min
-- **Inputs:** Our company (e.g. northwindhealth.com); Workload (e.g. Software Testing); Delivery city (optional) (e.g. Hyderabad); Peers (e.g. pfizer.com, merck.com); Context (optional) (e.g. regulator asked about concentration risk)
+- **Inputs:** Our company (e.g. northwindhealth.com); Workload (e.g. Software Testing); Delivery city (optional) (e.g. Hyderabad); Peers (e.g. tailspinbio.com, proselabs.com); Context (optional) (e.g. regulator asked about concentration risk)
 
 ### Detailed prompt
 
@@ -243,7 +243,7 @@ INPUTS (edit these)
 - Our company: [website, e.g. northwindhealth.com — skip if you ran the start-here prompt]
 - Workload: [one Draup workload, e.g. Software Testing]
 - Delivery city (optional): [e.g. Hyderabad]
-- Peers: [2 company websites to find replacement vendors, e.g. pfizer.com, merck.com]
+- Peers: [2 company websites to find replacement vendors, e.g. tailspinbio.com, proselabs.com]
 - Context (optional): [e.g. "regulator asked about concentration risk"]
 
 STEPS
@@ -268,7 +268,7 @@ RULES (editable defaults; within each row, first match wins)
 - Overall: Red if Concentration is Red and any other row is Red or Amber; Amber if any row is Red or 2+ rows are Amber; else Green. Leave "Not in Draup" and "Too thin" rows out and name them.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check that every company, workload and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
@@ -276,7 +276,7 @@ STANDARD RULES (leave as is)
 - Talent flow counts job moves, not people, over the 12 months ending about 3 months ago: print the window. Warn if tracked-workforce coverage is under 30%. No percentages on fewer than 30 moves.
 - News: state the window (90 days). The company must be the actor; drop duplicates, re-dated stories and mis-tagged items. Job-cut numbers are "as reported"; if sources conflict, say so.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -305,7 +305,7 @@ Exit-risk check for [Workload] at [Our company] in [Delivery city]: each vendor'
 - **Use it when:** You are about to run an RFP or RFI for outsourced work or a staffed team and need names to invite. Use "Vet a staffing, RPO or IT vendor" once you have a shortlist and want to check one vendor in depth, and "Vendor dependency and exit risk" when you are looking for alternatives to a vendor you already rely on.
 - **Best for:** Workforce Planner & People Analytics, Talent Acquisition Leader, Location Strategy & GCC
 - **Time:** 4–6 min
-- **Inputs:** Workload (e.g. Software Testing); Delivery city (e.g. Hyderabad); Our industry (e.g. Banking & Financial Services); Peers (optional) (e.g. bankofamerica.com, jpmorganchase.com, wellsfargo.com); Vendors to leave out (optional) (e.g. our current supplier); Context (optional) (e.g. RFP for a 40-person testing team, decision in Q2)
+- **Inputs:** Workload (e.g. Software Testing); Delivery city (e.g. Hyderabad); Our industry (e.g. Banking & Financial Services); Peers (optional) (e.g. contosobank.com, tailspinbank.com, woodgrovebank.com); Vendors to leave out (optional) (e.g. our current supplier); Context (optional) (e.g. RFP for a 40-person testing team, decision in Q2)
 
 ### Detailed prompt
 
@@ -316,7 +316,7 @@ INPUTS (edit these)
 - Workload: [one Draup workload, e.g. Software Testing]
 - Delivery city: [e.g. Hyderabad]
 - Our industry: [e.g. Banking & Financial Services — skip if you ran the start-here prompt]
-- Peers (optional): [up to 3 company websites, e.g. bankofamerica.com, jpmorganchase.com, wellsfargo.com; default: our industry's 3 biggest outsourcers]
+- Peers (optional): [up to 3 company websites, e.g. contosobank.com, tailspinbank.com, woodgrovebank.com; default: our industry's 3 biggest outsourcers]
 - Vendors to leave out (optional): [e.g. our current supplier]
 - Context (optional): [e.g. "RFP for a 40-person testing team, decision in Q2"]
 
@@ -343,14 +343,14 @@ RULES (editable defaults)
 - A Strategic Partner to a peer that competes with us: note it as a conflict to discuss, don't drop it.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check that every workload, place, industry and company I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - Outsourcing engagements are Draup-derived records of work with vendors, not contracts: use engagement counts and vendor names, not headcount.
 - Industry lists cover the top 50 entries only and favour the largest outsourcers; flag defunct or implausible entries.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -379,7 +379,7 @@ Build an RFP longlist for [Workload] delivered from [Delivery city]: vendors our
 - **Use it when:** Before shortlisting, onboarding or renewing a staffing, RPO, MSP or IT-services vendor, or when a vendor pitches you. Use "Can a vendor staff this role?" to test bench depth for a specific role, "Shortlist vendors for an RFP" when you don't yet have a vendor in mind, and "Vendor dependency and exit risk" when the worry is how much work already rests on this vendor.
 - **Best for:** Talent Acquisition Leader, Workforce Planner & People Analytics, CHRO & HR Leadership
 - **Time:** 4–6 min
-- **Inputs:** Vendor (e.g. allegisglobalsolutions.com); Our industry (e.g. Banking & Financial Services); Work we'd give them (e.g. Talent Acquisition from India); Competitors (optional) (e.g. hsbc.com, standardchartered.com); News window (optional) (e.g. 180 days); Context (optional) (e.g. renewal decision due next quarter)
+- **Inputs:** Vendor (e.g. tailspintalent.com); Our industry (e.g. Banking & Financial Services); Work we'd give them (e.g. Talent Acquisition from India); Competitors (optional) (e.g. proseware-bank.com, adatumpay.com); News window (optional) (e.g. 180 days); Context (optional) (e.g. renewal decision due next quarter)
 
 ### Detailed prompt
 
@@ -387,10 +387,10 @@ Build an RFP longlist for [Workload] delivered from [Delivery city]: vendors our
 Act as my vendor due-diligence analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Vendor: [website, e.g. allegisglobalsolutions.com]
+- Vendor: [website, e.g. tailspintalent.com]
 - Our industry: [e.g. Banking & Financial Services — skip if you ran the start-here prompt]
 - Work we'd give them: [workload and place, e.g. Talent Acquisition from India]
-- Competitors (optional): [up to 2 websites, e.g. hsbc.com, standardchartered.com]
+- Competitors (optional): [up to 2 websites, e.g. proseware-bank.com, adatumpay.com]
 - News window (optional): [default 180 days for vendor checks; up to 365]
 - Context (optional): [e.g. "renewal decision due next quarter"]
 
@@ -420,7 +420,7 @@ RULES (editable defaults)
 - Flag a top client that is the vendor's parent or sister company and leave it out of Scale and Fit.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check that every company, workload and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
@@ -429,7 +429,7 @@ STANDARD RULES (leave as is)
 - Employer-brand scores are Draup's 0–10 index from employee reviews: show the review count; under about 300 reviews or with missing sub-scores, call it directional. Use scores only; never quote or paraphrase reviews.
 - News: state the window. The vendor must be the actor; drop duplicates, re-dated stories and mis-tagged items. Job-cut numbers are "as reported".
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 500 words including tables. Show the top results first, then offer to continue.
+- Keep to about 500 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -458,7 +458,7 @@ Due diligence on [Vendor] from Draup: active clients and engagements, top client
 - **Use it when:** Vendors propose to staff a team (e.g. 25 data engineers in Chennai) and you want evidence of real bench depth. Use "Vet a staffing, RPO or IT vendor" for a full due-diligence scorecard, and "Contract or full-time for this role?" when you have not yet decided to use a vendor at all.
 - **Best for:** Workforce Planner & People Analytics, Talent Acquisition Leader, Location Strategy & GCC
 - **Time:** 4–6 min
-- **Inputs:** Vendors (e.g. hexaware.com, ltimindtree.com, coforge.com); Role (e.g. Data Engineer); Delivery locations (e.g. Chennai, Pune); Headcount needed (e.g. 25); Context (optional) (e.g. start within 8 weeks)
+- **Inputs:** Vendors (e.g. relecloudservices.com, alpineservices.com, adatumservices.com); Role (e.g. Data Engineer); Delivery locations (e.g. Chennai, Pune); Headcount needed (e.g. 25); Context (optional) (e.g. start within 8 weeks)
 
 ### Detailed prompt
 
@@ -466,7 +466,7 @@ Due diligence on [Vendor] from Draup: active clients and engagements, top client
 Act as my vendor-capacity analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Vendors: [up to 3 websites, e.g. hexaware.com, ltimindtree.com, coforge.com]
+- Vendors: [up to 3 websites, e.g. relecloudservices.com, alpineservices.com, adatumservices.com]
 - Role: [one role, e.g. Data Engineer]
 - Delivery locations: [1–2 cities, e.g. Chennai, Pune]
 - Headcount needed: [e.g. 25]
@@ -495,7 +495,7 @@ RULES (editable defaults)
 - If a location's talent size is under 20 times my need, flag the market itself as tight.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check that every company, role and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number (e.g. "tracked people, current"; "postings, last 12 months"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
@@ -503,7 +503,7 @@ STANDARD RULES (leave as is)
 - Talent size is Draup's modelled estimate: show the 95% range and projected supply growth (yearly average over the next 3 years).
 - Job postings cover about the last 12 months unless I give dates; merge duplicate company names before counting.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -566,14 +566,14 @@ RULES (editable defaults: set them to your own rate-card targets)
 - If a role has no pay data in the city, say so and offer the country figure as a separate, labelled row.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check that every role and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number (e.g. "median annual base pay, USD"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - Pay is annual base pay in local currency: show the currency, the USD equivalent using Draup's own exchange rate, the 10th–90th percentile range and Draup's confidence level. Base pay only: not bonus, equity or total compensation.
 - Show how many salaries a pay figure rests on; under 30 salaries is indicative only. If several roles return the identical median, the 10th percentile equals the 90th, or confidence is Low, treat the figure as a placeholder and never rank on it.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 400 words including tables. Show the top results first, then offer to continue.
+- Keep to about 400 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -639,14 +639,14 @@ RULES
 - Name a vendor type "dominant" only if it holds 40% or more of top-50 vendor engagements (editable default).
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check that every industry, workload and company I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - Outsourcing engagements are Draup-derived records of work with vendors, not contracts: use engagement counts and vendor names, not headcount.
 - Industry lists cover the top 50 entries only and favour the largest outsourcers; flag defunct or implausible entries.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -711,15 +711,15 @@ RULES (editable defaults)
 - Drop any staffing firm that slipped through and say so.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check that every role and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number (e.g. "postings, Nov 2025–Oct 2026"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators and merge duplicate company names before ranking. Growth = this 12 months vs the previous 12, from two explicit windows.
-- Hiring difficulty is Draup's relative 0–10 score (higher = harder): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+. Explain it with its drivers (supply relative to demand, competition from other employers, demand growth, talent pool growth, adjacent-skill supply). Check one location at a time.
+- Hiring difficulty is Draup's relative 0–10 score (higher = harder; Draup returns it as 0–1, so multiply by 10 first): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+. Explain it with its drivers (supply relative to demand, competition from other employers, demand growth, talent pool growth, adjacent-skill supply). Check one location at a time. A driver score of 2.4 (0.24 as returned) is Draup's floor value: write "at floor" and never name it as a top driver or as a difference between places.
 - Outsourcing engagements are Draup-derived records of work with vendors, not contracts: use engagement counts and vendor names, not headcount.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 500 words including tables. Show the top results first, then offer to continue.
+- Keep to about 500 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -749,7 +749,7 @@ Prospect list for [Roles I place] in [Market]: top 10 direct employers by postin
 - **Use it when:** You have a named account list and want to know where the recruiting bench is open before you plan outreach. Use "Which prospect to pitch first" to rank 2–3 prospects on hiring demand and why-now news, "Client hiring brief for a staffing pitch" for a full evidence pack on one target, and "Staffing suppliers a company uses" for one company's whole staffing supplier base across all work.
 - **Best for:** Talent Acquisition Leader, Recruiter & Sourcer, CHRO & HR Leadership, Staffing & RPO Firms
 - **Time:** 4–6 min
-- **Inputs:** Target companies (e.g. amgen.com, gilead.com, biogen.com); Our firm (optional) (e.g. Tailspin Talent Partners); Rivals to watch (optional) (e.g. Cielo, Alexander Mann Solutions); Context (optional) (e.g. we sell project RPO for clinical and manufacturing hiring)
+- **Inputs:** Target companies (e.g. treyresearch.net, contosobio.com, northwindpharma.com); Our firm (optional) (e.g. Tailspin Talent Partners); Rivals to watch (optional) (e.g. Cielo, Alexander Mann Solutions); Context (optional) (e.g. we sell project RPO for clinical and manufacturing hiring)
 
 ### Detailed prompt
 
@@ -757,7 +757,7 @@ Prospect list for [Roles I place] in [Market]: top 10 direct employers by postin
 Act as my RPO and staffing account strategist. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Target companies: [up to 5 websites, e.g. amgen.com, gilead.com, biogen.com]
+- Target companies: [up to 5 websites, e.g. treyresearch.net, contosobio.com, northwindpharma.com]
 - Our firm (optional): [e.g. Tailspin Talent Partners — skip if you ran the start-here prompt]
 - Rivals to watch (optional): [up to 3 RPO or staffing firms, e.g. Cielo, Alexander Mann Solutions]
 - Context (optional): [e.g. "we sell project RPO for clinical and manufacturing hiring"]
@@ -785,13 +785,13 @@ RULES (editable defaults)
 - Shares are of recruiting engagements found at that company, not of its hiring or headcount: say so. Never compare engagement counts with job postings.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check that every company and firm I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - Outsourcing engagements are Draup-derived records of work with vendors, not contracts: use engagement counts and vendor names, not headcount.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -820,7 +820,7 @@ For [Target companies] (up to 5), from Draup's recruiting-vendor data: vendor co
 - **Use it when:** You plan a competitive campaign against one rival agency or RPO, or want to know where a rival is strong before a pitch. Use "How much hiring runs through agencies" to see which rival agencies post most in a job market, "Vet a staffing, RPO or IT vendor" for an employer's due-diligence view of one vendor, and "Recruiting vendors across my target accounts" to start from your own account list instead of the rival's.
 - **Best for:** Talent Acquisition Leader, Recruiter & Sourcer, CHRO & HR Leadership, Staffing & RPO Firms
 - **Time:** 2–4 min
-- **Inputs:** Rival firm (e.g. cielotalent.com); Our industry focus (e.g. Life Sciences); Our firm (optional) (e.g. Tailspin Talent Partners); Context (optional) (e.g. planning a displacement campaign next quarter)
+- **Inputs:** Rival firm (e.g. contosostaffing.com); Our industry focus (e.g. Life Sciences); Our firm (optional) (e.g. Tailspin Talent Partners); Context (optional) (e.g. planning a displacement campaign next quarter)
 
 ### Detailed prompt
 
@@ -828,7 +828,7 @@ For [Target companies] (up to 5), from Draup's recruiting-vendor data: vendor co
 Act as my competitive-intelligence analyst at a staffing and RPO firm. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Rival firm: [website, e.g. cielotalent.com]
+- Rival firm: [website, e.g. contosostaffing.com]
 - Our industry focus: [e.g. Life Sciences — skip if you ran the start-here prompt]
 - Our firm (optional): [e.g. Tailspin Talent Partners]
 - Context (optional): [e.g. "planning a displacement campaign next quarter"]
@@ -856,14 +856,14 @@ RULES (editable defaults)
 - Reported headcount describes the client company, not the rival's placements; never present it as the rival's share.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check that every company and industry I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - Outsourcing engagements are Draup-derived records of work with vendors, not contracts: use engagement counts and vendor names, not headcount.
 - Company headcount comes in two forms (reported headcount vs people Draup tracks): say which one you show and never compare across them.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -892,7 +892,7 @@ Clients of [Rival firm] from Draup: active clients and engagements, top client i
 - **Use it when:** Before pitching contract staffing or a managed-service programme to a company (agencies), or when benchmarking your own or a peer's contractor use (employers). Use "Contract, part-time and remote mix" for one role's work-type split across markets, "Staffing suppliers a company uses" for the full list of staffing firms at one company, and "Contract or full-time for this role?" to decide how to hire for a role.
 - **Best for:** Workforce Planner & People Analytics, Talent Acquisition Leader, HR Business Partner
 - **Time:** 2–4 min
-- **Inputs:** Company (e.g. regeneron.com); Peer for comparison (optional) (e.g. amgen.com); Context (optional) (e.g. we sell temporary lab and quality staff)
+- **Inputs:** Company (e.g. cohobio.com); Peer for comparison (optional) (e.g. treyresearch.net); Context (optional) (e.g. we sell temporary lab and quality staff)
 
 ### Detailed prompt
 
@@ -900,8 +900,8 @@ Clients of [Rival firm] from Draup: active clients and engagements, top client i
 Act as my contingent-workforce analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Company: [website, e.g. regeneron.com; your own company works too, e.g. northwindhealth.com]
-- Peer for comparison (optional): [one website, e.g. amgen.com]
+- Company: [website, e.g. cohobio.com; your own company works too, e.g. northwindhealth.com]
+- Peer for comparison (optional): [one website, e.g. treyresearch.net]
 - Context (optional): [e.g. "we sell temporary lab and quality staff"]
 
 STEPS (about 8 lookups; 9 with a peer)
@@ -928,14 +928,14 @@ RULES (editable defaults)
 - Draup's contingent-workforce size is modelled from engagement counts: show engagements, never the size as a headcount.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check that every company I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - Job postings cover about the last 12 months unless I give dates. Company job postings carry no pay. Treat work-type shares as "at least X% explicitly" when many postings leave the type unstated.
 - Outsourcing engagements are Draup-derived records of work with vendors, not contracts: use engagement counts and vendor names, not headcount.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1002,15 +1002,15 @@ RULES
 - Within 0.3 of a cut-off: add "borderline". Never invent a fee rate.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role and place to Draup's exact name and say which was used. A missing row means Draup didn't recognise the name or has no data there, not zero: retry once with the closest spelling or nearest role, else write "Not in Draup".
 - Put the window and unit on every number (e.g. "median annual base pay, USD"). Never fill gaps from memory or outside sources.
-- Hiring difficulty is Draup's relative 0–10 score (higher = harder): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+. Explain it with its drivers; one location at a time.
+- Hiring difficulty is Draup's relative 0–10 score (higher = harder; Draup returns it as 0–1, so multiply by 10 first): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+. Explain it with its drivers; one location at a time.
 - Talent size is Draup's modelled estimate: show the 95% range and projected supply growth (yearly average over the next 3 years).
 - Pay is annual base pay in local currency: show the currency, USD at Draup's exchange rate, the 10th–90th range, confidence and salaries. Under 30 salaries is indicative only; Low confidence or a 10th or median matching the 90th is a placeholder. Base pay only: not bonus, equity or total compensation.
 - Postings cover about the last 12 months; leave out job boards and aggregators, flag staffing firms, merge duplicate names.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 450 words including tables; top results first, then offer to continue.
+- Keep to about 450 words including tables; top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1080,14 +1080,14 @@ RULES
 - One place per card; for a multi-city bid, run one card per place and compare in USD.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role and place to Draup's exact name and say which was used. A missing row means Draup didn't recognise the name or has no data there, not zero: retry once with the closest spelling or nearest role, else write "Not in Draup".
 - Put the unit on every number (e.g. "target bill rate, CAD per hour"). Never fill gaps from memory or outside sources.
 - Pay is annual base pay in local currency: show the currency, USD at Draup's exchange rate, the 10th–90th range and Draup's confidence level. Base pay only: not bonus, equity or total compensation.
 - Pay for an experience band is a modelled median with no range or salary count of its own; don't pair it with the all-experience range.
 - Show the salaries behind each figure; under 30 is indicative only. Identical medians across roles, a 10th equal to the 90th, or Low confidence mark a placeholder: never rank on it.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 450 words including tables; top results first, then offer to continue.
+- Keep to about 450 words including tables; top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1117,7 +1117,7 @@ Contract rate card for up to 10 [Roles] in [Place]: Draup's market base pay per 
 - **Use it when:** Before a supplier rationalisation, a managed-service renewal or a preferred-supplier list refresh, when you already know which firms you use. Use "Staffing suppliers a company uses" to discover a company's staffing firms from scratch, "Vet a staffing, RPO or IT vendor" to check one firm in depth, and "How much hiring runs through agencies" for the agency share of a job market rather than supplier calls.
 - **Best for:** Workforce Planner & People Analytics, Talent Acquisition Leader, CHRO & HR Leadership
 - **Time:** 6–10 min
-- **Inputs:** Our company (e.g. woodgrovebank.com); Our suppliers (e.g. Randstad, Kforce, Insight Global, Robert Half, TEKsystems); Peers (e.g. pnc.com, usbank.com); Main role–market pairs (e.g. Business Analyst in Pittsburgh; Registered Nurse in Houston); Context (optional) (e.g. cutting from 8 suppliers to 4 at the managed-service renewal)
+- **Inputs:** Our company (e.g. woodgrovebank.com); Our suppliers (e.g. Tailspin Talent, Kforce, Insight Global, Robert Half, TEKsystems); Peers (e.g. margiesbank.com, northwindpay.com); Main role–market pairs (e.g. Business Analyst in Pittsburgh; Registered Nurse in Houston); Context (optional) (e.g. cutting from 8 suppliers to 4 at the managed-service renewal)
 
 ### Detailed prompt
 
@@ -1126,8 +1126,8 @@ Act as my contingent-workforce analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
 - Our company: [website, e.g. woodgrovebank.com — skip if you ran the start-here prompt]
-- Our suppliers: [up to 8 staffing, recruitment or RPO firms we use, e.g. Randstad, Kforce, Insight Global, Robert Half, TEKsystems]
-- Peers: [2 company websites, e.g. pnc.com, usbank.com]
+- Our suppliers: [up to 8 staffing, recruitment or RPO firms we use, e.g. Tailspin Talent, Kforce, Insight Global, Robert Half, TEKsystems]
+- Peers: [2 company websites, e.g. margiesbank.com, northwindpay.com]
 - Main role–market pairs: [1–2 roles and markets where we use agencies most, e.g. Business Analyst in Pittsburgh; Registered Nurse in Houston]
 - Context (optional): [e.g. "cutting from 8 suppliers to 4 at the managed-service renewal"]
 
@@ -1152,14 +1152,14 @@ RULES (editable defaults)
 - Missing from our engagements = "not seen in Draup", never "not used".
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check that every company, supplier, role and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators, and merge duplicate company names before ranking. Growth = this 12 months vs the previous 12, from two explicit windows.
 - Outsourcing engagements are Draup-derived records of work with vendors, not contracts: use engagement counts and vendor names, not headcount.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1189,7 +1189,7 @@ For each firm in [Our suppliers], show Draup engagements at [Our company] and at
 - **Use it when:** Monthly or before a risk committee, to watch several suppliers at once. Use "Vendor dependency and exit risk" when one workload leans on one vendor and you need replacement options, "Vet a staffing, RPO or IT vendor" for a full scorecard on one firm, and "Talent news on one company" for a broad news digest on any single company.
 - **Best for:** Workforce Planner & People Analytics, CHRO & HR Leadership, Talent Acquisition Leader
 - **Time:** 4–6 min
-- **Inputs:** Suppliers (e.g. randstad.com, kforce.com, roberthalf.com, teksystems.com, accenture.com); Our company (optional) (e.g. northwindhealth.com); Delivery city (optional) (e.g. Hyderabad); News window (optional) (e.g. 90 days); Last sweep (optional) (e.g. last month's supplier risk table); Context (optional) (e.g. monthly report to the third-party risk committee)
+- **Inputs:** Suppliers (e.g. adatumstaffing.com, fabrikamstaffing.com, litwarestaffing.com, northwindstaffing.com, contososervices.com); Our company (optional) (e.g. northwindhealth.com); Delivery city (optional) (e.g. Hyderabad); News window (optional) (e.g. 90 days); Last sweep (optional) (e.g. last month's supplier risk table); Context (optional) (e.g. monthly report to the third-party risk committee)
 
 ### Detailed prompt
 
@@ -1197,7 +1197,7 @@ For each firm in [Our suppliers], show Draup engagements at [Our company] and at
 Act as my third-party risk monitor. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Suppliers: [up to 5 staffing, RPO or IT-services firms, websites or names, e.g. randstad.com, kforce.com, roberthalf.com, teksystems.com, accenture.com]
+- Suppliers: [up to 5 staffing, RPO or IT-services firms, websites or names, e.g. adatumstaffing.com, fabrikamstaffing.com, litwarestaffing.com, northwindstaffing.com, contososervices.com]
 - Our company (optional): [website, e.g. northwindhealth.com — skip if you ran the start-here prompt; adds our engagements with each supplier]
 - Delivery city (optional): [e.g. Hyderabad; narrows the workforce check]
 - News window (optional): [default 90 days; up to 365]
@@ -1227,7 +1227,7 @@ RULES (editable defaults)
 - Rate what happened, not how many stories there are.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check that every company and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
@@ -1235,7 +1235,7 @@ STANDARD RULES (leave as is)
 - Talent flow counts job moves, not people, over the 12 months ending about 3 months ago: print the window. Warn if tracked-workforce coverage is under 30%. No percentages on fewer than 30 moves.
 - Outsourcing engagements are Draup-derived records of work with vendors, not contracts: use engagement counts and vendor names, not headcount.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 400 words including tables. Show the top results first, then offer to continue.
+- Keep to about 400 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1264,7 +1264,7 @@ Sweep [Suppliers] (up to 5) in Draup for the last [90] days: layoffs, mergers, l
 - **Use it when:** A prospect invites an RPO proposal or you are sizing a full or project RPO pitch before pricing it. Use "Client hiring brief for a staffing pitch" first to judge fit, incumbents and the pitch angle, "When a client's hiring peaks" for a 24-month calendar of a few roles, and "Recruiter capacity for our hiring plan" when the client has given you its own hiring plan.
 - **Best for:** Talent Acquisition Leader, Workforce Planner & People Analytics, Staffing & RPO Firms
 - **Time:** 4–6 min
-- **Inputs:** Prospect (e.g. novanthealth.org); Scope (e.g. full RPO, or project RPO for Healthcare Operations and IT); Market (optional) (e.g. United States of America); Hires per posting (e.g. 0.8 (editable default)); Hires per recruiter per year (e.g. Low 150, Moderate 100, High 70, Very High 40); Pricing model (optional) (e.g. USD 4,000 per hire); Context (optional) (e.g. RFP due in 3 weeks)
+- **Inputs:** Prospect (e.g. margieshealth.com); Scope (e.g. full RPO, or project RPO for Healthcare Operations and IT); Market (optional) (e.g. United States of America); Hires per posting (e.g. 0.8 (editable default)); Hires per recruiter per year (e.g. Low 150, Moderate 100, High 70, Very High 40); Pricing model (optional) (e.g. USD 4,000 per hire); Context (optional) (e.g. RFP due in 3 weeks)
 
 ### Detailed prompt
 
@@ -1272,7 +1272,7 @@ Sweep [Suppliers] (up to 5) in Draup for the last [90] days: layoffs, mergers, l
 Act as my RPO solutions analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Prospect: [website, e.g. novanthealth.org]
+- Prospect: [website, e.g. margieshealth.com]
 - Scope: [full RPO (all hiring) or project RPO for named functions, e.g. "Healthcare Operations and IT"]
 - Market (optional): [a country or metro, e.g. United States of America; default all; states are not supported]
 - Hires per posting: [default 0.8 (editable default), or your own ratio]
@@ -1308,13 +1308,13 @@ RULES
 - Never compare difficulty across metros; name functions and titles, never people.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Check that every role, place and company I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number; never fill gaps from memory or outside sources.
 - Site figures are Draup-tracked site workforce, not official headcount; company postings carry no pay.
-- Hiring difficulty is Draup's relative 0–10 score (higher = harder): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+. Check one location at a time; scores within 0.3 points are a tie.
+- Hiring difficulty is Draup's relative 0–10 score (higher = harder; Draup returns it as 0–1, so multiply by 10 first): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+. Check one location at a time; scores within 0.3 points are a tie.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 500 words including tables. Show the top results first, then offer to continue.
+- Keep to about 500 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1345,7 +1345,7 @@ Scope an RPO bid for [Prospect], [Scope]: postings by function, monthly peak, to
 - **Use it when:** Quarterly desk reviews, budget season, or when a rival seems to be moving into your market. Use "Clients of a rival staffing firm" for the rival's client base, "How much hiring runs through agencies" to rank every agency in one job market, and "Which roles should our desk specialise in?" to choose your own niche.
 - **Best for:** Talent Acquisition Leader, Recruiter & Sourcer, Staffing & RPO Firms
 - **Time:** 4–6 min
-- **Inputs:** Rival firm (e.g. roberthalf.com); Country (e.g. Canada); Metros to check (e.g. Toronto, Calgary, Vancouver); Our desks (optional) (e.g. finance and accounting, IT contract, nursing); Our firm (optional) (e.g. Tailspin Talent Partners); Context (optional) (e.g. budget planning)
+- **Inputs:** Rival firm (e.g. litwarestaffing.com); Country (e.g. Canada); Metros to check (e.g. Toronto, Calgary, Vancouver); Our desks (optional) (e.g. finance and accounting, IT contract, nursing); Our firm (optional) (e.g. Tailspin Talent Partners); Context (optional) (e.g. budget planning)
 
 ### Detailed prompt
 
@@ -1353,7 +1353,7 @@ Scope an RPO bid for [Prospect], [Scope]: postings by function, monthly peak, to
 Act as my competitive-intelligence analyst at a staffing firm. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Rival firm: [website, e.g. roberthalf.com]
+- Rival firm: [website, e.g. litwarestaffing.com]
 - Country: [one, e.g. Canada]
 - Metros to check: [up to 3 in that country, e.g. Toronto, Calgary, Vancouver]
 - Our desks (optional): [e.g. finance and accounting, IT contract, nursing — skip if you ran the start-here prompt]
@@ -1385,12 +1385,12 @@ RULES
 - Check your Draup licence before using Draup figures in client-facing material.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Check that every company and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Job postings: growth comes from two explicit windows; leave out the partial current month; merge duplicate titles before ranking.
-- Keep to about 450 words including tables, with at most 2 tables up front. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables, with at most 2 tables up front. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version

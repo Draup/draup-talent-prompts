@@ -51,20 +51,20 @@ OUTPUT (phone-first: at most 2 tables before Gaps, 5 columns and 10 rows each)
 - Table "Who moved": Employer | Postings before | Postings now | Change. Up to 6 of the biggest risers and fallers, staffing firms flagged.
 - "Supply side": one line: pool with 95% range and growth/yr (projected); today's score, band and two trend drivers.
 - Gaps: Draup has no score history, time-to-fill or applicant data; set the verdict against your own time-to-fill trend for the role.
-- Detail: the 24 monthly counts, oldest first; all six driver scores.
+- Detail: the 24 monthly counts, oldest first; all driver scores (talent pool size, supply relative to demand, employer competition, demand growth, talent pool growth, adjacent-skill supply).
 
 RULES
 - A change under 10% either way (editable default) is "flat", not a trend.
 - Under 200 postings in either 12-month window (editable default): call the trend directional.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "postings, last 12 months"; "median annual base pay, INR"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 - Check that the role and place came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: retry once with the nearest spelling or role, and if still missing write "Not in Draup".
-- Hiring difficulty is Draup's relative 0–10 score (higher = harder): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+. Explain it with its drivers (supply relative to demand, competition from other employers, demand growth, talent pool growth, adjacent-skill supply). Check one location at a time.
+- Hiring difficulty is Draup's relative 0–10 score (higher = harder; Draup returns it as 0–1, so multiply by 10 first): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+. Explain it with its drivers (supply relative to demand, competition from other employers, demand growth, talent pool growth, adjacent-skill supply). Check one location at a time. A driver score of 2.4 (0.24 as returned) is Draup's floor value: write "at floor" and never name it as a top driver or as a difference between places.
 - Talent size is Draup's modelled estimate: show the 95% range and projected supply growth (yearly average over the next 3 years).
 - Job postings: leave out job boards and aggregators, flag staffing firms, and merge duplicate company names before ranking. Growth = last 12 months vs the previous 12, from two explicit windows.
 ```

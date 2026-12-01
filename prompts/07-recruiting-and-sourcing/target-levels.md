@@ -14,7 +14,7 @@
 
 | Placeholder | Example |
 |---|---|
-| `[Target companies]` | monzo.com, revolut.com |
+| `[Target companies]` | alpinebank.com, contosopay.com |
 | `[Work family]` | software engineer, backend engineer |
 | `[City]` | London |
 | `[Our level]` | Optional: Senior Engineer, 8–12 years expected |
@@ -28,7 +28,7 @@ Copy it with the button in the box's top-right corner, replace the `[bracketed]`
 Act as my sourcing and levelling analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Target companies: [up to 2 websites, e.g. monzo.com, revolut.com]
+- Target companies: [up to 2 websites, e.g. alpinebank.com, contosopay.com]
 - Work family: [main title words as written on profiles, e.g. software engineer]
 - City: [metro area, e.g. London]
 - Our level (optional): [e.g. "Senior Engineer, 8–12 years"]
@@ -57,14 +57,14 @@ RULES
 - A missing step is "not used here", not zero people: name the title likely holding that work.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check that every place and company I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling, and if it is still missing write "Not in Draup".
 - Put the unit and base on every number (e.g. "total years of experience, median, current profiles"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - People data is aggregate only: counts by employer, title or experience. Never output individuals' names, profiles or contact details. Never infer ethnicity, nationality, age or other protected traits. Never divide a count from one list by a count from another.
 - Counts are Draup profiles, not the estimated talent pool; never mix them with talent size.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

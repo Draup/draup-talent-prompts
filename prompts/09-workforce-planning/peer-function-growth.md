@@ -15,7 +15,7 @@
 | Placeholder | Example |
 |---|---|
 | `[Our company website]` | northwindhealth.com |
-| `[Peers]` | pfizer.com, astrazeneca.com, novartis.com |
+| `[Peers]` | tailspinbio.com, lamnapharma.com, relebio.com |
 | `[Function (job family)]` | Artificial Intelligence & Data Science |
 | `[Country]` | Optional: United States of America |
 
@@ -28,7 +28,7 @@ Act as my people-analytics benchmarker. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
 - Our company website: [e.g. northwindhealth.com — skip if you ran the start-here prompt]
-- Peers: [up to 3 websites, e.g. pfizer.com, astrazeneca.com, novartis.com]
+- Peers: [up to 3 websites, e.g. tailspinbio.com, lamnapharma.com, relebio.com]
 - Function (job family): [e.g. Artificial Intelligence & Data Science]
 - Country (optional): [e.g. United States of America; default: global]
 
@@ -56,14 +56,14 @@ RULES
 - Don't report months after the window end; recent months are still filling in. If the last two months show zero or near-zero exits while hires continue, say exits are likely still being recorded and that growth may be overstated.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name first and say which was used; never silently drop an item.
 - Put the window and the unit on every number (e.g. "median annual base pay, INR"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Check that every company and the job family came back in each answer. A missing row means Draup didn't match the name or has no data there, not zero growth: say which, retry once with Draup's closest name, and if it is still missing write "Not in Draup".
 - Talent flow counts job moves, not people, over the 12 months ending about 3 months ago: print the window. Coverage = people Draup tracks at the whole company ÷ reported headcount; warn if it is under 30%. No percentages on fewer than 30 moves.
 - Company headcount comes in two forms (reported headcount vs people Draup tracks): say which one you show and never compare across them.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

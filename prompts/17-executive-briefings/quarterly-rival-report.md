@@ -15,7 +15,7 @@
 | Placeholder | Example |
 |---|---|
 | `[Our company]` | fabrikam.com |
-| `[Rivals]` | pg.com, unilever.com, colgatepalmolive.com |
+| `[Rivals]` | contosobeauty.com, adatumgoods.com, bestforyouorganics.com |
 | `[Quarter]` | Optional: last 3 complete months |
 | `[Context]` | Optional: we are opening a second R&D site in Cincinnati next year |
 
@@ -28,7 +28,7 @@ Act as my talent-intelligence lead writing the quarterly rivals report. Use Drau
 
 INPUTS (edit these)
 - Our company: [website, e.g. fabrikam.com — skip if you ran the start-here prompt]
-- Rivals: [up to 3 websites, e.g. pg.com, unilever.com, colgatepalmolive.com — skip if you saved talent competitors]
+- Rivals: [up to 3 websites, e.g. contosobeauty.com, adatumgoods.com, bestforyouorganics.com — skip if you saved talent competitors]
 - Quarter (optional): [default: the last 3 complete months for postings]
 - Context (optional): [e.g. "we open a second R&D site next year"]
 
@@ -55,7 +55,7 @@ RULES
 - A flow of hundreds one way and almost none back is usually a transfer, deal or layoff wave: flag it, not competition.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name first and say which name was used; never silently drop an item.
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
@@ -63,7 +63,7 @@ STANDARD RULES (leave as is)
 - Talent flow counts job moves, not people, over the 12 months ending about 3 months ago: print the window. Coverage = people tracked at the whole company ÷ reported headcount; warn under 30%. No percentages on fewer than 30 moves.
 - News: state the window. The company must be the actor; drop duplicates, re-dated stories and mis-tagged items. Job-cut numbers are "as reported"; if sources conflict, say so.
 - People data is aggregate only: report leadership changes as counts, roles and levels. Never output individuals' names, profiles or contact details. Never infer ethnicity, nationality, age or other protected traits.
-- Keep to about 500 words including tables. Show the top results first, then offer to continue.
+- Keep to about 500 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

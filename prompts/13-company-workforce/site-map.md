@@ -14,7 +14,7 @@
 
 | Placeholder | Example |
 |---|---|
-| `[Companies]` | se.com, abb.com |
+| `[Companies]` | proseware-industrial.com, adventure-works.com |
 | `[Function]` | Optional: ER&D (engineering and R&D) |
 | `[Region]` | Optional: India |
 | `[Our cities]` | Optional: Bengaluru, Barcelona, Nashville |
@@ -28,7 +28,7 @@ Copy it with the button in the box's top-right corner, replace the `[bracketed]`
 Act as my location-strategy analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Companies: [1–3 websites, e.g. se.com, abb.com]
+- Companies: [1–3 websites, e.g. proseware-industrial.com, adventure-works.com]
 - Function (optional): [e.g. IT, ER&D, Finance & Accounting; default all]
 - Region (optional): [country or region, e.g. India; default: worldwide]
 - Our cities (optional): [e.g. Bengaluru, Barcelona — skip if you ran the start-here prompt]
@@ -62,13 +62,14 @@ RULES
 - A company with fewer than 300 hires in the window (in my region, if given) has a partial site picture: say so.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company and place to Draup's exact name and say which was used. A missing row means an unrecognised name or no data, not zero: retry once, else write "Not in Draup"; never drop an item silently.
 - Window and unit on every number. Empty or odd step: say so, try one fallback; never fill gaps from memory or outside sources, never a blank template.
 - Talent flow counts job moves, not people, over the 12 months ending about 3 months ago: print the window. Moves within the company's own group don't count. No percentages under 30 moves.
 - Site figures are Draup-tracked site workforce, not official headcount; never compare the two.
 - News: state the window. The company must be the actor and the place in the text must match the tag; drop duplicates, re-dated and mis-tagged items. Job numbers are "as reported"; flag conflicts.
 - Keep to about 450 words (550 for 3 companies), 2 tables up front; top results first, then offer more.
+- End with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

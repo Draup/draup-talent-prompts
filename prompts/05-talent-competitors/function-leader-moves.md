@@ -14,7 +14,7 @@
 
 | Placeholder | Example |
 |---|---|
-| `[Rivals]` | mastercard.com, visa.com, americanexpress.com |
+| `[Rivals]` | cohobank.com, contosocredit.com, woodgrovebank.com |
 | `[Function]` | HR and talent acquisition, or product management |
 | `[Our company]` | Optional: contosoretail.com |
 | `[Period]` | Optional: last 12 months |
@@ -28,7 +28,7 @@ Copy it with the button in the box's top-right corner, replace the `[bracketed]`
 Act as my leadership-talent analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Rivals: [up to 3 websites, e.g. mastercard.com, visa.com, americanexpress.com — skip if you saved talent competitors]
+- Rivals: [up to 3 websites, e.g. cohobank.com, contosocredit.com, woodgrovebank.com — skip if you saved talent competitors]
 - Function: [in plain words; preset: HR and talent acquisition; or e.g. product management, firmware and embedded engineering]
 - Our company (optional): [website, e.g. contosoretail.com — skip if you ran the start-here prompt]
 - Period (optional): [default: last 12 months, in two halves]
@@ -57,14 +57,14 @@ RULES
 - Promotions are internal mobility, not turnover; keep them out of exit counts.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company and work area to Draup's exact name and say which was used. If nothing matches, retry once with Draup's closest spelling; never silently drop an item.
 - Check every rival and work area came back: empty means an unrecognised name or no recorded moves, not stability; say which and retry once with a broader work area.
 - Put the window and the unit on every number (e.g. "leadership exits, 12 months to [month]"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Leadership data are aggregate only: counts by type, level, work area and company. Never output names, profiles or contact details; never infer gender, ethnicity, age or other protected traits.
 - Talent flow counts job moves, not people: print the window. No percentages on fewer than 30 moves.
-- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then offer to continue.
+- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

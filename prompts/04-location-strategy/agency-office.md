@@ -54,13 +54,13 @@ RULES
 - Difficulty within 0.3 is a tie. Never call a city Open on volume alone.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, place and company to Draup's exact name and say which was used; retry a miss once with Draup's closest spelling or wider area holding the city. A missing row means Draup didn't recognise the name or has no data, not zero: say which, and write "Not in Draup" if the retry fails.
 - Put the window and unit on every number (e.g. "postings, last 12 months"; "median annual base pay, USD"). No data: write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 450 words including tables; top results first, then offer to continue.
+- Keep to about 450 words including tables; top results first, then end with one line saying exactly what I get if I reply "continue".
 - Pay is annual base pay in local currency, with USD at Draup's exchange rate, the 10th–90th percentile range and confidence. Base pay only: not bonus, equity or total compensation.
-- Hiring difficulty is Draup's relative 0–10 score (higher = harder): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+. Explain it by its drivers; one location at a time.
+- Hiring difficulty is Draup's relative 0–10 score (higher = harder; Draup returns it as 0–1, so multiply by 10 first): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+. Explain it by its drivers; one location at a time.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators, flag staffing firms, and merge duplicate company names before ranking. Growth = this 12 months vs the previous 12, from two explicit windows.
 ```
 

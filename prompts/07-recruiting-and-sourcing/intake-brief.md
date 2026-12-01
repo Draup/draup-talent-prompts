@@ -67,15 +67,15 @@ RULES
 - Difficulty is "low confidence" if its pool is under 50 or the 95% range is wider than ±15% (editable defaults).
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill and city to Draup's exact name and say which was used. A missing row means Draup didn't recognise the name or has no data there, not zero: retry once with the closest spelling or nearest role, else write "Not in Draup"; never silently drop an item.
 - Put the window and unit on every number. No data: write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 600 words, at most 2 tables before Gaps; top results first, then offer to continue.
+- Keep to about 600 words, at most 2 tables before Gaps; top results first, then end with one line saying exactly what I get if I reply "continue".
 - Pay is annual base in local currency with USD at Draup's own rate, the 10th–90th percentile range and Draup's confidence, plus the salary count (under 30 or Low confidence = indicative only, never question 1). Base pay only: not bonus, equity or total compensation.
 - Pay for an experience band is a modelled median with no range of its own; don't pair it with the all-experience range.
 - Talent size is Draup's modelled estimate: show the 95% range and projected supply growth (yearly average over the next 3 years). An experience filter removes the growth figure: say so.
-- Hiring difficulty is Draup's relative 0–10 score (higher = harder): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+; explain it with its drivers.
+- Hiring difficulty is Draup's relative 0–10 score (higher = harder; Draup returns it as 0–1, so multiply by 10 first): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+; explain it with its drivers.
 - Job postings cover about the last 12 months. Leave out job boards, aggregators, staffing firms and freelance or AI-training marketplaces; merge group units.
 ```
 

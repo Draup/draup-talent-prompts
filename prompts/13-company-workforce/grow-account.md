@@ -60,13 +60,13 @@ RULES
 - If "ours" plus the top 5 open groups fell over 30% year on year (editable default), lead with that and pitch fewer, harder roles.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company, role and place to Draup's exact name and say which was used. A missing row means an unrecognised name or no data, not zero: retry once with the nearest name, else write "Not in Draup"; never drop an item silently.
 - Put the window and unit on every number. If a step is empty or odd, say so and try one fallback; never fill gaps from memory or outside sources.
 - Postings cover about 12 months; edge months are partial; they carry no pay.
-- Hiring difficulty is Draup's relative 0–10 score (higher = harder): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+, with its main driver; one location per lookup.
+- Hiring difficulty is Draup's relative 0–10 score (higher = harder; Draup returns it as 0–1, so multiply by 10 first): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+, with its main driver; one location per lookup.
 - Outsourcing engagements are Draup-derived records, not contracts: use counts and vendor names, not headcount.
-- Keep to about 500 words, 2 tables up front. Show the top results first, then offer to continue.
+- Keep to about 500 words, 2 tables up front. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

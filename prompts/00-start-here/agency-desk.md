@@ -18,10 +18,10 @@
 | `[Placement types]` | contract and permanent IT staffing |
 | `[Clients, roles I place and where]` | Contoso Retail: Java Developer, Data Engineer, Charlotte; Fabrikam Manufacturing: Field Service Engineer, Guadalajara (websites work best) |
 | `[Delivery locations]` | Charlotte, Pune, Guadalajara |
-| `[Companies I recruit from]` | accenture.com, infosys.com |
+| `[Companies I recruit from]` | contososervices.com, wingtipservices.com |
 | `[Currency]` | USD |
 | `[Pricing basis]` | Optional: bill rate = base pay × our markup |
-| `[Prospect clients]` | Optional: bankofamerica.com |
+| `[Prospect clients]` | Optional: contosobank.com |
 
 ## 2. Copy the detailed prompt
 
@@ -35,10 +35,10 @@ ABOUT MY DESK (edit these)
 - Placement types: [e.g. contract and permanent IT staffing; or RPO for one client]
 - Clients, roles I place and where (up to 4 on a first pass; websites work best): [e.g. Contoso Retail: Java Developer, Data Engineer, Charlotte; Fabrikam Manufacturing: Field Service Engineer, Guadalajara]
 - Delivery locations (up to 6 cities or countries): [e.g. Charlotte, Pune, Guadalajara]
-- Companies I recruit from (up to 6 websites): [e.g. accenture.com, infosys.com]
+- Companies I recruit from (up to 6 websites): [e.g. contososervices.com, wingtipservices.com]
 - Currency: [e.g. USD]
 - Pricing basis (optional): [e.g. bill rate = base pay × our markup]
-- Prospect clients (optional, up to 3 websites): [e.g. bankofamerica.com]
+- Prospect clients (optional, up to 3 websites): [e.g. contosobank.com]
 
 STEPS (now)
 1. Clients: look up each by website (by name if none). A website match scores 1; under 1, or a different organisation, means it wasn't recognised: retry by name and show both. Confirm parent versus subsidiary; for a client, keep the entity that actually buys from me and say which one.

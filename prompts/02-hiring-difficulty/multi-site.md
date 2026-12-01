@@ -14,7 +14,7 @@
 
 | Placeholder | Example |
 |---|---|
-| `[Company]` | advocatehealth.org |
+| `[Company]` | lamnahealthcare.com |
 | `[Sites]` | Chicago, Milwaukee, Charlotte |
 | `[Function focus]` | Optional: clinical roles |
 | `[Context]` | Optional: a health-system client asked us where hiring is hardest |
@@ -27,7 +27,7 @@ Copy it with the button in the box's top-right corner, replace the `[bracketed]`
 Act as my multi-site talent-market analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Company: [website, ours or a client's, e.g. advocatehealth.org]
+- Company: [website, ours or a client's, e.g. lamnahealthcare.com]
 - Sites: [2–3 cities, or 2–3 countries, e.g. Chicago, Milwaukee, Charlotte]
 - Function focus (optional): [e.g. clinical roles]
 - Context (optional): [e.g. "a health-system client asked us where hiring is hardest"]
@@ -60,13 +60,13 @@ RULES
 - Mark a score "low confidence" when its pool is under 50, masked, or its 95% range exceeds ±15% (editable default); a low-confidence cell alone never decides a pattern.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 - Check that every role, place and company I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
-- Hiring difficulty is Draup's relative 0–10 score (higher = harder): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+. Explain it with its drivers. Check one location at a time.
+- Hiring difficulty is Draup's relative 0–10 score (higher = harder; Draup returns it as 0–1, so multiply by 10 first): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+. Explain it with its drivers. Check one location at a time. A driver score of 2.4 (0.24 as returned) is Draup's floor value: write "at floor" and never name it as a top driver or as a difference between places.
 - Talent size is Draup's modelled estimate: show the 95% range and projected supply growth (yearly average over the next 3 years).
 ```
 

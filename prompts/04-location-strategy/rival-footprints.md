@@ -14,7 +14,7 @@
 
 | Placeholder | Example |
 |---|---|
-| `[Competitors]` | goldmansachs.com, morganstanley.com |
+| `[Competitors]` | relecloudbank.com, southridgebank.com |
 | `[Function]` | Optional: IT |
 | `[My cities]` | Optional: Dallas, Bengaluru, Warsaw |
 | `[My company]` | Optional: Woodgrove Bank |
@@ -28,7 +28,7 @@ Copy it with the button in the box's top-right corner, replace the `[bracketed]`
 Act as my competitive location analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Competitors: [2–3 websites, e.g. goldmansachs.com, morganstanley.com]
+- Competitors: [2–3 websites, e.g. relecloudbank.com, southridgebank.com]
 - Function (optional): [IT, ER&D (engineering and R&D), Finance & Accounting, Customer Support & Service, Human Resources, Sales & Marketing or Supply Chain; default all]
 - My cities (optional): [e.g. Dallas, Bengaluru, Warsaw]
 - My company (optional): [e.g. Woodgrove Bank]
@@ -56,11 +56,11 @@ RULES
 - Never name people quoted in news. Leave My company out.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "postings, last 12 months"; "median annual base pay, INR"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 - Check that every company and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling, and if it is still missing write "Not in Draup".
 - Company headcount comes in two forms (reported headcount vs people Draup tracks): say which one you show and never compare across them. Site figures are Draup-tracked site workforce, not official headcount.
 - Talent flow counts job moves, not people, over the 12 months ending about 3 months ago: print the window. Moves within the company's own group are not gains or losses. No percentages on fewer than 30 moves.

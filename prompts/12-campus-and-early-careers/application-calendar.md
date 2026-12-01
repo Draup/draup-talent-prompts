@@ -64,13 +64,13 @@ RULES
 - Never turn the index into a number of hires.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role and country to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling; never silently drop an item.
 - Check that every role and country came back in each answer. A missing row means Draup didn't recognise the name or has no data, not zero: retry once with the closest spelling or nearest role, then write "Not in Draup".
 - Put the window and unit on every number. Never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Growth = this 12 months vs the previous 12, from two explicit windows.
-- Keep to about 420 words including tables, at most 2 tables up front. Show the top results first, then offer to continue.
+- Keep to about 420 words including tables, at most 2 tables up front. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

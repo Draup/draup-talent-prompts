@@ -54,7 +54,7 @@ RULES
 - Market read, checked in this order (editable defaults): "Outperforming" if the industry's posting change beats the market's by 3 points or more; "Underperforming" if it trails by 3 points or more; "In line" otherwise. Over 30% of all postings unassigned: say industry figures cover only part of the market.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every industry, country and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check that every industry and company I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number (e.g. "postings, last 12 months"; "Draup-tracked workforce, current"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
@@ -63,7 +63,7 @@ STANDARD RULES (leave as is)
 - In industry lists, flag defunct or implausible entries; growth lists have no stated period.
 - News: state the window. The company must be the actor; drop duplicates, re-dated stories and mis-tagged items. Job-cut numbers are "as reported"; if sources conflict, say so.
 - Company financial and priority labels follow the company's fiscal calendar.
-- Keep to about 600 words including tables. Show the top results first, then offer to continue.
+- Keep to about 600 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

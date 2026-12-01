@@ -15,7 +15,7 @@
 | Placeholder | Example |
 |---|---|
 | `[Our company website]` | woodgrovebank.com — skip if you ran the start-here prompt |
-| `[Peers]` | hsbc.com, sc.com |
+| `[Peers]` | proseware-bank.com, fabrikampay.com |
 | `[Function]` | technology (software development and technology management) |
 | `[Countries to test]` | India, Poland |
 | `[Our target]` | Optional: 60% of technology in India and Poland by 2029 |
@@ -30,7 +30,7 @@ Act as my workforce-location benchmarker. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
 - Our company website: [e.g. woodgrovebank.com — skip if you ran the start-here prompt]
-- Peers: [up to 2 websites, e.g. hsbc.com, sc.com]
+- Peers: [up to 2 websites, e.g. proseware-bank.com, fabrikampay.com]
 - Function: [plain words, e.g. technology]
 - Countries to test: [1–2 lower-cost or offshore countries, e.g. India, Poland]
 - Our target (optional): [e.g. "60% of technology in India by 2029"]
@@ -58,13 +58,13 @@ RULES
 - If a company's function looks small for its size, say so and offer its largest subsidiaries.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company, country and job family to Draup's exact name and say which was used. Check each came back: a missing row means Draup didn't recognise the name or has no data there, not zero. Retry once with Draup's closest spelling, else write "Not in Draup"; never silently drop an item.
 - Put the window and the unit on every number (e.g. "hires, Sep 2025–Aug 2026"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback.
 - Talent flow counts job moves, not people, over the 12 months ending about 3 months ago: print the window. Where you check coverage (people tracked at the whole company ÷ reported headcount), warn under 30%. No percentages on under 30 moves; no months after the window end.
 - Aggregate counts only; never output individuals' names or profiles.
-- Keep to about 500 words including tables. Show the top results first, then offer to continue.
+- Keep to about 500 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

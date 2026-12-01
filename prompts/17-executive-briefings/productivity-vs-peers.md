@@ -15,7 +15,7 @@
 | Placeholder | Example |
 |---|---|
 | `[Our company]` | northwindhealth.com |
-| `[Peers]` | cvshealth.com, elevancehealth.com |
+| `[Peers]` | litwarehealth.com, cityhospitalgroup.org |
 | `[Context]` | Optional: our HR system shows 38,500 employees incl. contractors; we sold a regional unit in January |
 
 ## 2. Copy the detailed prompt
@@ -27,7 +27,7 @@ Act as my people-analytics lead preparing a board page on workforce productivity
 
 INPUTS (edit these)
 - Our company: [website, e.g. northwindhealth.com — skip if you ran the start-here prompt]
-- Peers: [up to 2 websites in the first pass, e.g. cvshealth.com, elevancehealth.com — skip if you saved talent competitors; offer a third peer at the end]
+- Peers: [up to 2 websites in the first pass, e.g. litwarehealth.com, cityhospitalgroup.org — skip if you saved talent competitors; offer a third peer at the end]
 - Context (optional): [e.g. "our HR system shows 38,500 employees incl. contractors; we sold a regional unit in January"]
 
 STEPS
@@ -59,13 +59,13 @@ RULES
 - Keep our HR-system figures (from Context) out of the table; mention them once under Gaps.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company to Draup's exact name and say which was used; a missing company means Draup didn't recognise it or has no data, not zero: retry once, else write "Not in Draup".
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Company headcount comes in two forms (reported vs people Draup tracks): label each figure and use the pair only for coverage.
 - Talent flow counts job moves, not people: print the window. Financial figures follow each company's fiscal calendar; convert to USD at Draup's own rate.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

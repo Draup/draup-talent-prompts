@@ -15,7 +15,7 @@
 | Placeholder | Example |
 |---|---|
 | `[City]` | Hyderabad |
-| `[Peers]` | metlife.com, chubb.com, zurich.com |
+| `[Peers]` | woodgroveinsurance.com, contosoinsurance.com, litwareinsurance.com |
 | `[Our planned scope]` | Optional: IT, data, claims operations, actuarial support |
 | `[My company]` | Optional: Woodgrove Insurance |
 | `[Context]` | Optional: board wants peer evidence before approving a 500-person charter |
@@ -29,7 +29,7 @@ Act as my capability-centre benchmarking analyst. Use Draup for Talent for every
 
 INPUTS (edit these)
 - City: [one city, e.g. Hyderabad]
-- Peers: [up to 3 company websites that run a centre there, e.g. metlife.com, chubb.com, zurich.com]
+- Peers: [up to 3 company websites that run a centre there, e.g. woodgroveinsurance.com, contosoinsurance.com, litwareinsurance.com]
 - Our planned scope (optional): [functions or work we plan to place, e.g. "IT, data, claims operations, actuarial support"]
 - My company (optional): [left out, e.g. Woodgrove Insurance]
 - Context (optional): [e.g. "board wants peer evidence before approving our charter"]
@@ -56,11 +56,11 @@ RULES
 - A peer with postings but under 50 tracked people in the city: show its postings, labelled "no sizeable tracked presence".
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every city and company to Draup's exact name and say which was used. Check each came back in every answer: a missing row means Draup didn't recognise the name or has no data there, not zero; say which, retry once with the closest spelling, then write "Not in Draup". Never silently drop an item.
 - Put the window and the unit on every number (e.g. "postings, last 12 months"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 450 words including tables; top results first, then offer to continue.
+- Keep to about 450 words including tables; top results first, then end with one line saying exactly what I get if I reply "continue".
 - Job postings cover about the last 12 months unless I give dates.
 - Tracked people are profiles Draup follows in the city (talent-flow data: print the month), not official headcount; they usually sit below it.
 - Label every location figure city or country.

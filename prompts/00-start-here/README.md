@@ -4,13 +4,14 @@
 
 Tell your AI your hiring context once, match your roles and cities to Draup's names, and set up a Claude Project.
 
-13 prompts. Open one for its detailed prompt, quick version and follow-ups.
+14 prompts. Open one for its detailed prompt, quick version and follow-ups.
 
 | Prompt | What you get | Best for | Time |
 |---|---|---|---|
 | [**Pick your first five prompts**](first-five.md) | Five library prompts chosen for your job and goal, in the order to run them, with why each fits and the inputs to have ready, plus your role and place already in Draup's names. | Talent Acquisition Leader, Recruiter & Sourcer, HR Business Partner, Workforce Planner & People Analytics | 1–2 min |
 | [**Tell your AI your hiring context**](about-me.md) | Your assistant remembers your organisation, critical roles, locations, talent competitors, currency and pay policy, confirms Draup's exact names for them, and applies the library's data rules to every later answer in the chat. | Talent Acquisition Leader, Recruiter & Sourcer, HR Business Partner, DEI & Early Careers | 4–6 min |
 | [**Set up a Claude Project once**](claude-project.md) | Instructions for a Claude Project so every chat in it already knows your organisation, critical roles, locations, talent competitors, currency and pay policy, and follows the library's data rules without pasting anything. | Talent Acquisition Leader, Workforce Planner & People Analytics, Location Strategy & GCC, CHRO & HR Leadership | 4–6 min |
+| [**Ask Draup anything**](ask-anything.md) | A direct, sourced answer to any talent, pay, hiring or workforce question in your own words, with the library's data rules applied, and a pointer to the detailed prompt that goes deeper. | Talent Acquisition Leader, Recruiter & Sourcer, HR Business Partner, Workforce Planner & People Analytics | 2–4 min |
 | [**Match your watch-list to Draup's names**](watch-list.md) | Every role, internal job title, skill, place, company and industry on your list matched to Draup's exact name, the ones needing your decision flagged with options, and one paste-ready block for every later prompt. | Recruiter & Sourcer, Workforce Planner & People Analytics, Total Rewards & Compensation, L&D & Skills | 4–6 min |
 | [**Find Draup's role for our job title**](title-to-role.md) | The Draup role that matches one of your in-house job titles, chosen from up to 3 candidates by what the job does, the skills Draup lists for it, the titles employers post under it and its pool in your place, so every other supply prompt starts from the right role. | Workforce Planner & People Analytics, Talent Acquisition Leader, Recruiter & Sourcer | 2–4 min |
 | [**Stand-in roles for titles Draup doesn't name**](stand-ins.md) | For each specialty, contract or local title Draup doesn't list (an ICU nurse, a travel nurse, a unit secretary), the nearest Draup role, how much of the title's own postings it holds, a narrower cut from posting titles or a Draup skill with its real share, what the stand-in misses, and a paste-ready STAND-INS block for later chats. | Recruiter & Sourcer, Talent Acquisition Leader, Workforce Planner & People Analytics, L&D & Skills | 4–6 min |

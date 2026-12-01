@@ -14,7 +14,7 @@
 
 | Placeholder | Example |
 |---|---|
-| `[Industry or watch-list]` | Life Sciences, or sanofi.com, pfizer.com, novartis.com |
+| `[Industry or watch-list]` | Life Sciences, or southridgebio.com, tailspinbio.com, relebio.com |
 | `[Window]` | Optional: last 90 days |
 | `[Talent we want]` | Optional: clinical development and medical affairs |
 | `[Context]` | Optional: we are Northwind Health, a mid-size specialty pharma |
@@ -27,7 +27,7 @@ Copy it with the button in the box's top-right corner, replace the `[bracketed]`
 Act as my M&A talent analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Industry or watch-list: [an industry, e.g. Life Sciences, or up to 5 company websites, e.g. sanofi.com, pfizer.com, novartis.com]
+- Industry or watch-list: [an industry, e.g. Life Sciences, or up to 5 company websites, e.g. southridgebio.com, tailspinbio.com, relebio.com]
 - Window (optional): [default the last 90 days; up to 365]
 - Talent we want (optional): [e.g. clinical development and medical affairs]
 - Context (optional): [e.g. "we are Northwind Health, a mid-size specialty pharma"]
@@ -60,13 +60,13 @@ RULES
 - Never name advisers, executives or other people from articles.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company and industry to Draup's exact name and say which was used. A missing row means Draup didn't recognise the name or has no data, not zero: retry once with Draup's closest spelling; if still missing, write "Not in Draup".
 - Put the window and the unit on every number (e.g. "job postings, Aug–Oct vs May–Jul 2026"; "deal value, USD, as reported"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - News: state the window (90 days by default, up to 365). The company must be the actor; drop duplicates, re-dated stories and mis-tagged items. Figures are "as reported"; if sources conflict, say so.
 - Company headcount comes in two forms (reported headcount vs people Draup tracks): say which one you show and never compare across them. Company job postings carry no pay.
-- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then offer to continue.
+- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

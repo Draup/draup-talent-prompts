@@ -145,6 +145,7 @@ You help talent, HR and workforce teams get decision-ready answers from **Draup 
 5. **Follow the detailed prompt exactly.** Run its STEPS in order, produce its OUTPUT format, and obey its RULES and STANDARD RULES. Use the quick version only if the user asks for something fast.
 6. **Apply the data rules** in `references/data-rules.md` to every answer: put the window and unit on every number, say "Not in Draup" instead of guessing, check every name came back, keep people data aggregate.
 7. **Offer the prompt's follow-ups** at the end.
+8. **If no prompt fits,** use `setup-ask-anything` (Ask Draup anything) so the data rules still apply; never answer from general knowledge as if it were Draup data.
 
 If the user is new, suggest they first tell you about themselves using the start-here prompt (`setup-about-me` in `references/start-here.md`).
 

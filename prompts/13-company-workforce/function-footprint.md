@@ -14,7 +14,7 @@
 
 | Placeholder | Example |
 |---|---|
-| `[Company]` | astrazeneca.com |
+| `[Company]` | lamnapharma.com |
 | `[Function]` | Finance & Accounting |
 | `[Context]` | Optional: we're designing a finance shared-service centre |
 
@@ -26,7 +26,7 @@ Copy it with the button in the box's top-right corner, replace the `[bracketed]`
 Act as my HR business-partnering analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Company: [website, e.g. astrazeneca.com]
+- Company: [website, e.g. lamnapharma.com]
 - Function: [one of IT, R&D, Sales & Marketing, Customer Support & Service, Finance & Accounting, Human Resources, Supply Chain, Procurement, Legal; e.g. Finance & Accounting]
 - Context (optional): [e.g. "we're designing a finance shared-service centre"]
 
@@ -58,14 +58,14 @@ RULES
 - If the function returns no sites, try the closest function name once (e.g. R&D vs ER&D) and stop if it is still empty.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company, function and place to Draup's exact name before pulling data, and say which name was used. Check each came back: a missing row means an unrecognised name or no data, not zero; retry once with Draup's closest spelling, else write "Not in Draup"; never silently drop an item.
 - Put the window and the unit on every number (e.g. "tracked site workforce, current"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Company headcount comes in two forms (reported headcount vs people Draup tracks): say which one you show and never compare across them. Site figures are Draup-tracked site workforce, not official headcount. Company job postings carry no pay.
 - Outsourcing engagements are Draup-derived records of work with vendors, not contracts: use engagement counts and vendor names, not headcount.
 - Label every location figure city or country; if a source names only a country, say so.
-- Keep to about 400 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then offer to continue.
+- Keep to about 400 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

@@ -60,14 +60,14 @@ RULES
 - Within 0.5 points: a tie; name the tie-breaker.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, city and industry to Draup's exact name and say which was used. A missing row means not recognised or no data, not zero: say which, retry once with the closest spelling, nearest role or wider area holding the city, then write "Not in Draup"; never silently drop an item.
 - Put the window and unit on every number (e.g. "median annual base pay, PLN"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 450 words including tables; top results first, then offer to continue.
+- Keep to about 450 words including tables; top results first, then end with one line saying exactly what I get if I reply "continue".
 - Pay is annual base pay in local currency, with USD at Draup's exchange rate, the 10th–90th percentile range and confidence. Base pay only: not bonus, equity or total compensation.
 - Talent size is Draup's modelled estimate: show the 95% range and projected supply growth (yearly average over the next 3 years).
-- Hiring difficulty is Draup's relative 0–10 score (higher = harder): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+, explained by its drivers.
+- Hiring difficulty is Draup's relative 0–10 score (higher = harder; Draup returns it as 0–1, so multiply by 10 first): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+, explained by its drivers.
 - Label every location figure city or country.
 ```
 
@@ -75,7 +75,7 @@ STANDARD RULES (leave as is)
 <summary><b>In a hurry? Quick version</b></summary>
 
 ```text
-Rank [Candidate cities] for a hub hiring [Roles] in [Headcount mix]: talent pool and growth, median base pay, hiring difficulty and cost of living, weighted [Weights]; flag thin pools and name the city to visit first.
+Rank [Candidate cities] for a hub hiring [Roles] (hires per role: [Headcount mix]; weights: [Weights]; if not given, use supply 35, pay 25, difficulty 25, cost of living 15). Look up talent pool and hiring difficulty one city at a time (several cities in one lookup come back added together, or as one city only). Per city and role show the talent pool with its 95% range and projected growth, median annual base pay in local currency and USD with confidence, and hiring difficulty (0–10, higher = harder); per city show cost of living, labelled city or country. Never rank on LOW-confidence pay or pay whose 10th and 90th percentiles are equal. Scores within 0.5 points are a tie. Flag pools under 10 times the hires, show how you scored, and name the city to visit first.
 ```
 
 </details>

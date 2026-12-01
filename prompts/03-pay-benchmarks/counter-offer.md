@@ -17,7 +17,7 @@
 | `[Role]` | Data Engineer |
 | `[City]` | Chicago |
 | `[Candidate experience]` | 5 years |
-| `[Rival employer]` | Capital One (capitalone.com) |
+| `[Rival employer]` | Capital One (adatumbank.com) |
 | `[Rival offer]` | USD 150,000 base |
 | `[Our current offer]` | USD 128,000 |
 | `[Internal band]` | Optional: USD 115,000–145,000 |
@@ -33,7 +33,7 @@ INPUTS (edit these)
 - Role: [job role, e.g. Data Engineer]
 - City: [city or country, e.g. Chicago]
 - Candidate experience: [years, e.g. 5]
-- Rival employer: [name and website, e.g. Capital One (capitalone.com)]
+- Rival employer: [name and website, e.g. Capital One (adatumbank.com)]
 - Rival offer: [annual base, e.g. USD 150,000]
 - Our current offer: [annual base, e.g. USD 128,000]
 - Internal band (optional): [e.g. USD 115,000–145,000]
@@ -65,7 +65,7 @@ RULES
 - Never present estimated percentiles as Draup figures.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Put the unit and Draup's refresh month on every number (e.g. "annual base pay, USD"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
@@ -73,8 +73,8 @@ STANDARD RULES (leave as is)
 - Pay is annual base pay in local currency: show the currency, the USD equivalent using Draup's own exchange rate, the 10th–90th percentile range and Draup's confidence level. Base pay only: not bonus, equity or total compensation.
 - Employer-level pay: show the salaries behind each figure; under 3 = anecdotal, under 30 = indicative only, never the basis for advice.
 - Pay for an experience band is a modelled median with no range of its own; don't pair it with the all-experience range.
-- Hiring difficulty is Draup's relative 0–10 score (higher = harder): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+. Explain it with its drivers (supply relative to demand, competition from other employers, demand growth, talent pool growth, adjacent-skill supply).
-- Keep to about 400 words including tables. Show the top results first, then offer to continue.
+- Hiring difficulty is Draup's relative 0–10 score (higher = harder; Draup returns it as 0–1, so multiply by 10 first): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+. Explain it with its drivers (supply relative to demand, competition from other employers, demand growth, talent pool growth, adjacent-skill supply).
+- Keep to about 400 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

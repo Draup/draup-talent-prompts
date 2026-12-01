@@ -14,7 +14,7 @@
 
 | Placeholder | Example |
 |---|---|
-| `[Rivals]` | target.com, homedepot.com, walmart.com |
+| `[Rivals]` | fabrikamgoods.com, wingtiptoys.com, litwaregoods.com |
 | `[Roles]` | Data Engineer, Data Analyst, Software Development Engineer |
 | `[Market]` | United States of America |
 | `[My company]` | Optional: Contoso Retail |
@@ -28,7 +28,7 @@ Copy it with the button in the box's top-right corner, replace the `[bracketed]`
 Act as my competitive-hiring analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Rivals: [up to 3 websites or names, e.g. target.com, homedepot.com, walmart.com]
+- Rivals: [up to 3 websites or names, e.g. fabrikamgoods.com, wingtiptoys.com, litwaregoods.com]
 - Roles: [up to 3, e.g. Data Engineer, Data Analyst, Software Development Engineer]
 - Market: [one metro or full country name, e.g. United States of America]
 - My company (optional): [website or name, e.g. Contoso Retail — skip if you ran the start-here prompt]
@@ -58,14 +58,14 @@ RULES
 - Inside the grid, never sum a rival's roles into one figure.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check that every role, place and company I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number (e.g. "postings, last 12 months"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - Job postings cover about the last 12 months unless I give dates. Merge duplicate company names and a company's separately listed units before comparing. Growth = this 12 months vs the previous 12, from two explicit windows.
 - Company job postings carry no pay.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 400 words including tables. Show the top results first, then offer to continue.
+- Keep to about 400 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

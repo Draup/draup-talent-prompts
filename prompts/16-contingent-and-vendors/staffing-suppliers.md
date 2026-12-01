@@ -14,8 +14,8 @@
 
 | Placeholder | Example |
 |---|---|
-| `[Company]` | jpmorganchase.com |
-| `[Our supplier list]` | Optional: Randstad, Kforce, Insight Global |
+| `[Company]` | tailspinbank.com |
+| `[Our supplier list]` | Optional: Tailspin Talent, Kforce, Insight Global |
 | `[Delivery city]` | Optional: Hyderabad |
 | `[Our firm (optional, agencies)]` | Tailspin Talent Partners |
 | `[Context]` | Optional: moving contractors to a managed-service provider next year |
@@ -28,8 +28,8 @@ Copy it with the button in the box's top-right corner, replace the `[bracketed]`
 Act as my contingent-workforce analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Company: [website, e.g. jpmorganchase.com; your own company works too, e.g. northwindhealth.com]
-- Our supplier list (optional): [staffing firms we use today, e.g. Randstad, Kforce, Insight Global]
+- Company: [website, e.g. tailspinbank.com; your own company works too, e.g. northwindhealth.com]
+- Our supplier list (optional): [staffing firms we use today, e.g. Tailspin Talent, Kforce, Insight Global]
 - Delivery city (optional): [e.g. Hyderabad]
 - Our firm (optional, agencies): [e.g. Tailspin Talent Partners]
 - Context (optional): [e.g. "moving contractors to a managed-service provider next year"]
@@ -60,13 +60,13 @@ RULES (editable defaults)
 - A firm on our list that Draup does not show is "not seen in Draup", never "not used".
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check that every company and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - Outsourcing engagements are Draup-derived records of work with vendors, not contracts: use engagement counts and vendor names, not headcount.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

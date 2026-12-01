@@ -16,7 +16,7 @@
 |---|---|
 | `[Role]` | Software Development Engineer |
 | `[City]` | Pune |
-| `[Rivals]` | Optional: equifax.com, nice.com |
+| `[Rivals]` | Optional: northwindbank.com, fabrikamcloud.com |
 | `[Our company]` | Optional: northwindhealth.com |
 | `[Context]` | Optional: we can't match the biggest payers but run a rotation programme |
 
@@ -30,7 +30,7 @@ Act as my early-careers employer-brand strategist. Use Draup for Talent for ever
 INPUTS (edit these)
 - Role: [the graduate role, e.g. Software Development Engineer]
 - City: [a metro area, e.g. Pune]
-- Rivals (optional): [up to 3 websites to use instead of the top hirers, e.g. equifax.com; useful when your real rivals share your industry]
+- Rivals (optional): [up to 3 websites to use instead of the top hirers, e.g. northwindbank.com; useful when your real rivals share your industry]
 - Our company (optional): [our website if Draup tracks us, e.g. northwindhealth.com — skip if you ran the start-here prompt]
 - Context (optional): [e.g. "we can't match the biggest payers but run a rotation programme"]
 
@@ -58,14 +58,14 @@ RULES
 - Never use reviewers' job titles.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Check that every role, city and company I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
 - Job postings cover about the last 12 months unless I give dates; merge duplicate company names before ranking.
 - Employer-brand scores are Draup's 0–10 index from employee reviews: always show the review count; under about 300 reviews or with missing sub-scores, call it directional. Use scores only; never quote or paraphrase individual reviews.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max). Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max). Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

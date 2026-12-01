@@ -57,11 +57,11 @@ RULES
 - Saving is base pay only, before set-up, transition or vendor costs; not a forecast.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, city and country to Draup's exact name and say which was used; check each came back (a missing row means not recognised or no data, not zero): retry once with the closest spelling or nearest role, then write "Not in Draup". Never silently drop an item.
 - Put the window and the unit on every number (e.g. "median annual base pay, INR"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 450 words including tables; top results first, then offer to continue.
+- Keep to about 450 words including tables; top results first, then end with one line saying exactly what I get if I reply "continue".
 - Pay is annual base pay in local currency: show currency, USD at Draup's rate, the 10th–90th percentile range and confidence. Base pay only: not bonus, equity or total compensation.
 - Show salaries behind each pay figure; under 30, Low confidence, or a 10th percentile equal to the median is indicative only.
 - Talent size is Draup's modelled estimate: show the 95% range and projected supply growth (yearly average over the next 3 years).

@@ -18,6 +18,7 @@
 | `[To role]` | Cloud Engineer |
 | `[Location]` | India |
 | `[People in scope]` | Optional: 60 network engineers in Pune and Chennai |
+| `[Context]` | Optional: "data-centre work moves to the cloud over two years" |
 
 ## 2. Copy the detailed prompt
 
@@ -57,7 +58,7 @@ RULES
 - Under 100 postings for either role in the location, use the country and say so (editable default).
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used.
 - Check that both roles and the place came back in each answer; a missing row means Draup didn't recognise the name or has no data there, not zero: retry once with the closest spelling or nearest role, then write "Not in Draup".
 - Put the window and the unit on every number (e.g. "postings, last 12 months"; "median annual base pay, INR"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
@@ -66,7 +67,7 @@ STANDARD RULES (leave as is)
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators and flag staffing firms.
 - Pay is annual base pay in local currency: show the currency, the USD equivalent using Draup's own exchange rate, the 10th–90th percentile range and Draup's confidence level. Base pay only: not bonus, equity or total compensation.
 - Talent size is Draup's modelled estimate: show the 95% range and projected supply growth (yearly average over the next 3 years).
-- Keep to about 600 words including tables, with at most 2 tables up front (5 columns, 10 rows). Show the top results first, then offer to continue.
+- Keep to about 600 words including tables, with at most 2 tables up front (5 columns, 10 rows). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

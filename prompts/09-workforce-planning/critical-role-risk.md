@@ -16,7 +16,7 @@
 |---|---|
 | `[Critical roles]` | Cloud Architect, Data Scientist, Actuarial Analyst |
 | `[Location]` | London |
-| `[Talent competitors]` | Optional: Amazon Web Services, Accenture |
+| `[Talent competitors]` | Optional: Amazon Web Services, Contoso Services |
 | `[Internal data]` | Optional: Cloud Architect: 6 in role, 18% attrition; Data Scientist: 22 in role, 9% attrition |
 
 ## 2. Copy the detailed prompt
@@ -29,7 +29,7 @@ Act as my workforce-risk analyst. Use Draup for Talent for every fact.
 INPUTS (edit these)
 - Critical roles: [up to 6, e.g. Cloud Architect, Data Scientist, Actuarial Analyst]
 - Location: [one city or country, e.g. London]
-- Talent competitors (optional): [e.g. Amazon Web Services, Accenture — skip if you ran the start-here prompt]
+- Talent competitors (optional): [e.g. Amazon Web Services, Contoso Services — skip if you ran the start-here prompt]
 - Internal data (optional): [incumbents and attrition per role, e.g. "Cloud Architect: 6 in role, 18% attrition"]
 
 STEPS
@@ -58,15 +58,15 @@ RULES
 - Never treat a missing figure as low risk: score that measure "Not in Draup" and mark the total "incomplete".
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, city and company to Draup's exact name first and say which was used. A missing row in any answer means an unrecognised name or no data there, never zero: say which, retry once with Draup's closest spelling or nearest role (a missing difficulty score: the country, labelled "country"), else write "Not in Draup"; never silently drop an item.
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Hiring difficulty is Draup's relative 0–10 score (higher = harder): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+. Explain it with its drivers.
+- Hiring difficulty is Draup's relative 0–10 score (higher = harder; Draup returns it as 0–1, so multiply by 10 first): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+. Explain it with its drivers.
 - Talent size is Draup's modelled estimate: show the 95% range and projected supply growth (yearly average over the next 3 years).
 - Pay is annual base pay: local currency, USD at Draup's rate, 10th–90th percentile range, confidence and salary count (under 30 = indicative only). Base pay only: not bonus, equity or total compensation.
 - Low confidence or a 10th percentile equal to the 90th means placeholder pay: say so; never rank on it.
-- Keep to about 500 words including tables. Show the top results first, then offer to continue.
+- Keep to about 500 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

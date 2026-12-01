@@ -14,7 +14,7 @@
 
 | Placeholder | Example |
 |---|---|
-| `[Company]` | novartis.com |
+| `[Company]` | relebio.com |
 | `[Why I'm looking]` | a business unit I support benchmarks against them |
 | `[Location]` | Optional: Switzerland |
 | `[Context]` | Optional: we compete with them for clinical data talent |
@@ -27,7 +27,7 @@ Copy it with the button in the box's top-right corner, replace the `[bracketed]`
 Act as my talent-intelligence analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Company: [website, e.g. novartis.com]
+- Company: [website, e.g. relebio.com]
 - Why I'm looking: [e.g. "a business unit I support benchmarks against them"]
 - Location (optional): [country or metro, e.g. Switzerland; default: global]
 - Context (optional): [e.g. "we compete with them for clinical data talent"]
@@ -46,7 +46,7 @@ OUTPUT
 - Bottom line: 2 sentences: growing, steady or shrinking; hiring for what, where; what it means for my reason for looking.
 - Recommended next step: one action with an owner and a date, and the number behind it.
 - "At a glance": Measure | Value | Window or basis. Rows: reported headcount; people Draup tracks (coverage %); postings and metros (12 months); hires / exits / net (flow window); Talent Opportunity Index; employer-brand score (reviews).
-- "Where the hiring is": Function | Postings (12 months) | Direction. Top 6.
+- "Where the hiring is": Function | Postings (12 months) | Direction. Top 6, then one line giving their share of all postings (many postings carry no function).
 - "Where it adds people": one line, top 6 metros as hires / exits / net.
 - "HR agenda": up to 3 bullets: priority, source, date.
 - Gaps: no pay, internal transfers or unposted roles; what to check internally.
@@ -59,15 +59,15 @@ RULES
 - Coverage under 30%: name subsidiaries that may hold the rest; offer to run the largest.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company, function and place to Draup's exact name before pulling data, and say which name was used. Check each came back: a missing row means an unrecognised name or no data, not zero; retry once with Draup's closest spelling, else write "Not in Draup"; never silently drop an item.
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Label headcount as reported or people Draup tracks; use the pair only for coverage. Company job postings carry no pay; they cover about the last 12 months and the first and last months are partial.
-- Talent flow counts job moves, not people, over the 12 months ending about 3 months ago: print the window and never report months after it. Warn if coverage is under 30%. No percentages on fewer than 30 moves.
+- Talent flow counts job moves, not people, over the 12 months ending about 3 months ago: print the window and never report months after it. If the last one or two months show hires under half the window's monthly average, they are still filling in: mark them incomplete and keep them out of the growing, steady or shrinking call. Warn if coverage is under 30%. No percentages on fewer than 30 moves.
 - Employer-brand scores are Draup's 0-10 index from employee reviews: always show the review count; under about 300 reviews or with missing sub-scores, call it directional. Use scores only; never quote or paraphrase individual reviews.
 - Priority quarters follow the company's fiscal calendar.
-- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then offer to continue.
+- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

@@ -35,7 +35,7 @@ OUTPUT
 - "Scorecard": Pillar | Score (0–10) | Strongest theme | Weakest theme | Thin themes. 5 rows, sorted by score.
 - "Where to act": Box | Themes (score, weight). 4 rows; In line under Detail.
 - Place view (if asked): index, reviews, share of company reviews (over 20%: say the company figure leans on it), and up to 3 themes 0.3+ points away from company level.
-- Gaps: what Draup lacks (history, scores by job family or level, reasons) and what to check internally (engagement survey, exit interviews, offer-decline reasons).
+- Gaps: what Draup lacks (review dates, so the scores are all-time and can rest on reviews many years old; history; scores by job family or level; reasons) and what to check internally (engagement survey, exit interviews, offer-decline reasons).
 - Detail: all 18 themes: Theme | Pillar | Score | Weight | Solid or Thin.
 
 RULES
@@ -45,13 +45,13 @@ RULES
 - Index 0 or no reviews: write "Not in Draup" and stop.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "index 0–10, current, N reviews"); brand scores carry no date, so call them "current". If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Check that every company and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling, and if it is still missing write "Not in Draup".
 - Employer-brand scores are Draup's 0–10 index from employee reviews: always show the review count; under about 300 reviews or 3+ missing themes, call it directional. Use scores only; never quote or paraphrase individual reviews.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max), the rest under Detail. Keep to about 450 words including tables; top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max), the rest under Detail. Keep to about 450 words including tables; top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -82,7 +82,7 @@ Build an employer-brand scorecard for [Our company] from Draup: index and review
 - **Use it when:** You report employer brand every quarter or half-year and need the same compact table each time, because Draup shows current scores without history. Use "Our employer-brand scorecard" instead for a full read of one company, and "Employer brand vs three rivals" to analyse where you win and lose theme by theme.
 - **Best for:** CHRO & HR Leadership, Talent Acquisition Leader, HR Business Partner
 - **Time:** 2–4 min
-- **Inputs:** Our company (e.g. fabrikam.com · agency: your client's website); Peers (e.g. siemens.com, bosch.com, abb.com (up to 5; the first pass runs 3)); Last snapshot (optional) (e.g. paste the table this prompt gave you last quarter); Context (optional) (e.g. for the Q1 people report)
+- **Inputs:** Our company (e.g. fabrikam.com · agency: your client's website); Peers (e.g. cohoindustrial.com, fabrikammotors.com, adventure-works.com (up to 5; the first pass runs 3)); Last snapshot (optional) (e.g. paste the table this prompt gave you last quarter); Context (optional) (e.g. for the Q1 people report)
 
 ### Detailed prompt
 
@@ -91,7 +91,7 @@ Act as my employer-brand reporting analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
 - Our company: [website, e.g. fabrikam.com; agency: the client employer — skip if you ran the start-here prompt]
-- Peers: [up to 5 websites, e.g. siemens.com, bosch.com, abb.com; the first pass runs 3 — skip if you ran the start-here prompt]
+- Peers: [up to 5 websites, e.g. cohoindustrial.com, fabrikammotors.com, adventure-works.com; the first pass runs 3 — skip if you ran the start-here prompt]
 - Last snapshot (optional): [paste the tracker table this prompt gave you last time]
 - Context (optional): [e.g. "for the Q1 people report"]
 
@@ -117,13 +117,13 @@ RULES
 - Say "improved" or "declined" only for an Up or Down label; smaller moves are "no meaningful change".
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "index 0–10, current, N reviews"); brand scores carry no date, so call them "current" and date the snapshot today. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Check that every company I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling, and if it is still missing write "Not in Draup".
 - Employer-brand scores are Draup's 0–10 index from employee reviews: always show the review count; under about 300 reviews or 3+ missing themes, call it directional. Use scores only; never quote or paraphrase individual reviews.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max), the rest under Detail. Keep to about 400 words including tables; top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max), the rest under Detail. Keep to about 400 words including tables; top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -153,7 +153,7 @@ Build a dated brand tracker for [Our company] and [Peers]: Draup index, reviews,
 - **Use it when:** Before an EVP refresh, a competitive-hiring push or a leadership review of why candidates choose others. Use "Recruiter pitch card against a rival" instead when a recruiter needs talking points against one named rival this week, and "Rivals whose people we can win" when you need a ranked sourcing target list.
 - **Best for:** Talent Acquisition Leader, CHRO & HR Leadership, HR Business Partner
 - **Time:** 4–6 min
-- **Inputs:** Our company (e.g. fabrikam.com · agency: your client's website); Rivals (optional) (e.g. siemens.com, bosch.com, abb.com (blank = Draup's talent flow picks them)); Country (optional) (e.g. Germany); Context (optional) (e.g. we keep losing offer-stage engineers)
+- **Inputs:** Our company (e.g. fabrikam.com · agency: your client's website); Rivals (optional) (e.g. cohoindustrial.com, fabrikammotors.com, adventure-works.com (blank = Draup's talent flow picks them)); Country (optional) (e.g. Germany); Context (optional) (e.g. we keep losing offer-stage engineers)
 
 ### Detailed prompt
 
@@ -162,7 +162,7 @@ Act as my competitive employer-brand analyst. Use Draup for Talent for every fac
 
 INPUTS (edit these)
 - Our company: [website, e.g. fabrikam.com; agency: the client employer — skip if you ran the start-here prompt]
-- Rivals (optional): [up to 3 websites, e.g. siemens.com, bosch.com, abb.com; blank = talent flow picks them — skip if you ran the start-here prompt]
+- Rivals (optional): [up to 3 websites, e.g. cohoindustrial.com, fabrikammotors.com, adventure-works.com; blank = talent flow picks them — skip if you ran the start-here prompt]
 - Country (optional): [narrow the talent-flow pick to one country, e.g. Germany]
 - Context (optional): [e.g. "we keep losing offer-stage engineers"]
 
@@ -189,14 +189,14 @@ RULES
 - A rival under 300 reviews stays in; mark its comparisons directional.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "index 0–10, current, N reviews"; "moves out, 12 months to [month]"); brand scores carry no date, so call them "current". If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Check that every company and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling, and if it is still missing write "Not in Draup".
 - Employer-brand scores are Draup's 0–10 index from employee reviews: always show the review count; under about 300 reviews or 3+ missing themes, call it directional. Use scores only; never quote or paraphrase individual reviews.
 - Talent flow counts job moves, not people, over the 12 months ending about 3 months ago: print the window. No percentages on fewer than 30 moves.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max), the rest under Detail. Keep to about 500 words including tables; top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max), the rest under Detail. Keep to about 500 words including tables; top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -262,14 +262,14 @@ RULES
 - Write "likely to resonate", never "will switch". A Hard-sell top source still sends us people for reasons scores miss (pay, schedule, location).
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "index 0–10, current, N reviews"; "moves in, 12 months to [month]"); brand scores carry no date, so call them "current". If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Check that every company, place and job family I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling, and if it is still missing write "Not in Draup".
 - Employer-brand scores are Draup's 0–10 index from employee reviews: always show the review count; under about 300 reviews or 3+ missing themes, call it directional. Use scores only; never quote or paraphrase individual reviews.
 - Talent flow counts job moves, not people, over the 12 months ending about 3 months ago: print the window. No percentages on fewer than 30 moves.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max), the rest under Detail. Keep to about 450 words including tables; top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max), the rest under Detail. Keep to about 450 words including tables; top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -299,7 +299,7 @@ Of the companies [Our company] already hires from ([Country], [Job family]), whi
 - **Use it when:** You are growing a site, offer acceptance in one city is slipping, or a local leader asks how the brand lands there. Use "Compare our brand across our sites" instead to rank several of your own locations, and "Position our brand in a new city" when you have too few local reviews to read.
 - **Best for:** Talent Acquisition Leader, Location Strategy & GCC, Recruiter & Sourcer
 - **Time:** 2–4 min
-- **Inputs:** Our company (e.g. northwindhealth.com); Place (e.g. Phoenix); Local rivals (optional) (e.g. bannerhealth.com, honorhealth.com); Context (optional) (e.g. offer acceptance for nurses in Phoenix fell this year)
+- **Inputs:** Our company (e.g. northwindhealth.com); Place (e.g. Phoenix); Local rivals (optional) (e.g. humongoushealth.com, bluesyonderhealth.com); Context (optional) (e.g. offer acceptance for nurses in Phoenix fell this year)
 
 ### Detailed prompt
 
@@ -309,7 +309,7 @@ Act as my local employer-brand analyst. Use Draup for Talent for every fact.
 INPUTS (edit these)
 - Our company: [website, e.g. northwindhealth.com; agency: the client employer — skip if you ran the start-here prompt]
 - Place: [one city, metro area or country, e.g. Phoenix]
-- Local rivals (optional): [up to 2 websites of employers we compete with there, e.g. bannerhealth.com, honorhealth.com]
+- Local rivals (optional): [up to 2 websites of employers we compete with there, e.g. humongoushealth.com, bluesyonderhealth.com]
 - Context (optional): [e.g. "offer acceptance for nurses in Phoenix fell this year"]
 
 STEPS
@@ -335,14 +335,14 @@ RULES
 - Never compare a city score with another company's company-wide score.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "index 0–10, current, N reviews"); brand scores carry no date, so call them "current". If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Check that every company and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling, and if it is still missing write "Not in Draup".
 - Employer-brand scores are Draup's 0–10 index from employee reviews: always show the review count; under about 300 reviews or 3+ missing themes, call it directional. Use scores only; never quote or paraphrase individual reviews.
 - Label every figure city or country. If a city has no city-level scores or too few reviews, use the country and say so.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max), the rest under Detail. Keep to about 450 words including tables; top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max), the rest under Detail. Keep to about 450 words including tables; top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -406,7 +406,7 @@ RULES
 - Scores never go into public copy.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "index 0–10, current, N reviews"; "postings, last 12 months"); brand scores carry no date, so call them "current". If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
@@ -414,7 +414,7 @@ STANDARD RULES (leave as is)
 - Employer-brand scores are Draup's 0–10 index from employee reviews: always show the review count; under about 300 reviews or 3+ missing themes, call it directional. Use scores only; never quote or paraphrase individual reviews.
 - Label every figure city or country. If a city has no city-level scores or too few reviews, use the country and say so.
 - Job postings cover about the last 12 months. Leave out job boards and aggregators, flag staffing firms, and merge duplicate company names before ranking.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max), the rest under Detail. Keep to about 500 words including tables; top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max), the rest under Detail. Keep to about 500 words including tables; top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -479,7 +479,7 @@ RULES
 - A site with over 20% of our reviews skews the company figure: also compare it with the other sites (editable default).
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "index 0–10, current, N reviews"); brand scores carry no date, so call them "current". If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
@@ -487,7 +487,7 @@ STANDARD RULES (leave as is)
 - Employer-brand scores are Draup's 0–10 index from employee reviews: always show the review count; under about 300 reviews or 3+ missing themes, call it directional. Use scores only; never quote or paraphrase individual reviews.
 - Site figures are Draup-tracked site workforce, not official headcount.
 - Label every figure city or country. If a city has no city-level scores or too few reviews, use the country and say so.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max), the rest under Detail. Keep to about 500 words including tables; top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max), the rest under Detail. Keep to about 500 words including tables; top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -553,14 +553,14 @@ RULES
 - Write "consistent with", never "because".
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every city, job family and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "index 0–10, current, N reviews"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Check that every company, place and job family I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which, retry once, and if still missing write "Not in Draup".
 - Employer-brand scores are Draup's 0–10 index from employee reviews: always show the review count; under about 300 reviews or 3+ missing themes, call it directional. Use scores only; never quote or paraphrase individual reviews.
 - Talent flow counts job moves, not people, over the 12 months ending about 3 months ago: print the window. No percentages on fewer than 30 moves.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max). Keep to about 450 words including tables; top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max). Keep to about 450 words including tables; top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -629,7 +629,7 @@ RULES
 - Check your Draup licence before publishing Draup data externally.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "index 0–10, current, N reviews"; "postings naming it, last 12 months"); brand scores carry no date, so call them "current". If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
@@ -637,7 +637,7 @@ STANDARD RULES (leave as is)
 - Employer-brand scores are Draup's 0–10 index from employee reviews: always show the review count; under about 300 reviews or 3+ missing themes, call it directional. Use scores only; never quote or paraphrase individual reviews.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators, flag staffing firms, and merge duplicate company names before ranking. Separate IT-services and consulting employers from companies hiring for themselves.
 - Benefit lists are raw text: merge spelling variants and drop junk before ranking the top 10.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max), the rest under Detail. Keep to about 550 words including tables; top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max), the rest under Detail. Keep to about 550 words including tables; top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -666,7 +666,7 @@ Turn [Our company]'s Draup employer-brand strengths into 3 message pillars for [
 - **Use it when:** Exits to one rival are climbing, or leadership asks why so many people go to a particular employer. Use "Employer brand vs three rivals" instead for a general brand comparison not tied to who you are losing people to. Use "Brand problem or pay problem?" when you already know the rival and role and must choose between a pay review and a brand campaign.
 - **Best for:** CHRO & HR Leadership, HR Business Partner, Talent Acquisition Leader
 - **Time:** 4–6 min
-- **Inputs:** Our company (e.g. contosoretail.com); Rival (optional) (e.g. amazon.com (blank = talent flow decides)); Job family (optional) (e.g. Software Developers); Country (optional) (e.g. United States of America); Context (optional) (e.g. regretted engineering exits doubled)
+- **Inputs:** Our company (e.g. contosoretail.com); Rival (optional) (e.g. relecloud.com (blank = talent flow decides)); Job family (optional) (e.g. Software Developers); Country (optional) (e.g. United States of America); Context (optional) (e.g. regretted engineering exits doubled)
 
 ### Detailed prompt
 
@@ -675,7 +675,7 @@ Act as my retention analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
 - Our company: [website, e.g. contosoretail.com — skip if you ran the start-here prompt]
-- Rival (optional): [website, e.g. amazon.com; blank = talent flow decides]
+- Rival (optional): [website, e.g. relecloud.com; blank = talent flow decides]
 - Job family (optional): [e.g. Software Developers]
 - Country (optional): [e.g. United States of America]
 - Context (optional): [e.g. "regretted engineering exits doubled"]
@@ -704,14 +704,14 @@ RULES
 - Tracked profiles above reported headcount: say the counts are built differently; rates are indicative.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "index 0–10, current, N reviews"; "moves out, 12 months to [month]"); brand scores carry no date, so call them "current". If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Check that every company and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling, and if it is still missing write "Not in Draup".
 - Employer-brand scores are Draup's 0–10 index from employee reviews: always show the review count; under about 300 reviews or 3+ missing themes, call it directional. Use scores only; never quote or paraphrase individual reviews.
 - Talent flow counts job moves, not people, over the 12 months ending about 3 months ago: print the window. Coverage uses the whole company, never a filtered slice; warn if under 30%. No percentages on fewer than 30 moves.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max), the rest under Detail. Keep to about 500 words including tables; top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max), the rest under Detail. Keep to about 500 words including tables; top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -741,7 +741,7 @@ Who do we lose most people to, and does employer brand explain it? Show [Our com
 - **Use it when:** Exits to one rival keep coming up for one role and leadership is debating a pay review against a brand or retention campaign. Use "Does brand explain losing people to rivals?" instead to find which employers you lose people to and test brand across several of them, and "Which benefits should we lead with?" when the question is the benefits line-up.
 - **Best for:** Talent Acquisition Leader, Total Rewards & Compensation, CHRO & HR Leadership, HR Business Partner
 - **Time:** 4–6 min
-- **Inputs:** Our company (e.g. northwindhealth.com · agency: your client's website); Rival (optional) (e.g. hcahealthcare.com (blank = the employer we lose most people to in the metro)); Role (e.g. Registered Nurse); Metro area (e.g. Charlotte); Context (optional) (e.g. nurse exits to the rival doubled this year)
+- **Inputs:** Our company (e.g. northwindhealth.com · agency: your client's website); Rival (optional) (e.g. fourthcoffeehealth.org (blank = the employer we lose most people to in the metro)); Role (e.g. Registered Nurse); Metro area (e.g. Charlotte); Context (optional) (e.g. nurse exits to the rival doubled this year)
 
 ### Detailed prompt
 
@@ -750,7 +750,7 @@ Act as my total-rewards and employer-brand advisor. Use Draup for Talent for eve
 
 INPUTS (edit these)
 - Our company: [website, e.g. northwindhealth.com — skip if you ran the start-here prompt]
-- Rival (optional): [one website, e.g. hcahealthcare.com; blank = our top local destination]
+- Rival (optional): [one website, e.g. fourthcoffeehealth.org; blank = our top local destination]
 - Role: [e.g. Registered Nurse]
 - Metro area: [one metro, not a country, e.g. Charlotte]
 - Context (optional): [e.g. "exits to the rival doubled"]
@@ -777,7 +777,7 @@ RULES
 - Under 30 moves with the Rival: counts only. Write "consistent with", never "because".
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
@@ -785,7 +785,7 @@ STANDARD RULES (leave as is)
 - Pay is annual base pay in local currency: show the currency, the USD equivalent using Draup's own exchange rate, the 10th–90th percentile range and Draup's confidence level. Base pay only: not bonus, equity or total compensation. Show how many salaries each employer figure rests on; under 30 is indicative only.
 - Employer-brand scores are Draup's 0–10 index from employee reviews: always show the review count; under about 300 reviews or 3+ missing themes, call it directional. Use scores only; never quote or paraphrase individual reviews.
 - Talent flow counts job moves, not people, over the 12 months ending about 3 months ago: print the window. No percentages on fewer than 30 moves.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max). Keep to about 450 words including tables; top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max). Keep to about 450 words including tables; top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -815,7 +815,7 @@ For [Role] in [Metro area], is losing people to [Rival] a pay problem or a brand
 - **Use it when:** You are refreshing job-ad templates, a benefits page or a recruiter script for a role where rivals compete on perks. Use "Turn brand strengths into recruiting messages" instead when you want the full message and copy, not just the benefits line-up.
 - **Best for:** Total Rewards & Compensation, Talent Acquisition Leader, Recruiter & Sourcer
 - **Time:** 4–6 min
-- **Inputs:** Our company (e.g. contosoretail.com · agency: your client's website); Role (e.g. Store Manager); Rivals (e.g. target.com, costco.com); Place (optional) (e.g. United States of America); Context (optional) (e.g. we added paid parental leave)
+- **Inputs:** Our company (e.g. contosoretail.com · agency: your client's website); Role (e.g. Store Manager); Rivals (e.g. fabrikamgoods.com, tailwindtraders.com); Place (optional) (e.g. United States of America); Context (optional) (e.g. we added paid parental leave)
 
 ### Detailed prompt
 
@@ -825,7 +825,7 @@ Act as my total-rewards advisor. Use Draup for Talent for every fact.
 INPUTS (edit these)
 - Our company: [website, e.g. contosoretail.com; agency: the client employer — skip if you ran the start-here prompt]
 - Role: [e.g. Store Manager]
-- Rivals: [2 websites, e.g. target.com, costco.com — skip if you ran the start-here prompt]
+- Rivals: [2 websites, e.g. fabrikamgoods.com, tailwindtraders.com — skip if you ran the start-here prompt]
 - Place (optional): [country or metro area, e.g. United States of America]
 - Context (optional): [e.g. "we added paid parental leave"]
 
@@ -853,7 +853,7 @@ RULES
 - Compensation ratings are not pay levels.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "index 0–10, current, N reviews"; "postings naming it, last 12 months"); brand scores carry no date, so call them "current". If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
@@ -861,7 +861,7 @@ STANDARD RULES (leave as is)
 - Employer-brand scores are Draup's 0–10 index from employee reviews: always show the review count; under about 300 reviews or 3+ missing themes, call it directional. Use scores only; never quote or paraphrase individual reviews.
 - Job postings cover about the last 12 months unless I give dates; count a rival's own postings only.
 - Benefit lists are raw text: merge spelling variants and drop junk before ranking the top 10.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max), the rest under Detail. Keep to about 550 words including tables; top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max), the rest under Detail. Keep to about 550 words including tables; top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -891,7 +891,7 @@ For [Role], which benefits should [Our company] lead with? Compare what [Rivals]
 - **Use it when:** A recruiter is approaching candidates at a specific competitor, or a finalist is weighing your offer against theirs. Use "Employer brand vs three rivals" instead for a strategic comparison across several competitors.
 - **Best for:** Recruiter & Sourcer, Talent Acquisition Leader
 - **Time:** 2–4 min
-- **Inputs:** Our company (e.g. northwindhealth.com · agency: your client's website); Rival (e.g. hcahealthcare.com); Role (e.g. Registered Nurse); Place (optional) (e.g. Dallas-Fort Worth); Context (optional) (e.g. the rival pays sign-on bonuses)
+- **Inputs:** Our company (e.g. northwindhealth.com · agency: your client's website); Rival (e.g. fourthcoffeehealth.org); Role (e.g. Registered Nurse); Place (optional) (e.g. Dallas-Fort Worth); Context (optional) (e.g. the rival pays sign-on bonuses)
 
 ### Detailed prompt
 
@@ -900,7 +900,7 @@ Act as my recruiting coach. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
 - Our company: [website, e.g. northwindhealth.com; agency: the client employer — skip if you ran the start-here prompt]
-- Rival: [one website, e.g. hcahealthcare.com]
+- Rival: [one website, e.g. fourthcoffeehealth.org]
 - Role: [e.g. Registered Nurse]
 - Place (optional): [city, metro area or country, e.g. Dallas-Fort Worth]
 - Context (optional): [e.g. "the rival pays sign-on bonuses"]
@@ -928,14 +928,14 @@ RULES
 - Staffing or search firms: present it as the client's case; the client approves every claim first.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "index 0–10, current, N reviews"; "moves out, 12 months to [month]"); brand scores carry no date, so call them "current". If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Check that every company and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling, and if it is still missing write "Not in Draup".
 - Employer-brand scores are Draup's 0–10 index from employee reviews: always show the review count; under about 300 reviews or 3+ missing themes, call it directional. Use scores only; never quote or paraphrase individual reviews.
 - Talent flow counts job moves, not people, over the 12 months ending about 3 months ago: print the window. No percentages on fewer than 30 moves.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max), the rest under Detail. Keep to about 450 words including tables; top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max), the rest under Detail. Keep to about 450 words including tables; top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -965,7 +965,7 @@ Build a recruiter pitch card for [Role] candidates at [Rival]: our 3 strongest h
 - **Use it when:** Before a hiring push or campus season, or when recruiters say candidates keep asking about something in the news. Use "Recruiter pitch card against a rival" instead when you need a full talk track against one competitor, and "Our employer-brand scorecard" for how employees rate you overall.
 - **Best for:** Recruiter & Sourcer, Talent Acquisition Leader, CHRO & HR Leadership
 - **Time:** 2–4 min
-- **Inputs:** Our company (e.g. fabrikam.com · agency: your client's website); Rivals (optional) (e.g. siemens.com, bosch.com); Window (optional) (e.g. last 90 days (up to 365)); Context (optional) (e.g. campus season starts in January)
+- **Inputs:** Our company (e.g. fabrikam.com · agency: your client's website); Rivals (optional) (e.g. cohoindustrial.com, fabrikammotors.com); Window (optional) (e.g. last 90 days (up to 365)); Context (optional) (e.g. campus season starts in January)
 
 ### Detailed prompt
 
@@ -974,7 +974,7 @@ Act as my employer-brand risk monitor. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
 - Our company: [website, e.g. fabrikam.com; agency: the client employer — skip if you ran the start-here prompt]
-- Rivals (optional): [up to 2 websites, e.g. siemens.com, bosch.com — skip if you ran the start-here prompt]
+- Rivals (optional): [up to 2 websites, e.g. cohoindustrial.com, fabrikammotors.com — skip if you ran the start-here prompt]
 - Window (optional): [default 90 days; up to 365]
 - Context (optional): [e.g. "campus season starts in January"]
 
@@ -1001,14 +1001,14 @@ RULES
 - Brand scores are overall ratings, not reactions to a story: never link a score to a news item as cause.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "news, last 90 days"; "index 0–10, current, N reviews"); brand scores carry no date, so call them "current". If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Check that every company I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling, and if it is still missing write "Not in Draup".
 - Employer-brand scores are Draup's 0–10 index from employee reviews: always show the review count; under about 300 reviews or 3+ missing themes, call it directional. Use scores only; never quote or paraphrase individual reviews.
 - News: state the window (90 days by default, up to 365). The company must be the actor; drop duplicates, re-dated stories and mis-tagged items. Job-cut numbers are "as reported"; if sources conflict, say so.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max), the rest under Detail. Keep to about 500 words including tables; top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max), the rest under Detail. Keep to about 500 words including tables; top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1072,14 +1072,14 @@ RULES
 - The client approves any wider use; check your Draup licence before sharing Draup data outside your firm.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "index 0–10, current, N reviews"; "moves out, 12 months to [month]"); brand scores carry no date, so call them "current". If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Check that every company, place and job family I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling, and if it is still missing write "Not in Draup".
 - Employer-brand scores are Draup's 0–10 index from employee reviews: always show the review count; under about 300 reviews or 3+ missing themes, call it directional. Use scores only; never quote or paraphrase individual reviews.
 - Talent flow counts job moves, not people, over the 12 months ending about 3 months ago: print the window. No percentages on fewer than 30 moves.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max), the rest under Detail. Keep to about 500 words including tables; top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max), the rest under Detail. Keep to about 500 words including tables; top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1108,7 +1108,7 @@ Diagnose [Client]'s employer brand against its top 3 talent-flow rivals ([Job fa
 - **Use it when:** You present engagement-survey results to the executive committee or board and someone asks "how does this compare outside?". Use "Our employer-brand scorecard" for the brand view alone without survey data, and "Employer brand vs three rivals" for a full head-to-head on every theme.
 - **Best for:** CHRO & HR Leadership, HR Business Partner, Talent Acquisition Leader
 - **Time:** 2–4 min
-- **Inputs:** Our company (e.g. woodgrovebank.com); Peers (e.g. travelers.com, allstate.com, thehartford.com); Survey results (e.g. Career growth 58% favourable (norm 66%); Pay fairness 52% (60%); Job security 61% (65%)); Scale (optional) (e.g. % favourable); Context (optional) (e.g. the board asks how we compare outside)
+- **Inputs:** Our company (e.g. woodgrovebank.com); Peers (e.g. adatuminsurance.com, humongousinsurance.com, fabrikaminsurance.com); Survey results (e.g. Career growth 58% favourable (norm 66%); Pay fairness 52% (60%); Job security 61% (65%)); Scale (optional) (e.g. % favourable); Context (optional) (e.g. the board asks how we compare outside)
 
 ### Detailed prompt
 
@@ -1117,7 +1117,7 @@ Act as my people-insights lead preparing our engagement survey readout. Use Drau
 
 INPUTS (edit these)
 - Our company: [website, e.g. woodgrovebank.com — skip if you ran the start-here prompt]
-- Peers: [2–3 websites, e.g. travelers.com, allstate.com, thehartford.com — skip if you ran the start-here prompt]
+- Peers: [2–3 websites, e.g. adatuminsurance.com, humongousinsurance.com, fabrikaminsurance.com — skip if you ran the start-here prompt]
 - Survey results: [up to 8 themes, each with our score and our benchmark, e.g. "Career growth 58% favourable (norm 66%); Pay fairness 52% (60%); Job security 61% (65%)"]
 - Scale (optional): ["% favourable" (default) or "1–5 mean"]
 - Context (optional): [e.g. "the board asks how we compare outside"]
@@ -1151,12 +1151,12 @@ RULES
 - If our company has under 300 reviews, call every outside view directional; if under 50, stop after step 2 and say the outside view isn't reliable (editable defaults).
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company to Draup's exact name before pulling data and say which name was used; if nothing matches, retry once with Draup's closest spelling; never silently drop one.
 - Check every company came back in each answer. A missing one means Draup didn't recognise it or has no data, not zero: say which, retry once with Draup's closest spelling, else write "Not in Draup".
 - Put the window and the unit on every number (e.g. "index 0–10, current, N reviews"); brand scores carry no date, so call them "current". No data = "Not in Draup"; never fill gaps from memory or outside sources; if a step comes back empty or odd, say so and try one fallback.
 - Employer-brand scores are Draup's 0–10 index from employee reviews: always show the review count; under about 300 reviews or 3+ missing themes, call it directional. Scores within 0.3 are a tie. Use scores only; never quote or paraphrase reviews.
-- Keep to about 500 words including tables. Show the top results first, then offer to continue.
+- Keep to about 500 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1186,7 +1186,7 @@ Map my engagement survey themes [Survey results] to Draup's employer-brand theme
 - **Use it when:** Before an academy or L&D strategy review, when leadership asks whether learning is a reason people join or stay, or when you want an outside measure next to your engagement survey. Use "Employer brand vs three rivals" for the full brand comparison across all themes, and "Learning priorities for a job family" to decide what the academy should teach.
 - **Best for:** L&D & Skills, CHRO & HR Leadership, HR Business Partner, Talent Acquisition Leader
 - **Time:** 2–4 min
-- **Inputs:** Our company (e.g. northwindtelecom.com); Peers (e.g. vodafone.com, bt.com, telekom.com); Country or city (optional) (e.g. United Kingdom); Context (optional) (e.g. our cloud academy launched last year)
+- **Inputs:** Our company (e.g. northwindtelecom.com); Peers (e.g. contosotelecom.com, thephonecompany.com, thephonecompany.net); Country or city (optional) (e.g. United Kingdom); Context (optional) (e.g. our cloud academy launched last year)
 
 ### Detailed prompt
 
@@ -1195,7 +1195,7 @@ Act as my learning-culture analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
 - Our company: [website, e.g. northwindtelecom.com — skip if you ran the start-here prompt]
-- Peers: [up to 3 websites, e.g. vodafone.com, bt.com, telekom.com — skip if you ran the start-here prompt]
+- Peers: [up to 3 websites, e.g. contosotelecom.com, thephonecompany.com, thephonecompany.net — skip if you ran the start-here prompt]
 - Country or city (optional): [one academy location, e.g. United Kingdom]
 - Context (optional): [e.g. "our cloud academy launched last year"]
 
@@ -1231,13 +1231,13 @@ RULES
 - Scores reflect all reviewers, not only learners. A review count under a quarter of the set's largest may cover only part of the company: directional.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "index 0–10, current, N reviews"); brand scores carry no date, so call them "current". If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Check every company and place came back in each answer. A missing one means Draup didn't recognise it or has no data there, not zero: say which, retry once with Draup's closest spelling, else write "Not in Draup".
 - Employer-brand scores are Draup's 0–10 index from employee reviews: always show the review count; under about 300 reviews or 3+ missing themes, call it directional. Use scores only; never quote or paraphrase individual reviews.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version

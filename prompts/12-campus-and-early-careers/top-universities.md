@@ -36,7 +36,7 @@ STEPS
 1. Resolve Place to Draup's exact metro-area or country name. For a state or province, ask: main metro or country? If I gave a role, resolve it to Draup's exact role name and look up its job family. Say which names were used.
 2. Choose the matching field of study from Draup's US-style field list and say which you used. If a degree major fits the role better (e.g. Mechanical Engineering within Engineering), use it and say so. Outside the US, for technical roles also check "Engineering", where computing degrees are often filed.
 3. Pull the universities in the place with the most graduates in that major or field (latest year); keep the top 25. If the major returns fewer than 3 universities (editable default), use the field and say so.
-4. Pull Draup's university list for the place, narrowed to the job family if I gave a role, twice: ranked by STEM graduates and by research index. Keep for each university: total graduates, STEM graduates, enrolment, research index, gender diversity index, public or private, degrees offered and latest academic year.
+4. Pull Draup's university list for the place, narrowed to the job family if I gave a role, twice: the top 50 ranked by STEM graduates and the top 25 by research index. Draup can't look a university up by name: for a top field university in neither pull, write "outside the lists pulled" in those columns, not "Not in Draup". Keep for each university: total graduates, STEM graduates, enrolment, research index, gender diversity index, public or private, degrees offered and latest academic year.
 5. Merge the lists by university; keep separately listed campuses as their own rows and give a group total under "Worth a second look". Rank by field graduates (missing ones last), then STEM graduates.
 
 OUTPUT
@@ -48,19 +48,19 @@ OUTPUT
 - Detail: total graduates, enrolment, gender diversity index (0–10), degrees offered and latest academic year.
 
 RULES
-- Many large public universities have no research index: show "No index" (never zero) and never drop them for it. A university missing from the research-index ranking has none. Keep every figure in its own column; write "Not in Draup" for a missing figure.
+- Many large public universities have no research index: show "No index" (never zero) and never drop them for it. A row that is one value short has no research index: don't shift its other figures into the wrong column. A university missing from the research-index ranking has none. Keep every figure in its own column; write "Not in Draup" for a missing figure.
 - Field graduates count every degree level, including certificates and associate degrees, so community and career colleges can rank high. Mark a university "certificate-heavy" when it offers no bachelor's degree. Leave out off-field schools (e.g. music academies).
 - Flag universities whose latest academic year is 2+ years older than the newest in the list (editable default), and any outside the place I named.
 - If the place returns no field graduates, retry once at country level and say so.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Check that every role, field and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
 - University data is graduate completions using US field-of-study names, usually without a year (latest 2023/24 where shown); non-US field mapping can be off. Treat research-index rankings as indicative.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max). Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max). Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

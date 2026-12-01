@@ -15,7 +15,7 @@
 | Placeholder | Example |
 |---|---|
 | `[Our company]` | woodgrovebank.com — skip if you ran the start-here prompt |
-| `[Peers]` | bankofamerica.com, wellsfargo.com |
+| `[Peers]` | contosobank.com, woodgrovebank.com |
 | `[Function]` | technology: software engineering, tech management and systems |
 | `[Career-stage bands]` | Optional: early = 0–4 years, senior = 15+ years |
 | `[Our hiring mix]` | Optional: 18% of last year's tech hires were early career |
@@ -30,7 +30,7 @@ Act as my workforce-planning analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
 - Our company: [website, e.g. woodgrovebank.com — skip if you ran the start-here prompt]
-- Peers: [2 websites, e.g. bankofamerica.com, wellsfargo.com — skip if you saved talent competitors]
+- Peers: [2 websites, e.g. contosobank.com, woodgrovebank.com — skip if you saved talent competitors]
 - Function: [in plain words, e.g. "technology: software engineering, tech management and systems"]
 - Career-stage bands (optional): [default early = 0–4 years of experience, senior = 15+ years]
 - Our hiring mix (optional): [e.g. "18% of last year's tech hires were early career"]
@@ -59,13 +59,13 @@ RULES
 - Never compare build ratios across different functions.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Check that every company came back in each answer: a missing row means an unrecognised name or no data, not zero. Say which, retry once, else write "Not in Draup".
 - Put the window and the unit on every number (e.g. "hires (job moves), Sep 2025–Aug 2026"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Talent flow counts job moves, not people, over the 12 months ending about 3 months ago: print the window. Show coverage and warn if it is under 30%.
 - Company headcount comes in two forms (reported vs people Draup tracks): label each figure and use the pair only for coverage.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

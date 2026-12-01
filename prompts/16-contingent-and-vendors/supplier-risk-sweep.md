@@ -14,7 +14,7 @@
 
 | Placeholder | Example |
 |---|---|
-| `[Suppliers]` | randstad.com, kforce.com, roberthalf.com, teksystems.com, accenture.com |
+| `[Suppliers]` | adatumstaffing.com, fabrikamstaffing.com, litwarestaffing.com, northwindstaffing.com, contososervices.com |
 | `[Our company]` | Optional: northwindhealth.com |
 | `[Delivery city]` | Optional: Hyderabad |
 | `[News window]` | Optional: 90 days |
@@ -29,7 +29,7 @@ Copy it with the button in the box's top-right corner, replace the `[bracketed]`
 Act as my third-party risk monitor. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Suppliers: [up to 5 staffing, RPO or IT-services firms, websites or names, e.g. randstad.com, kforce.com, roberthalf.com, teksystems.com, accenture.com]
+- Suppliers: [up to 5 staffing, RPO or IT-services firms, websites or names, e.g. adatumstaffing.com, fabrikamstaffing.com, litwarestaffing.com, northwindstaffing.com, contososervices.com]
 - Our company (optional): [website, e.g. northwindhealth.com — skip if you ran the start-here prompt; adds our engagements with each supplier]
 - Delivery city (optional): [e.g. Hyderabad; narrows the workforce check]
 - News window (optional): [default 90 days; up to 365]
@@ -59,7 +59,7 @@ RULES (editable defaults)
 - Rate what happened, not how many stories there are.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check that every company and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
@@ -67,7 +67,7 @@ STANDARD RULES (leave as is)
 - Talent flow counts job moves, not people, over the 12 months ending about 3 months ago: print the window. Warn if tracked-workforce coverage is under 30%. No percentages on fewer than 30 moves.
 - Outsourcing engagements are Draup-derived records of work with vendors, not contracts: use engagement counts and vendor names, not headcount.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 400 words including tables. Show the top results first, then offer to continue.
+- Keep to about 400 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

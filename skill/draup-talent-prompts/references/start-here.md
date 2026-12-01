@@ -55,7 +55,7 @@ INDEX
 - Staffing, RPO and search firms: "Find clients for my staffing desk" (agency); "Client hiring brief for a staffing pitch" (agency); "A client's hardest roles to fill" (agency); "How much hiring runs through agencies"; "Hourly equivalents for frontline roles"; "Stand-in roles for titles Draup doesn't name".
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve any role or place to Draup's exact name and say which name was used; if nothing matches, retry once with Draup's closest spelling, then write "Not in Draup".
 - Keep to about 300 words including the table. Show the five first, then offer more.
 ```
@@ -86,7 +86,7 @@ I'm [My job] ([Team type]) and want to [What I want done in the next month]. Fro
 - **Use it when:** At the start of a new chat, before any other prompt in this library. If you use Claude Projects, use "Set up a Claude Project once" instead so every chat starts ready; for a long list of roles or internal job titles, use "Match your watch-list to Draup's names"; for a staffing or RPO desk with several clients, use "Set up your staffing or RPO desk".
 - **Best for:** Talent Acquisition Leader, Recruiter & Sourcer, HR Business Partner, DEI & Early Careers
 - **Time:** 4–6 min
-- **Inputs:** My role (e.g. Head of Talent Acquisition · agency: delivery lead at a staffing firm); Team type (e.g. in-house employer, or staffing / RPO / search firm); Organisation and industry (e.g. Northwind Health, 12 US hospitals); Critical roles (e.g. Registered Nurse, Medical Coder, Pharmacist); Locations (e.g. Phoenix, Dallas, Tucson); Talent competitors (e.g. hcahealthcare.com, bannerhealth.com · agency (companies you recruit from): accenture.com, infosys.com); Currency (e.g. USD); Pay policy (optional) (e.g. median for nurses, above median for data roles); How we hire (optional) (e.g. in-house recruiters plus travel-nurse agencies · agency: contract and permanent placements); Key skills (optional) (e.g. Epic EHR · agency: SAP S/4HANA, Kubernetes)
+- **Inputs:** My role (e.g. Head of Talent Acquisition · agency: delivery lead at a staffing firm); Team type (e.g. in-house employer, or staffing / RPO / search firm); Organisation and industry (e.g. Northwind Health, 12 US hospitals); Critical roles (e.g. Registered Nurse, Medical Coder, Pharmacist); Locations (e.g. Phoenix, Dallas, Tucson); Talent competitors (e.g. fourthcoffeehealth.org, humongoushealth.com · agency (companies you recruit from): contososervices.com, wingtipservices.com); Currency (e.g. USD); Pay policy (optional) (e.g. median for nurses, above median for data roles); How we hire (optional) (e.g. in-house recruiters plus travel-nurse agencies · agency: contract and permanent placements); Key skills (optional) (e.g. Epic EHR · agency: SAP S/4HANA, Kubernetes)
 
 ### Detailed prompt
 
@@ -99,7 +99,7 @@ ABOUT ME (edit these; optional lines can stay blank)
 - Organisation and industry: [e.g. Northwind Health, 12 US hospitals]
 - Critical roles (up to 8): [e.g. Registered Nurse, Medical Coder]
 - Locations (up to 6 cities or countries): [e.g. Phoenix, Dallas, Tucson]
-- Talent competitors (up to 6 websites; agencies: companies you recruit from): [e.g. hcahealthcare.com, bannerhealth.com]
+- Talent competitors (up to 6 websites; agencies: companies you recruit from): [e.g. fourthcoffeehealth.org, humongoushealth.com]
 - Currency: [e.g. USD]
 - Pay policy (optional): [e.g. above median for data roles]
 - How we hire (optional): [e.g. in-house recruiters plus travel-nurse agencies]
@@ -163,7 +163,7 @@ Remember for this chat: I'm [My role] at [Organisation and industry] ([Team type
 - **Use it when:** Recommended path: do it once when you set up a Claude Project for your team, business unit or client. Use "Tell your AI your hiring context" instead for a one-off chat or in a tool without Projects, and "Set up your staffing or RPO desk" for an agency Project covering several clients.
 - **Best for:** Talent Acquisition Leader, Workforce Planner & People Analytics, Location Strategy & GCC, CHRO & HR Leadership
 - **Time:** 4–6 min
-- **Inputs:** My role (e.g. Head of Talent Acquisition · agency: delivery lead at a staffing firm); Team type (e.g. in-house employer, or staffing / RPO / search firm); Organisation and industry (e.g. Northwind Health, 12 US hospitals); Critical roles (e.g. Registered Nurse, Medical Coder, Pharmacist); Locations (e.g. Phoenix, Dallas, Tucson); Talent competitors (e.g. hcahealthcare.com, bannerhealth.com · agency (companies you recruit from): accenture.com, infosys.com); Currency (e.g. USD); Pay policy (optional) (e.g. median for nurses, above median for data roles); How we hire (optional) (e.g. in-house recruiters plus travel-nurse agencies · agency: contract and permanent placements); Key skills (optional) (e.g. Epic EHR · agency: SAP S/4HANA, Kubernetes); MY DRAUP NAMES (optional) (e.g. the block that "recheck my setup" returns, or the one from "Match your watch-list to Draup's names")
+- **Inputs:** My role (e.g. Head of Talent Acquisition · agency: delivery lead at a staffing firm); Team type (e.g. in-house employer, or staffing / RPO / search firm); Organisation and industry (e.g. Northwind Health, 12 US hospitals); Critical roles (e.g. Registered Nurse, Medical Coder, Pharmacist); Locations (e.g. Phoenix, Dallas, Tucson); Talent competitors (e.g. fourthcoffeehealth.org, humongoushealth.com · agency (companies you recruit from): contososervices.com, wingtipservices.com); Currency (e.g. USD); Pay policy (optional) (e.g. median for nurses, above median for data roles); How we hire (optional) (e.g. in-house recruiters plus travel-nurse agencies · agency: contract and permanent placements); Key skills (optional) (e.g. Epic EHR · agency: SAP S/4HANA, Kubernetes); MY DRAUP NAMES (optional) (e.g. the block that "recheck my setup" returns, or the one from "Match your watch-list to Draup's names")
 
 ### Detailed prompt
 
@@ -176,7 +176,7 @@ ABOUT ME
 - Organisation and industry: [e.g. Northwind Health, 12 US hospitals]
 - Critical roles (up to 8): [e.g. Registered Nurse, Medical Coder]
 - Locations (up to 6 cities or countries): [e.g. Phoenix, Dallas, Tucson]
-- Talent competitors (up to 6 websites; agencies: firms you recruit from): [e.g. hcahealthcare.com, bannerhealth.com]
+- Talent competitors (up to 6 websites; agencies: firms you recruit from): [e.g. fourthcoffeehealth.org, humongoushealth.com]
 - Currency: [e.g. USD]
 - Pay policy (optional): [e.g. above median for data roles]
 - How we hire (optional): [e.g. in-house recruiters, agencies]
@@ -233,6 +233,80 @@ Project instructions: I'm [My role] at [Organisation and industry]; critical rol
 - One Project per business unit or client often works better than one big Project when the roles and locations differ a lot.
 - After a library update, paste the new Data rules over the old block and say "recheck my setup"; once a quarter, run "Is my saved setup still current?" on the saved block. The same text also works as saved instructions in other assistants that support them, such as ChatGPT Projects.
 
+## Ask Draup anything
+
+- **id:** `setup-ask-anything`
+- **What you get:** A direct, sourced answer to any talent, pay, hiring or workforce question in your own words, with the library's data rules applied, and a pointer to the detailed prompt that goes deeper.
+- **Use it when:** When no prompt in the library fits what you need, or you just want to ask a question. Use a specific prompt instead when one matches: it asks for exactly the right data and gives a fuller answer.
+- **Best for:** Talent Acquisition Leader, Recruiter & Sourcer, HR Business Partner, Workforce Planner & People Analytics
+- **Time:** 2–4 min
+- **Inputs:** My question (e.g. is it easier to hire data engineers in Pune or Hyderabad, and what would each cost?); Roles (optional) (e.g. Data Engineer); Places (optional) (e.g. Pune, Hyderabad); Companies (optional) (e.g. websites, up to 4); Decision I'm making (optional) (e.g. where to open 30 new roles next quarter)
+
+### Detailed prompt
+
+```text
+Act as my talent-market analyst. Use Draup for Talent for every fact.
+
+INPUTS (edit these)
+- My question: [anything about talent supply, pay, hiring difficulty, hiring demand, skills, locations, talent competitors or a company's workforce, e.g. is it easier to hire data engineers in Pune or Hyderabad, and what would each cost?]
+- Roles (optional): [up to 4, e.g. Data Engineer]
+- Places (optional): [up to 5 cities or countries, e.g. Pune, Hyderabad]
+- Companies (optional): [websites, up to 4]
+- Decision I'm making (optional): [e.g. where to open 30 new roles next quarter]
+
+STEPS
+1. Restate my question in one line and say which kinds of Draup data can answer it: talent pool size and projected growth, experience and gender mix, base pay, hiring difficulty, job postings (who is hiring, skills, trend), talent moving between companies, employer-brand scores, location cost and risk, universities, company hiring and sites, or news. If part of it can't be answered from Draup (for example time-to-fill, total compensation, internal HR data or individual candidates), say which part before you start.
+2. Match every role, skill, place and company in my question to Draup's exact names and tell me the names you used. A common job title may not be a Draup role: use the nearest role and say so. Countries in full. Companies by website; check the name returned is the company I meant.
+3. Plan the smallest set of lookups that answers the question: about 8 for one role and place; for a comparison, about 3 lookups per place (hiring difficulty and talent pool one place at a time; pay for all places in one lookup, plus one per place if I need the salary count), capped at 4 roles and 5 places in the first pass. Say what you left out.
+4. Run the lookups. After each one, check that every role and place I asked about came back; a missing row means Draup didn't recognise the name or has no data there, not zero. Retry once with Draup's closest spelling, then write "Not in Draup".
+5. Answer the question directly from what you found. Where two figures disagree, show both and say why they can differ.
+6. If my question matches a more detailed prompt in the Draup Talent Prompt Library (for example a talent-pool size, a pay range, a hiring-difficulty comparison or a city shortlist), name it at the end so I can run it next.
+
+OUTPUT
+- Bottom line: 2 sentences that answer the question and say what it means for my hiring or workforce decision.
+- Recommended next step: one action (who does what, by when) and the single number that justifies it.
+- The evidence: one table of at most 5 columns and 10 rows, with a unit and a time window on every figure.
+- What I couldn't answer: the parts of the question Draup doesn't cover.
+- Gaps: what to check in your own HR data.
+- Go deeper: the one library prompt that fits best, by title.
+
+RULES
+- Answer the question I asked, not a general profile of the role or place.
+- Never fill a gap from memory or outside knowledge. If I ask for an opinion, label it as yours and keep it apart from the facts.
+- Scores within 0.3 points are a tie: say so instead of ranking.
+
+STANDARD RULES (leave as is)
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
+- Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
+- If a step comes back empty or odd, say so and try one fallback; never return a blank template.
+- Pay is annual base pay in local currency: show the currency, the USD equivalent using Draup's own exchange rate, the 10th–90th percentile range, Draup's confidence level and the salaries behind it. Under 30 salaries is indicative only. Base pay only: not bonus, equity or total compensation.
+- Talent size is Draup's modelled estimate: show the 95% range and projected supply growth (yearly average over the next 3 years). Pull one place per lookup; a lookup with several places adds them together.
+- Hiring difficulty is Draup's relative 0–10 score (higher = harder; Draup returns it as 0–1, so multiply by 10 first): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+. Check one location at a time.
+- Job postings cover about the last 12 months. Leave out job boards, flag staffing firms, and separate IT-services employers from companies hiring for themselves.
+- Talent flow counts job moves, not people, over the 12 months ending about 3 months ago; drop the company's own subsidiaries.
+- People data is aggregate only: never output individuals' names, profiles or contact details; gender is inferred with an unknown share; never infer ethnicity or other protected traits.
+- Label every location figure city-level or country-level.
+- Phone-first: Bottom line and Recommended next step first; one table up front; keep to about 400 words including the table, then end with one line saying exactly what I get if I reply "continue".
+```
+
+### Quick version
+
+```text
+Using Draup for Talent only, answer: [My question]. Bottom line first, then a next step with the number behind it, then one table with a unit and time window on every figure. Write "Not in Draup" for anything Draup doesn't cover; never fill gaps from memory.
+```
+
+### Follow-ups
+
+- Go one level deeper on the first row of the table.
+- Turn this answer into a three-sentence note I can send to the hiring manager.
+- Which prompt in the Draup Talent Prompt Library would give me a fuller version of this answer?
+
+### Tips
+
+- The more specific the question, the better: name the role, the place and the decision.
+- Draup has no time-to-fill, total compensation or internal HR data; the assistant will say which part it can't answer before it starts.
+- If the answer is thin, run the detailed prompt it suggests under "Go deeper".
+
 ## Match your watch-list to Draup's names
 
 - **id:** `setup-watch-list`
@@ -240,7 +314,7 @@ Project instructions: I'm [My role] at [Organisation and industry]; critical rol
 - **Use it when:** You have more names than the start-here prompt handles (a job catalogue, a requisition list, a competitor set), or internal titles like "Software Engineer III" that don't match Draup's names. Use "Tell your AI your hiring context" instead to set up a chat with a handful of roles and places. For specialty, contract or local titles Draup doesn't name (an ICU or travel nurse), follow up with "Stand-in roles for titles Draup doesn't name".
 - **Best for:** Recruiter & Sourcer, Workforce Planner & People Analytics, Total Rewards & Compensation, L&D & Skills
 - **Time:** 4–6 min
-- **Inputs:** Roles or internal job titles (e.g. Clinical Nurse II, Revenue Cycle Specialist, Software Engineer III, Site Reliability Engineer); Skills (optional) (e.g. Epic EHR, SAP S/4HANA, Kubernetes, Workday); Places (e.g. Phoenix, Dallas-Fort Worth, Manila, Guadalajara); Companies (e.g. hcahealthcare.com, optum.com, Kaiser Permanente); Industries (optional) (e.g. hospitals, banks, IT services); Context (optional) (e.g. titles come from our job catalogue; levels run I to IV)
+- **Inputs:** Roles or internal job titles (e.g. Clinical Nurse II, Revenue Cycle Specialist, Software Engineer III, Site Reliability Engineer); Skills (optional) (e.g. Epic EHR, SAP S/4HANA, Kubernetes, Workday); Places (e.g. Phoenix, Dallas-Fort Worth, Manila, Guadalajara); Companies (e.g. fourthcoffeehealth.org, proseware-health.com, Kaiser Permanente); Industries (optional) (e.g. hospitals, banks, IT services); Context (optional) (e.g. titles come from our job catalogue; levels run I to IV)
 
 ### Detailed prompt
 
@@ -251,7 +325,7 @@ INPUTS (edit these)
 - Roles or internal job titles (up to 20): [e.g. Clinical Nurse II, Revenue Cycle Specialist, Software Engineer III, Site Reliability Engineer]
 - Skills (optional, up to 10): [e.g. Epic EHR, SAP S/4HANA, Kubernetes, Workday]
 - Places (up to 10 cities or countries): [e.g. Phoenix, Dallas-Fort Worth, Manila, Guadalajara]
-- Companies (up to 10; websites work best): [e.g. hcahealthcare.com, optum.com, Kaiser Permanente]
+- Companies (up to 10; websites work best): [e.g. fourthcoffeehealth.org, proseware-health.com, Kaiser Permanente]
 - Industries (optional): [e.g. hospitals, banks, IT services]
 - Context (optional): [e.g. "titles come from our job catalogue; levels run I to IV"]
 
@@ -278,11 +352,11 @@ RULES
 - A matched name doesn't guarantee data in every city; to check depth, run "Check Draup's coverage of your markets".
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check that every role, skill, place and company I asked about came back. A missing row means Draup didn't recognise the name, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if still missing write "Not in Draup"; never fill gaps from memory.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 600 words including tables and the block. First pass: 20 items, roles first, then offer to continue.
+- Keep to about 600 words including tables and the block. First pass: 20 items, roles first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -350,13 +424,13 @@ RULES
 - If no candidate fits, say so, name the nearest as "Partial" and suggest "Stand-in roles for titles Draup doesn't name" (or "Score a niche role Draup doesn't name" for a difficulty read).
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill and place to Draup's exact name and say which name was used. Check each came back: a missing row means an unrecognised name or no data there, not zero; say which, retry once with Draup's closest spelling or nearest role, else write "Not in Draup"; never silently drop an item.
 - Put the window and the unit on every number (e.g. "postings, last 12 months"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Talent size is Draup's modelled estimate: show the 95% range and projected supply growth (yearly average over the next 3 years).
 - Take a role's skills from Draup's skill list for the role, never from the role description's skill list.
-- At most 2 tables up front (5 columns, 10 rows); the rest under Detail. Keep to about 400 words; top results first, then offer to continue.
+- At most 2 tables up front (5 columns, 10 rows); the rest under Detail. Keep to about 400 words; top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -422,7 +496,7 @@ RULES
 - One posting source for every count. If the professional-services bucket (where staffing agencies usually sit) holds over 20% of a count (editable default), also give the share without it.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill and place to Draup's exact name and say which name was used. Check each came back: a missing row means an unrecognised name or no data there, not zero; say which, retry once with the closest spelling or nearest role, else write "Not in Draup"; never silently drop an item.
 - Put the window and unit on every number. No data: write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
@@ -495,13 +569,13 @@ RULES
 - A one-way flow with any company (30+ moves one way, under a tenth back; editable default) usually means a transfer, joint venture, insourced function, acquisition or layoff wave: list it under "Flag, not attrition" and ask me. Between our own profiles: a reorganisation or re-filed name.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company, brand and website to Draup's exact name and say which name was used. After a website lookup, check it is the company I meant; if not, retry once by name, show both and ask me.
 - Check every website, brand and name came back: a missing row means an unrecognised name or no data, not zero; say which, retry once, else write "Not in Draup".
 - Put the window and unit on every number (e.g. "exits, 12 months to [month]"). No data: write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Talent flow counts job moves, not people, over the 12 months ending about 3 months ago: print the window. Coverage = people tracked at the whole company ÷ whole-group headcount ("about full" above 100%); warn under 30%. No percentages on fewer than 30 moves.
-- Keep to about 420 words, at most 2 tables up front (5 columns, 10 rows). Top results first, then offer to continue.
+- Keep to about 420 words, at most 2 tables up front (5 columns, 10 rows). Top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -571,14 +645,14 @@ RULES
 - First pass: 3 roles × 3 places (about 16 lookups); offer to continue.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role and city to Draup's exact name before pulling data, and say which name was used; never silently drop an item.
 - Check that every role and place I asked about came back. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if still missing write "Not in Draup".
 - Put the window and the unit on every number (e.g. "postings, last 12 months"; "median annual base pay, EUR"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Pay is annual base pay in local currency: show the currency, the USD equivalent using Draup's own exchange rate, the 10th–90th percentile range and Draup's confidence level. Base pay only: not bonus, equity or total compensation.
 - Talent size is Draup's modelled estimate: show the 95% range and projected supply growth (yearly average over the next 3 years).
-- Hiring difficulty is Draup's relative 0–10 score (higher = harder): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+. Check one location at a time.
+- Hiring difficulty is Draup's relative 0–10 score (higher = harder; Draup returns it as 0–1, so multiply by 10 first): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+. Check one location at a time.
 - Postings can include staffing-firm and job-board copies of one job: read them as depth of evidence, not demand.
 - Keep to about 650 words including tables. Show the top results first.
 ```
@@ -646,11 +720,11 @@ RULES
 - One metric at a time; offer the next.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - If I mention a role, city or company, use Draup's exact name and say which name was used.
 - Put the window and the unit on every number. If Draup has no answer, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 300 words plus links. Show the main answer first, then offer to continue.
+- Keep to about 300 words plus links. Show the main answer first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -715,7 +789,7 @@ RULES
 - First pass: 3 roles, up to 5 levels, one place (about 16 lookups for 4 levels); offer to continue.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role and place to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check that every role came back in each answer. A missing row means Draup didn't recognise the name or has no data for that filter, not zero: say which ones.
 - Put the window and the unit on every number (e.g. "median annual base pay, INR"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
@@ -723,7 +797,7 @@ STANDARD RULES (leave as is)
 - Pay is annual base pay in local currency: show the currency and the USD equivalent using Draup's own exchange rate. Base pay only: not bonus, equity or total compensation.
 - Pay for an experience band is a modelled median with no range of its own; don't pair it with the all-experience range.
 - Talent size is Draup's modelled estimate. Experience filters shrink the pool and remove the growth figure: say which filter was applied.
-- Keep to about 500 words including tables. Show the top results first, then offer to continue.
+- Keep to about 500 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -753,7 +827,7 @@ Map our levels [Our levels, with typical years if you have them] for [Roles] in 
 - **Use it when:** You run a staffing, RPO or search desk with several clients and want every chat to know who you place for, what and where. Use "Tell your AI your hiring context" instead for a single in-house team, and "Find clients for my staffing desk" when you are looking for new clients rather than setting up for current ones.
 - **Best for:** Recruiter & Sourcer, Talent Acquisition Leader, Workforce Planner & People Analytics, Staffing & RPO Firms
 - **Time:** 4–6 min
-- **Inputs:** My role and firm (e.g. Delivery lead, Tailspin Talent Partners); Placement types (e.g. contract and permanent IT staffing); Clients, roles I place and where (e.g. Contoso Retail: Java Developer, Data Engineer, Charlotte; Fabrikam Manufacturing: Field Service Engineer, Guadalajara (websites work best)); Delivery locations (e.g. Charlotte, Pune, Guadalajara); Companies I recruit from (e.g. accenture.com, infosys.com); Currency (e.g. USD); Pricing basis (optional) (e.g. bill rate = base pay × our markup); Prospect clients (optional) (e.g. bankofamerica.com)
+- **Inputs:** My role and firm (e.g. Delivery lead, Tailspin Talent Partners); Placement types (e.g. contract and permanent IT staffing); Clients, roles I place and where (e.g. Contoso Retail: Java Developer, Data Engineer, Charlotte; Fabrikam Manufacturing: Field Service Engineer, Guadalajara (websites work best)); Delivery locations (e.g. Charlotte, Pune, Guadalajara); Companies I recruit from (e.g. contososervices.com, wingtipservices.com); Currency (e.g. USD); Pricing basis (optional) (e.g. bill rate = base pay × our markup); Prospect clients (optional) (e.g. contosobank.com)
 
 ### Detailed prompt
 
@@ -765,10 +839,10 @@ ABOUT MY DESK (edit these)
 - Placement types: [e.g. contract and permanent IT staffing; or RPO for one client]
 - Clients, roles I place and where (up to 4 on a first pass; websites work best): [e.g. Contoso Retail: Java Developer, Data Engineer, Charlotte; Fabrikam Manufacturing: Field Service Engineer, Guadalajara]
 - Delivery locations (up to 6 cities or countries): [e.g. Charlotte, Pune, Guadalajara]
-- Companies I recruit from (up to 6 websites): [e.g. accenture.com, infosys.com]
+- Companies I recruit from (up to 6 websites): [e.g. contososervices.com, wingtipservices.com]
 - Currency: [e.g. USD]
 - Pricing basis (optional): [e.g. bill rate = base pay × our markup]
-- Prospect clients (optional, up to 3 websites): [e.g. bankofamerica.com]
+- Prospect clients (optional, up to 3 websites): [e.g. contosobank.com]
 
 STEPS (now)
 1. Clients: look up each by website (by name if none). A website match scores 1; under 1, or a different organisation, means it wasn't recognised: retry by name and show both. Confirm parent versus subsidiary; for a client, keep the entity that actually buys from me and say which one.
@@ -862,7 +936,7 @@ RULES
 - Pull no market figures beyond the two stamping lookups: this checks names and dates, not the market.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, place and company to Draup's exact name and say which name was used. Check each came back: a missing row means an unrecognised name or no data there, not zero; say which, retry once with Draup's closest spelling or nearest role, else write "Not in Draup"; never silently drop an item.
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
@@ -934,7 +1008,7 @@ RULES
 - One page: the note must fit on a phone screen in two scrolls.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - If I mention a role, city or company, use Draup's exact name and say which name was used.
 - If the help centre has no answer, write "Not covered in Draup's help centre"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.

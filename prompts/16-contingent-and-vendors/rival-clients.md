@@ -14,7 +14,7 @@
 
 | Placeholder | Example |
 |---|---|
-| `[Rival firm]` | cielotalent.com |
+| `[Rival firm]` | contosostaffing.com |
 | `[Our industry focus]` | Life Sciences |
 | `[Our firm]` | Optional: Tailspin Talent Partners |
 | `[Context]` | Optional: planning a displacement campaign next quarter |
@@ -27,7 +27,7 @@ Copy it with the button in the box's top-right corner, replace the `[bracketed]`
 Act as my competitive-intelligence analyst at a staffing and RPO firm. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Rival firm: [website, e.g. cielotalent.com]
+- Rival firm: [website, e.g. contosostaffing.com]
 - Our industry focus: [e.g. Life Sciences — skip if you ran the start-here prompt]
 - Our firm (optional): [e.g. Tailspin Talent Partners]
 - Context (optional): [e.g. "planning a displacement campaign next quarter"]
@@ -55,14 +55,14 @@ RULES (editable defaults)
 - Reported headcount describes the client company, not the rival's placements; never present it as the rival's share.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check that every company and industry I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - Outsourcing engagements are Draup-derived records of work with vendors, not contracts: use engagement counts and vendor names, not headcount.
 - Company headcount comes in two forms (reported headcount vs people Draup tracks): say which one you show and never compare across them.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

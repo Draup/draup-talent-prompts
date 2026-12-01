@@ -17,7 +17,7 @@
 | `[Our company]` | northwindhealth.com |
 | `[Workload]` | Software Testing |
 | `[Delivery city]` | Optional: Hyderabad |
-| `[Peers]` | pfizer.com, merck.com |
+| `[Peers]` | tailspinbio.com, proselabs.com |
 | `[Context]` | Optional: regulator asked about concentration risk |
 
 ## 2. Copy the detailed prompt
@@ -31,7 +31,7 @@ INPUTS (edit these)
 - Our company: [website, e.g. northwindhealth.com — skip if you ran the start-here prompt]
 - Workload: [one Draup workload, e.g. Software Testing]
 - Delivery city (optional): [e.g. Hyderabad]
-- Peers: [2 company websites to find replacement vendors, e.g. pfizer.com, merck.com]
+- Peers: [2 company websites to find replacement vendors, e.g. tailspinbio.com, proselabs.com]
 - Context (optional): [e.g. "regulator asked about concentration risk"]
 
 STEPS
@@ -56,7 +56,7 @@ RULES (editable defaults; within each row, first match wins)
 - Overall: Red if Concentration is Red and any other row is Red or Amber; Amber if any row is Red or 2+ rows are Amber; else Green. Leave "Not in Draup" and "Too thin" rows out and name them.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check that every company, workload and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
@@ -64,7 +64,7 @@ STANDARD RULES (leave as is)
 - Talent flow counts job moves, not people, over the 12 months ending about 3 months ago: print the window. Warn if tracked-workforce coverage is under 30%. No percentages on fewer than 30 moves.
 - News: state the window (90 days). The company must be the actor; drop duplicates, re-dated stories and mis-tagged items. Job-cut numbers are "as reported"; if sources conflict, say so.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

@@ -171,6 +171,12 @@ TALENT_NOTE = "> **Preview.** This prompt uses the separate **Draup for Talent**
 
 
 # ---------- prompt pages ----------
+ROLE_PRIMARY = {"TA": ["difficulty", "demand", "rivals", "sourcing", "signals"], "REC": ["sourcing", "pay", "difficulty", "demand"],
+                "HRBP": ["company", "rivals", "planning", "skills"], "WFP": ["planning", "supply", "difficulty", "industry"],
+                "TR": ["pay", "brand", "location"], "LOC": ["location", "supply", "pay", "signals"],
+                "LND": ["skills", "demand", "planning"], "DEI": ["diversity", "campus", "supply"],
+                "CHRO": ["exec", "industry", "rivals", "planning", "brand"], "AGENCY": ["vendors", "difficulty", "demand", "company", "pay"]}
+
 LK = META.get("links", {})
 
 
@@ -333,7 +339,7 @@ def readme():
           "> **Want your AI to pick the prompt for you?** Add the whole library as a skill. [See below](#use-the-whole-library-as-a-skill).", ""]
     if START:
         L += [f"**2. Tell your assistant about you, once.** Paste [{START['title']}]({ppath(START)}) at the top of a new chat with your organisation, critical roles, locations, talent competitors and pay policy. In Claude you can save it in a Project so it's always on: [Set up a Claude Project once](prompts/00-start-here/claude-project.md).", ""]
-    L += ["**3. Pick a prompt, fill the `[brackets]`, paste.** Every prompt has a detailed version for the best results, a quick version, and follow-ups to keep going.", "",
+    L += [f"**3. Pick a task and fill in the boxes.** In the [interactive library]({META['pages']}), choose a task, type your details into the form and press **Copy prompt**; it remembers your details for next time. Then paste into your AI. Prefer GitHub? Open any prompt below and replace the `[brackets]`. No prompt fits? Use [Ask Draup anything](prompts/00-start-here/ask-anything.md).", "",
           "Full walkthrough with tips and troubleshooting: [Getting started](guides/getting-started.md).", "",
           "> Every answer opens with a two-line **bottom line** and closes with a **recommended next step** (what to do, who does it, by when) and the **gaps** to check in your own HR data.", ""]
     L += ["<details>", "<summary><b>How it works</b></summary>", "", "```mermaid", "flowchart LR",
@@ -439,7 +445,20 @@ def site():
             svg = svg.replace("<svg ", '<svg aria-hidden="true" focusable="false" ', 1).replace('role="img" ', "")
         tpl = tpl.replace("{{" + key + "}}", svg)
     tpl = tpl.replace('<span class="ico"></span>', "")
-    payload = {"meta": META, "prompts": [{k: v for k, v in p.items() if k != "tools"} for p in PROMPTS], "playbooks": PLAYBOOKS}
+    ex = json.loads((DATA / "examples.json").read_text(encoding="utf-8")) if (DATA / "examples.json").exists() else {}
+    core = set(META.get("featured", [])) | {i for v in META.get("role_start", {}).values() for i in v} | {t["id"] for t in META.get("tasks", [])}
+    out = []
+    for p in PROMPTS:
+        q = {k: v for k, v in p.items() if k != "tools"}
+        prim = [r for r in p["roles"] if p["category"] in ROLE_PRIMARY.get(r, []) or p["id"] in META.get("role_start", {}).get(r, [])]
+        if p.get("team") == "agency":
+            prim = ["AGENCY"]
+        q["primary"] = prim or p["roles"][:1]
+        q["core"] = p["id"] in core
+        if p["id"] in ex:
+            q["example"] = ex[p["id"]]
+        out.append(q)
+    payload = {"meta": META, "prompts": out, "playbooks": PLAYBOOKS}
     js = json.dumps(payload, ensure_ascii=False).replace("</", "<\\/")
     write("docs/index.html", tpl.replace("/*__DATA__*/null", js))
     write("docs/.nojekyll", "")
@@ -460,13 +479,6 @@ def pre(s):
 
 
 SHEET_CAP = 8
-ROLE_PRIMARY = {"TA": ["difficulty", "demand", "rivals", "sourcing", "signals"], "REC": ["sourcing", "pay", "difficulty", "demand"],
-                "HRBP": ["company", "rivals", "planning", "skills"], "WFP": ["planning", "supply", "difficulty", "industry"],
-                "TR": ["pay", "brand", "location"], "LOC": ["location", "supply", "pay", "signals"],
-                "LND": ["skills", "demand", "planning"], "DEI": ["diversity", "campus", "supply"],
-                "CHRO": ["exec", "industry", "rivals", "planning", "brand"], "AGENCY": ["vendors", "difficulty", "demand", "company", "pay"]}
-
-
 def online(p):
     return f"{META['pages']}#p-{p['id']}"
 

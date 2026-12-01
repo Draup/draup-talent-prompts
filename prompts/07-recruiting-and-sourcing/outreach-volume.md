@@ -60,13 +60,13 @@ RULES
 - Never compare reach with Draup's talent-size estimate; profile counts and estimates are different bases.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, title and city to Draup's exact name and say which was used. A missing row means Draup didn't recognise the name or has no data there, not zero: retry once with the closest spelling or nearest role, else write "Not in Draup"; never silently drop an item.
 - Put the window and unit on every number (e.g. "Draup profiles, current"). No data: write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 400 words including tables; top results first, then offer to continue.
+- Keep to about 400 words including tables; top results first, then end with one line saying exactly what I get if I reply "continue".
 - People data is aggregate only: never output individuals' names, profiles or contact details, and never divide a count from one list by a count from another, except the stated movable-share step, which uses one distribution. Never infer ethnicity, nationality, age or other protected traits.
-- Hiring difficulty is Draup's relative 0–10 score (higher = harder): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+; explain it with its drivers.
+- Hiring difficulty is Draup's relative 0–10 score (higher = harder; Draup returns it as 0–1, so multiply by 10 first): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+; explain it with its drivers.
 ```
 
 <details>

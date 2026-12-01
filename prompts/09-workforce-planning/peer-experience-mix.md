@@ -15,7 +15,7 @@
 | Placeholder | Example |
 |---|---|
 | `[Role]` | Data Engineer |
-| `[Peers]` | bankofamerica.com, wellsfargo.com |
+| `[Peers]` | contosobank.com, woodgrovebank.com |
 | `[Our company]` | Optional: woodgrovebank.com — skip if you ran the start-here prompt |
 | `[Market baseline]` | United States of America |
 | `[Our own mix]` | Optional: 0–5 yrs 30%, 6–14 yrs 50%, 15+ yrs 20%; median tenure 4 yrs |
@@ -30,7 +30,7 @@ Act as my workforce-planning analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
 - Role: [the job title as people write it on their profiles, e.g. Data Engineer]
-- Peers: [2 websites, e.g. bankofamerica.com, wellsfargo.com — skip if you saved talent competitors]
+- Peers: [2 websites, e.g. contosobank.com, woodgrovebank.com — skip if you saved talent competitors]
 - Our company (optional): [website, e.g. woodgrovebank.com — skip if you ran the start-here prompt]
 - Market baseline: [a country, e.g. United States of America]
 - Our own mix (optional): [from our HR system, e.g. "0–5 yrs 30%, 6–14 yrs 50%, 15+ yrs 20%; median tenure 4 yrs"]
@@ -60,13 +60,13 @@ RULES
 - A company under 200 profiles stays in the table with its "Thin evidence" verdict and never justifies the next step on its own.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Check that every company, title and place came back in each answer: a missing row means an unrecognised name or no data there, not zero. Say which, retry once with Draup's closest spelling, else write "Not in Draup".
 - Put the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - People data is aggregate only: counts by employer, title or experience. Never output individuals' names, profiles or contact details; never infer age or other protected traits.
 - Experience and tenure figures are shares of Draup profiles, not of the estimated talent pool; never mix them with talent size.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

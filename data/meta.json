@@ -1,8 +1,8 @@
 {
  "title": "Draup Talent Prompt Library",
  "tagline": "Ready-to-use prompts for Claude, ChatGPT and Microsoft Copilot that turn Draup's talent intelligence into pool sizes, pay benchmarks, hiring-difficulty briefs, location shortlists and workforce plans.",
- "version": "1.0.0",
- "updated": "2026-11-30",
+ "version": "1.1.0",
+ "updated": "2026-12-01",
  "repo": "https://github.com/Draup/draup-talent-prompts",
  "pages": "https://draup.github.io/draup-talent-prompts/",
  "categories": [
@@ -365,5 +365,289 @@
  },
  "role_setup": {
   "AGENCY": "setup-agency-desk"
+ },
+ "tasks": [
+  {
+   "label": "Size a talent pool",
+   "desc": "How many people do a role in a place",
+   "id": "supply-pool-size"
+  },
+  {
+   "label": "Check hiring difficulty",
+   "desc": "How hard a role is to fill, and why",
+   "id": "difficulty-compare-places"
+  },
+  {
+   "label": "Set a pay range",
+   "desc": "Base pay for a role in a city",
+   "id": "pay-range-one-city"
+  },
+  {
+   "label": "Choose a location",
+   "desc": "Shortlist cities for a new team or centre",
+   "id": "location-hub-shortlist"
+  },
+  {
+   "label": "See who you lose people to",
+   "desc": "Where people come from and go",
+   "id": "rivals-lose-to-hire-from"
+  },
+  {
+   "label": "Prep an intake meeting",
+   "desc": "Pool, pay and difficulty for a new req",
+   "id": "sourcing-intake-brief"
+  }
+ ],
+ "ask": {
+  "label": "Something else? Ask in your own words",
+  "id": "setup-ask-anything"
+ },
+ "examples": [
+  "size a talent pool, set a pay range, hiring difficulty"
+ ],
+ "ui": {
+  "plain_example": "how hard is it to hire data engineers in Pune?",
+  "me_fields": [
+   [
+    "org",
+    "Organisation and industry",
+    "e.g. a 12-hospital US health system"
+   ],
+   [
+    "roles",
+    "Roles you hire most",
+    "up to 8, e.g. Registered Nurse, Data Engineer"
+   ],
+   [
+    "locations",
+    "Locations",
+    "up to 6 cities or countries"
+   ],
+   [
+    "rivals",
+    "Talent competitors",
+    "websites of employers you compete with for people"
+   ],
+   [
+    "currency",
+    "Currency",
+    "e.g. USD"
+   ],
+   [
+    "pay",
+    "Pay policy (optional)",
+    "e.g. above median for data roles"
+   ],
+   [
+    "hire",
+    "How we hire (optional)",
+    "e.g. in-house recruiters plus agencies"
+   ],
+   [
+    "skills",
+    "Key skills (optional)",
+    "e.g. Epic EHR, Workday"
+   ]
+  ],
+  "setup_map": {
+   "org": "Organisation and industry",
+   "roles": "Critical roles",
+   "locations": "Locations",
+   "rivals": "Talent competitors",
+   "currency": "Currency",
+   "pay": "Pay policy",
+   "hire": "How we hire",
+   "skills": "Key skills"
+  },
+  "me_keys": {
+   "currency": "currency",
+   "pay policy": "pay",
+   "talent competitors": "rivals",
+   "our talent competitors": "rivals"
+  },
+  "syn": {
+   "pay": [
+    "pay",
+    "salary",
+    "salaries",
+    "compensation",
+    "base pay"
+   ],
+   "salary": [
+    "pay",
+    "salary",
+    "salaries",
+    "compensation",
+    "base pay"
+   ],
+   "gcc": [
+    "gcc",
+    "capability centre",
+    "capability center",
+    "centre",
+    "hub"
+   ],
+   "attrition": [
+    "attrition",
+    "leavers",
+    "losing",
+    "talent flow",
+    "exits"
+   ],
+   "rival": [
+    "rival",
+    "competitor",
+    "talent competitor"
+   ],
+   "evp": [
+    "evp",
+    "employer brand",
+    "brand"
+   ],
+   "dei": [
+    "dei",
+    "diversity",
+    "gender",
+    "women"
+   ],
+   "campus": [
+    "campus",
+    "graduate",
+    "graduates",
+    "university",
+    "universities",
+    "early careers",
+    "intern"
+   ],
+   "boolean": [
+    "boolean",
+    "search string"
+   ],
+   "difficulty": [
+    "difficulty",
+    "hard to hire",
+    "hard-to-fill",
+    "scarce"
+   ],
+   "hard": [
+    "hard to hire",
+    "difficulty",
+    "hard-to-fill"
+   ],
+   "supply": [
+    "supply",
+    "talent pool",
+    "pool size"
+   ],
+   "pool": [
+    "talent pool",
+    "pool size",
+    "supply"
+   ],
+   "rpo": [
+    "rpo",
+    "staffing",
+    "agency",
+    "contingent",
+    "contractor"
+   ],
+   "layoff": [
+    "layoff",
+    "layoffs",
+    "job cuts"
+   ],
+   "layoffs": [
+    "layoff",
+    "layoffs",
+    "job cuts"
+   ],
+   "skills": [
+    "skills",
+    "reskilling",
+    "upskilling",
+    "job architecture"
+   ],
+   "location": [
+    "location",
+    "city",
+    "cities",
+    "hub",
+    "site",
+    "centre"
+   ],
+   "city": [
+    "city",
+    "cities",
+    "location",
+    "hub"
+   ]
+  },
+  "intents": [
+   [
+    "how many|talent pool|pool size|supply of|size of the",
+    "supply-pool-size"
+   ],
+   [
+    "\\bpay\\b|salar|compensation|what should we pay",
+    "pay-range-one-city"
+   ],
+   [
+    "by experience|years of experience|experience band",
+    "pay-experience-ladder"
+   ],
+   [
+    "hard to (fill|hire)|difficult|hiring difficulty",
+    "difficulty-compare-places"
+   ],
+   [
+    "who is hiring|who's hiring|top employers|hiring the most",
+    "demand-top-hirers"
+   ],
+   [
+    "can we hire|feasib|hire \\d+",
+    "planning-hire-feasibility"
+   ],
+   [
+    "veteran|military",
+    "sourcing-military-talent"
+   ],
+   [
+    "gender (balance|mix|split)|women in|female share",
+    "diversity-gender-mix"
+   ],
+   [
+    "losing|attrition|leaving us|where do .* go",
+    "rivals-lose-to-hire-from"
+   ],
+   [
+    "where should we (open|hire|build)|new office|new site|new centre|new center|which city",
+    "location-hub-shortlist"
+   ],
+   [
+    "universit|campus|schools to recruit",
+    "campus-top-universities"
+   ],
+   [
+    "entry.level (pay|salar)|junior (pay|salar)|graduate (pay|salar)",
+    "campus-junior-pay"
+   ],
+   [
+    "board",
+    "exec-board-market-brief"
+   ],
+   [
+    "intake",
+    "sourcing-intake-brief"
+   ],
+   [
+    "remote|hybrid",
+    "demand-work-mix"
+   ],
+   [
+    "demand (rising|falling|trend)|is demand",
+    "demand-trend"
+   ]
+  ],
+  "quick_guard": "Use Draup for Talent for every fact; confirm the names you matched; look up one place at a time; never rank on LOW-confidence figures; write \"Not in Draup\" for gaps and never fill them from memory. "
  }
 }

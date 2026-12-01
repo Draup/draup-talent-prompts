@@ -35,7 +35,7 @@ INPUTS (edit these)
 STEPS
 1. Resolve Role and Place to Draup's exact names and say which were used (e.g. Hyderabad → Hyderabad Area, India). If Draup holds two close roles, use the one that matches my title and name the other.
 2. Pull Draup's talent-size estimate for the role in the place: estimate, 95% range, projected supply growth, relative standard error, profiles behind it and the refresh month.
-3. If Place is a city or metro, pull the same estimate for its country. Work out the place's share of the national pool and compare the two growth figures.
+3. If Place is a city or metro, pull the same estimate for its country in a separate lookup (a city and its country in one lookup return a single figure). Work out the place's share of the national pool and compare the two growth figures.
 4. Pull the experience mix for the role in the place: % of Draup profiles by years of total experience, median experience and median tenure at current employer. Group the years into 0–2, 3–5, 6–10, 11–15 and 16+.
 5. If I gave a Hiring need, express it as a share of the estimate and of the bottom of the 95% range.
 
@@ -54,7 +54,7 @@ RULES
 - Under about 100 profiles, call the experience mix directional.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "people, Draup estimate"; "% a year"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
@@ -62,7 +62,7 @@ STANDARD RULES (leave as is)
 - Talent size is Draup's modelled estimate: show the 95% range and projected supply growth (yearly average over the next 3 years).
 - Seniority breakdowns are shares of Draup profiles, not of the estimated talent pool; never mix profile counts with talent size.
 - Label every figure city-level or country-level.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables under Detail. Keep to about 400 words including tables; top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables under Detail. Keep to about 400 words including tables; top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

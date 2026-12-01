@@ -17,7 +17,7 @@
 | `[Role]` | Data Analyst |
 | `[Place]` | Atlanta |
 | `[Our offer]` | USD 72,000; health insurance, retirement match, learning budget |
-| `[Rivals]` | Optional: deloitte.com, equifax.com |
+| `[Rivals]` | Optional: northwindservices.com, northwindbank.com |
 
 ## 2. Copy the detailed prompt
 
@@ -30,7 +30,7 @@ INPUTS (edit these)
 - Role: [the graduate role, e.g. Data Analyst]
 - Place: [a metro area or country, e.g. Atlanta]
 - Our offer: [annual base and main benefits, e.g. USD 72,000; health insurance, retirement match, learning budget]
-- Rivals (optional): [up to 2 websites of employers you lose graduates to, e.g. deloitte.com, equifax.com]
+- Rivals (optional): [up to 2 websites of employers you lose graduates to, e.g. northwindservices.com, northwindbank.com]
 
 STEPS
 1. Resolve Role and Place to Draup's exact names; say which were used.
@@ -54,7 +54,7 @@ RULES
 - A sub-score is "weak" only 0.5+ below its company's index; within 0.3 is a tie; never base a message on a directional score.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Check that every role, place and company I asked about came back in each answer. Use Draup's exact names and say which were used. A missing row means Draup didn't recognise the name or has no data there, not zero: say which, retry once with Draup's closest spelling or nearest role, else write "Not in Draup"; never silently drop an item.
@@ -62,7 +62,7 @@ STANDARD RULES (leave as is)
 - Pay for an experience band is a modelled median with no range of its own; don't pair it with the all-experience range.
 - Job postings cover about the last 12 months unless I give dates.
 - Employer-brand scores are Draup's 0–10 index from employee reviews: always show the review count; under about 300 reviews or with missing sub-scores, call it directional. Use scores only; never quote or paraphrase individual reviews.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max). Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max). Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

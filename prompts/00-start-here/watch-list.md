@@ -17,7 +17,7 @@
 | `[Roles or internal job titles]` | Clinical Nurse II, Revenue Cycle Specialist, Software Engineer III, Site Reliability Engineer |
 | `[Skills]` | Optional: Epic EHR, SAP S/4HANA, Kubernetes, Workday |
 | `[Places]` | Phoenix, Dallas-Fort Worth, Manila, Guadalajara |
-| `[Companies]` | hcahealthcare.com, optum.com, Kaiser Permanente |
+| `[Companies]` | fourthcoffeehealth.org, proseware-health.com, Kaiser Permanente |
 | `[Industries]` | Optional: hospitals, banks, IT services |
 | `[Context]` | Optional: titles come from our job catalogue; levels run I to IV |
 
@@ -32,7 +32,7 @@ INPUTS (edit these)
 - Roles or internal job titles (up to 20): [e.g. Clinical Nurse II, Revenue Cycle Specialist, Software Engineer III, Site Reliability Engineer]
 - Skills (optional, up to 10): [e.g. Epic EHR, SAP S/4HANA, Kubernetes, Workday]
 - Places (up to 10 cities or countries): [e.g. Phoenix, Dallas-Fort Worth, Manila, Guadalajara]
-- Companies (up to 10; websites work best): [e.g. hcahealthcare.com, optum.com, Kaiser Permanente]
+- Companies (up to 10; websites work best): [e.g. fourthcoffeehealth.org, proseware-health.com, Kaiser Permanente]
 - Industries (optional): [e.g. hospitals, banks, IT services]
 - Context (optional): [e.g. "titles come from our job catalogue; levels run I to IV"]
 
@@ -59,11 +59,11 @@ RULES
 - A matched name doesn't guarantee data in every city; to check depth, run "Check Draup's coverage of your markets".
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check that every role, skill, place and company I asked about came back. A missing row means Draup didn't recognise the name, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if still missing write "Not in Draup"; never fill gaps from memory.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 600 words including tables and the block. First pass: 20 items, roles first, then offer to continue.
+- Keep to about 600 words including tables and the block. First pass: 20 items, roles first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

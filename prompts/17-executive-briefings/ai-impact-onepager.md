@@ -17,7 +17,7 @@
 | `[Industry]` | Insurance |
 | `[Key roles]` | Underwriter, Claims Adjuster, Actuarial Analyst, Customer Service Representative |
 | `[Our company]` | Optional: northwindhealth.com |
-| `[Peers]` | Optional: chubb.com, thehartford.com, travelers.com |
+| `[Peers]` | Optional: contosoinsurance.com, fabrikaminsurance.com, adatuminsurance.com |
 | `[AI terms]` | Optional: default list in the prompt |
 | `[Context]` | Optional: we employ 2,000 claims staff |
 
@@ -32,7 +32,7 @@ INPUTS (edit these)
 - Industry: [e.g. Insurance]
 - Key roles: [up to 4 roles that matter most to us, e.g. Underwriter, Claims Adjuster, Actuarial Analyst, Customer Service Representative]
 - Our company (optional): [website, e.g. northwindhealth.com — skip if you ran the start-here prompt]
-- Peers (optional): [up to 3 websites, e.g. chubb.com, thehartford.com, travelers.com — skip if you saved talent competitors]
+- Peers (optional): [up to 3 websites, e.g. contosoinsurance.com, fabrikaminsurance.com, adatuminsurance.com — skip if you saved talent competitors]
 - AI terms (optional): [default: Artificial Intelligence, Generative AI, GenAI, Machine Learning, Large Language Model, LLM, Agentic AI, AI Agent]
 - Context (optional): [e.g. "we employ 2,000 claims staff"]
 
@@ -62,7 +62,7 @@ RULES
 - If our company isn't in the top 8, say "not among the top 8", not "no AI hiring".
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name first and say which name was used; never silently drop an item.
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
@@ -70,7 +70,7 @@ STANDARD RULES (leave as is)
 - Employer lists come from job postings in the last 12 months unless I give dates: leave out job boards and aggregators, flag staffing firms and merge duplicate company names. Separate IT-services and consulting employers from companies hiring for themselves.
 - Job postings: state the window on every count; growth compares two equal windows.
 - Take a role's skills from job postings (counted) or Draup's skill list for the role (ordered); never from the role description's skill list. Show the automation label as a label, never as a ranking number.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

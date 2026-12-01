@@ -15,7 +15,7 @@
 | Placeholder | Example |
 |---|---|
 | `[Our company]` | fabrikam.com · agency: your client's website |
-| `[Rivals]` | Optional: siemens.com, bosch.com |
+| `[Rivals]` | Optional: cohoindustrial.com, fabrikammotors.com |
 | `[Window]` | Optional: last 90 days (up to 365) |
 | `[Context]` | Optional: campus season starts in January |
 
@@ -28,7 +28,7 @@ Act as my employer-brand risk monitor. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
 - Our company: [website, e.g. fabrikam.com; agency: the client employer — skip if you ran the start-here prompt]
-- Rivals (optional): [up to 2 websites, e.g. siemens.com, bosch.com — skip if you ran the start-here prompt]
+- Rivals (optional): [up to 2 websites, e.g. cohoindustrial.com, fabrikammotors.com — skip if you ran the start-here prompt]
 - Window (optional): [default 90 days; up to 365]
 - Context (optional): [e.g. "campus season starts in January"]
 
@@ -55,14 +55,14 @@ RULES
 - Brand scores are overall ratings, not reactions to a story: never link a score to a news item as cause.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "news, last 90 days"; "index 0–10, current, N reviews"); brand scores carry no date, so call them "current". If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Check that every company I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling, and if it is still missing write "Not in Draup".
 - Employer-brand scores are Draup's 0–10 index from employee reviews: always show the review count; under about 300 reviews or 3+ missing themes, call it directional. Use scores only; never quote or paraphrase individual reviews.
 - News: state the window (90 days by default, up to 365). The company must be the actor; drop duplicates, re-dated stories and mis-tagged items. Job-cut numbers are "as reported"; if sources conflict, say so.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max), the rest under Detail. Keep to about 500 words including tables; top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max), the rest under Detail. Keep to about 500 words including tables; top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

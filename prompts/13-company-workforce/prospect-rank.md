@@ -14,7 +14,7 @@
 
 | Placeholder | Example |
 |---|---|
-| `[Prospects]` | kroger.com, target.com, albertsons.com |
+| `[Prospects]` | vanarsdel.com, fabrikamgoods.com, wideworldimporters.com |
 | `[What we place]` | maintenance technicians and warehouse supervisors |
 | `[Territory]` | Optional: United States of America |
 | `[Context]` | Optional: we already place drivers in the Midwest |
@@ -27,7 +27,7 @@ Copy it with the button in the box's top-right corner, replace the `[bracketed]`
 Act as my business-development analyst at a staffing firm. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Prospects: [2–3 websites, e.g. kroger.com, target.com, albertsons.com]
+- Prospects: [2–3 websites, e.g. vanarsdel.com, fabrikamgoods.com, wideworldimporters.com]
 - What we place: [e.g. maintenance technicians and warehouse supervisors — skip if you ran the start-here prompt]
 - Territory (optional): [e.g. United States of America; default: all]
 - Context (optional): [e.g. "we already place drivers in the Midwest"]
@@ -61,7 +61,7 @@ RULES
 - If every prospect has under 10 matching postings, show the largest prospect's 10 most common titles and ask me to fix the key words.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company and place to Draup's exact name before pulling data, and say which name was used. Check each came back: a missing row means an unrecognised name or no data, not zero; retry once with Draup's closest spelling, else write "Not in Draup"; never silently drop an item.
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
@@ -69,7 +69,7 @@ STANDARD RULES (leave as is)
 - Outsourcing engagements are Draup-derived records of work with vendors, not contracts: use engagement counts and vendor names, not headcount.
 - News: state the window (90 days here). The company must be the actor (empty? retry unfiltered); drop duplicates, re-dated and mis-tagged items. Job numbers are "as reported".
 - Priority quarters follow the company's fiscal calendar.
-- Keep to about 450 words including tables; at most 2 tables up front. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables; at most 2 tables up front. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

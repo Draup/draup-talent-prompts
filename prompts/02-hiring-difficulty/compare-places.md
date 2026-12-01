@@ -34,7 +34,7 @@ INPUTS (edit these)
 
 STEPS
 1. Resolve the role and places to Draup's exact names. Keep cities and countries in separate tables: Draup scores each against its own level.
-2. Pull Draup's hiring-difficulty score for the role in each place, one place per lookup. Show it on the 0–10 scale (×10 if it comes back as 0–1) with its band, plus its six driver scores (higher = more pressure).
+2. Pull Draup's hiring-difficulty score for the role in each place, one place per lookup. Show it on the 0–10 scale (×10 if it comes back as 0–1) with its band, plus its driver scores (talent pool size, supply relative to demand, employer competition, demand growth, talent pool growth, adjacent-skill supply) (higher = more pressure).
 3. Pull the talent pool in each place, one place per lookup (several places at once are added together): size, 95% range, projected supply growth per year.
 4. Pull median annual base pay for all the places in one lookup.
 5. Rank places easiest first. Scores within 0.3 are tied (editable default); break ties on the larger pool. If every place ties, say so and decide on pool, pay and stretch.
@@ -48,7 +48,7 @@ OUTPUT (phone-first: at most 2 tables before Gaps, 5 columns and 10 rows each)
 - "What drives the gap": 3 bullets comparing the easiest and hardest place's driver scores; if all are tied, what separates them (pool, pay, stretch).
 - "Stretch check" (if I gave Hires needed): one line per flagged place.
 - Gaps: no time-to-fill, applicant or offer data in Draup; check your own applicant-tracking data.
-- Detail: all six driver scores per place.
+- Detail: all driver scores (talent pool size, supply relative to demand, employer competition, demand growth, talent pool growth, adjacent-skill supply) per place.
 
 RULES
 - No score returned = "No Draup score": keep it out of the ranking and never call it easy.
@@ -57,13 +57,13 @@ RULES
 - Low-confidence pay, a 10th percentile equal to the 90th, or the same median in several places is a placeholder: label it, never decide on it.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "postings, last 12 months"; "median annual base pay, INR"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 - Check that every role and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
-- Hiring difficulty is Draup's relative 0–10 score (higher = harder): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+. Explain it with its drivers (supply relative to demand, competition from other employers, demand growth, talent pool growth, adjacent-skill supply). Check one location at a time.
+- Hiring difficulty is Draup's relative 0–10 score (higher = harder; Draup returns it as 0–1, so multiply by 10 first): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+. Explain it with its drivers (supply relative to demand, competition from other employers, demand growth, talent pool growth, adjacent-skill supply). Check one location at a time. A driver score of 2.4 (0.24 as returned) is Draup's floor value: write "at floor" and never name it as a top driver or as a difference between places.
 - Talent size is Draup's modelled estimate: show the 95% range and projected supply growth (yearly average over the next 3 years).
 - Pay is annual base pay in local currency: show the currency, the USD equivalent using Draup's own exchange rate, the 10th–90th percentile range and Draup's confidence level. Base pay only: not bonus, equity or total compensation.
 ```

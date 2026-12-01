@@ -15,11 +15,12 @@
 | Placeholder | Example |
 |---|---|
 | `[Our company]` | fabrikam.com |
-| `[Peers]` | aptiv.com, valeo.com |
+| `[Peers]` | litwareindustrial.com, alpineindustrial.com |
 | `[Title family]` | software engineer |
 | `[Levels]` | Engineer = no level word; Senior = senior; Lead = lead or principal |
 | `[Early-promotion marks]` | Optional: Senior under 5 years, Lead under 8 years |
 | `[Place]` | Optional: United States of America |
+| `[Context]` | Optional: "we promote to Senior after about 4 years" |
 
 ## 2. Copy the detailed prompt
 
@@ -30,7 +31,7 @@ Act as my job-architecture and talent-review analyst. Use Draup for Talent for e
 
 INPUTS (edit these)
 - Our company: [website, e.g. fabrikam.com — skip if you ran the start-here prompt]
-- Peers: [up to 2 websites, e.g. aptiv.com, valeo.com — skip if you saved talent competitors]
+- Peers: [up to 2 websites, e.g. litwareindustrial.com, alpineindustrial.com — skip if you saved talent competitors]
 - Title family: [the core words of the job title, e.g. "software engineer"]
 - Levels: [up to 3, lowest first, each with the title word that marks it, e.g. "Engineer = no level word; Senior = senior; Lead = lead or principal"]
 - Early-promotion marks (optional): [years below which a level counts as early, e.g. Senior under 5, Lead under 8; default as in the example]
@@ -61,11 +62,11 @@ RULES
 - Use the figures for calibration discussion, not individual promotion decisions.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Check every company and place came back in each answer: a missing row means an unrecognised name or no data, not zero; say which, retry once with Draup's closest spelling, else write "Not in Draup".
 - Put the unit on every number; no data = "Not in Draup", never memory or outside sources. Empty or odd step: say so, try one fallback.
 - People data is aggregate only: counts by employer, title, location or experience; never individuals' names, profiles or contact details; never infer protected traits.
-- Keep to about 450 words including tables, with at most 2 tables up front. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables, with at most 2 tables up front. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

@@ -18,7 +18,7 @@
 | `[Critical roles]` | Biostatistician, Clinical Research Associate, Data Scientist |
 | `[Main country]` | Switzerland |
 | `[Industry]` | Life Sciences |
-| `[Talent competitors]` | Optional: Roche, Sanofi, Amgen |
+| `[Talent competitors]` | Optional: Roche, Lamna Pharma, Amgen |
 | `[Internal data]` | Optional: voluntary attrition 11%; 40 open critical reqs; 3 roles with no successor |
 
 ## 2. Copy the detailed prompt
@@ -33,7 +33,7 @@ INPUTS (edit these)
 - Critical roles: [up to 4, e.g. Biostatistician, Clinical Research Associate, Data Scientist]
 - Main country: [e.g. Switzerland]
 - Industry: [e.g. Life Sciences]
-- Talent competitors (optional): [e.g. Roche, Sanofi, Amgen]
+- Talent competitors (optional): [e.g. Roche, Lamna Pharma, Amgen]
 - Internal data (optional): [e.g. "voluntary attrition 11%"]
 
 STEPS
@@ -67,15 +67,15 @@ RULES
 - A measure Draup can't supply: rate "Unknown", never Low.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name first and say which name was used.
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - A role, place or company missing from an answer means Draup didn't recognise it or has no data there, not zero: say which, retry once with the nearest name or role, else write "Not in Draup".
-- Hiring difficulty is Draup's relative 0–10 score (higher = harder): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+.
+- Hiring difficulty is Draup's relative 0–10 score (higher = harder; Draup returns it as 0–1, so multiply by 10 first): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+.
 - Talent flow counts job moves, not people, over the 12 months ending about 3 months ago: print the window. Coverage = people tracked at the whole company ÷ reported headcount; warn under 30%. No percentages on fewer than 30 moves.
 - News: state the window; the company must be the actor; drop duplicates, re-dated and mis-tagged stories; cuts "as reported", noting conflicts.
-- Keep to about 550 words including tables. Show the top results first, then offer to continue.
+- Keep to about 550 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

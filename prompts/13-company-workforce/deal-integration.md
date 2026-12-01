@@ -14,8 +14,8 @@
 
 | Placeholder | Example |
 |---|---|
-| `[Acquirer]` | salesforce.com |
-| `[Target]` | informatica.com |
+| `[Acquirer]` | cohosoftware.com |
+| `[Target]` | litwareinc.com |
 | `[Deal month]` | Nov 2025 |
 | `[Our angle]` | Optional: we recruit from the target's engineering team |
 | `[Context]` | Optional: we want to time outreach to the target's engineers |
@@ -28,8 +28,8 @@ Copy it with the button in the box's top-right corner, replace the `[bracketed]`
 Act as my integration-watch analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Acquirer: [website, e.g. salesforce.com]
-- Target: [website, e.g. informatica.com]
+- Acquirer: [website, e.g. cohosoftware.com]
+- Target: [website, e.g. litwareinc.com]
 - Deal month: [closing month, else announcement month, e.g. Nov 2025]
 - Our angle (optional): [e.g. "we recruit from the target's engineering team"]
 - Context (optional): [e.g. "we want to time outreach to the target's engineers"]
@@ -62,7 +62,7 @@ RULES
 - A one-way move of hundreds in one or two months is usually a staff transfer: report its month and size.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company to Draup's exact name before pulling data, and say which name was used. Check each came back: a missing row means an unrecognised name or no data, not zero; retry once with Draup's closest spelling, else write "Not in Draup"; never silently drop an item.
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
@@ -70,7 +70,7 @@ STANDARD RULES (leave as is)
 - Talent flow counts job moves, not people, and runs to about 3 months ago: print the window and never report months after it. No percentages on fewer than 30 moves.
 - People data is aggregate only: never output individuals' names, profiles or contact details. Never infer ethnicity, nationality, age or other protected traits.
 - News: state the window (deal month to today). The company must be the actor; drop duplicates, re-dated and mis-tagged items. Job-cut numbers are "as reported"; if sources conflict, say so.
-- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then offer to continue.
+- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

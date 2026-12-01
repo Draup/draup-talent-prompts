@@ -15,7 +15,7 @@
 | Placeholder | Example |
 |---|---|
 | `[Claim]` | Anonymous post claims cuts in a rival's platform engineering teams |
-| `[Company]` | microsoft.com |
+| `[Company]` | contosocloud.com |
 | `[Function or team]` | Optional: ER&D |
 | `[Place]` | Optional: Seattle |
 | `[Window]` | Optional: last 30 days |
@@ -30,7 +30,7 @@ Act as my talent-intelligence fact-checker. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
 - Claim: [paste it, e.g. "Anonymous post claims cuts in a rival's platform engineering teams"]
-- Company: [website, e.g. microsoft.com]
+- Company: [website, e.g. contosocloud.com]
 - Function or team (optional): [e.g. ER&D (engineering and research), Sales & Marketing; default all]
 - Place (optional): [a metro or country, e.g. Seattle; default all locations]
 - Window (optional): [default the last 30 days, as rumours are recent; up to 365]
@@ -64,13 +64,13 @@ RULES
 - Never name the poster, journalists or employees.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve the company, place and function to Draup's exact names and say which were used. A missing row means Draup didn't recognise the name or has no data, not zero: retry once with Draup's closest spelling; if still missing, write "Not in Draup".
 - Put the window and the unit on every number (e.g. "roles, claimed"; "job postings, Aug–Oct 2026"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - News: state the window (30 days by default here, up to 365). The company must be the actor; drop duplicates, re-dated stories and mis-tagged items. Job-cut numbers are "as reported"; if sources conflict, say so.
 - Company job postings carry no pay and are not headcount.
-- Keep to about 400 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then offer to continue.
+- Keep to about 400 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

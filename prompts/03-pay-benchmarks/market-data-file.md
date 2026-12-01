@@ -60,7 +60,7 @@ RULES
 - Remind me once to save the file block: next cycle it is the baseline for "Market pay movement since our last review".
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role and place to Draup's exact name before pulling data, and say which name was used; never silently drop an item.
 - Put the unit on every number and label it city or country. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
@@ -68,6 +68,7 @@ STANDARD RULES (leave as is)
 - Pay is annual base pay in local currency, with the USD equivalent at Draup's own exchange rate, the 10th–90th percentile range and Draup's confidence. Base pay only: not bonus, equity or total compensation.
 - Pay for an experience band is a modelled median with no range of its own; don't pair it with the all-experience range.
 - Keep to about 450 words plus the file block.
+- End with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

@@ -6,25 +6,25 @@ What each kind of Draup data contains, and how to read it so your answers are ac
 
 Annual base pay by role and city (median, 10th–90th percentile, confidence, salaries behind it), by experience band and by employer; benefits in postings.
 
-Used by 125 prompts, for example: [Compare hiring difficulty across cities](../prompts/02-hiring-difficulty/compare-places.md), [Pay range for one role and city](../prompts/03-pay-benchmarks/range-one-city.md), [One role's pay across cities](../prompts/03-pay-benchmarks/role-across-cities.md), [Shortlist cities for a new hub](../prompts/04-location-strategy/hub-shortlist.md).
+Used by 126 prompts, for example: [Compare hiring difficulty across cities](../prompts/02-hiring-difficulty/compare-places.md), [Pay range for one role and city](../prompts/03-pay-benchmarks/range-one-city.md), [One role's pay across cities](../prompts/03-pay-benchmarks/role-across-cities.md), [Shortlist cities for a new hub](../prompts/04-location-strategy/hub-shortlist.md).
 
 ## Talent supply
 
 Draup's modelled talent-pool size with a 95% range, projected supply growth (yearly average over the next 3 years), experience mix, gender mix and industry mix.
 
-Used by 115 prompts, for example: [How big is the talent pool?](../prompts/01-talent-supply/pool-size.md), [Compare hiring difficulty across cities](../prompts/02-hiring-difficulty/compare-places.md), [Shortlist cities for a new hub](../prompts/04-location-strategy/hub-shortlist.md), [Intake meeting brief for a new req](../prompts/07-recruiting-and-sourcing/intake-brief.md).
+Used by 116 prompts, for example: [How big is the talent pool?](../prompts/01-talent-supply/pool-size.md), [Compare hiring difficulty across cities](../prompts/02-hiring-difficulty/compare-places.md), [Shortlist cities for a new hub](../prompts/04-location-strategy/hub-shortlist.md), [Intake meeting brief for a new req](../prompts/07-recruiting-and-sourcing/intake-brief.md).
 
 ## Hiring difficulty
 
 Draup's relative 0–10 hiring-difficulty score per role and place, with its drivers.
 
-Used by 88 prompts, for example: [Compare hiring difficulty across cities](../prompts/02-hiring-difficulty/compare-places.md), [Shortlist cities for a new hub](../prompts/04-location-strategy/hub-shortlist.md), [Intake meeting brief for a new req](../prompts/07-recruiting-and-sourcing/intake-brief.md), [Build, buy or borrow a capability](../prompts/09-workforce-planning/build-buy-borrow.md).
+Used by 89 prompts, for example: [Compare hiring difficulty across cities](../prompts/02-hiring-difficulty/compare-places.md), [Shortlist cities for a new hub](../prompts/04-location-strategy/hub-shortlist.md), [Intake meeting brief for a new req](../prompts/07-recruiting-and-sourcing/intake-brief.md), [Build, buy or borrow a capability](../prompts/09-workforce-planning/build-buy-borrow.md).
 
 ## Hiring demand
 
 Job postings over the last 12 months: who is hiring, titles, skills, tools, certifications, industries, work type and monthly trend; real job descriptions.
 
-Used by 224 prompts, for example: [Who is hiring this role most](../prompts/06-hiring-demand/top-hirers.md), [Intake meeting brief for a new req](../prompts/07-recruiting-and-sourcing/intake-brief.md), [Define a role from market data](../prompts/08-skills-and-roles/role-profile.md), [Board brief on a talent market](../prompts/17-executive-briefings/board-market-brief.md).
+Used by 225 prompts, for example: [Who is hiring this role most](../prompts/06-hiring-demand/top-hirers.md), [Intake meeting brief for a new req](../prompts/07-recruiting-and-sourcing/intake-brief.md), [Define a role from market data](../prompts/08-skills-and-roles/role-profile.md), [Board brief on a talent market](../prompts/17-executive-briefings/board-market-brief.md).
 
 ## Roles & skills
 

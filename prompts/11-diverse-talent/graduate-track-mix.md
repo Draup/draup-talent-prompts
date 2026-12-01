@@ -61,12 +61,12 @@ RULES
 - If p and the all-experience share differ by 3+ points, say the plan uses p.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role and place to Draup's exact name and say which was used. Check each came back in every answer: a missing row means Draup didn't recognise the name or has no data, not zero; retry once with the closest spelling or nearest role, then write "Not in Draup"; never silently drop an item.
 - Put the window and unit on every number. Never fill gaps from memory or outside sources.
 - Gender figures are inferred shares of Draup profiles (with an unknown share), not of the talent pool. Aggregate counts only, never individuals; never infer ethnicity, age or other protected traits.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 420 words including tables, at most 2 tables up front. Show the top results first, then offer to continue.
+- Keep to about 420 words including tables, at most 2 tables up front. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

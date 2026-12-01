@@ -68,16 +68,16 @@ RULES
 - No names and no single-profile titles that could identify someone.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role and place to Draup's exact name and say which was used. A missing row means an unrecognised name or no data, not zero: retry once with the closest spelling or nearest role, else write "Not in Draup".
 - Put the window and the unit on every number. No data: write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Talent size is Draup's modelled estimate: show the 95% range and projected supply growth (yearly average over the next 3 years).
-- Hiring difficulty is Draup's relative 0–10 score (higher = harder): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+. Explain it with its drivers.
+- Hiring difficulty is Draup's relative 0–10 score (higher = harder; Draup returns it as 0–1, so multiply by 10 first): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+. Explain it with its drivers.
 - Pay is annual base in local currency with USD at Draup's rate, 10th–90th percentile, confidence and salary count (under 30 = indicative; Low confidence or 10th = 90th = placeholder, never ranked). Base pay only: not bonus, equity or total compensation.
 - People data is aggregate only; never infer ethnicity, nationality, age or other protected traits.
 - Job postings cover about the last 12 months; leave out job boards and aggregators and flag staffing firms.
-- Keep to about 500 words including tables; top results first, then offer to continue.
+- Keep to about 500 words including tables; top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

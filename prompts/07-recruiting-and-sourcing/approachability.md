@@ -16,7 +16,7 @@
 |---|---|
 | `[Role]` | Site Reliability Engineer |
 | `[City]` | Bengaluru |
-| `[Target employers]` | Optional: microsoft.com, oracle.com, sap.com |
+| `[Target employers]` | Optional: contosocloud.com, wingtipsoftware.com, alpinesoftware.com |
 | `[Experience band]` | Optional: 4–10 years |
 | `[Context]` | Optional: must start within 60 days |
 
@@ -30,7 +30,7 @@ Act as my sourcing strategist. Use Draup for Talent for every fact.
 INPUTS (edit these)
 - Role: [the job you are filling, e.g. Site Reliability Engineer]
 - City: [metro area, e.g. Bengaluru]
-- Target employers (optional): [up to 4 company websites, e.g. microsoft.com, oracle.com; default: the 4 largest in-house employers of this talent]
+- Target employers (optional): [up to 4 company websites, e.g. contosocloud.com, wingtipsoftware.com; default: the 4 largest in-house employers of this talent]
 - Experience band (optional): [total years, e.g. 4–10; default: all]
 - Context (optional): [anything else, e.g. "must start within 60 days"]
 
@@ -57,11 +57,11 @@ RULES
 - Take shares only from within one distribution. If the seniority breakdown's profile count differs from the tenure total, show both; don't reconcile them.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "years at current employer, median, current profiles"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 - Check that every role, place and company I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
 - People data is aggregate only: counts by employer, school, title, location or experience. Never output individuals' names, profiles or contact details. Never divide a count from one list by a count from another. Never infer ethnicity, nationality, age or other protected traits.
 - Seniority and employer breakdowns are shares of Draup profiles, not of the estimated talent pool; never mix profile counts with talent size.

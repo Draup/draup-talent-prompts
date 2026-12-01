@@ -54,14 +54,14 @@ RULES
 - Under about 50 profiles in a list: call the profile directional and suggest title variants.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "Draup profiles, current"; "median years at current employer"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Check that the place and every title came back in each list; a missing row means Draup didn't recognise the name or has no data there, not zero: say which, retry once with Draup's spelling, else write "Not in Draup".
 - People data is aggregate only: counts by employer, school, certification or experience. Never output individuals' names, profiles or contact details. Never infer ethnicity, nationality, age or other protected traits, including from schools. Keep the top 10–15 rows and merge spelling variants.
 - Seniority and employer breakdowns are shares of Draup profiles, not of the estimated talent pool; never mix profile counts with talent size.
-- Keep to about 450 words including tables, at most 2 tables up front; top results first, then offer to continue.
+- Keep to about 450 words including tables, at most 2 tables up front; top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

@@ -17,6 +17,7 @@
 | `[Role]` | Cloud Engineer |
 | `[Our industry]` | Telecommunications |
 | `[Location]` | Optional: United Kingdom |
+| `[Context]` | Optional: "our academy buys vendor courses and builds telecom modules in-house" |
 
 ## 2. Copy the detailed prompt
 
@@ -61,13 +62,13 @@ RULES
 - If the industry is a big share of the role's market (over 40%, editable default), say the comparison is muted and lifts will look small.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Check the role, industry and place came back in each answer. A missing row means an unrecognised name or no data, not zero: say which, retry once with Draup's closest spelling or nearest role, else write "Not in Draup".
 - Put the window and the unit on every number (e.g. "% of postings, last 12 months"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Take a role's skills from job postings (counted); never from the role description's skill list.
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators.
-- Keep to about 550 words including tables, at most 2 tables up front. Show the top results first, then offer to continue.
+- Keep to about 550 words including tables, at most 2 tables up front. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

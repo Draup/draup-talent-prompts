@@ -16,7 +16,7 @@
 |---|---|
 | `[Our company]` | northwindhealth.com |
 | `[Place]` | Phoenix |
-| `[Local rivals]` | Optional: bannerhealth.com, honorhealth.com |
+| `[Local rivals]` | Optional: humongoushealth.com, bluesyonderhealth.com |
 | `[Context]` | Optional: offer acceptance for nurses in Phoenix fell this year |
 
 ## 2. Copy the detailed prompt
@@ -29,7 +29,7 @@ Act as my local employer-brand analyst. Use Draup for Talent for every fact.
 INPUTS (edit these)
 - Our company: [website, e.g. northwindhealth.com; agency: the client employer — skip if you ran the start-here prompt]
 - Place: [one city, metro area or country, e.g. Phoenix]
-- Local rivals (optional): [up to 2 websites of employers we compete with there, e.g. bannerhealth.com, honorhealth.com]
+- Local rivals (optional): [up to 2 websites of employers we compete with there, e.g. humongoushealth.com, bluesyonderhealth.com]
 - Context (optional): [e.g. "offer acceptance for nurses in Phoenix fell this year"]
 
 STEPS
@@ -55,14 +55,14 @@ RULES
 - Never compare a city score with another company's company-wide score.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "index 0–10, current, N reviews"); brand scores carry no date, so call them "current". If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Check that every company and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling, and if it is still missing write "Not in Draup".
 - Employer-brand scores are Draup's 0–10 index from employee reviews: always show the review count; under about 300 reviews or 3+ missing themes, call it directional. Use scores only; never quote or paraphrase individual reviews.
 - Label every figure city or country. If a city has no city-level scores or too few reviews, use the country and say so.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max), the rest under Detail. Keep to about 450 words including tables; top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max), the rest under Detail. Keep to about 450 words including tables; top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

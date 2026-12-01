@@ -17,7 +17,7 @@
 | `[Our company]` | woodgrovebank.com |
 | `[Affected roles and places]` | 120 Customer Service Representatives in Manchester, 40 Accountants in Leeds |
 | `[Industry and country]` | Banking & Financial Services, United Kingdom |
-| `[Peers for precedent]` | Optional: Barclays, Lloyds Banking Group, NatWest Group |
+| `[Peers for precedent]` | Optional: Contoso Bank, Lloyds Banking Group, NatWest Group |
 | `[News window]` | Optional: 180 days |
 | `[Context]` | Optional: voluntary scheme first; consultation starts in February |
 
@@ -32,7 +32,7 @@ INPUTS (edit these)
 - Our company: [website, e.g. woodgrovebank.com — skip if you ran the start-here prompt]
 - Affected roles and places: [up to 3 pairs with numbers, e.g. 120 Customer Service Representatives in Manchester, 40 Accountants in Leeds]
 - Industry and country: [e.g. Banking & Financial Services, United Kingdom]
-- Peers for precedent (optional): [up to 3, e.g. Barclays, Lloyds Banking Group, NatWest Group]
+- Peers for precedent (optional): [up to 3, e.g. Contoso Bank, Lloyds Banking Group, NatWest Group]
 - News window (optional): [default 180 days, since reductions are planned over quarters]
 - Context (optional): [e.g. "voluntary scheme first; consultation starts in February"]
 
@@ -63,14 +63,14 @@ RULES
 - Use neutral language: "roles affected", "colleagues leaving".
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, place and company to Draup's exact name first and say which name was used. A missing row means Draup didn't recognise it or has no data, not zero: retry once with the nearest name or role, else write "Not in Draup".
 - Put the window and unit on every number; no data = "Not in Draup", never memory or outside sources. Empty or odd step: say so, try one fallback.
 - Pay is annual base pay in local currency: show the currency, the USD equivalent at Draup's rate, the 10th–90th percentile range and confidence. Base pay only: not bonus, equity or total compensation. Under 30 salaries, Low confidence or 10th = 90th: indicative only.
 - Postings: leave out job boards, flag staffing firms, merge duplicate names before ranking.
 - Employer-brand scores are Draup's 0–10 index from employee reviews: always show the review count; under about 300 reviews, call it directional. Use scores only; never quote or paraphrase individual reviews.
 - News: state the window; the company must be the actor; drop duplicates, re-dated and mis-tagged stories; cuts "as reported", noting conflicts. Never output individuals' names.
-- Keep to about 600 words including tables. Show the top results first, then offer to continue.
+- Keep to about 600 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

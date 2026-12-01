@@ -27,7 +27,7 @@ STEPS
 2. Per market, one lookup each for all roles: talent size (95% range, growth/yr, projected); hiring difficulty with drivers; base pay (median, 10th–90th percentile, confidence, salaries, USD). Roles shown as "fewer than 50" or missing: label "thin data", leave out of the pool and the rating.
 3. Per market, monthly postings for the roles together (each posting counted once), last 24 complete months, re-sorted by date: last 12 months vs the 12 before (growth %) and peak month.
 4. Show any planned hiring number as a share of each market's combined pool (sum of role estimates); if hires are split by market, use each market's share.
-5. Rate each market (editable defaults), in this order, first match wins: Constrained if the hardest role is Very High or planned hires exceed 5% of the pool (or of one role's pool, if hires are split by role); Attractive if every role is Moderate or easier and most show projected supply growth of 3%+ a year (no growth figure = not growing); otherwise Workable. No scored role: "Not rated".
+5. Rate each market (editable defaults), in this order, first match wins: Constrained if the hardest role is Very High or planned hires exceed 5% of the pool (or of one role's pool, if hires are split by role); Attractive if every role is Moderate or easier and more than half show projected supply growth of 3%+ a year (with two roles, both; no growth figure = not growing); otherwise Workable. No scored role: "Not rated".
 
 OUTPUT
 - Bottom line: 2 sentences: can we get this talent, where, and how hard it will be.
@@ -44,17 +44,17 @@ RULES
 - Under 100 postings in a window: counts only, no growth %.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name first and say which name was used; never silently drop an item.
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - A role, place or company missing from an answer means Draup didn't recognise it or has no data there, not zero: say which, retry once with the nearest name or role, else write "Not in Draup".
 - Talent size is Draup's modelled estimate: show the 95% range and projected supply growth (yearly average, next 3 years). Skill or experience filters shrink the pool and drop the growth figure: say which applied.
-- Hiring difficulty is Draup's relative 0–10 score (higher = harder): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+. Explain it with its drivers (supply vs demand, competition from other employers, demand growth, pool growth, adjacent-skill supply). Check one location at a time; scores within 0.3 are a tie.
+- Hiring difficulty is Draup's relative 0–10 score (higher = harder; Draup returns it as 0–1, so multiply by 10 first): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+. Explain it with its drivers (supply vs demand, competition from other employers, demand growth, pool growth, adjacent-skill supply). Check one location at a time; scores within 0.3 are a tie.
 - Pay is annual base pay in local currency: show the currency, USD at Draup's own exchange rate, the 10th–90th percentile and Draup's confidence. Base pay only: not bonus, equity or total compensation.
 - Under 30 salaries = indicative only, never the basis for advice; Low confidence, 10th = 90th percentile or identical medians across places = placeholder: say so, never rank on it.
 - Job postings: state the window on every count; growth compares two equal windows.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -84,7 +84,7 @@ Board brief on [Roles] in [Markets] for [Strategic context]: talent pool, projec
 - **Use it when:** At each quarter close, for the ExCo or people committee. Use "Board workforce scorecard against peers" for the standing KPI page with rates and brand scores, "Hiring and attrition rates vs rivals" for a one-off 12-month benchmark, and "Enterprise talent risk register" when you need to turn rival moves into owned risks. For a centre you run, use "Quarterly centre report for leadership".
 - **Best for:** CHRO & HR Leadership, Talent Acquisition Leader, Workforce Planner & People Analytics
 - **Time:** 6–10 min
-- **Inputs:** Our company (e.g. fabrikam.com); Rivals (e.g. pg.com, unilever.com, colgatepalmolive.com); Quarter (optional) (e.g. last 3 complete months); Context (optional) (e.g. we are opening a second R&D site in Cincinnati next year)
+- **Inputs:** Our company (e.g. fabrikam.com); Rivals (e.g. contosobeauty.com, adatumgoods.com, bestforyouorganics.com); Quarter (optional) (e.g. last 3 complete months); Context (optional) (e.g. we are opening a second R&D site in Cincinnati next year)
 
 ### Detailed prompt
 
@@ -93,7 +93,7 @@ Act as my talent-intelligence lead writing the quarterly rivals report. Use Drau
 
 INPUTS (edit these)
 - Our company: [website, e.g. fabrikam.com — skip if you ran the start-here prompt]
-- Rivals: [up to 3 websites, e.g. pg.com, unilever.com, colgatepalmolive.com — skip if you saved talent competitors]
+- Rivals: [up to 3 websites, e.g. contosobeauty.com, adatumgoods.com, bestforyouorganics.com — skip if you saved talent competitors]
 - Quarter (optional): [default: the last 3 complete months for postings]
 - Context (optional): [e.g. "we open a second R&D site next year"]
 
@@ -120,7 +120,7 @@ RULES
 - A flow of hundreds one way and almost none back is usually a transfer, deal or layoff wave: flag it, not competition.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name first and say which name was used; never silently drop an item.
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
@@ -128,7 +128,7 @@ STANDARD RULES (leave as is)
 - Talent flow counts job moves, not people, over the 12 months ending about 3 months ago: print the window. Coverage = people tracked at the whole company ÷ reported headcount; warn under 30%. No percentages on fewer than 30 moves.
 - News: state the window. The company must be the actor; drop duplicates, re-dated stories and mis-tagged items. Job-cut numbers are "as reported"; if sources conflict, say so.
 - People data is aggregate only: report leadership changes as counts, roles and levels. Never output individuals' names, profiles or contact details. Never infer ethnicity, nationality, age or other protected traits.
-- Keep to about 500 words including tables. Show the top results first, then offer to continue.
+- Keep to about 500 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -196,17 +196,17 @@ RULES
 - If the step 2 tracked workforce is under a third of the site workforce, mark flow rows "directional" and never call Red on them alone.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name first and say which name was used; never silently drop an item.
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - A role, place or company missing from an answer means Draup didn't recognise it or has no data there, not zero: say which, retry once with the nearest name, else write "Not in Draup".
 - Talent flow counts job moves, not people, over the 12 months ending about 3 months ago: print the window. No percentages on fewer than 30 moves.
 - Site figures are Draup-tracked site workforce, not official headcount.
-- Hiring difficulty is Draup's relative 0–10 score (higher = harder): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+. Explain it with its drivers.
+- Hiring difficulty is Draup's relative 0–10 score (higher = harder; Draup returns it as 0–1, so multiply by 10 first): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+. Explain it with its drivers.
 - Pay is annual base pay in local currency, with USD at Draup's own exchange rate, the 10th–90th percentile and confidence. Base pay only: not bonus, equity or total compensation. Under 30 salaries = indicative only; Low confidence or 10th = 90th percentile = placeholder: say so.
 - News: state the window; the company must be the actor; numbers "as reported". Never output individuals' names from news.
-- Keep to about 500 words including tables. Show the top results first, then offer to continue.
+- Keep to about 500 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -274,18 +274,18 @@ RULES
 - Call a band good or bad only when the direction is clear (lower crime is better).
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name first and say which name was used; never silently drop an item.
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - A role, place or company missing from an answer means Draup didn't recognise it or has no data there, not zero: say which, retry once with the nearest name or role, else write "Not in Draup".
 - Talent size is Draup's modelled estimate: show the 95% range and projected supply growth (yearly average, next 3 years).
-- Hiring difficulty is Draup's relative 0–10 score (higher = harder): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+. Explain it with its drivers (supply vs demand, competition from other employers, demand growth, pool growth, adjacent-skill supply). Check one location at a time.
+- Hiring difficulty is Draup's relative 0–10 score (higher = harder; Draup returns it as 0–1, so multiply by 10 first): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+. Explain it with its drivers (supply vs demand, competition from other employers, demand growth, pool growth, adjacent-skill supply). Check one location at a time. A driver score of 2.4 (0.24 as returned) is Draup's floor value: write "at floor" and never name it as a top driver or as a difference between places.
 - Pay is annual base pay in local currency: show the currency, USD at Draup's own exchange rate, the 10th–90th percentile and Draup's confidence. Base pay only: not bonus, equity or total compensation.
 - Under 30 salaries = indicative only, never the basis for advice; Low confidence, 10th = 90th percentile or identical medians across places = placeholder: say so, never rank on it.
 - Postings: last 12 months; separate IT-services and consulting employers from in-house hirers.
 - Label every location figure city or country; tax and inflation are country figures. No city-level data: use the country and say so.
-- Keep to about 550 words including tables. Show the top results first, then offer to continue.
+- Keep to about 550 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -315,7 +315,7 @@ Decision memo: put [Team] in one of [Candidate cities] within [Timeline]. Compar
 - **Use it when:** Leadership has picked (or nearly picked) a city and must choose between building its own centre and handing the work to an IT-services or outsourcing partner. Use "Location decision memo" when the open question is which city, and "Who could build our centre for us?" to shortlist partner firms once the lean is partner.
 - **Best for:** CHRO & HR Leadership, Location Strategy & GCC, Workforce Planner & People Analytics
 - **Time:** 6–10 min
-- **Inputs:** Work to place (e.g. accounts payable and general ledger); Team (e.g. 40 Accounts Payable Administrators, 15 General Ledger Accountants); City (e.g. Krakow); Timeline (e.g. live within 9 months); Peers (optional) (e.g. hsbc.com, ubs.com); Context (optional) (e.g. a partner already runs our payroll)
+- **Inputs:** Work to place (e.g. accounts payable and general ledger); Team (e.g. 40 Accounts Payable Administrators, 15 General Ledger Accountants); City (e.g. Krakow); Timeline (e.g. live within 9 months); Peers (optional) (e.g. proseware-bank.com, litwarepay.com); Context (optional) (e.g. a partner already runs our payroll)
 
 ### Detailed prompt
 
@@ -327,7 +327,7 @@ INPUTS (edit these)
 - Team: [up to 3 roles with headcount, e.g. 40 Accounts Payable Administrators, 15 General Ledger Accountants]
 - City: [e.g. Krakow]
 - Timeline: [e.g. live within 9 months]
-- Peers (optional): [up to 2 websites, e.g. hsbc.com, ubs.com]
+- Peers (optional): [up to 2 websites, e.g. proseware-bank.com, litwarepay.com]
 - Context (optional): [e.g. "a partner already runs our payroll"]
 
 STEPS
@@ -353,16 +353,16 @@ RULES
 - Peers' choices are context, not proof.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name first and say which name was used; never silently drop an item.
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - A role, place or company missing from an answer means Draup didn't recognise it or has no data there, not zero: say which, retry once with the nearest name, else write "Not in Draup".
 - Talent size is Draup's modelled estimate: show the 95% range and projected supply growth (yearly average, next 3 years).
-- Hiring difficulty is Draup's relative 0–10 score (higher = harder): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+. Explain it with its drivers.
+- Hiring difficulty is Draup's relative 0–10 score (higher = harder; Draup returns it as 0–1, so multiply by 10 first): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+. Explain it with its drivers.
 - Pay is annual base pay in local currency, with USD at Draup's own exchange rate, the 10th–90th percentile and confidence. Base pay only: not bonus, equity or total compensation. Under 30 salaries = indicative only; Low confidence or 10th = 90th percentile = placeholder: use the country figure, labelled.
 - Outsourcing engagements are Draup-derived records of work with vendors, not contracts: use engagement counts and vendor names, not headcount. Site figures are Draup-tracked, not official headcount.
-- Keep to about 550 words including tables. Show the top results first, then offer to continue.
+- Keep to about 550 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -429,17 +429,17 @@ RULES
 - The budget is annual base pay only: no bonus, equity, benefits or on-costs.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name first and say which name was used; never silently drop an item.
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - A role, place or company missing from an answer means Draup didn't recognise it or has no data there, not zero: say which, retry once with the nearest name or role, else write "Not in Draup".
 - Talent size is Draup's modelled estimate: show the 95% range and projected supply growth (yearly average, next 3 years).
-- Hiring difficulty is Draup's relative 0–10 score (higher = harder): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+. Explain it with its drivers (supply vs demand, competition from other employers, demand growth, pool growth, adjacent-skill supply). Check one location at a time.
+- Hiring difficulty is Draup's relative 0–10 score (higher = harder; Draup returns it as 0–1, so multiply by 10 first): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+. Explain it with its drivers (supply vs demand, competition from other employers, demand growth, pool growth, adjacent-skill supply). Check one location at a time. A driver score of 2.4 (0.24 as returned) is Draup's floor value: write "at floor" and never name it as a top driver or as a difference between places.
 - Pay is annual base pay in local currency: show the currency, USD at Draup's own exchange rate, the 10th–90th percentile and Draup's confidence. Base pay only: not bonus, equity or total compensation.
 - Under 30 salaries = indicative only, never the basis for advice; Low confidence, 10th = 90th percentile or identical medians across places = placeholder: say so, never rank on it.
 - Employer lists: leave out job boards and aggregators, flag staffing firms, mark IT-services and consulting firms, and merge duplicate names.
-- Keep to about 500 words including tables. Show the top results first, then offer to continue.
+- Keep to about 500 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -469,7 +469,7 @@ Memo to stand up [Capability] in [Location] within [Timeline]: role mix, pool si
 - **Use it when:** The board or CEO asks "what does AI mean for our workforce?" and wants one page. Use "Automation exposure for a role mix" for a role-by-role skills view, "AI hiring in my industry or company" for the hiring detail behind this page, and "Redeployment memo for roles at risk" once a role is earmarked for automation.
 - **Best for:** CHRO & HR Leadership, L&D & Skills, Workforce Planner & People Analytics
 - **Time:** 6–10 min
-- **Inputs:** Industry (e.g. Insurance); Key roles (e.g. Underwriter, Claims Adjuster, Actuarial Analyst, Customer Service Representative); Our company (optional) (e.g. northwindhealth.com); Peers (optional) (e.g. chubb.com, thehartford.com, travelers.com); AI terms (optional) (e.g. default list in the prompt); Context (optional) (e.g. we employ 2,000 claims staff)
+- **Inputs:** Industry (e.g. Insurance); Key roles (e.g. Underwriter, Claims Adjuster, Actuarial Analyst, Customer Service Representative); Our company (optional) (e.g. northwindhealth.com); Peers (optional) (e.g. contosoinsurance.com, fabrikaminsurance.com, adatuminsurance.com); AI terms (optional) (e.g. default list in the prompt); Context (optional) (e.g. we employ 2,000 claims staff)
 
 ### Detailed prompt
 
@@ -480,7 +480,7 @@ INPUTS (edit these)
 - Industry: [e.g. Insurance]
 - Key roles: [up to 4 roles that matter most to us, e.g. Underwriter, Claims Adjuster, Actuarial Analyst, Customer Service Representative]
 - Our company (optional): [website, e.g. northwindhealth.com — skip if you ran the start-here prompt]
-- Peers (optional): [up to 3 websites, e.g. chubb.com, thehartford.com, travelers.com — skip if you saved talent competitors]
+- Peers (optional): [up to 3 websites, e.g. contosoinsurance.com, fabrikaminsurance.com, adatuminsurance.com — skip if you saved talent competitors]
 - AI terms (optional): [default: Artificial Intelligence, Generative AI, GenAI, Machine Learning, Large Language Model, LLM, Agentic AI, AI Agent]
 - Context (optional): [e.g. "we employ 2,000 claims staff"]
 
@@ -510,7 +510,7 @@ RULES
 - If our company isn't in the top 8, say "not among the top 8", not "no AI hiring".
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name first and say which name was used; never silently drop an item.
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
@@ -518,7 +518,7 @@ STANDARD RULES (leave as is)
 - Employer lists come from job postings in the last 12 months unless I give dates: leave out job boards and aggregators, flag staffing firms and merge duplicate company names. Separate IT-services and consulting employers from companies hiring for themselves.
 - Job postings: state the window on every count; growth compares two equal windows.
 - Take a role's skills from job postings (counted) or Draup's skill list for the role (ordered); never from the role description's skill list. Show the automation label as a label, never as a ranking number.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -548,7 +548,7 @@ One-page AI impact view for [Industry]: AI-related postings last 12 months vs th
 - **Use it when:** For the annual enterprise-risk review, an audit or risk committee, or the CHRO's quarterly risk update. Use "Critical-role risk register" for a role-by-role score in one location, and "Quarterly talent report on rivals" for a deeper look at named competitors.
 - **Best for:** CHRO & HR Leadership, Workforce Planner & People Analytics, HR Business Partner
 - **Time:** 6–10 min
-- **Inputs:** Our company (e.g. northwindhealth.com); Critical roles (e.g. Biostatistician, Clinical Research Associate, Data Scientist); Main country (e.g. Switzerland); Industry (e.g. Life Sciences); Talent competitors (optional) (e.g. Roche, Sanofi, Amgen); Internal data (optional) (e.g. voluntary attrition 11%; 40 open critical reqs; 3 roles with no successor)
+- **Inputs:** Our company (e.g. northwindhealth.com); Critical roles (e.g. Biostatistician, Clinical Research Associate, Data Scientist); Main country (e.g. Switzerland); Industry (e.g. Life Sciences); Talent competitors (optional) (e.g. Roche, Lamna Pharma, Amgen); Internal data (optional) (e.g. voluntary attrition 11%; 40 open critical reqs; 3 roles with no successor)
 
 ### Detailed prompt
 
@@ -560,7 +560,7 @@ INPUTS (edit these)
 - Critical roles: [up to 4, e.g. Biostatistician, Clinical Research Associate, Data Scientist]
 - Main country: [e.g. Switzerland]
 - Industry: [e.g. Life Sciences]
-- Talent competitors (optional): [e.g. Roche, Sanofi, Amgen]
+- Talent competitors (optional): [e.g. Roche, Lamna Pharma, Amgen]
 - Internal data (optional): [e.g. "voluntary attrition 11%"]
 
 STEPS
@@ -594,15 +594,15 @@ RULES
 - A measure Draup can't supply: rate "Unknown", never Low.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name first and say which name was used.
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - A role, place or company missing from an answer means Draup didn't recognise it or has no data there, not zero: say which, retry once with the nearest name or role, else write "Not in Draup".
-- Hiring difficulty is Draup's relative 0–10 score (higher = harder): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+.
+- Hiring difficulty is Draup's relative 0–10 score (higher = harder; Draup returns it as 0–1, so multiply by 10 first): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+.
 - Talent flow counts job moves, not people, over the 12 months ending about 3 months ago: print the window. Coverage = people tracked at the whole company ÷ reported headcount; warn under 30%. No percentages on fewer than 30 moves.
 - News: state the window; the company must be the actor; drop duplicates, re-dated and mis-tagged stories; cuts "as reported", noting conflicts.
-- Keep to about 550 words including tables. Show the top results first, then offer to continue.
+- Keep to about 550 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -671,15 +671,15 @@ RULES
 - If the slide will leave the company, check your Draup licence before publishing Draup data externally.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - A role, place or company missing from an answer means Draup didn't recognise it or has no data there, not zero: say which, retry once with the nearest name or role, else write "Not in Draup".
 - Pay is annual base pay in local currency: show the currency, the USD equivalent using Draup's own exchange rate, the 10th–90th percentile range and Draup's confidence level. Base pay only: not bonus, equity or total compensation.
 - Pay resting on under 30 salaries is indicative only: say so in the footnote.
 - Talent size is Draup's modelled estimate: show the 95% range and projected supply growth (yearly average, next 3 years). Skill or experience filters shrink the pool and drop the growth figure: say which applied.
-- Hiring difficulty is Draup's relative 0–10 score (higher = harder): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Hiring difficulty is Draup's relative 0–10 score (higher = harder; Draup returns it as 0–1, so multiply by 10 first): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -746,18 +746,18 @@ RULES
 - Use the city ranking for size and pay only (no range, growth or confidence: say so); its difficulty figure is a different measure from the hiring difficulty score.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name first and say which name was used; never silently drop an item.
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - A role, place or company missing from an answer means Draup didn't recognise it or has no data there, not zero: say which, retry once with the nearest name or role, else write "Not in Draup".
-- Hiring difficulty is Draup's relative 0–10 score (higher = harder): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+. Explain it with its drivers (supply vs demand, competition from other employers, demand growth, pool growth, adjacent-skill supply). Check one location at a time; scores within 0.3 are a tie.
+- Hiring difficulty is Draup's relative 0–10 score (higher = harder; Draup returns it as 0–1, so multiply by 10 first): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+. Explain it with its drivers (supply vs demand, competition from other employers, demand growth, pool growth, adjacent-skill supply). Check one location at a time; scores within 0.3 are a tie.
 - Talent size is Draup's modelled estimate: show the 95% range and projected supply growth (yearly average, next 3 years). Skill or experience filters shrink the pool and drop the growth figure: say which applied.
 - Pay is annual base pay in local currency: show the currency, USD at Draup's own exchange rate, the 10th–90th percentile and Draup's confidence. Base pay only: not bonus, equity or total compensation.
 - Under 30 salaries = indicative only, never the basis for advice; Low confidence, 10th = 90th percentile or identical medians across places = placeholder: say so, never rank on it.
 - Employer lists: drop job boards and aggregators, flag staffing firms, merge duplicates. Talent flow: drop the company's own subsidiaries and parent; no percentages under 30 moves.
 - Job postings and talent flow: state the window on every count (postings: last 12 months; talent flow: 12 months ending about 3 months ago, counted as moves).
-- Keep to about 400 words including tables. Show the top results first, then offer to continue.
+- Keep to about 400 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -787,7 +787,7 @@ Answer [Who asked]'s question "[Question]" with Draup: pick the 2–4 measures i
 - **Use it when:** At the start of each month as a pre-read for the CHRO, HR leadership team or people committee. Use "Quarterly talent report on rivals" for a deeper look at named competitors, "Layoff tracker for an industry or region" for layoffs alone, and "Enterprise talent risk register" when the pulse shows a risk that needs an owner.
 - **Best for:** CHRO & HR Leadership, Talent Acquisition Leader, HR Business Partner
 - **Time:** 2–4 min
-- **Inputs:** Industry (e.g. Automotive); Main country (e.g. Germany); Key roles (e.g. Embedded Software Engineer, Electrical Engineer, Supply Chain Analyst); Peers to watch (optional) (e.g. Bosch, Continental, ZF); Window (optional) (e.g. last 30 days); Context (optional) (e.g. we are opening a plant in Saxony)
+- **Inputs:** Industry (e.g. Automotive); Main country (e.g. Germany); Key roles (e.g. Embedded Software Engineer, Electrical Engineer, Supply Chain Analyst); Peers to watch (optional) (e.g. Litware Industrial, Continental, ZF); Window (optional) (e.g. last 30 days); Context (optional) (e.g. we are opening a plant in Saxony)
 
 ### Detailed prompt
 
@@ -798,7 +798,7 @@ INPUTS (edit these)
 - Industry: [e.g. Automotive]
 - Main country: [e.g. Germany]
 - Key roles: [up to 3, e.g. Embedded Software Engineer, Electrical Engineer, Supply Chain Analyst]
-- Peers to watch (optional): [e.g. Bosch, Continental, ZF — skip if you saved talent competitors]
+- Peers to watch (optional): [e.g. Litware Industrial, Continental, ZF — skip if you saved talent competitors]
 - Window (optional): [default: last 30 days for news; up to 90]
 - Context (optional): [e.g. "we are opening a plant in Saxony"]
 
@@ -827,7 +827,7 @@ RULES
 - Draup returns up to 20 stories per lookup: if 20 come back, run layoffs and openings as separate lookups and say the list may still be incomplete.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name first and say which name was used; never silently drop an item.
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
@@ -835,7 +835,7 @@ STANDARD RULES (leave as is)
 - News: state the window. The company must be the actor; drop duplicates, re-dated stories and mis-tagged items. Job-cut numbers are "as reported"; if sources conflict, say so.
 - Job postings: monthly counts for the windows stated; growth compares equal windows a year apart.
 - Name companies only: never output individuals' names from news stories.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -865,7 +865,7 @@ Monthly pulse for [Industry] in [Main country]: deduplicated layoffs and site op
 - **Use it when:** Every quarter, as the standing people-KPI page in a board or people-committee pack, with the same peers and layout each time. Use "Quarterly talent report on rivals" for the quarter's events and the talent flow between you and named rivals, "Hiring and attrition rates vs rivals" for a deeper rates analysis corrected for internal and acquisition moves, and "Assemble the quarterly board talent pack" to combine a shorter scorecard with the market call and risk ratings in one pack.
 - **Best for:** CHRO & HR Leadership, Workforce Planner & People Analytics, HR Business Partner
 - **Time:** 6–10 min
-- **Inputs:** Our company (e.g. northwindhealth.com); Peers (e.g. cvshealth.com, elevancehealth.com, centene.com); Previous scorecard (optional) (e.g. paste last quarter's table); Context (optional) (e.g. our HR system shows 9% voluntary attrition)
+- **Inputs:** Our company (e.g. northwindhealth.com); Peers (e.g. litwarehealth.com, cityhospitalgroup.org, adatumhealth.org); Previous scorecard (optional) (e.g. paste last quarter's table); Context (optional) (e.g. our HR system shows 9% voluntary attrition)
 
 ### Detailed prompt
 
@@ -874,7 +874,7 @@ Act as my people-analytics lead building the board's standing workforce scorecar
 
 INPUTS (edit these)
 - Our company: [website, e.g. northwindhealth.com — skip if you ran the start-here prompt]
-- Peers: [2–3 websites, e.g. cvshealth.com, elevancehealth.com, centene.com — skip if you saved talent competitors]
+- Peers: [2–3 websites, e.g. litwarehealth.com, cityhospitalgroup.org, adatumhealth.org — skip if you saved talent competitors]
 - Previous scorecard (optional): [paste last quarter's table to show movement]
 - Context (optional): [e.g. "our HR system shows 9% voluntary attrition"]
 
@@ -904,7 +904,7 @@ RULES
 - Keep our HR-system figure (from Context) out of the table; mention it once with the Gaps caveat.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company to Draup's exact name first and say which name was used.
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
@@ -912,7 +912,7 @@ STANDARD RULES (leave as is)
 - Talent flow counts job moves, not people, over the 12 months ending about 3 months ago: print the window. Show coverage (people tracked at the whole company ÷ reported headcount); warn under 30%. No percentages on fewer than 30 moves.
 - Company headcount comes in two forms (reported vs people Draup tracks): label each figure and use the pair only for coverage.
 - Employer-brand scores are Draup's 0–10 index from employee reviews: always show the review count; under about 300 reviews or with missing sub-scores, call it directional. Use scores only; never quote or paraphrase individual reviews.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -942,7 +942,7 @@ Board scorecard for [Our company] vs [Peers]: tracked hiring rate, exit rate, wo
 - **Use it when:** Before a board, people-committee or ESG review asks how our gender balance compares with the market. Use "Benchmark gender mix against rivals" for one role against several named peers in depth, "Women's share by career stage" for a full stage-by-stage view, and "Set a realistic representation goal" to size a goal for a hiring plan.
 - **Best for:** CHRO & HR Leadership, DEI & Early Careers, HR Business Partner
 - **Time:** 6–10 min
-- **Inputs:** Our company (e.g. fabrikam.com); Job titles (e.g. software engineer, data analyst, finance manager); Place (e.g. United Kingdom); Peers (optional) (e.g. unilever.com, gsk.com); Goal (optional) (e.g. 40% women in these roles by 2028); Context (optional) (e.g. our HR system shows 31% women in engineering)
+- **Inputs:** Our company (e.g. fabrikam.com); Job titles (e.g. software engineer, data analyst, finance manager); Place (e.g. United Kingdom); Peers (optional) (e.g. adatumgoods.com, fabrikamlabs.com); Goal (optional) (e.g. 40% women in these roles by 2028); Context (optional) (e.g. our HR system shows 31% women in engineering)
 
 ### Detailed prompt
 
@@ -953,7 +953,7 @@ INPUTS (edit these)
 - Our company: [website, e.g. fabrikam.com — skip if you ran the start-here prompt]
 - Job titles: [up to 3, as people write them on profiles, e.g. software engineer, data analyst, finance manager; the first is the headline role]
 - Place: [country or city, e.g. United Kingdom]
-- Peers (optional): [up to 2 websites, e.g. unilever.com, gsk.com — skip if you saved talent competitors]
+- Peers (optional): [up to 2 websites, e.g. adatumgoods.com, fabrikamlabs.com — skip if you saved talent competitors]
 - Goal (optional): [e.g. 40% women in these roles by 2028]
 - Context (optional): [e.g. "our HR system shows 31% women in engineering"]
 
@@ -983,14 +983,14 @@ RULES
 - Keep our HR-system figure (from Context) out of the tables; mention it once, in Gaps.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve the place and every company to Draup's exact name first and say which name was used.
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - A title, place or company missing from an answer means Draup didn't recognise it or has no data there, not zero: say which, retry once with Draup's closest spelling, else write "Not in Draup".
 - People data is aggregate only: counts by employer, title, location or experience. Never output individuals' names, profiles or contact details. Gender is inferred from profiles and has an unknown share; never infer ethnicity, nationality, age or other protected traits.
 - Gender figures are shares of Draup profiles, not of the estimated talent pool; never divide a count from one list by a count from another.
-- Keep to about 500 words including tables. Show the top results first, then offer to continue.
+- Keep to about 500 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1058,15 +1058,15 @@ RULES
 - Percentage gaps, not currency gaps, decide positions, so roles and locations compare fairly.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name first and say which name was used; never silently drop an item.
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - A role, place or company missing from an answer means Draup didn't recognise it or has no data there, not zero: say which, retry once with the nearest name or role, else write "Not in Draup".
 - Pay is annual base pay in local currency: show the currency, USD at Draup's own exchange rate, the 10th–90th percentile and Draup's confidence. Base pay only: not bonus, equity or total compensation.
 - Under 30 salaries = indicative only, never the basis for advice; Low confidence, 10th = 90th percentile or identical medians across places = placeholder: say so, never rank on it.
-- Hiring difficulty is Draup's relative 0–10 score (higher = harder): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+. Explain it with its drivers (supply vs demand, competition from other employers, demand growth, pool growth, adjacent-skill supply). Check one location at a time; scores within 0.3 are a tie.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Hiring difficulty is Draup's relative 0–10 score (higher = harder; Draup returns it as 0–1, so multiply by 10 first): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+. Explain it with its drivers (supply vs demand, competition from other employers, demand growth, pool growth, adjacent-skill supply). Check one location at a time; scores within 0.3 are a tie.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1133,17 +1133,17 @@ RULES
 - Fewer than 100 postings or 30 moves behind a figure: say the base is small.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name first and say which name was used; never silently drop an item.
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - A role, place or company missing from an answer means Draup didn't recognise it or has no data there, not zero: say which, retry once with the nearest name or role, else write "Not in Draup".
 - Talent size is Draup's modelled estimate: show the 95% range and projected supply growth (yearly average, next 3 years).
-- Hiring difficulty is Draup's relative 0–10 score (higher = harder): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+; scores within 0.3 are a tie.
+- Hiring difficulty is Draup's relative 0–10 score (higher = harder; Draup returns it as 0–1, so multiply by 10 first): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+; scores within 0.3 are a tie.
 - Pay is annual base pay in local currency: show the currency, USD at Draup's own exchange rate, the 10th–90th percentile and Draup's confidence. Base pay only: not bonus, equity or total compensation.
 - Under 30 salaries = indicative only, never the basis for advice; Low confidence, 10th = 90th percentile or identical medians across places = placeholder: say so, never rank on it.
 - Job postings: state the window; growth compares two equal windows. Talent flow counts job moves, not people, over the 12 months ending about 3 months ago.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1214,7 +1214,7 @@ RULES
 - If no destination rates Strong or Possible, say so plainly and suggest looking beyond the job family.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name first and say which name was used; never silently drop an item.
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
@@ -1222,7 +1222,7 @@ STANDARD RULES (leave as is)
 - Job postings cover about the last 12 months unless I give dates. Leave out job boards and aggregators, flag staffing firms, and merge duplicate company names before ranking. Growth = this 12 months vs the previous 12, from two explicit windows.
 - Show the automation label as a label, never as a ranking number.
 - News: state the window. The company must be the actor; drop duplicates, re-dated stories and mis-tagged items. Job-cut numbers are "as reported"; if sources conflict, say so.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1290,7 +1290,7 @@ RULES
 - Postings are the client's advertised jobs, not hires.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name first and say which name was used; never silently drop an item.
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
@@ -1299,9 +1299,9 @@ STANDARD RULES (leave as is)
 - Talent flow counts job moves, not people, over the 12 months ending about 3 months ago: print the window. No percentages on fewer than 30 moves.
 - Pay is annual base pay in local currency: show the currency, USD at Draup's own exchange rate, the 10th–90th percentile and Draup's confidence. Base pay only: not bonus, equity or total compensation.
 - Under 30 salaries = indicative only, never the basis for advice; Low confidence, 10th = 90th percentile or identical medians across places = placeholder: say so, never rank on it.
-- Hiring difficulty is Draup's relative 0–10 score (higher = harder): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+. Check one location at a time; scores within 0.3 are a tie.
+- Hiring difficulty is Draup's relative 0–10 score (higher = harder; Draup returns it as 0–1, so multiply by 10 first): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+. Check one location at a time; scores within 0.3 are a tie.
 - Check your Draup licence before sharing Draup data with the client.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1374,14 +1374,14 @@ RULES
 - Label quarters by months ("Jun–Aug 2026"); flow data lags about 3 months.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role and company to Draup's exact name and say which was used. A missing row means Draup didn't recognise it or has no data, not zero: retry once with the nearest name, else write "Not in Draup".
 - Put the window and unit on every number; no data = "Not in Draup", never memory or outside sources. Empty or odd step: say so, try one fallback.
-- Hiring difficulty is Draup's relative 0–10 score (higher = harder): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+.
+- Hiring difficulty is Draup's relative 0–10 score (higher = harder; Draup returns it as 0–1, so multiply by 10 first): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+.
 - Pay is annual base pay in local currency with USD at Draup's rate, 10th–90th percentile and confidence. Base pay only: not bonus, equity or total compensation. Under 30 salaries = indicative only; Low confidence or 10th = 90th = placeholder, never rated on.
 - Postings: last 12 months; merge duplicate names.
 - Talent flow counts job moves, not people: print the window. Warn if coverage is under 30%. No percentages on fewer than 30 moves.
-- Keep to about 550 words including tables. Show the top results first, then offer to continue.
+- Keep to about 550 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1451,15 +1451,15 @@ RULES
 - Must-haves Draup can't measure go in as assumptions, never as ratings.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role and place to Draup's exact name and say which was used. A missing row means Draup didn't recognise it or has no data, not zero: retry once with the nearest name or role, else write "Not in Draup".
 - Put the window and unit on every number; no data = "Not in Draup", never memory or outside sources. Empty or odd step: say so, try one fallback.
 - Talent size is Draup's modelled estimate: show the 95% range and projected supply growth (yearly average, next 3 years).
-- Hiring difficulty is Draup's relative 0–10 score (higher = harder): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+.
+- Hiring difficulty is Draup's relative 0–10 score (higher = harder; Draup returns it as 0–1, so multiply by 10 first): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+.
 - Pay is annual base pay in local currency with USD at Draup's rate, 10th–90th percentile and confidence. Base pay only: not bonus, equity or total compensation. Under 30 salaries = indicative only; Low confidence, 10th = 90th, a median repeated exactly for another role or place, or one out of line with its metros or seniority = placeholder, kept out of cost totals.
 - Label every figure metro or country and never compare the two; country basics describe the place, not the talent pool.
 - News: state the window; the company must be the actor; job numbers "as reported".
-- Keep to about 600 words including tables. Show the top results first, then offer to continue.
+- Keep to about 600 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1489,7 +1489,7 @@ Can we staff [Roles and headcount] in [Country] within [Timeline]? One page: poo
 - **Use it when:** Each quarter, when the board or people committee wants one pack rather than separate pages. Use "Board workforce scorecard against peers" for the full scorecard with brand scores and a third peer, "Monthly talent market pulse for the CHRO" for the monthly market read, and "Enterprise talent risk register" for all six risks with owners.
 - **Best for:** CHRO & HR Leadership, Workforce Planner & People Analytics, HR Business Partner
 - **Time:** 6–10 min
-- **Inputs:** Our company (e.g. northwindhealth.com); Peers (e.g. cvshealth.com, elevancehealth.com); Industry (e.g. Healthcare Insurance); Main country (e.g. United States of America); Critical roles (e.g. Actuarial Analyst, Data Scientist); Previous pack (optional) (e.g. last quarter's two tables); Context (optional) (e.g. our HR system shows 10% voluntary attrition)
+- **Inputs:** Our company (e.g. northwindhealth.com); Peers (e.g. litwarehealth.com, cityhospitalgroup.org); Industry (e.g. Healthcare Insurance); Main country (e.g. United States of America); Critical roles (e.g. Actuarial Analyst, Data Scientist); Previous pack (optional) (e.g. last quarter's two tables); Context (optional) (e.g. our HR system shows 10% voluntary attrition)
 
 ### Detailed prompt
 
@@ -1498,7 +1498,7 @@ Act as the CHRO's chief of staff assembling the quarterly board talent pack. Use
 
 INPUTS (edit these)
 - Our company: [website, e.g. northwindhealth.com — skip if you ran the start-here prompt]
-- Peers: [2 websites, e.g. cvshealth.com, elevancehealth.com — skip if you saved talent competitors]
+- Peers: [2 websites, e.g. litwarehealth.com, cityhospitalgroup.org — skip if you saved talent competitors]
 - Industry: [e.g. Healthcare Insurance]
 - Main country: [full name, e.g. United States of America]
 - Critical roles: [up to 3, e.g. Actuarial Analyst, Data Scientist]
@@ -1537,14 +1537,14 @@ RULES
 - HR-system figures (Context) stay out of the tables.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, industry, place and company to Draup's exact name first and say which name was used. A missing row means Draup didn't recognise it or has no data, not zero: retry once with the nearest name or role, else write "Not in Draup".
 - Put the window and unit on every number; no data = "Not in Draup", never memory or outside sources. Empty or odd step: say so, try one fallback.
 - Talent flow counts job moves, not people: print the window. Coverage uses the whole company; under 30%, rates are "directional". No percentages on under 30 moves.
-- Hiring difficulty is Draup's relative 0–10 score (higher = harder): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+.
+- Hiring difficulty is Draup's relative 0–10 score (higher = harder; Draup returns it as 0–1, so multiply by 10 first): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+.
 - Postings: no job boards; merge duplicate names.
 - News: the company must be the actor; drop duplicates and mis-tags; cuts "as reported". Never output individuals' names.
-- Keep to about 650 words including tables. Show the top results first, then offer to continue.
+- Keep to about 650 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1574,7 +1574,7 @@ Quarterly board talent pack for [Our company] vs [Peers] in [Main country]: one 
 - **Use it when:** The board or ExCo must approve a planned reduction or site closure and wants the external picture first. Use "Where can our affected staff find work?" for the detailed outplacement map with adjacent roles, "Redeployment memo for roles at risk" to make the case for moving people internally first, and "Layoff tracker for an industry or region" for layoffs across a market.
 - **Best for:** CHRO & HR Leadership, HR Business Partner, Workforce Planner & People Analytics
 - **Time:** 6–10 min
-- **Inputs:** Our company (e.g. woodgrovebank.com); Affected roles and places (e.g. 120 Customer Service Representatives in Manchester, 40 Accountants in Leeds); Industry and country (e.g. Banking & Financial Services, United Kingdom); Peers for precedent (optional) (e.g. Barclays, Lloyds Banking Group, NatWest Group); News window (optional) (e.g. 180 days); Context (optional) (e.g. voluntary scheme first; consultation starts in February)
+- **Inputs:** Our company (e.g. woodgrovebank.com); Affected roles and places (e.g. 120 Customer Service Representatives in Manchester, 40 Accountants in Leeds); Industry and country (e.g. Banking & Financial Services, United Kingdom); Peers for precedent (optional) (e.g. Contoso Bank, Lloyds Banking Group, NatWest Group); News window (optional) (e.g. 180 days); Context (optional) (e.g. voluntary scheme first; consultation starts in February)
 
 ### Detailed prompt
 
@@ -1585,7 +1585,7 @@ INPUTS (edit these)
 - Our company: [website, e.g. woodgrovebank.com — skip if you ran the start-here prompt]
 - Affected roles and places: [up to 3 pairs with numbers, e.g. 120 Customer Service Representatives in Manchester, 40 Accountants in Leeds]
 - Industry and country: [e.g. Banking & Financial Services, United Kingdom]
-- Peers for precedent (optional): [up to 3, e.g. Barclays, Lloyds Banking Group, NatWest Group]
+- Peers for precedent (optional): [up to 3, e.g. Contoso Bank, Lloyds Banking Group, NatWest Group]
 - News window (optional): [default 180 days, since reductions are planned over quarters]
 - Context (optional): [e.g. "voluntary scheme first; consultation starts in February"]
 
@@ -1616,14 +1616,14 @@ RULES
 - Use neutral language: "roles affected", "colleagues leaving".
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, place and company to Draup's exact name first and say which name was used. A missing row means Draup didn't recognise it or has no data, not zero: retry once with the nearest name or role, else write "Not in Draup".
 - Put the window and unit on every number; no data = "Not in Draup", never memory or outside sources. Empty or odd step: say so, try one fallback.
 - Pay is annual base pay in local currency: show the currency, the USD equivalent at Draup's rate, the 10th–90th percentile range and confidence. Base pay only: not bonus, equity or total compensation. Under 30 salaries, Low confidence or 10th = 90th: indicative only.
 - Postings: leave out job boards, flag staffing firms, merge duplicate names before ranking.
 - Employer-brand scores are Draup's 0–10 index from employee reviews: always show the review count; under about 300 reviews, call it directional. Use scores only; never quote or paraphrase individual reviews.
 - News: state the window; the company must be the actor; drop duplicates, re-dated and mis-tagged stories; cuts "as reported", noting conflicts. Never output individuals' names.
-- Keep to about 600 words including tables. Show the top results first, then offer to continue.
+- Keep to about 600 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1653,7 +1653,7 @@ Board brief on reducing [Affected roles and places] at [Our company]: local post
 - **Use it when:** ExCo debates an office-attendance or remote policy and asks what peers offer. Use "Contract, part-time and remote mix" for the work mix of one role across markets, "Remote employers competing for a role" to see who advertises remote roles nationally, and "Employer brand vs three rivals" for the full brand comparison.
 - **Best for:** CHRO & HR Leadership, HR Business Partner, Talent Acquisition Leader
 - **Time:** 4–6 min
-- **Inputs:** Our company (e.g. fabrikam.com); Peers (e.g. siemens.com, abb.com, schneider-electric.com); Country (e.g. Germany); Key roles (e.g. Software Development Engineer, Data Analyst, Project Manager); Policy under discussion (optional) (e.g. four office days a week from January); Context (optional) (e.g. engineering exits rose after the last office mandate)
+- **Inputs:** Our company (e.g. fabrikam.com); Peers (e.g. cohoindustrial.com, adventure-works.com, wingtipindustrial.com); Country (e.g. Germany); Key roles (e.g. Software Development Engineer, Data Analyst, Project Manager); Policy under discussion (optional) (e.g. four office days a week from January); Context (optional) (e.g. engineering exits rose after the last office mandate)
 
 ### Detailed prompt
 
@@ -1662,7 +1662,7 @@ Act as my people-analytics partner preparing evidence for a leadership discussio
 
 INPUTS (edit these)
 - Our company: [website, e.g. fabrikam.com — skip if you ran the start-here prompt]
-- Peers: [up to 3 websites, e.g. siemens.com, abb.com, schneider-electric.com — skip if you saved talent competitors]
+- Peers: [up to 3 websites, e.g. cohoindustrial.com, adventure-works.com, wingtipindustrial.com — skip if you saved talent competitors]
 - Country: [full name, e.g. Germany]
 - Key roles: [up to 3, e.g. Software Development Engineer, Data Analyst, Project Manager]
 - Policy under discussion (optional): [e.g. "four office days a week from January"]
@@ -1693,14 +1693,14 @@ RULES
 - Keep the policy under discussion out of the tables; test it only in "What it means".
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, place and company to Draup's exact name first and say which name was used.
 - A role, place or company missing from an answer means Draup didn't recognise it or has no data there, not zero: say which, retry once with the nearest name or role, else write "Not in Draup".
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Job postings cover about the last 12 months. Treat remote shares as "at least X% explicitly remote"; leave out job boards.
 - Employer-brand scores are Draup's 0–10 index from employee reviews: always show the review count; under about 300 reviews or with missing sub-scores, call it directional. Use scores only; never quote or paraphrase individual reviews.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1729,7 +1729,7 @@ Hybrid and remote evidence for [Our company] vs [Peers] in [Country]: explicitly
 - **Use it when:** Before an annual operating-plan or headcount-budget discussion, or when the board or CFO asks "are we carrying more people than our peers?". Use "Board workforce scorecard against peers" for hiring, exit and brand measures, and "How fast are peers growing this function?" when the question is one function's growth rather than the whole company.
 - **Best for:** CHRO & HR Leadership, Workforce Planner & People Analytics, HR Business Partner
 - **Time:** 2–4 min
-- **Inputs:** Our company (e.g. northwindhealth.com); Peers (e.g. cvshealth.com, elevancehealth.com); Context (optional) (e.g. our HR system shows 38,500 employees incl. contractors; we sold a regional unit in January)
+- **Inputs:** Our company (e.g. northwindhealth.com); Peers (e.g. litwarehealth.com, cityhospitalgroup.org); Context (optional) (e.g. our HR system shows 38,500 employees incl. contractors; we sold a regional unit in January)
 
 ### Detailed prompt
 
@@ -1738,7 +1738,7 @@ Act as my people-analytics lead preparing a board page on workforce productivity
 
 INPUTS (edit these)
 - Our company: [website, e.g. northwindhealth.com — skip if you ran the start-here prompt]
-- Peers: [up to 2 websites in the first pass, e.g. cvshealth.com, elevancehealth.com — skip if you saved talent competitors; offer a third peer at the end]
+- Peers: [up to 2 websites in the first pass, e.g. litwarehealth.com, cityhospitalgroup.org — skip if you saved talent competitors; offer a third peer at the end]
 - Context (optional): [e.g. "our HR system shows 38,500 employees incl. contractors; we sold a regional unit in January"]
 
 STEPS
@@ -1770,13 +1770,13 @@ RULES
 - Keep our HR-system figures (from Context) out of the table; mention them once under Gaps.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company to Draup's exact name and say which was used; a missing company means Draup didn't recognise it or has no data, not zero: retry once, else write "Not in Draup".
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Company headcount comes in two forms (reported vs people Draup tracks): label each figure and use the pair only for coverage.
 - Talent flow counts job moves, not people: print the window. Financial figures follow each company's fiscal calendar; convert to USD at Draup's own rate.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1844,15 +1844,15 @@ RULES
 - Leave pay with under 30 salaries, Low confidence or a 10th equal to the 90th out of the table; note it in Detail.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Check that every role and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
 - Never fill gaps from memory or outside sources; put the window and unit on every number.
 - Job postings: leave out job boards and aggregators, flag staffing firms, merge duplicate company names, and separate IT-services and consulting employers from companies hiring for themselves.
 - Pay is annual base pay in local currency: show the currency, USD at Draup's exchange rate, the 10th–90th range and confidence. Base pay only: not bonus, equity or total compensation.
-- Hiring difficulty is Draup's relative 0–10 score (higher = harder): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+; scores within 0.3 points are a tie.
+- Hiring difficulty is Draup's relative 0–10 score (higher = harder; Draup returns it as 0–1, so multiply by 10 first): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+; scores within 0.3 points are a tie.
 - News: the company must be the actor; drop duplicates and mis-tagged items; job-cut numbers are "as reported".
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 500 words including tables. Show the top results first, then offer to continue.
+- Keep to about 500 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1926,14 +1926,14 @@ RULES
 - Missing difficulty or postings: read "unknown", never a verdict.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role and place to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling; never silently drop an item.
 - Check that every role I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: retry once with the nearest role, else write "Not in Draup".
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - Leave out job boards and aggregators, flag staffing firms. Growth comes from two explicit windows.
-- Hiring difficulty is Draup's relative 0–10 score (higher = harder): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+; scores within 0.3 points are a tie. Explain it with its drivers. Check one location at a time.
+- Hiring difficulty is Draup's relative 0–10 score (higher = harder; Draup returns it as 0–1, so multiply by 10 first): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+; scores within 0.3 points are a tie. Explain it with its drivers. Check one location at a time. A driver score of 2.4 (0.24 as returned) is Draup's floor value: write "at floor" and never name it as a top driver or as a difference between places.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version

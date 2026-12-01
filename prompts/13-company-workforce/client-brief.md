@@ -14,7 +14,7 @@
 
 | Placeholder | Example |
 |---|---|
-| `[Target client]` | gehealthcare.com |
+| `[Target client]` | wingtiphealth.com |
 | `[What we place]` | field service engineers and biomedical technicians |
 | `[Pitch type]` | project RPO |
 | `[Our delivery countries]` | Optional: United States of America, India |
@@ -29,7 +29,7 @@ Copy it with the button in the box's top-right corner, replace the `[bracketed]`
 Act as my business-development researcher at a staffing firm. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Target client: [website, e.g. gehealthcare.com]
+- Target client: [website, e.g. wingtiphealth.com]
 - What we place: [e.g. field service engineers — skip if you ran the start-here prompt]
 - Pitch type: [staffing (default), project RPO or full RPO]
 - Our delivery countries (optional): [e.g. United States of America, India]
@@ -64,7 +64,7 @@ RULES
 - Layoffs in functions we place lead the Bottom line.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company, function and place to Draup's exact name and say which was used. A missing row means an unrecognised name or no data, not zero: retry once, else write "Not in Draup"; never drop an item silently.
 - Window and unit on every number. Empty or odd step: say so, try one fallback; never fill gaps from memory or outside sources, never a blank template.
 - Postings cover about 12 months; edge months are partial; postings carry no pay.
@@ -72,6 +72,7 @@ STANDARD RULES (leave as is)
 - Leadership moves are counts only: no names or profiles.
 - News: last 90 days, company as actor (empty? retry without the company filter), no duplicates or re-dated stories; cuts "as reported".
 - Keep to about 450 words (RPO 500), 2 tables up front; top results first, then offer more.
+- End with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

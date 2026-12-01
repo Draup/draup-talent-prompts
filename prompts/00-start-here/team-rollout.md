@@ -58,7 +58,7 @@ RULES
 - One page: the note must fit on a phone screen in two scrolls.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - If I mention a role, city or company, use Draup's exact name and say which name was used.
 - If the help centre has no answer, write "Not covered in Draup's help centre"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.

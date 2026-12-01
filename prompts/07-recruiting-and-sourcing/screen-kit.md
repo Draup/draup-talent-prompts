@@ -64,14 +64,14 @@ RULES
 - The band median is modelled with no range: never pair it with the all-experience range; missing or equal to the overall median = the band adds nothing.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill and place to Draup's exact name and say which was used. A missing row means Draup didn't recognise the name or has no data there, not zero: retry once with the closest spelling or nearest role, else write "Not in Draup"; never silently drop an item.
 - Put the window and unit on every number. No data: write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Job postings cover about the last 12 months; leave out job boards and aggregators.
 - Take skills from postings (counted) or Draup's skill list for the role (ordered), never from the role description.
 - Pay is annual base in local currency with USD at Draup's own rate, the 10th–90th range, confidence and salary count (under 30 = indicative only). Base pay only: not bonus, equity or total compensation.
-- Keep to about 550 words, at most 2 tables before Gaps; top results first, then offer to continue.
+- Keep to about 550 words, at most 2 tables before Gaps; top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

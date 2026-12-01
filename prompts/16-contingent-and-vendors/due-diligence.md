@@ -14,10 +14,10 @@
 
 | Placeholder | Example |
 |---|---|
-| `[Vendor]` | allegisglobalsolutions.com |
+| `[Vendor]` | tailspintalent.com |
 | `[Our industry]` | Banking & Financial Services |
 | `[Work we'd give them]` | Talent Acquisition from India |
-| `[Competitors]` | Optional: hsbc.com, standardchartered.com |
+| `[Competitors]` | Optional: proseware-bank.com, adatumpay.com |
 | `[News window]` | Optional: 180 days |
 | `[Context]` | Optional: renewal decision due next quarter |
 
@@ -29,10 +29,10 @@ Copy it with the button in the box's top-right corner, replace the `[bracketed]`
 Act as my vendor due-diligence analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Vendor: [website, e.g. allegisglobalsolutions.com]
+- Vendor: [website, e.g. tailspintalent.com]
 - Our industry: [e.g. Banking & Financial Services — skip if you ran the start-here prompt]
 - Work we'd give them: [workload and place, e.g. Talent Acquisition from India]
-- Competitors (optional): [up to 2 websites, e.g. hsbc.com, standardchartered.com]
+- Competitors (optional): [up to 2 websites, e.g. proseware-bank.com, adatumpay.com]
 - News window (optional): [default 180 days for vendor checks; up to 365]
 - Context (optional): [e.g. "renewal decision due next quarter"]
 
@@ -62,7 +62,7 @@ RULES (editable defaults)
 - Flag a top client that is the vendor's parent or sister company and leave it out of Scale and Fit.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check that every company, workload and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
@@ -71,7 +71,7 @@ STANDARD RULES (leave as is)
 - Employer-brand scores are Draup's 0–10 index from employee reviews: show the review count; under about 300 reviews or with missing sub-scores, call it directional. Use scores only; never quote or paraphrase reviews.
 - News: state the window. The vendor must be the actor; drop duplicates, re-dated stories and mis-tagged items. Job-cut numbers are "as reported".
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 500 words including tables. Show the top results first, then offer to continue.
+- Keep to about 500 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

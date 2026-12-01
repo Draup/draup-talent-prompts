@@ -37,7 +37,7 @@ STEPS
 2. Per market, one lookup each for all roles: talent size (95% range, growth/yr, projected); hiring difficulty with drivers; base pay (median, 10th–90th percentile, confidence, salaries, USD). Roles shown as "fewer than 50" or missing: label "thin data", leave out of the pool and the rating.
 3. Per market, monthly postings for the roles together (each posting counted once), last 24 complete months, re-sorted by date: last 12 months vs the 12 before (growth %) and peak month.
 4. Show any planned hiring number as a share of each market's combined pool (sum of role estimates); if hires are split by market, use each market's share.
-5. Rate each market (editable defaults), in this order, first match wins: Constrained if the hardest role is Very High or planned hires exceed 5% of the pool (or of one role's pool, if hires are split by role); Attractive if every role is Moderate or easier and most show projected supply growth of 3%+ a year (no growth figure = not growing); otherwise Workable. No scored role: "Not rated".
+5. Rate each market (editable defaults), in this order, first match wins: Constrained if the hardest role is Very High or planned hires exceed 5% of the pool (or of one role's pool, if hires are split by role); Attractive if every role is Moderate or easier and more than half show projected supply growth of 3%+ a year (with two roles, both; no growth figure = not growing); otherwise Workable. No scored role: "Not rated".
 
 OUTPUT
 - Bottom line: 2 sentences: can we get this talent, where, and how hard it will be.
@@ -54,17 +54,17 @@ RULES
 - Under 100 postings in a window: counts only, no growth %.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name first and say which name was used; never silently drop an item.
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - A role, place or company missing from an answer means Draup didn't recognise it or has no data there, not zero: say which, retry once with the nearest name or role, else write "Not in Draup".
 - Talent size is Draup's modelled estimate: show the 95% range and projected supply growth (yearly average, next 3 years). Skill or experience filters shrink the pool and drop the growth figure: say which applied.
-- Hiring difficulty is Draup's relative 0–10 score (higher = harder): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+. Explain it with its drivers (supply vs demand, competition from other employers, demand growth, pool growth, adjacent-skill supply). Check one location at a time; scores within 0.3 are a tie.
+- Hiring difficulty is Draup's relative 0–10 score (higher = harder; Draup returns it as 0–1, so multiply by 10 first): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+. Explain it with its drivers (supply vs demand, competition from other employers, demand growth, pool growth, adjacent-skill supply). Check one location at a time; scores within 0.3 are a tie.
 - Pay is annual base pay in local currency: show the currency, USD at Draup's own exchange rate, the 10th–90th percentile and Draup's confidence. Base pay only: not bonus, equity or total compensation.
 - Under 30 salaries = indicative only, never the basis for advice; Low confidence, 10th = 90th percentile or identical medians across places = placeholder: say so, never rank on it.
 - Job postings: state the window on every count; growth compares two equal windows.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

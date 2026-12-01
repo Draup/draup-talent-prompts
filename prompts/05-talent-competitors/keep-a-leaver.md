@@ -20,7 +20,7 @@
 | `[City]` | Hyderabad |
 | `[Years of experience]` | 6 |
 | `[Current base]` | INR 2,600,000 |
-| `[Destination employer]` | microsoft.com |
+| `[Destination employer]` | contosocloud.com |
 | `[Their offer]` | Optional: INR 3,300,000 |
 | `[Criticality]` | High: leads the payments platform rewrite |
 | `[Our band maximum]` | Optional: INR 3,200,000 |
@@ -39,7 +39,7 @@ INPUTS (edit these)
 - City: [e.g. Hyderabad]
 - Years of experience: [e.g. 6]
 - Current base: [annual, local currency, e.g. INR 2,600,000]
-- Destination employer: [website, e.g. microsoft.com]
+- Destination employer: [website, e.g. contosocloud.com]
 - Their offer (optional): [base, e.g. INR 3,300,000]
 - Criticality: [High, Medium or Low, e.g. High: leads a key rewrite]
 - Our band maximum (optional): [e.g. INR 3,200,000]
@@ -74,7 +74,7 @@ RULES
 - "Net taker" only if our exits to it are 10+ and at least twice our hires from it (editable default): put it in the bottom line; under 30 moves, say "small sample".
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, place and company to Draup's exact name and say which was used; retry once with Draup's closest spelling. A missing row means no match or no data, not zero: say so and write "Not in Draup".
 - Put the window and unit on every number; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
@@ -83,6 +83,7 @@ STANDARD RULES (leave as is)
 - Talent flow counts job moves, not people, in the 12 months ending about 3 months ago: print the window; no percentages under 30 moves.
 - Brand scores are Draup's 0–10 index from employee reviews: show review counts; under about 300, call it directional. Never quote reviews.
 - About 400 words including tables; at most 2 tables up front (5 columns, 10 rows).
+- End with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

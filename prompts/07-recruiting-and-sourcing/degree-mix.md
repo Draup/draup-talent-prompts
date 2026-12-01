@@ -60,11 +60,11 @@ RULES
 - A degree requirement is a design choice: present the share and the trade-off, never advise screening people out by school.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every title and place to Draup's exact name and say which was used. A missing row means Draup didn't recognise the name or has no data there, not zero: retry once with the closest spelling, else write "Not in Draup"; never silently drop an item.
 - Put the window and unit on every number (e.g. "Draup profiles, current"). No data: write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 400 words including tables; top results first, then offer to continue.
+- Keep to about 400 words including tables; top results first, then end with one line saying exactly what I get if I reply "continue".
 - People data is aggregate only: counts by degree level or school. Never output individuals' names, profiles or contact details. Never infer ethnicity, nationality, age or other protected traits, including from schools. Merge spelling variants.
 ```
 

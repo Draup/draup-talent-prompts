@@ -15,7 +15,7 @@
 | Placeholder | Example |
 |---|---|
 | `[Our company]` | fabrikam.com |
-| `[Peers]` | siemens.com, abb.com, schneider-electric.com |
+| `[Peers]` | cohoindustrial.com, adventure-works.com, wingtipindustrial.com |
 | `[Country]` | Germany |
 | `[Key roles]` | Software Development Engineer, Data Analyst, Project Manager |
 | `[Policy under discussion]` | Optional: four office days a week from January |
@@ -30,7 +30,7 @@ Act as my people-analytics partner preparing evidence for a leadership discussio
 
 INPUTS (edit these)
 - Our company: [website, e.g. fabrikam.com — skip if you ran the start-here prompt]
-- Peers: [up to 3 websites, e.g. siemens.com, abb.com, schneider-electric.com — skip if you saved talent competitors]
+- Peers: [up to 3 websites, e.g. cohoindustrial.com, adventure-works.com, wingtipindustrial.com — skip if you saved talent competitors]
 - Country: [full name, e.g. Germany]
 - Key roles: [up to 3, e.g. Software Development Engineer, Data Analyst, Project Manager]
 - Policy under discussion (optional): [e.g. "four office days a week from January"]
@@ -61,14 +61,14 @@ RULES
 - Keep the policy under discussion out of the tables; test it only in "What it means".
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, place and company to Draup's exact name first and say which name was used.
 - A role, place or company missing from an answer means Draup didn't recognise it or has no data there, not zero: say which, retry once with the nearest name or role, else write "Not in Draup".
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Job postings cover about the last 12 months. Treat remote shares as "at least X% explicitly remote"; leave out job boards.
 - Employer-brand scores are Draup's 0–10 index from employee reviews: always show the review count; under about 300 reviews or with missing sub-scores, call it directional. Use scores only; never quote or paraphrase individual reviews.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

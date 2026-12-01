@@ -17,7 +17,7 @@
 | `[Industry]` | Automotive |
 | `[Main country]` | Germany |
 | `[Key roles]` | Embedded Software Engineer, Electrical Engineer, Supply Chain Analyst |
-| `[Peers to watch]` | Optional: Bosch, Continental, ZF |
+| `[Peers to watch]` | Optional: Litware Industrial, Continental, ZF |
 | `[Window]` | Optional: last 30 days |
 | `[Context]` | Optional: we are opening a plant in Saxony |
 
@@ -32,7 +32,7 @@ INPUTS (edit these)
 - Industry: [e.g. Automotive]
 - Main country: [e.g. Germany]
 - Key roles: [up to 3, e.g. Embedded Software Engineer, Electrical Engineer, Supply Chain Analyst]
-- Peers to watch (optional): [e.g. Bosch, Continental, ZF — skip if you saved talent competitors]
+- Peers to watch (optional): [e.g. Litware Industrial, Continental, ZF — skip if you saved talent competitors]
 - Window (optional): [default: last 30 days for news; up to 90]
 - Context (optional): [e.g. "we are opening a plant in Saxony"]
 
@@ -61,7 +61,7 @@ RULES
 - Draup returns up to 20 stories per lookup: if 20 come back, run layoffs and openings as separate lookups and say the list may still be incomplete.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name first and say which name was used; never silently drop an item.
 - Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
@@ -69,7 +69,7 @@ STANDARD RULES (leave as is)
 - News: state the window. The company must be the actor; drop duplicates, re-dated stories and mis-tagged items. Job-cut numbers are "as reported"; if sources conflict, say so.
 - Job postings: monthly counts for the windows stated; growth compares equal windows a year apart.
 - Name companies only: never output individuals' names from news stories.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

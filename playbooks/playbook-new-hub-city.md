@@ -29,7 +29,7 @@ Open the full prompt: [Shortlist cities for a new hub](../prompts/04-location-st
 Quick version:
 
 ```text
-Rank [Candidate cities] for a hub hiring [Roles] in [Headcount mix]: talent pool and growth, median base pay, hiring difficulty and cost of living, weighted [Weights]; flag thin pools and name the city to visit first.
+Rank [Candidate cities] for a hub hiring [Roles] (hires per role: [Headcount mix]; weights: [Weights]; if not given, use supply 35, pay 25, difficulty 25, cost of living 15). Look up talent pool and hiring difficulty one city at a time (several cities in one lookup come back added together, or as one city only). Per city and role show the talent pool with its 95% range and projected growth, median annual base pay in local currency and USD with confidence, and hiring difficulty (0–10, higher = harder); per city show cost of living, labelled city or country. Never rank on LOW-confidence pay or pay whose 10th and 90th percentiles are equal. Scores within 0.5 points are a tie. Flag pools under 10 times the hires, show how you scored, and name the city to visit first.
 ```
 
 ## Step 3. Two cities head to head

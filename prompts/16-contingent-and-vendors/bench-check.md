@@ -14,7 +14,7 @@
 
 | Placeholder | Example |
 |---|---|
-| `[Vendors]` | hexaware.com, ltimindtree.com, coforge.com |
+| `[Vendors]` | relecloudservices.com, alpineservices.com, adatumservices.com |
 | `[Role]` | Data Engineer |
 | `[Delivery locations]` | Chennai, Pune |
 | `[Headcount needed]` | 25 |
@@ -28,7 +28,7 @@ Copy it with the button in the box's top-right corner, replace the `[bracketed]`
 Act as my vendor-capacity analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Vendors: [up to 3 websites, e.g. hexaware.com, ltimindtree.com, coforge.com]
+- Vendors: [up to 3 websites, e.g. relecloudservices.com, alpineservices.com, adatumservices.com]
 - Role: [one role, e.g. Data Engineer]
 - Delivery locations: [1–2 cities, e.g. Chennai, Pune]
 - Headcount needed: [e.g. 25]
@@ -57,7 +57,7 @@ RULES (editable defaults)
 - If a location's talent size is under 20 times my need, flag the market itself as tight.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check that every company, role and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
 - Put the window and the unit on every number (e.g. "tracked people, current"; "postings, last 12 months"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
@@ -65,7 +65,7 @@ STANDARD RULES (leave as is)
 - Talent size is Draup's modelled estimate: show the 95% range and projected supply growth (yearly average over the next 3 years).
 - Job postings cover about the last 12 months unless I give dates; merge duplicate company names before counting.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

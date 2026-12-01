@@ -15,7 +15,7 @@
 | Placeholder | Example |
 |---|---|
 | `[City]` | Bengaluru |
-| `[Rivals]` | jpmorganchase.com, target.com, mastercard.com, walmart.com |
+| `[Rivals]` | tailspinbank.com, fabrikamgoods.com, cohobank.com, litwaregoods.com |
 | `[Our company]` | Optional: contosoretail.com |
 | `[Job family]` | Optional: Software Developers |
 | `[Context]` | Optional: we plan to add 200 engineers here next year |
@@ -29,7 +29,7 @@ Act as my local talent-market analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
 - City: [e.g. Bengaluru]
-- Rivals: [up to 4 websites, e.g. jpmorganchase.com, target.com, mastercard.com, walmart.com — skip if you saved talent competitors]
+- Rivals: [up to 4 websites, e.g. tailspinbank.com, fabrikamgoods.com, cohobank.com, litwaregoods.com — skip if you saved talent competitors]
 - Our company (optional): [website, e.g. contosoretail.com — skip if you ran the start-here prompt]
 - Job family (optional): [e.g. Software Developers; default: all]
 - Context (optional): [e.g. "we plan to add 200 engineers here next year"]
@@ -55,13 +55,13 @@ RULES
 - Call a company "building up" when local growth is 5% or more over the window (editable default).
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company, place and job family to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "local net gain, job moves, 12 months to [month]"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Check every company, place and job family came back: a missing row means an unrecognised name or no data, not zero; say which, retry once, else write "Not in Draup".
 - Talent flow counts job moves, not people, over the 12 months ending about 3 months ago: print the window. Drop moves between a company and its own subsidiaries or parent. City figures cover only moves with a recorded location: compare companies with each other, never with company-wide totals. No percentages on fewer than 30 moves.
-- Keep to about 400 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then offer to continue.
+- Keep to about 400 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

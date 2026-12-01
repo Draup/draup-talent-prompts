@@ -15,7 +15,7 @@
 | Placeholder | Example |
 |---|---|
 | `[Our company]` | fabrikam.com |
-| `[Rival]` | honeywell.com |
+| `[Rival]` | adatumindustrial.com |
 | `[Our key titles]` | controls engineer, embedded software engineer |
 | `[Our metros]` | Atlanta, Phoenix |
 | `[Context]` | Optional: two firmware leads resigned last month |
@@ -29,7 +29,7 @@ Act as my competitive recruiting analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
 - Our company: [website, e.g. fabrikam.com — skip if you ran the start-here prompt]
-- Rival: [website, e.g. honeywell.com]
+- Rival: [website, e.g. adatumindustrial.com]
 - Our key titles: [up to 3 job titles, e.g. controls engineer, embedded software engineer]
 - Our metros: [up to 3 cities, e.g. Atlanta, Phoenix — skip if you ran the start-here prompt]
 - Context (optional): [e.g. "two firmware leads resigned last month"]
@@ -57,14 +57,14 @@ RULES
 - Show a change percentage only when the earlier quarterly average or 6-month count is 10 or more (editable default).
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company and place to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Check every company, title and place came back: a missing row means an unrecognised name or no data, not zero; say which, retry once, else write "Not in Draup".
 - Put the window and the unit on every number (e.g. "postings, Sep–Nov [year]"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Compare posting periods from explicit windows. Company job postings carry no pay.
 - Talent flow counts job moves, not people, in windows ending about 3 months ago: print each window. Metro rows hold only located moves. No percentages on fewer than 30 moves.
-- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then offer to continue.
+- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

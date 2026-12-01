@@ -14,7 +14,7 @@
 
 | Placeholder | Example |
 |---|---|
-| `[Target company]` | wellsfargo.com |
+| `[Target company]` | woodgrovebank.com |
 | `[Role]` | Software Engineer |
 | `[City]` | Charlotte |
 | `[Mode]` | Optional: profile only |
@@ -28,7 +28,7 @@ Copy it with the button in the box's top-right corner, replace the `[bracketed]`
 Act as my sourcing strategist. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Target company: [website, e.g. wellsfargo.com]
+- Target company: [website, e.g. woodgrovebank.com]
 - Role: [e.g. Software Engineer]
 - City: [metro area or country, e.g. Charlotte]
 - Mode (optional): [sourcing call (default) or profile only]
@@ -58,11 +58,11 @@ RULES
 - Most under 1 year at the company? Say so; they are usually harder to move, so don't call the team restless (editable default).
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company, role and place to Draup's exact name and say which was used. A missing row means Draup didn't recognise the name or has no data there, not zero: retry once with the closest spelling or nearest role, else write "Not in Draup"; never silently drop an item.
 - Put the window and unit on every number. No data: write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 500 words; top results first, then offer to continue.
+- Keep to about 500 words; top results first, then end with one line saying exactly what I get if I reply "continue".
 - People data is aggregate only: no individuals' names, profiles or contact details. Gender is inferred with an unknown share; never infer ethnicity, nationality, age or other protected traits. Never divide one list's count by another's.
 - Talent flow counts job moves, not people, over the 12 months ending about 3 months ago: print the window. Drop the company's own subsidiaries, parent and same-name units before naming destinations; flag large one-way flows as likely transfers, divestitures or layoff waves. Lead with counts; an exit rate above 30% (editable default) is a small base; no percentages on fewer than 30 moves.
 - Employer-brand scores are Draup's 0–10 index from employee reviews: show the review count; under about 300 reviews or missing sub-scores = directional. Never quote or paraphrase reviews.

@@ -17,7 +17,7 @@
 | `[Role]` | Registered Nurse |
 | `[City]` | Nashville |
 | `[Our offer]` | USD 84,000 |
-| `[Where decliners went]` | vumc.org, hcahealthcare.com |
+| `[Where decliners went]` | trey-health.org, fourthcoffeehealth.org |
 | `[Our company]` | northwindhealth.com |
 | `[Decline reasons logged]` | Optional: pay 40%, schedule 25%, other offer 20% |
 | `[Beyond base]` | Optional: USD 10,000 night sign-on bonus, tuition support |
@@ -33,7 +33,7 @@ INPUTS (edit these)
 - Role: [the job losing offers, e.g. Registered Nurse]
 - City: [metro area, e.g. Nashville]
 - Our offer: [typical annual base offered, e.g. USD 84,000]
-- Where decliners went: [up to 3 employers' websites from your decline notes, e.g. vumc.org, hcahealthcare.com; or "unknown"]
+- Where decliners went: [up to 3 employers' websites from your decline notes, e.g. trey-health.org, fourthcoffeehealth.org; or "unknown"]
 - Our company: [your website, e.g. northwindhealth.com — skip if you ran the start-here prompt]
 - Decline reasons logged (optional): [e.g. "pay 40%, schedule 25%, other offer 20%"]
 - Beyond base (optional): [what we offer, e.g. "USD 10,000 night sign-on bonus, tuition support"]
@@ -65,7 +65,7 @@ RULES
 - Never quote individual reviews.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, city and company to Draup's exact name and say which was used. A missing row means Draup didn't recognise the name or has no data, not zero: retry once with the closest spelling, else write "Not in Draup".
 - Put the window and unit on every number. No data: write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
@@ -73,6 +73,7 @@ STANDARD RULES (leave as is)
 - Pay is annual base in local currency with USD at Draup's own rate, the 10th–90th percentile range and confidence. Base pay only: not bonus, equity or total compensation. Employer pay shows its salary count; under 30 is indicative only and must not drive advice.
 - Job postings cover about the last 12 months; leave out job boards and aggregators, flag staffing firms.
 - Employer-brand scores are Draup's 0–10 index from reviews: show the review count; under about 300 reviews or missing sub-scores = directional.
+- End with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

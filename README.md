@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/banner.svg" alt="Draup Talent Prompt Library: ask Draup the questions behind every hiring decision" width="100%"></p>
 
-<p align="center"><a href="https://claude.ai/directory/draup-for-talent"><img src="https://img.shields.io/badge/Claude-Draup%20for%20Talent%20connector-D97757?logo=claude" alt="Claude: Draup for Talent connector"></a> <a href="https://chatgpt.com/plugins/plugin_asdk_app_6ad0b72ec66c8191a18824950ffe0a60"><img src="https://img.shields.io/badge/ChatGPT-Draup%20for%20Talent%20plugin-10A37F?logo=openai" alt="ChatGPT: Draup for Talent plugin"></a> <a href="https://marketplace.microsoft.com/en-us/product/wa200012890"><img src="https://img.shields.io/badge/Microsoft%20365%20Copilot%20%26%20Teams-Draup%20for%20Talent%20agent-4B53BC" alt="Microsoft 365 Copilot & Teams: Draup for Talent agent"></a> <img src="https://img.shields.io/badge/prompts-421-0b7476" alt="prompts: 421"> <img src="https://img.shields.io/badge/playbooks-28-0b7476" alt="playbooks: 28"> <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY%204.0-555" alt="license: CC BY 4.0"></a></p>
+<p align="center"><a href="https://claude.ai/directory/draup-for-talent"><img src="https://img.shields.io/badge/Claude-Draup%20for%20Talent%20connector-D97757?logo=claude" alt="Claude: Draup for Talent connector"></a> <a href="https://chatgpt.com/plugins/plugin_asdk_app_6ad0b72ec66c8191a18824950ffe0a60"><img src="https://img.shields.io/badge/ChatGPT-Draup%20for%20Talent%20plugin-10A37F?logo=openai" alt="ChatGPT: Draup for Talent plugin"></a> <a href="https://marketplace.microsoft.com/en-us/product/wa200012890"><img src="https://img.shields.io/badge/Microsoft%20365%20Copilot%20%26%20Teams-Draup%20for%20Talent%20agent-4B53BC" alt="Microsoft 365 Copilot & Teams: Draup for Talent agent"></a> <img src="https://img.shields.io/badge/prompts-422-0b7476" alt="prompts: 422"> <img src="https://img.shields.io/badge/playbooks-28-0b7476" alt="playbooks: 28"> <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY%204.0-555" alt="license: CC BY 4.0"></a></p>
 
 <p align="center"><b>Ready-to-use prompts for Claude, ChatGPT and Microsoft Copilot that turn Draup's talent intelligence into pool sizes, pay benchmarks, hiring-difficulty briefs, location shortlists and workforce plans.</b></p>
 
@@ -23,7 +23,7 @@
 
 **2. Tell your assistant about you, once.** Paste [Tell your AI your hiring context](prompts/00-start-here/about-me.md) at the top of a new chat with your organisation, critical roles, locations, talent competitors and pay policy. In Claude you can save it in a Project so it's always on: [Set up a Claude Project once](prompts/00-start-here/claude-project.md).
 
-**3. Pick a prompt, fill the `[brackets]`, paste.** Every prompt has a detailed version for the best results, a quick version, and follow-ups to keep going.
+**3. Pick a task and fill in the boxes.** In the [interactive library](https://draup.github.io/draup-talent-prompts/), choose a task, type your details into the form and press **Copy prompt**; it remembers your details for next time. Then paste into your AI. Prefer GitHub? Open any prompt below and replace the `[brackets]`. No prompt fits? Use [Ask Draup anything](prompts/00-start-here/ask-anything.md).
 
 Full walkthrough with tips and troubleshooting: [Getting started](guides/getting-started.md).
 
@@ -93,7 +93,7 @@ Each role page opens with the 5 prompts we recommend for that role, in order.
 
 | Job | What it covers | Prompts |
 |---|---|---|
-| [**Start here**](prompts/00-start-here/README.md) | Tell your AI your hiring context once, match your roles and cities to Draup's names, and set up a Claude Project. | 13 |
+| [**Start here**](prompts/00-start-here/README.md) | Tell your AI your hiring context once, match your roles and cities to Draup's names, and set up a Claude Project. | 14 |
 | [**Talent supply**](prompts/01-talent-supply/README.md) | How many people do a role, where they sit, how fast the pool is growing and how experienced it is. | 16 |
 | [**Hiring difficulty**](prompts/02-hiring-difficulty/README.md) | How hard a role is to hire, why, and easier roles, cities or experience bars to try instead. | 19 |
 | [**Pay benchmarks**](prompts/03-pay-benchmarks/README.md) | Base-pay ranges by city and experience, geo differentials, employer pay, benefits and offer ranges. | 34 |
@@ -184,7 +184,7 @@ Each prompt is written to get a decision-ready answer, not a data dump:
 | **Output** | The tables and sections you get back, with columns, top N and units spelled out. |
 | **Rules** | Guardrails that keep answers honest: every number is dated, and missing data says "Not in Draup" instead of a guess. |
 
-421 of 421 prompts were tested end to end on live Draup data at least five times, by testers working as recruiters, HR business partners, workforce planners, total-rewards and location-strategy leads, CHROs and staffing firms, and refined after every round.
+422 of 422 prompts were tested end to end on live Draup data at least five times, by testers working as recruiters, HR business partners, workforce planners, total-rewards and location-strategy leads, CHROs and staffing firms, and refined after every round.
 
 ## The data behind the prompts
 
@@ -238,4 +238,4 @@ Prompts and guides: [Creative Commons Attribution 4.0](LICENSE). Code: [MIT](LIC
 
 Free to use, share and adapt, including at work, as long as you credit *"Draup Talent Prompt Library by Draup, Inc."* and link back here. Data returned by Draup for Talent stays governed by your Draup agreement. Details: [NOTICE](NOTICE).
 
-*Version 1.0.0 · updated 2026-11-30*
+*Version 1.1.0 · updated 2026-12-01*

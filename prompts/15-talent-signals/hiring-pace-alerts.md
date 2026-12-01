@@ -14,7 +14,7 @@
 
 | Placeholder | Example |
 |---|---|
-| `[Companies]` | astrazeneca.com, novartis.com, cognizant.com |
+| `[Companies]` | lamnapharma.com, relebio.com, litwareservices.com |
 | `[Location]` | Optional: India |
 | `[Function]` | Optional: Sales & Marketing |
 | `[Context]` | Optional: we hire field sales staff in the US |
@@ -27,7 +27,7 @@ Copy it with the button in the box's top-right corner, replace the `[bracketed]`
 Act as my hiring-market monitor. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Companies: [up to 6 websites (the first pass checks 4, then offers the rest), e.g. astrazeneca.com, novartis.com, cognizant.com — skip if you saved a watch-list with the start-here prompt]
+- Companies: [up to 6 websites (the first pass checks 4, then offers the rest), e.g. lamnapharma.com, relebio.com, litwareservices.com — skip if you saved a watch-list with the start-here prompt]
 - Location (optional): [a country or metro, e.g. India; default all locations]
 - Function (optional): [e.g. Sales & Marketing, ER&D (engineering and research, where most software engineers sit), IT, Finance & Accounting, Human Resources; default all]
 - Context (optional): [e.g. "we hire field sales staff in the US"]
@@ -57,13 +57,13 @@ RULES
 - Under 30 postings a month on average, show counts only: no percentages, no Surge, Slowdown or trend label; write "too few to call".
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company, function and place to Draup's exact name and say which was used. A missing row means Draup didn't recognise the name or has no data, not zero: retry once with Draup's closest spelling; if still missing, write "Not in Draup".
 - Put the window and the unit on every number (e.g. "job postings, Oct 2026"; "postings, Aug–Oct vs May–Jul"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Company job postings cover the last 12 months, carry no pay and are not headcount. Growth uses complete months from two explicit windows.
 - News: state the window (90 days by default, up to 365). The company must be the actor; drop duplicates, re-dated stories and mis-tagged items. Job-cut numbers are "as reported"; if sources conflict, say so.
-- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then offer to continue.
+- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

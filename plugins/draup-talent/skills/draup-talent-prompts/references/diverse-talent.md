@@ -45,7 +45,7 @@ RULES
 - The workforce share covers every job in the country: treat it as context for parity, never as this role's target.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling or nearest role and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "% of Draup profiles, current"; "% of workforce, latest"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
@@ -54,7 +54,7 @@ STANDARD RULES (leave as is)
 - Gender breakdowns are shares of Draup profiles, not of the estimated talent pool; never mix profile counts with talent size, and never multiply the talent estimate by a gender share.
 - People data is aggregate only: counts and shares. Never output individuals' names, profiles or contact details. Gender is inferred from profiles and has an unknown share; never infer ethnicity, nationality, age or other protected traits.
 - Label every location figure city or country.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables go under Detail. Keep to about 400 words including tables. Show the top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables go under Detail. Keep to about 400 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -118,7 +118,7 @@ RULES
 - If my Context mentions size or cost, say this table doesn't cover them.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling or nearest role and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "% of Draup profiles, current"; "% of workforce, latest"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
@@ -126,7 +126,7 @@ STANDARD RULES (leave as is)
 - Gender breakdowns are shares of Draup profiles, not of the estimated talent pool; never mix profile counts with talent size.
 - People data is aggregate only: counts by location. Never output individuals' names, profiles or contact details. Gender is inferred from profiles and has an unknown share; never infer ethnicity, nationality, age or other protected traits. Never divide a count from one kind of list by a count from another; the one exception is women ÷ all for the same place from the same search run with and without the women filter.
 - Label every location figure city or country; the workforce share describes the country's whole workforce, not this talent pool.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables go under Detail. Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables go under Detail. Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -191,14 +191,14 @@ RULES
 - If the national baseline has fewer than 300 profiles, call the whole picture directional and suggest title variants.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling or nearest role and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "Draup profiles, current"; "% of profiles in the city"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Check that every title and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
 - Gender breakdowns are shares of Draup profiles, not of the estimated talent pool; never mix profile counts with talent size.
 - People data is aggregate only: counts by location. Never output individuals' names, profiles or contact details. Gender is inferred from profiles and has an unknown share; never infer ethnicity, nationality, age or other protected traits. Keep the top 10–15 rows. Never divide a count from one kind of list by a count from another; the one exception is women ÷ all for the same city from the same search run with and without the women filter.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables go under Detail. Keep to about 400 words including tables. Show the top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables go under Detail. Keep to about 400 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -268,14 +268,14 @@ RULES
 - Word this as a sourcing-effort estimate, never a quota or selection rule.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling or nearest role and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "Draup profiles, current, 3–8 years"; "% chance"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Check that every role, title and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
 - Gender breakdowns are shares of Draup profiles, not of the estimated talent pool; never mix profile counts with talent size. Experience filters shrink the pool: say which band was applied.
 - People data is aggregate only: counts and shares. Never output individuals' names, profiles or contact details. Gender is inferred from profiles and has an unknown share; never infer ethnicity, nationality, age or other protected traits.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables go under Detail. Keep to about 400 words including tables. Show the top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables go under Detail. Keep to about 400 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -341,14 +341,14 @@ RULES
 - Keep one title and one place per table.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling or nearest role and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "Draup profiles, current, 10+ years' experience"; "% of known gender"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Check that every title and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
 - Gender and seniority breakdowns are shares of Draup profiles, not of the estimated talent pool; never mix profile counts with talent size. Experience filters shrink the pool: say which bands were applied.
 - People data is aggregate only: counts by experience band and title. Never output individuals' names, profiles or contact details. Gender is inferred from profiles and has an unknown share; never infer ethnicity, nationality, age or other protected traits.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables go under Detail. Keep to about 400 words including tables. Show the top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables go under Detail. Keep to about 400 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -413,14 +413,14 @@ RULES
 - Use this for outreach targeting only, never to single out or profile individuals.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling or nearest role and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "Draup profiles, current"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Check that every title, place and company I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
 - Gender and employer breakdowns are shares of Draup profiles, not of the estimated talent pool or of official headcount; never mix profile counts with talent size.
 - People data is aggregate only: counts by employer. Never output individuals' names, profiles or contact details. Gender is inferred from profiles and has an unknown share; never infer ethnicity, nationality, age or other protected traits. Keep the top 10–15 rows and merge spelling variants. Never divide a count from one kind of list by a count from another; the one exception is women ÷ all for the same employer from the same search run with and without the women filter.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables go under Detail. Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables go under Detail. Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -450,7 +450,7 @@ List the top 10 employers of women (inferred) titled [Job title] in [Place] from
 - **Use it when:** You are preparing a DEI review, a board question ("how do we compare?") or an employer-brand story with specific peers in mind. It works best for roles with common titles and sizeable local teams; where companies title the role in many ways (banks, for example), start with "Women's share by industry for a role". Use "Where women in a role work" instead to discover employers you hadn't considered.
 - **Best for:** DEI & Early Careers, HR Business Partner, CHRO & HR Leadership, Talent Acquisition Leader
 - **Time:** 4–6 min
-- **Inputs:** Job title (e.g. data scientist); Title variants (optional) (e.g. applied scientist); Place (e.g. Bengaluru); Companies (e.g. accenture.com, paypal.com); Our company (optional) (e.g. northwindhealth.com); Experience band (optional) (e.g. 5+ years)
+- **Inputs:** Job title (e.g. data scientist); Title variants (optional) (e.g. applied scientist); Place (e.g. Bengaluru); Companies (e.g. contososervices.com, treybank.com); Our company (optional) (e.g. northwindhealth.com); Experience band (optional) (e.g. 5+ years)
 
 ### Detailed prompt
 
@@ -461,7 +461,7 @@ INPUTS (edit these)
 - Job title: [as people write it on profiles, e.g. data scientist]
 - Title variants (optional): [up to 2, e.g. applied scientist]
 - Place: [city, metro area or country, e.g. Bengaluru]
-- Companies: [up to 2 peers by website, e.g. accenture.com, paypal.com]
+- Companies: [up to 2 peers by website, e.g. contososervices.com, treybank.com]
 - Our company (optional): [our website, e.g. northwindhealth.com — skip if you ran the start-here prompt]
 - Experience band (optional): [total years, e.g. 5+ years; default: all]
 
@@ -486,14 +486,14 @@ RULES
 - Treat gaps under 3 points as "in line with the market", or under 6 points below 150 profiles (editable defaults). This is internal benchmarking: don't word it as a public claim about named companies.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling or nearest role and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "Draup profiles, current"; "% of known gender"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Check that every company and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
 - Gender and employer breakdowns are shares of Draup profiles, not of official headcount or the estimated talent pool; never mix profile counts with talent size.
 - People data is aggregate only: counts by employer. Never output individuals' names, profiles or contact details. Gender is inferred from profiles and has an unknown share; never infer ethnicity, nationality, age or other protected traits.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables go under Detail. Keep to about 400 words including tables. Show the top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables go under Detail. Keep to about 400 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -559,14 +559,14 @@ RULES
 - Under 50 profiles in the women's list: directional; suggest title variants or a wider place. A list near 500 rows is cut short; shares are approximate.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling or nearest role and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "Draup profiles, current"; "% of the cleaned women's school list"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Check that every title and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
 - Gender breakdowns are shares of Draup profiles, not of the estimated talent pool; never mix profile counts with talent size.
 - People data is aggregate only: counts by school. Never output individuals' names, profiles or contact details. Gender is inferred from profiles and has an unknown share; never infer ethnicity, nationality, age or other protected traits. Keep the top 10–15 rows, merge spelling variants, and never divide a count from one list by a count from another.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables go under Detail. Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables go under Detail. Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -629,7 +629,7 @@ RULES
 - Keep the role column "Not in Draup" for any country whose role split can't be confirmed as country-specific.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling or nearest role and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "% of workforce, latest"; "% of Draup profiles, current"; "unemployment %, latest value"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
@@ -637,7 +637,7 @@ STANDARD RULES (leave as is)
 - Gender breakdowns are shares of Draup profiles, not of the estimated talent pool; never mix profile counts with talent size.
 - Gender is inferred from profiles and has an unknown share; never infer ethnicity, nationality, age or other protected traits.
 - Label every location figure city or country. Labour-force, population and women's workforce figures describe the country, not the talent pool.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables go under Detail. Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables go under Detail. Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -707,7 +707,7 @@ RULES
 - Early-career check: under 30 profiles in a group (editable default), counts only. A gap under 3 points (editable default) is "about the same".
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, city and title to Draup's exact name before pulling data and say which was used; never silently drop an item.
 - Put the window and the unit on every number (e.g. "STEM graduates, latest academic year"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
@@ -715,6 +715,7 @@ STANDARD RULES (leave as is)
 - University data is graduate completions for the latest year shown, using US field names (non-US mapping can be off). Research-index rankings are indicative; never rank on them alone.
 - People data is aggregate only; never output individuals' names or profiles. Gender is inferred, with an unknown share; never infer ethnicity, age or other protected traits. Splits are shares of Draup profiles, not of the talent pool.
 - Phone-first: at most 2 tables up front (5 columns, 10 rows max). Keep to about 450 words including tables. Offer to continue.
+- End with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -780,14 +781,14 @@ RULES
 - Word this as a planning range for sourcing effort, never a promise, quota or selection rule.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling or nearest role and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "% of Draup profiles, current"; "women hires, expected"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Check that every role and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
 - Gender breakdowns are shares of Draup profiles, not of the estimated talent pool; never multiply the talent estimate by a gender share.
 - People data is aggregate only: counts and shares. Never output individuals' names, profiles or contact details. Gender is inferred from profiles and has an unknown share; never infer ethnicity, nationality, age or other protected traits.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables go under Detail. Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables go under Detail. Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -856,13 +857,14 @@ RULES
 - Frame it as a planning range for campus effort, never a quota or selection rule.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, title and city to Draup's exact name and say which was used. A missing row means Draup didn't recognise the name or has no data there, not zero: say which, retry once with the closest spelling or nearest role, else write "Not in Draup"; never silently drop an item.
 - Put the window and unit on every number (e.g. "% of known gender, profiles, 0–2 years"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Gender splits are shares of Draup profiles, not the talent pool; aggregate only, never individuals' names or profiles. Gender is inferred, with an unknown share; never infer ethnicity, nationality, age or other protected traits.
 - University data is graduate completions for the latest year shown, using US field names (non-US mapping can be off).
 - Phone-first: at most 2 tables up front (5 columns, 10 rows). About 500 words including tables. Offer to continue.
+- End with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -930,7 +932,7 @@ RULES
 - A split with no unknown share or round figures often rests on few profiles: check the count first.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling or nearest role and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "% of Draup profiles, current"; "people, Draup estimate"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
@@ -938,7 +940,7 @@ STANDARD RULES (leave as is)
 - Talent size is Draup's modelled estimate: show the 95% range and projected supply growth (yearly average over the next 3 years).
 - Gender breakdowns are shares of Draup profiles, not of the estimated talent pool; never mix profile counts with talent size.
 - People data is aggregate only: counts and shares. Never output individuals' names, profiles or contact details. Gender is inferred from profiles and has an unknown share; never infer ethnicity, nationality, age or other protected traits.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables go under Detail. Keep to about 400 words including tables. Show the top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables go under Detail. Keep to about 400 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1003,14 +1005,14 @@ RULES
 - Check our Draup licence before sharing Draup data with a client; summarise, don't share tables.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling or nearest role and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "Draup profiles, current, 12–25 years"; "% chance"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Check that every role, title and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
 - Gender breakdowns are shares of Draup profiles, not of the estimated talent pool; never mix profile counts with talent size. Experience filters shrink the pool: say which band was applied.
 - People data is aggregate only: counts and shares. Never output individuals' names, profiles or contact details. Gender is inferred from profiles and has an unknown share; never infer ethnicity, nationality, age or other protected traits.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables go under Detail. Keep to about 400 words including tables. Show the top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables go under Detail. Keep to about 400 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1039,7 +1041,7 @@ A client wants [Client brief] for [Role and job titles] in [Place] at [Experienc
 - **Use it when:** You are preparing a DEI review, refreshing your EVP or choosing inclusion messages for recruiting and want a peer comparison on inclusion themes only. Use "Employer brand vs three rivals" (Employer brand) instead for the full employer-brand comparison across every pillar.
 - **Best for:** DEI & Early Careers, CHRO & HR Leadership, HR Business Partner
 - **Time:** 4–6 min
-- **Inputs:** Our company (e.g. northwindhealth.com); Peers (e.g. deloitte.com, accenture.com); Place (optional) (e.g. United Kingdom); Context (optional) (e.g. we launched a new parental-leave policy in March)
+- **Inputs:** Our company (e.g. northwindhealth.com); Peers (e.g. northwindservices.com, contososervices.com); Place (optional) (e.g. United Kingdom); Context (optional) (e.g. we launched a new parental-leave policy in March)
 
 ### Detailed prompt
 
@@ -1048,7 +1050,7 @@ Act as my DEI and employer-brand analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
 - Our company: [website, e.g. northwindhealth.com — skip if you ran the start-here prompt]
-- Peers: [up to 2 websites, e.g. deloitte.com, accenture.com]
+- Peers: [up to 2 websites, e.g. northwindservices.com, contososervices.com]
 - Place (optional): [a country or metro area, e.g. United Kingdom; default: company-wide]
 - Context (optional): [e.g. "we launched a new parental-leave policy in March"]
 
@@ -1074,14 +1076,14 @@ RULES
 - Scores describe what reviewers say about the company as a whole: never claim how women or any group rate it.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling or nearest role and say which worked; never silently drop an item.
 - Put the unit and basis on every number (e.g. "0–10, employee reviews to date"; "reviews, count"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Check that every company and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
 - Employer-brand scores are Draup's 0–10 index from employee reviews: always show the review count; under about 300 reviews or with missing sub-scores, call it directional. Use scores only; never quote or paraphrase individual reviews.
 - Scores within 0.3 points are a tie: say "no meaningful difference" rather than ranking.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables go under Detail. Keep to about 400 words including tables. Show the top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables go under Detail. Keep to about 400 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1149,14 +1151,14 @@ RULES
 - Gaps under 3 points are "in line": don't rank industries within that band against each other.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling or nearest role and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "% of the role's talent, Draup estimate"; "Draup profiles, current"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Check that every role, title, industry and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
 - Gender and industry breakdowns are shares of Draup profiles or of Draup's estimate as labelled; never mix profile counts with talent size.
 - People data is aggregate only: counts and shares. Never output individuals' names, profiles or contact details. Gender is inferred from profiles and has an unknown share; never infer ethnicity, nationality, age or other protected traits.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables go under Detail. Keep to about 400 words including tables. Show the top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables go under Detail. Keep to about 400 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1226,14 +1228,14 @@ RULES
 - Use this to widen sourcing and test requirements, never to steer anyone by gender.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling or nearest role and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "Draup profiles, current"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Check that every role, skill and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
 - Gender breakdowns are shares of Draup profiles, not of the estimated talent pool; never mix profile counts with talent size.
 - People data is aggregate only: counts by skill and title. Never output individuals' names, profiles or contact details. Gender is inferred from profiles and has an unknown share; never infer ethnicity, nationality, age or other protected traits.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables go under Detail. Keep to about 400 words including tables. Show the top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables go under Detail. Keep to about 400 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1303,14 +1305,14 @@ RULES
 - Use this for outreach only, never to single out or profile individuals.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling or nearest role and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "mentions in Draup profiles, current holders"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Check that every title and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
 - Gender and employer breakdowns are shares of Draup profiles, not of the estimated talent pool; never mix profile counts with talent size.
 - People data is aggregate only: counts by employer. Never output individuals' names, profiles or contact details. Gender is inferred from profiles and has an unknown share; never infer ethnicity, nationality, age or other protected traits. Keep the top 10–15 rows, merge spelling variants, and never divide a count from one list by a count from another.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables go under Detail. Keep to about 400 words including tables. Show the top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables go under Detail. Keep to about 400 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1378,14 +1380,14 @@ RULES
 - Keep the same roles, sites and order every quarter.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling or nearest role and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "% of Draup profiles, current"; "points vs last quarter"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Check that every role and site I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
 - Gender breakdowns are shares of Draup profiles, not of the estimated talent pool; never mix profile counts with talent size, and never multiply the talent estimate by a gender share.
 - People data is aggregate only: counts and shares. Never output individuals' names, profiles or contact details. Gender is inferred from profiles and has an unknown share; never infer ethnicity, nationality, age or other protected traits.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables go under Detail. Keep to about 400 words including tables. Show the top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables go under Detail. Keep to about 400 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1450,7 +1452,7 @@ RULES
 - Keep every number as Draup or the pasted answer gives it.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling or nearest role and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "% of Draup profiles, current"; "women hires, expected"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
@@ -1458,6 +1460,7 @@ STANDARD RULES (leave as is)
 - Gender breakdowns are shares of Draup profiles, not of the estimated talent pool; never mix profile counts with talent size, and never multiply the talent estimate by a gender share.
 - People data is aggregate only: counts and shares. Never output individuals' names, profiles or contact details. Gender is inferred from profiles and has an unknown share; never infer ethnicity, nationality, age or other protected traits.
 - Keep to about 400 words including tables.
+- End with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1520,7 +1523,7 @@ RULES
 - Word this as a sourcing-effort estimate, never a quota or selection rule.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every title and place to Draup's exact name before pulling data and say which was used; never silently drop an item.
 - Put the window and the unit on every number (e.g. "Draup profiles, current, 7+ years"; "% chance"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
@@ -1528,6 +1531,7 @@ STANDARD RULES (leave as is)
 - Gender breakdowns are shares of Draup profiles, not of the estimated talent pool; never mix profile counts with talent size. Experience filters shrink the pool: say which band each row used.
 - People data is aggregate only: counts and shares. Never output individuals' names, profiles or contact details. Gender is inferred from profiles and has an unknown share; never infer ethnicity, nationality, age or other protected traits.
 - Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables under Detail. Keep to about 450 words including tables. Offer to continue.
+- End with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1598,7 +1602,7 @@ RULES
 - Use this to test requirements, never to steer anyone by gender.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every title, skill and place to Draup's exact name before pulling data and say which was used; never silently drop an item.
 - Put the window and the unit on every number (e.g. "Draup profiles, current"; "points vs baseline"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
@@ -1606,6 +1610,7 @@ STANDARD RULES (leave as is)
 - Gender breakdowns are shares of Draup profiles, not of the estimated talent pool; never mix profile counts with talent size. Say which filters each row used.
 - People data is aggregate only: counts by skill and title. Never output individuals' names, profiles or contact details. Gender is inferred from profiles and has an unknown share; never infer ethnicity, nationality, age or other protected traits.
 - Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables under Detail. Keep to about 400 words including tables. Offer to continue.
+- End with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1674,7 +1679,7 @@ RULES
 - Describe programmes, never people: infer nothing about people from programme names, and don't rate programme quality.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling or nearest role and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "mentions in Draup profiles, current holders"; "% of the cleaned school list"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
@@ -1682,6 +1687,7 @@ STANDARD RULES (leave as is)
 - Gender breakdowns are shares of Draup profiles, not of the estimated talent pool; never mix profile counts with talent size.
 - People data is aggregate only: counts by school and certification. Never output individuals' names, profiles or contact details. Gender is inferred from profiles and has an unknown share; never infer ethnicity, nationality, age or other protected traits.
 - Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables under Detail. Keep to about 450 words including tables. Offer to continue.
+- End with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1751,12 +1757,12 @@ RULES
 - If p and the all-experience share differ by 3+ points, say the plan uses p.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role and place to Draup's exact name and say which was used. Check each came back in every answer: a missing row means Draup didn't recognise the name or has no data, not zero; retry once with the closest spelling or nearest role, then write "Not in Draup"; never silently drop an item.
 - Put the window and unit on every number. Never fill gaps from memory or outside sources.
 - Gender figures are inferred shares of Draup profiles (with an unknown share), not of the talent pool. Aggregate counts only, never individuals; never infer ethnicity, age or other protected traits.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 420 words including tables, at most 2 tables up front. Show the top results first, then offer to continue.
+- Keep to about 420 words including tables, at most 2 tables up front. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1822,14 +1828,14 @@ RULES
 - One place per run; first pass 6 roles.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Put the unit on every number (e.g. "% of Draup profiles, current"; "median annual base pay, GBP"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Check that every role and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup"; never silently drop an item.
 - Pay is annual base pay in local currency: show the currency, the USD equivalent using Draup's own exchange rate, the 10th–90th percentile range and Draup's confidence level. Base pay only: not bonus, equity or total compensation.
 - Show the salaries behind each figure; under 30 = indicative only. Low confidence or a 10th equal to the 90th = placeholder: say so, list it last.
 - Gender breakdowns are shares of Draup profiles, not of the estimated talent pool. Gender is inferred from profiles and has an unknown share; never infer ethnicity, nationality, age or other protected traits. Never output individuals' names or profiles.
-- Keep to about 400 words including tables. Show the top results first, then offer to continue.
+- Keep to about 400 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version
@@ -1894,12 +1900,12 @@ RULES
 - If current staff sit 3+ points below the market (editable default), say intake may matter too. With no title, the market row mixes all occupations: rerun with our main graduate title before concluding.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Put the basis and unit on every number (e.g. "% of known gender, Draup profiles, 0–4 years"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Resolve the place and company to Draup's exact names and say which were used. Check both came back in each answer: a missing row means Draup didn't recognise the name or has no data there, not zero; retry once with the closest spelling, then write "Not in Draup"; never silently drop an item.
 - Shares are of Draup profiles, not official headcount or the estimated talent pool. People data is aggregate only. Never output individuals' names, profiles or contact details. Gender is inferred and has an unknown share; never infer ethnicity, nationality, age or other protected traits.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max). Keep to about 400 words including tables. Show the top results first, then offer to continue.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max). Keep to about 400 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 ### Quick version

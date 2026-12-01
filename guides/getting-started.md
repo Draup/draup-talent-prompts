@@ -44,7 +44,7 @@ On GitHub, hover over a prompt box and click the copy icon in its top-right corn
 ## 4. Get better answers
 
 - **Name things precisely.** Draup matches its own names for roles, cities and companies. If a name doesn't match, it quietly drops out of the answer, so the prompts check that everything came back and retry with Draup's spelling.
-- **Use company websites** (`siemens.com`) rather than names, so the right company is found first time.
+- **Use company websites** (`cohoindustrial.com`) rather than names, so the right company is found first time.
 - **Read pay with its confidence.** Pay is annual base pay in local currency; check the salaries behind each figure. Under 30 salaries is indicative only.
 - **Growth is a forecast.** Talent-supply growth is projected (yearly average over the next 3 years), not past growth.
 - **Stay in one chat** for a whole workflow so your assistant reuses what it found.

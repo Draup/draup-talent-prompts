@@ -54,11 +54,11 @@ RULES
 - Use respectful wording ("affected employees").
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, place, industry and company to Draup's exact name and say which was used. A missing row means Draup didn't recognise the name or has no data there, not zero: retry once with the closest spelling or nearest role, else write "Not in Draup"; never silently drop an item.
 - Put the window and unit on every number. No data: write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 500 words; top results first, then offer to continue.
+- Keep to about 500 words; top results first, then end with one line saying exactly what I get if I reply "continue".
 - News: state the window. The company must be the actor; drop duplicates, re-dated stories and mis-tagged items. Job-cut numbers are "as reported"; if sources conflict, say so.
 - Shrinking-company lists have no period or location and favour smaller firms; flag defunct or implausible entries.
 - People data is aggregate only: never output individuals' names, profiles or contact details, and never divide one list's count by another's. Never infer ethnicity, nationality, age or other protected traits.

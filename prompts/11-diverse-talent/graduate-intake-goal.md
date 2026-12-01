@@ -60,13 +60,14 @@ RULES
 - Frame it as a planning range for campus effort, never a quota or selection rule.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, title and city to Draup's exact name and say which was used. A missing row means Draup didn't recognise the name or has no data there, not zero: say which, retry once with the closest spelling or nearest role, else write "Not in Draup"; never silently drop an item.
 - Put the window and unit on every number (e.g. "% of known gender, profiles, 0–2 years"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Gender splits are shares of Draup profiles, not the talent pool; aggregate only, never individuals' names or profiles. Gender is inferred, with an unknown share; never infer ethnicity, nationality, age or other protected traits.
 - University data is graduate completions for the latest year shown, using US field names (non-US mapping can be off).
 - Phone-first: at most 2 tables up front (5 columns, 10 rows). About 500 words including tables. Offer to continue.
+- End with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

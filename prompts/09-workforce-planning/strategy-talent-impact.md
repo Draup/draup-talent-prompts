@@ -14,7 +14,7 @@
 
 | Placeholder | Example |
 |---|---|
-| `[Company website]` | siemens.com |
+| `[Company website]` | cohoindustrial.com |
 | `[Function focus]` | Optional: ER&D |
 | `[Context]` | Optional: we support the industrial software business unit |
 
@@ -26,7 +26,7 @@ Copy it with the button in the box's top-right corner, replace the `[bracketed]`
 Act as my HR business partner for strategy. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Company website: [a talent competitor, a client or your own company, e.g. siemens.com]
+- Company website: [a talent competitor, a client or your own company, e.g. cohoindustrial.com]
 - Function focus (optional): [e.g. ER&D, IT, Human Resources; default: all functions]
 - Context (optional): [e.g. "we support the industrial software business unit"]
 
@@ -51,7 +51,7 @@ RULES
 - If I focus on one function, still list any Human Resources priority, since it shapes how the plan will be delivered.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
 - Put the window and the unit on every number (e.g. "postings, last 12 months"; "median annual base pay, INR"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
@@ -59,7 +59,7 @@ STANDARD RULES (leave as is)
 - Company priority labels follow the company's fiscal calendar; say so when the quarter runs ahead of the calendar year.
 - Company headcount comes in two forms (reported headcount vs people Draup tracks): say which one you show and never compare across them. Company job postings carry no pay.
 - Talent flow counts job moves, not people, over the 12 months ending about 3 months ago: print the window. Show coverage (people Draup tracks at the whole company ÷ reported headcount) and warn if it is under 30%. No percentages on fewer than 30 moves.
-- Keep to about 500 words including tables. Show the top results first, then offer to continue.
+- Keep to about 500 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

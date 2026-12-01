@@ -14,10 +14,11 @@
 
 | Placeholder | Example |
 |---|---|
-| `[Companies]` | fabrikam.com, aptiv.com, borgwarner.com |
+| `[Companies]` | fabrikam.com, litwareindustrial.com, contosomotors.com |
 | `[Growing group]` | software and embedded engineering |
 | `[Legacy group]` | mechanical design, automobile and manufacturing engineering |
 | `[Country]` | Optional: United States of America |
+| `[Context]` | Optional: "our plan moves 15% of engineering to software by 2028" |
 
 ## 2. Copy the detailed prompt
 
@@ -27,7 +28,7 @@ Copy it with the button in the box's top-right corner, replace the `[bracketed]`
 Act as my workforce-strategy analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Companies: [our website first, then up to 2 peers, e.g. fabrikam.com, aptiv.com, borgwarner.com — skip ours if you ran the start-here prompt]
+- Companies: [our website first, then up to 2 peers, e.g. fabrikam.com, litwareindustrial.com, contosomotors.com — skip ours if you ran the start-here prompt]
 - Growing group: [the work you expect to grow, in plain words, e.g. software and embedded engineering]
 - Legacy group: [the work you expect to shrink, e.g. mechanical design, automobile and manufacturing engineering]
 - Country (optional): [e.g. United States of America; default: worldwide]
@@ -60,12 +61,12 @@ RULES
 - Never set a country-filtered count against global headcount.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company, job family and place to Draup's exact name and say which was used. A missing row means an unrecognised name or no data, not zero: say which, retry once, else write "Not in Draup".
 - Put the window and the unit on every number (e.g. "people tracked, Sep 2024 to Aug 2026"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Talent flow counts job moves and tracked profiles, not headcount: print the window. Don't report months after the window end; recent months are still filling in. No percentages on fewer than 30 people.
-- Keep to about 450 words including tables, with at most 2 tables up front. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables, with at most 2 tables up front. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

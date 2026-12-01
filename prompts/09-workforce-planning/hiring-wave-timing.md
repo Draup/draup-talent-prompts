@@ -17,7 +17,7 @@
 | `[Role]` | Embedded Software Engineer |
 | `[Location]` | Pune |
 | `[Planned hires]` | 40 over the next 4 quarters |
-| `[Peers]` | Optional: bosch.com, kpit.com |
+| `[Peers]` | Optional: fabrikammotors.com, cohoservices.com |
 | `[Context]` | Optional: our financial year starts in April; notice periods are 90 days |
 
 ## 2. Copy the detailed prompt
@@ -31,7 +31,7 @@ INPUTS (edit these)
 - Role: [e.g. Embedded Software Engineer]
 - Location: [one city or country, e.g. Pune]
 - Planned hires: [e.g. "40 over the next 4 quarters"]
-- Peers (optional): [up to 3 websites, e.g. bosch.com, kpit.com — skip if you ran the start-here prompt]
+- Peers (optional): [up to 3 websites, e.g. fabrikammotors.com, cohoservices.com — skip if you ran the start-here prompt]
 - Context (optional): [e.g. "our financial year starts in April; notice periods are 90 days"]
 
 STEPS
@@ -57,12 +57,12 @@ RULES
 - If the market is cooling by more than 15% (editable default), say so: lulls may deepen and the plan can lean earlier.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, skill, city and company to Draup's exact name first and say which was used; never silently drop an item. Check that each one came back in every answer: a missing row means an unrecognised name or no data there, never zero. Say which, retry once with Draup's closest spelling or nearest role, else write "Not in Draup".
 - Put the window and the unit on every number (e.g. "postings, last 12 months"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - Job postings are counted by posting month; state the two 12-month windows you compare and call postings demand, not hires. Company postings carry no pay.
-- Keep to about 450 words including tables. Show the top results first, then offer to continue.
+- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

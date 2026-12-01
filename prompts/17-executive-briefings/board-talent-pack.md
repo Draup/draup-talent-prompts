@@ -15,7 +15,7 @@
 | Placeholder | Example |
 |---|---|
 | `[Our company]` | northwindhealth.com |
-| `[Peers]` | cvshealth.com, elevancehealth.com |
+| `[Peers]` | litwarehealth.com, cityhospitalgroup.org |
 | `[Industry]` | Healthcare Insurance |
 | `[Main country]` | United States of America |
 | `[Critical roles]` | Actuarial Analyst, Data Scientist |
@@ -31,7 +31,7 @@ Act as the CHRO's chief of staff assembling the quarterly board talent pack. Use
 
 INPUTS (edit these)
 - Our company: [website, e.g. northwindhealth.com — skip if you ran the start-here prompt]
-- Peers: [2 websites, e.g. cvshealth.com, elevancehealth.com — skip if you saved talent competitors]
+- Peers: [2 websites, e.g. litwarehealth.com, cityhospitalgroup.org — skip if you saved talent competitors]
 - Industry: [e.g. Healthcare Insurance]
 - Main country: [full name, e.g. United States of America]
 - Critical roles: [up to 3, e.g. Actuarial Analyst, Data Scientist]
@@ -70,14 +70,14 @@ RULES
 - HR-system figures (Context) stay out of the tables.
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every role, industry, place and company to Draup's exact name first and say which name was used. A missing row means Draup didn't recognise it or has no data, not zero: retry once with the nearest name or role, else write "Not in Draup".
 - Put the window and unit on every number; no data = "Not in Draup", never memory or outside sources. Empty or odd step: say so, try one fallback.
 - Talent flow counts job moves, not people: print the window. Coverage uses the whole company; under 30%, rates are "directional". No percentages on under 30 moves.
-- Hiring difficulty is Draup's relative 0–10 score (higher = harder): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+.
+- Hiring difficulty is Draup's relative 0–10 score (higher = harder; Draup returns it as 0–1, so multiply by 10 first): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+.
 - Postings: no job boards; merge duplicate names.
 - News: the company must be the actor; drop duplicates and mis-tags; cuts "as reported". Never output individuals' names.
-- Keep to about 650 words including tables. Show the top results first, then offer to continue.
+- Keep to about 650 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>

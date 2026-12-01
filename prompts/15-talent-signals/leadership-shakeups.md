@@ -14,7 +14,7 @@
 
 | Placeholder | Example |
 |---|---|
-| `[Companies]` | tcs.com, infosys.com, wipro.com, cognizant.com, hcltech.com |
+| `[Companies]` | southridgeservices.com, wingtipservices.com, treyservices.com, litwareservices.com, proseware-services.com |
 | `[Window]` | Optional: last 90 days |
 | `[Functions to watch]` | Optional: technology, HR, finance and business-unit heads |
 | `[Context]` | Optional: we compete with these firms for delivery and engineering talent |
@@ -27,7 +27,7 @@ Copy it with the button in the box's top-right corner, replace the `[bracketed]`
 Act as my leadership-intelligence analyst. Use Draup for Talent for every fact.
 
 INPUTS (edit these)
-- Companies: [up to 8 websites, e.g. tcs.com, infosys.com, wipro.com, cognizant.com, hcltech.com — skip if you saved talent competitors with the start-here prompt]
+- Companies: [up to 8 websites, e.g. southridgeservices.com, wingtipservices.com, treyservices.com, litwareservices.com, proseware-services.com — skip if you saved talent competitors with the start-here prompt]
 - Window (optional): [default the last 90 days; up to 365]
 - Functions to watch (optional): [default C-level, technology, HR and talent, finance, sales, and business-unit or country heads]
 - Context (optional): [e.g. "we compete with these firms for delivery and engineering talent"]
@@ -54,14 +54,14 @@ RULES
 - If any search hit the 20-item cap, call that company's counts "at least".
 
 STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first.
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
 - Resolve every company to Draup's exact name and say which was used. A missing row means Draup didn't recognise the name or has no data, not zero: retry once with Draup's closest spelling; if still missing, write "Not in Draup".
 - Put the window and the unit on every number (e.g. "senior changes, 30 Aug–28 Nov 2026"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
 - If a step comes back empty or odd, say so and try one fallback; never return a blank template.
 - A company with no items is listed as "no announced changes found", not dropped.
 - News: state the window (90 days by default, up to 365). The company must be the actor; drop duplicates, re-dated stories and mis-tagged items. If sources conflict, say so.
 - Leadership news is aggregate only: counts by level, function and direction. Never output individuals' names, profiles or contact details; never infer gender, ethnicity, age or other protected traits.
-- Keep to about 400 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then offer to continue.
+- Keep to about 400 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
 ```
 
 <details>
