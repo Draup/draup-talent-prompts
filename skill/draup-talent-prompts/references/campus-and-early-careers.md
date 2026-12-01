@@ -38,7 +38,7 @@ OUTPUT
 - Detail: total graduates, enrolment, gender diversity index (0–10), degrees offered and latest academic year.
 
 RULES
-- Many large public universities have no research index: show "No index" (never zero) and never drop them for it. A row that is one value short has no research index: don't shift its other figures into the wrong column. A university missing from the research-index ranking has none. Keep every figure in its own column; write "Not in Draup" for a missing figure.
+- Many large public universities have no research index: show "No index" (never zero) and never drop them for it. A row can be one value short in two ways: only one number before the metro name means no research index (that number is the gender diversity index); no figure at the end of the row means no STEM graduates. Leave only that cell blank ("No index" or "Not in Draup") and don't shift the other figures. Being outside the top-25 research pull does not mean a university has no index. Keep every figure in its own column; write "Not in Draup" for a missing figure.
 - Field graduates count every degree level, including certificates and associate degrees, so community and career colleges can rank high. Mark a university "certificate-heavy" when it offers no bachelor's degree. Leave out off-field schools (e.g. music academies).
 - Flag universities whose latest academic year is 2+ years older than the newest in the list (editable default), and any outside the place I named.
 - If the place returns no field graduates, retry once at country level and say so.

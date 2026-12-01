@@ -6842,7 +6842,7 @@ STANDARD RULES (leave as is)
 ### Quick version
 
 ```text
-Rank [Candidate cities] for a hub hiring [Roles] (hires per role: [Headcount mix]; weights: [Weights]; if not given, use supply 35, pay 25, difficulty 25, cost of living 15). Look up talent pool and hiring difficulty one city at a time (several cities in one lookup come back added together, or as one city only). Per city and role show the talent pool with its 95% range and projected growth, median annual base pay in local currency and USD with confidence, and hiring difficulty (0–10, higher = harder); per city show cost of living, labelled city or country. Never rank on LOW-confidence pay or pay whose 10th and 90th percentiles are equal. Scores within 0.5 points are a tie. Flag pools under 10 times the hires, show how you scored, and name the city to visit first.
+Rank [Candidate cities] for a hub hiring [Roles] (hires per role: [Headcount mix]; weights: [Weights]; if not given, use supply 35, pay 25, difficulty 25, cost of living 15). Look up talent pool and hiring difficulty one city at a time (several cities in one lookup come back added together, or as one city only). Per city and role show the talent pool with its 95% range and projected growth, median annual base pay in local currency and USD with confidence, and hiring difficulty (0–10, higher = harder); per city show cost of living, labelled city or country. Never rank on LOW-confidence pay or pay whose 10th and 90th percentiles are equal. Scores within 0.5 points are a tie. If a city has no talent pool, pay or difficulty figure for a role, write "Not in Draup", keep that city out of the ranking and say it is a data gap, not a talent shortage. Flag pools under 10 times the hires, show how you scored, and name the city to visit first.
 ```
 
 ### Follow-ups
@@ -22749,7 +22749,7 @@ OUTPUT
 - Detail: total graduates, enrolment, gender diversity index (0–10), degrees offered and latest academic year.
 
 RULES
-- Many large public universities have no research index: show "No index" (never zero) and never drop them for it. A row that is one value short has no research index: don't shift its other figures into the wrong column. A university missing from the research-index ranking has none. Keep every figure in its own column; write "Not in Draup" for a missing figure.
+- Many large public universities have no research index: show "No index" (never zero) and never drop them for it. A row can be one value short in two ways: only one number before the metro name means no research index (that number is the gender diversity index); no figure at the end of the row means no STEM graduates. Leave only that cell blank ("No index" or "Not in Draup") and don't shift the other figures. Being outside the top-25 research pull does not mean a university has no index. Keep every figure in its own column; write "Not in Draup" for a missing figure.
 - Field graduates count every degree level, including certificates and associate degrees, so community and career colleges can rank high. Mark a university "certificate-heavy" when it offers no bachelor's degree. Leave out off-field schools (e.g. music academies).
 - Flag universities whose latest academic year is 2+ years older than the newest in the list (editable default), and any outside the place I named.
 - If the place returns no field graduates, retry once at country level and say so.
