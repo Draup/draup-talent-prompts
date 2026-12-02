@@ -4,7 +4,7 @@
 
 Advise a business unit on workforce moves, attrition risk and role design.
 
-172 prompts, grouped by job.
+175 prompts, grouped by job.
 
 **First:** [connect Draup for Talent](../guides/connect.md), then run [Tell your AI your hiring context](../prompts/00-start-here/about-me.md) once per chat so every answer is tailored to your hiring context.
 
@@ -37,6 +37,7 @@ Advise a business unit on workforce moves, attrition risk and role design.
 | [Junior, mid and senior availability](../prompts/01-talent-supply/seniority-mix.md) | How a role's pool splits into Draup's junior, mid and senior experience bands (people and share in each), plus your own target level, with tenure and a clear call on which level is scarce. | 2–4 min |
 | [Supply risk at our existing sites](../prompts/01-talent-supply/site-risk.md) | A Red/Amber/Green supply-risk read for 3–4 critical roles at each site you already run: pool size, projected yearly growth against the national trend, your headcount's share of each pool, and pools Draup can't size, with the site and role to act on first. | 2–4 min |
 | [Track our critical pools quarter on quarter](../prompts/01-talent-supply/quarterly-tracker.md) | A quarter-on-quarter read of 4–6 critical role and place pools: each pool's movement with a "real change or noise" call against last quarter's 95% range, growth-forecast revisions, Draup's refresh dates, and ready-to-paste lines for next quarter. | 2–4 min |
+| [Talent market report for one role](../prompts/01-talent-supply/talent-market-report.md) | One shareable report on a role in one place: talent pool and projected growth, experience mix, hiring demand and its trend, base pay with range and confidence, hiring difficulty with its drivers, and the top employers hiring. | 4–6 min |
 
 ### Hiring difficulty
 
@@ -113,6 +114,7 @@ Advise a business unit on workforce moves, attrition risk and role design.
 |---|---|---|
 | [Intake meeting brief for a new req](../prompts/07-recruiting-and-sourcing/intake-brief.md) | A one-page intake brief, for you or ready to forward to the hiring manager: what the role is, how big the local pool is (and how much of it fits the experience ask), how hard it is to hire, the pay band against your budget, who you'll compete with, how each of the manager's asks compares with the market, and three trade-offs to agree. | 6–10 min |
 | [Recruit from one target company](../prompts/07-recruiting-and-sourcing/company-deep-dive.md) | A sourcing read on one company: how many people in your role it has in your city, how long they've stayed, where its people leave to, its employer-brand weak spots and any recent cuts, ending in a Go, Maybe or Skip call; or, in profile-only mode, where those people sit, their inferred gender mix and where they came from. | 4–6 min |
+| [Talent at one company in one city](../prompts/07-recruiting-and-sourcing/company-talent-in-city.md) | An aggregate view of one company's people in a role in one place: how many Draup tracks, their experience mix and tenure, hires and exits, and the companies joiners came from and leavers went to. Counts only. | 4–6 min |
 
 ### Skills and job architecture
 
@@ -211,6 +213,7 @@ Advise a business unit on workforce moves, attrition risk and role design.
 | Prompt | What you get | Time |
 |---|---|---|
 | [Track a rival's graduate hiring](../prompts/12-campus-and-early-careers/rival-graduate-hiring.md) | Whether one competitor is hiring more or fewer juniors than a year ago, measured against its overall hiring, plus the entry-level titles, skills and cities behind the change. | 4–6 min |
+| [Universities a company hires from](../prompts/12-campus-and-early-careers/company-university-links.md) | The schools one company's people most often studied at (counts only), its early-career share, and how its school mix compares with the market's schools for the same title and place. | 2–4 min |
 
 ### Company workforce
 

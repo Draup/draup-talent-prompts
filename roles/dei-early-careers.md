@@ -4,7 +4,7 @@
 
 Set realistic slate goals and build campus and early-career pipelines.
 
-56 prompts, grouped by job.
+57 prompts, grouped by job.
 
 **First:** [connect Draup for Talent](../guides/connect.md), then run [Tell your AI your hiring context](../prompts/00-start-here/about-me.md) once per chat so every answer is tailored to your hiring context.
 
@@ -100,6 +100,7 @@ Set realistic slate goals and build campus and early-career pipelines.
 | [Early-careers brief for leadership](../prompts/12-campus-and-early-careers/leadership-brief.md) | A one-page brief for a budget or planning meeting: whether entry-level demand for a role is gaining or losing ground, who competes for juniors, what juniors cost and where the pipeline comes from, with keep, grow or cut options. | 4–6 min |
 | [Graduate job titles by country](../prompts/12-campus-and-early-careers/graduate-titles.md) | The titles early-career people actually hold and the titles entry-level postings use for one graduate role in up to 3 places, merged into a paste-ready title set per place for sourcing, adverts and every gender, school or employer check. | 2–4 min |
 | [Local training pipeline against hiring demand](../prompts/12-campus-and-early-careers/pipeline-vs-demand.md) | For up to 3 roles that need a qualification or licence in one US metro: yearly graduate completions in the matching program against postings and projected pool growth, a Pipeline-short / Tight / Pipeline-rich verdict per role, and the local schools worth partnering with. | 4–6 min |
+| [Universities a company hires from](../prompts/12-campus-and-early-careers/company-university-links.md) | The schools one company's people most often studied at (counts only), its early-career share, and how its school mix compares with the market's schools for the same title and place. | 2–4 min |
 
 ### Executive briefings
 

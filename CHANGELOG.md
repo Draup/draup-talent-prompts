@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.0 (2026-12-02)
+
+- Six prompts added for the research requests customers raise most often: a talent market report for one role, the talent landscape of a city or country, a company's capability centres, pay for a role at named employers, the universities a company hires from, and talent at one company in one city.
+- Interactive library: search sits beside its results and shows only the strongest matches, job filters have a "More" menu, copy buttons enable once the form is filled, and playbook steps keep their place.
+
 ## 1.1.0 (2026-12-01)
 
 - Simpler interactive library: pick a task or search, fill in a short form and copy; your details are saved in your browser and pre-fill every prompt.

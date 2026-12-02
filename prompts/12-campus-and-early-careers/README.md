@@ -4,7 +4,7 @@
 
 Universities, graduate output, entry-level demand and pay, and campus programme plans.
 
-24 prompts. Open one for its detailed prompt, quick version and follow-ups.
+25 prompts. Open one for its detailed prompt, quick version and follow-ups.
 
 | Prompt | What you get | Best for | Time |
 |---|---|---|---|
@@ -32,6 +32,7 @@ Universities, graduate output, entry-level demand and pay, and campus programme 
 | [**Early-careers brief for leadership**](leadership-brief.md) | A one-page brief for a budget or planning meeting: whether entry-level demand for a role is gaining or losing ground, who competes for juniors, what juniors cost and where the pipeline comes from, with keep, grow or cut options. | DEI & Early Careers, Talent Acquisition Leader, CHRO & HR Leadership | 4–6 min |
 | [**Graduate job titles by country**](graduate-titles.md) | The titles early-career people actually hold and the titles entry-level postings use for one graduate role in up to 3 places, merged into a paste-ready title set per place for sourcing, adverts and every gender, school or employer check. | DEI & Early Careers, Talent Acquisition Leader, Recruiter & Sourcer | 2–4 min |
 | [**Local training pipeline against hiring demand**](pipeline-vs-demand.md) | For up to 3 roles that need a qualification or licence in one US metro: yearly graduate completions in the matching program against postings and projected pool growth, a Pipeline-short / Tight / Pipeline-rich verdict per role, and the local schools worth partnering with. | Talent Acquisition Leader, Workforce Planner & People Analytics, DEI & Early Careers | 4–6 min |
+| [**Universities a company hires from**](company-university-links.md) | The schools one company's people most often studied at (counts only), its early-career share, and how its school mix compares with the market's schools for the same title and place. | DEI & Early Careers, Talent Acquisition Leader, Recruiter & Sourcer, HR Business Partner | 2–4 min |
 
 ---
 

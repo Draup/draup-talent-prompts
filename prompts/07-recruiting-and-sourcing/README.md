@@ -4,7 +4,7 @@
 
 Target and feeder companies, schools, search strings, intake briefs and candidate pitch angles.
 
-27 prompts. Open one for its detailed prompt, quick version and follow-ups.
+28 prompts. Open one for its detailed prompt, quick version and follow-ups.
 
 | Prompt | What you get | Best for | Time |
 |---|---|---|---|
@@ -35,6 +35,7 @@ Target and feeder companies, schools, search strings, intake briefs and candidat
 | [**Are we hiring from the right companies?**](hire-source-check.md) | A side-by-side of the companies your last year's hires for one role came from and the companies where that role's talent actually works in your city, showing the big employers you never recruit from, how much you lean on two or three sources, and three companies to add next quarter. | Recruiter & Sourcer, Talent Acquisition Leader | 2–4 min |
 | [**How a target company levels a role**](target-levels.md) | A level map for up to two target companies in your city: which titles they use for the work, how many years of experience sit behind each title against the market, and which titles to search for the level you are hiring. | Recruiter & Sourcer, Talent Acquisition Leader | 4–6 min |
 | [**Find talent with military experience**](military-talent.md) | Where people in a role whose work history includes military service live, the metros where they are concentrated against the overall pool, which employers they work for now, and three outreach angles for a military or veteran hiring programme. | Talent Acquisition Leader, Recruiter & Sourcer, DEI & Early Careers | 2–4 min |
+| [**Talent at one company in one city**](company-talent-in-city.md) | An aggregate view of one company's people in a role in one place: how many Draup tracks, their experience mix and tenure, hires and exits, and the companies joiners came from and leavers went to. Counts only. | Recruiter & Sourcer, Talent Acquisition Leader, HR Business Partner, Staffing & RPO Firms | 4–6 min |
 
 ---
 

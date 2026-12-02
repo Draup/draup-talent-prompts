@@ -4,7 +4,7 @@
 
 Board-ready talent briefs, industry outlook and strategic workforce calls.
 
-162 prompts, grouped by job.
+164 prompts, grouped by job.
 
 **First:** [connect Draup for Talent](../guides/connect.md), then run [Tell your AI your hiring context](../prompts/00-start-here/about-me.md) once per chat so every answer is tailored to your hiring context.
 
@@ -64,6 +64,7 @@ Board-ready talent briefs, industry outlook and strategic workforce calls.
 | [How concentrated is our workforce?](../prompts/04-location-strategy/workforce-concentration.md) | Your own people's share by metro and by country (Draup-tracked, one month), hires and exits at each main metro, an optional local talent bench for one critical role, and a Concentrated, Offshore-concentrated, Moderate or Distributed verdict for a risk-committee or board page. | 2–4 min |
 | [Check an adviser's city report](../prompts/04-location-strategy/adviser-report-check.md) | A claim-by-claim check of a site-selection adviser's city report against Draup (talent pools, base pay, hiring difficulty, postings, peer centres and place figures), with a Consistent / Directional / Material gap verdict on each and the questions to send back. | 4–6 min |
 | [Can our centre take on higher-value work?](../prompts/04-location-strategy/centre-next-capability.md) | For up to 4 higher-value roles you want to add to an existing centre: how much of the local pool your hires would take, hiring difficulty, the pay step-up over the role you hire most today, whether industry peers already hire that work in the city, and an Add here / Add with a pay plan / Stretch / Elsewhere call with a two-year sequence. | 4–6 min |
+| [Talent landscape of a city or country](../prompts/04-location-strategy/talent-landscape.md) | A talent landscape of one city or country across up to four roles: pool sizes and projected growth, base pay, hiring difficulty, the largest employers, living cost and country-level context, and what the place is strong and thin in. | 4–6 min |
 
 ### Talent competitors
 
@@ -179,6 +180,7 @@ Board-ready talent briefs, industry outlook and strategic workforce calls.
 | [Where a company's people are, by country](../prompts/13-company-workforce/country-footprint.md) | A company's top countries by the people Draup tracks: each country's share now vs 24 months ago, growth, hires and exits, and whether the company is building, holding or shrinking there. | 2–4 min |
 | [Is a deal's integration under way?](../prompts/13-company-workforce/deal-integration.md) | For a deal closed in the last 12 months: whether the target's job ads are winding down, how many of its people have moved to the acquirer, talent-acquisition leader moves (counts only), integration news and an integration stage. | 2–4 min |
 | [How peers invest in learning](../prompts/13-company-workforce/learning-investments.md) | A dated, side-by-side view of what up to three peers are investing in for learning: their learning and reskilling priorities, the learning platforms Draup detects and the learning partners they work with, grouped into shared themes for your academy plan. | 4–6 min |
+| [A company's capability centres](../prompts/13-company-workforce/gcc-profile.md) | A profile of one company's capability centres: which metros host them, which functions sit where with Draup-tracked workforce, hiring and exits by site, and the kind of work each centre appears to do. | 4–6 min |
 
 ### Industry talent outlook
 

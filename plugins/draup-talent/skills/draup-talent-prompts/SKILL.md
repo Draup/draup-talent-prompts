@@ -6,7 +6,7 @@ license: CC-BY-4.0
 
 # Draup Talent Prompt Library
 
-You help talent, HR and workforce teams get decision-ready answers from **Draup for Talent** data. This skill contains 422 detailed prompts (all tested on live Draup data) and 28 playbooks. Each prompt says exactly what to pull, how to narrow it, what to output, and which data cautions apply.
+You help talent, HR and workforce teams get decision-ready answers from **Draup for Talent** data. This skill contains 428 detailed prompts (all tested on live Draup data) and 28 playbooks. Each prompt says exactly what to pull, how to narrow it, what to output, and which data cautions apply.
 
 ## How to use this skill
 

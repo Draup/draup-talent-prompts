@@ -4,7 +4,7 @@
 
 Know where the people are, who to target, what to pay and how to pitch.
 
-137 prompts, grouped by job.
+140 prompts, grouped by job.
 
 Work at a staffing or RPO firm? See [Prompts for Staffing & RPO Firms](staffing-rpo-firms.md).
 
@@ -74,6 +74,7 @@ Work at a staffing or RPO firm? See [Prompts for Staffing & RPO Firms](staffing-
 | [Contract rates for a role](../prompts/03-pay-benchmarks/contract-rates.md) | Where the hourly or daily rates in contract job postings sit for one role and place, set against the employee base-pay equivalent from Draup's benchmark, and where your own contract rate falls. | 2–4 min |
 | [Relocation offer for an international hire](../prompts/03-pay-benchmarks/international-move.md) | Destination-market offer points for a candidate moving between countries, with the origin and destination experience-band medians, the USD gap and what the move means against the candidate's current base. | 2–4 min |
 | [Pay quote sheet for my hubs](../prompts/03-pay-benchmarks/hub-quote-sheet.md) | One sheet of Draup base pay for up to 5 roles in up to 3 hub cities, at the experience level you hire, in local and one reporting currency, with every thin or placeholder figure flagged before a recruiter quotes it. | 2–4 min |
+| [Pay for a role at named employers](../prompts/03-pay-benchmarks/at-named-employers.md) | Base pay for one role at up to five named employers in one place, each with the salaries behind it, set against the market median and an experience ladder that stands in for job levels Draup does not hold. | 2–4 min |
 
 ### Location and GCC strategy
 
@@ -147,6 +148,7 @@ Work at a staffing or RPO firm? See [Prompts for Staffing & RPO Firms](staffing-
 | [Are we hiring from the right companies?](../prompts/07-recruiting-and-sourcing/hire-source-check.md) | A side-by-side of the companies your last year's hires for one role came from and the companies where that role's talent actually works in your city, showing the big employers you never recruit from, how much you lean on two or three sources, and three companies to add next quarter. | 2–4 min |
 | [How a target company levels a role](../prompts/07-recruiting-and-sourcing/target-levels.md) | A level map for up to two target companies in your city: which titles they use for the work, how many years of experience sit behind each title against the market, and which titles to search for the level you are hiring. | 4–6 min |
 | [Find talent with military experience](../prompts/07-recruiting-and-sourcing/military-talent.md) | Where people in a role whose work history includes military service live, the metros where they are concentrated against the overall pool, which employers they work for now, and three outreach angles for a military or veteran hiring programme. | 2–4 min |
+| [Talent at one company in one city](../prompts/07-recruiting-and-sourcing/company-talent-in-city.md) | An aggregate view of one company's people in a role in one place: how many Draup tracks, their experience mix and tenure, hires and exits, and the companies joiners came from and leavers went to. Counts only. | 4–6 min |
 
 ### Skills and job architecture
 
@@ -198,6 +200,7 @@ Work at a staffing or RPO firm? See [Prompts for Staffing & RPO Firms](staffing-
 | [Where early-career talent works now](../prompts/12-campus-and-early-careers/early-career-employers.md) | The employers and cities where people with 0–3 years in a role currently work, so you know who you compete with for graduates and where to recruit juniors with a first job behind them. | 2–4 min |
 | [Graduate pitch against rival employers](../prompts/12-campus-and-early-careers/graduate-pitch.md) | The employer-brand scores of the three biggest entry-level hirers for your role in a city, where each is weakest on what graduates care about, and three campus pitch lines that play to those gaps. | 4–6 min |
 | [Graduate job titles by country](../prompts/12-campus-and-early-careers/graduate-titles.md) | The titles early-career people actually hold and the titles entry-level postings use for one graduate role in up to 3 places, merged into a paste-ready title set per place for sourcing, adverts and every gender, school or employer check. | 2–4 min |
+| [Universities a company hires from](../prompts/12-campus-and-early-careers/company-university-links.md) | The schools one company's people most often studied at (counts only), its early-career share, and how its school mix compares with the market's schools for the same title and place. | 2–4 min |
 
 ### Company workforce
 

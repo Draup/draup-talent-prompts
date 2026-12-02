@@ -4,7 +4,7 @@
 
 Pick and justify cities and centres, and track competitors' footprints.
 
-92 prompts, grouped by job.
+95 prompts, grouped by job.
 
 **First:** [connect Draup for Talent](../guides/connect.md), then run [Tell your AI your hiring context](../prompts/00-start-here/about-me.md) once per chat so every answer is tailored to your hiring context.
 
@@ -43,6 +43,7 @@ Pick and justify cities and centres, and track competitors' footprints.
 | [Track our critical pools quarter on quarter](../prompts/01-talent-supply/quarterly-tracker.md) | A quarter-on-quarter read of 4–6 critical role and place pools: each pool's movement with a "real change or noise" call against last quarter's 95% range, growth-forecast revisions, Draup's refresh dates, and ready-to-paste lines for next quarter. | 2–4 min |
 | [Where a skill clusters in a country](../prompts/01-talent-supply/skill-hotspots.md) | For one role and one scarce skill, the metros in a country where people in that role most often list the skill: the skill-filtered pool with its range, its share of each metro's role pool against the national share, and median base pay, so you find skill clusters rather than just big cities. | 4–6 min |
 | [Compare a scarce skill across countries](../prompts/01-talent-supply/skill-countries.md) | For one role and one skill across 3–5 countries, how many people list the skill, its share of each country's role pool, the role's national base pay in USD, and which country is deepest and which is best value. | 4–6 min |
+| [Talent market report for one role](../prompts/01-talent-supply/talent-market-report.md) | One shareable report on a role in one place: talent pool and projected growth, experience mix, hiring demand and its trend, base pay with range and confidence, hiring difficulty with its drivers, and the top employers hiring. | 4–6 min |
 
 ### Hiring difficulty
 
@@ -94,6 +95,7 @@ Pick and justify cities and centres, and track competitors' footprints.
 | [How concentrated is our workforce?](../prompts/04-location-strategy/workforce-concentration.md) | Your own people's share by metro and by country (Draup-tracked, one month), hires and exits at each main metro, an optional local talent bench for one critical role, and a Concentrated, Offshore-concentrated, Moderate or Distributed verdict for a risk-committee or board page. | 2–4 min |
 | [Check an adviser's city report](../prompts/04-location-strategy/adviser-report-check.md) | A claim-by-claim check of a site-selection adviser's city report against Draup (talent pools, base pay, hiring difficulty, postings, peer centres and place figures), with a Consistent / Directional / Material gap verdict on each and the questions to send back. | 4–6 min |
 | [Can our centre take on higher-value work?](../prompts/04-location-strategy/centre-next-capability.md) | For up to 4 higher-value roles you want to add to an existing centre: how much of the local pool your hires would take, hiring difficulty, the pay step-up over the role you hire most today, whether industry peers already hire that work in the city, and an Add here / Add with a pay plan / Stretch / Elsewhere call with a two-year sequence. | 4–6 min |
+| [Talent landscape of a city or country](../prompts/04-location-strategy/talent-landscape.md) | A talent landscape of one city or country across up to four roles: pool sizes and projected growth, base pay, hiring difficulty, the largest employers, living cost and country-level context, and what the place is strong and thin in. | 4–6 min |
 
 ### Talent competitors
 
@@ -157,6 +159,7 @@ Pick and justify cities and centres, and track competitors' footprints.
 | [Map a company's sites and new locations](../prompts/13-company-workforce/site-map.md) | The site footprint of one to three companies, inferred from people's moves, postings, site tags and news: each metro rated core hub, growing, new or emerging, shrinking or stable, the openings and expansions announced in the last 12 months, and an optional overlap with your own cities. | 4–6 min |
 | [Is a company moving work offshore?](../prompts/13-company-workforce/offshore-shift.md) | Whether a company's hiring is shifting from its home country to offshore countries: each country's share of hires and postings across two windows, changes in people tracked, dated centre-opening and job-cut news, and a verdict with what it means for you. | 4–6 min |
 | [Where a company's people are, by country](../prompts/13-company-workforce/country-footprint.md) | A company's top countries by the people Draup tracks: each country's share now vs 24 months ago, growth, hires and exits, and whether the company is building, holding or shrinking there. | 2–4 min |
+| [A company's capability centres](../prompts/13-company-workforce/gcc-profile.md) | A profile of one company's capability centres: which metros host them, which functions sit where with Draup-tracked workforce, hiring and exits by site, and the kind of work each centre appears to do. | 4–6 min |
 
 ### Industry talent outlook
 

@@ -2,7 +2,7 @@
 
 
 
-422 prompts and 28 playbooks for Claude, ChatGPT or any AI assistant connected to Draup for Talent. Source: https://github.com/Draup/draup-talent-prompts · Licence: CC BY 4.0, credit "Draup Talent Prompt Library by Draup, Inc."
+428 prompts and 28 playbooks for Claude, ChatGPT or any AI assistant connected to Draup for Talent. Source: https://github.com/Draup/draup-talent-prompts · Licence: CC BY 4.0, credit "Draup Talent Prompt Library by Draup, Inc."
 
 
 
@@ -91,6 +91,7 @@ For anything else, search the Prompt index by the job the user wants done.
 | `supply-quarterly-tracker` | Track our critical pools quarter on quarter | Every quarter, for the handful of pools your plans depend on, or before a quarterly business or site review. Use "Supply risk at our existing sites" for a one-off Red/Amber/Green risk read with your headcount, "Size several roles across several places" for a first sizing with no history, and "Quarterly representation snapshot for key roles" for the gender view. | Talent supply |
 | `supply-skill-hotspots` | Where a skill clusters in a country | A skill, not the title, defines the hire (e.g. AUTOSAR for embedded engineers, a specific control platform for controls engineers) and you need to know which cities to source from or site in. Use "Where the talent sits in a country" for the role without a skill filter, and "Size a niche skill combination" to test several must-have skills in one place. | Talent supply |
 | `supply-skill-countries` | Compare a scarce skill across countries | A skill, not the title, decides the hire and the country is still open, for example a lakehouse team or a cloud-security platform team. Use "Where a skill clusters in a country" for metros inside one country, "Size a niche skill combination" for several must-have skills in one place, and "Source countries for international recruitment" when people will relocate to you. | Talent supply |
+| `supply-talent-market-report` | Talent market report for one role | A leader, client or hiring manager asks for "supply, demand and median base pay" for a role and you want one document rather than three answers. Use "How big is the talent pool?" when you only need supply, "Hiring demand snapshot for one role" for demand alone, "Pay range for one role and city" for a pay benchmark to file, and "Supply against hiring demand" to compare the balance across several places. | Talent supply |
 | `difficulty-compare-places` | Compare hiring difficulty across cities | You're deciding where to open requisitions or add headcount for one role and already have a short list of places. Use "Difficulty heatmap: roles by places" when several roles are involved, and "Find easier cities for a hard role" when you don't have a city list yet. | Hiring difficulty |
 | `difficulty-heatmap` | Difficulty heatmap: roles by places | Planning a multi-site hiring plan or a new centre where several roles must be staffed. Use "Compare hiring difficulty across cities" for one role with pay and pool detail, "Rank open roles by hiring difficulty" for many roles in one site, and "Hardest roles across a company's sites" when the roles should come from one company's own postings. | Hiring difficulty |
 | `difficulty-easier-places` | Find easier cities for a hard role | A role is hard in your current city and you're open to remote hiring, a second site or relocation, but don't yet have a city list. Use "Compare hiring difficulty across cities" when you already know the places, and "Easier roles to hire instead" to keep the city and change the role. Use "Cheaper second-tier cities in a country" when cost, not difficulty, drives the move, and "Which cities can absorb our hiring?" when hiring volume does. | Hiring difficulty |
@@ -144,6 +145,7 @@ For anything else, search the Prompt index by the job the user wants done.
 | `pay-rate-increase-case` | Build the case for higher rates | Before a client or managed service provider (MSP) rate renewal, or when a client asks you to freeze or cut rates. Use "Contract rates for a role" for a one-off quote with no history, "Contract rates across several cities" to compare markets, and "Contract rate card for a bid" to price many roles at once. | Pay benchmarks |
 | `pay-market-data-file` | Build our annual market data file | At the start of the annual range cycle, when you need Draup's figures in one consistent format for your range workbook, or to save this year's cut so next year's comparison is like for like. Use "Audit our pay ranges against market" to test existing ranges, "Check Draup against our salary survey" to compare with a survey, and "Country pay index for a global structure" for country multipliers. | Pay benchmarks |
 | `pay-manager-range-brief` | Explain new pay ranges to managers | After ranges are approved and before managers talk to their teams, so they can explain the changes consistently. Use "Pay brief for the remuneration committee" for the committee version, "Audit our pay ranges against market" to decide the ranges in the first place, and "Retention brief for a team's manager" when one team is under attrition pressure. | Pay benchmarks |
+| `pay-at-named-employers` | Pay for a role at named employers | A candidate, hiring manager or client quotes what specific employers pay, often "at L5" or "at senior level", and you need what Draup can and cannot say about each one. Use "Who pays most for this role" for the market-wide ranking of employers, "Counter a competing offer" when one candidate holds a named offer, "Pay by years of experience" for the full experience ladder, and "Turn our job levels into experience bands" to map your own levels to years. | Pay benchmarks |
 | `location-hub-shortlist` | Shortlist cities for a new hub | You're choosing where to put a new team or hub and have 3–4 candidate cities (more on request). Use "Two cities head to head" once you're down to two finalists, "Which cities can absorb our hiring?" or "Cheaper second-tier cities in a country" when you don't have a candidate list yet, and "Can this city staff our new centre?" once a city is picked. | Location and GCC strategy |
 | `location-city-profile` | One-page city talent profile | Someone asks "what do we know about this city?" before a visit, board discussion or site decision. Use "Site-visit briefing for one city" when you're about to visit and want questions to ask, "Shortlist cities for a new hub" to rank several cities, and "Country risk screen" when the question is about the country rather than a city. | Location and GCC strategy |
 | `location-site-visit` | Site-visit briefing for one city | A few weeks before visiting a shortlisted city. Use "One-page city talent profile" for a desk profile without a visit agenda, "Who I'd compete with in a city" for the full competitor read, and "Industry peers with centres in a city" to list peers that already run a centre there. | Location and GCC strategy |
@@ -173,6 +175,7 @@ For anything else, search the Prompt index by the job the user wants done.
 | `location-workforce-concentration` | How concentrated is our workforce? | A risk committee, regulator or board asks how exposed the workforce is to one site, storm zone or offshore country, or before adding more roles to an existing hub. Use "Where a company's people are, by country" for any company's country footprint, "Supply risk at our existing sites" to rate the talent market around each site, and "Grow or shrink each of our sites" for a Grow, Hold or Reshape call per site. | Location and GCC strategy |
 | `location-adviser-report-check` | Check an adviser's city report | A consultant, real-estate adviser or the city's investment agency has handed you a city report and you must vouch for its numbers before a board or steering committee. Use "Check Draup against our salary survey" when the outside source is a pay survey covering many roles, and "One-page city talent profile" when you want Draup's own view of the city without an outside report. | Location and GCC strategy |
 | `location-centre-next-capability` | Can our centre take on higher-value work? | A centre that runs operations, testing or support is asked to take on analytics, AI, cyber or actuarial work and you need to know whether the city can supply it. Use "Can this city staff our new centre?" for a new centre's full role mix and ramp, "Is our current site getting harder?" to check the site's health for the roles it already hires, and "What peers run from their centres" to see the full scope of named peers. | Location and GCC strategy |
+| `location-talent-landscape` | Talent landscape of a city or country | Someone asks "what is the talent landscape in this place?" before a site review, a client pitch or a first look at a new market, and you need several roles in one view. Use "One-page city talent profile" when the place matters more than the roles, "Shortlist cities for a new hub" to choose between places, and "Talent market report for one role" to go deep on a single role. | Location and GCC strategy |
 | `rivals-lose-to-hire-from` | Who we lose to and hire from | For a quarterly retention review, or before an attrition conversation with a business leader. Use "Build our talent-competitor list" instead when you want a tiered watch-list to reuse in other prompts, "Head-to-head with one rival" when one company already worries you, "Talent flow for one function" to compare one function's rates with the whole company, "Which career stage we lose to rivals" to see whether you lose juniors or senior people to them, and "Is it rivals or the whole market?" for an industry-level verdict. | Talent competitors |
 | `rivals-rates-vs-rivals` | Hiring and attrition rates vs rivals | Before a board slide or business review on attrition, or when a leader asks whether your attrition is high for your industry. Use "Is a rival growing or shrinking?" for one rival's month-by-month story, "Which rivals are growing in our city" for one location, "Quarterly talent report on rivals" for a recurring quarter-close one-pager, and "Board workforce scorecard against peers" for a fixed board layout. | Talent competitors |
 | `rivals-workforce-trend` | Is a rival growing or shrinking? | You hear a rival is cutting or on a hiring spree and want to see it in the numbers. Use "Which cities a rival is growing in" for the split by metro, and "Hiring and attrition rates vs rivals" to compare several companies on one line. | Talent competitors |
@@ -251,6 +254,7 @@ For anything else, search the Prompt index by the job the user wants done.
 | `sourcing-hire-source-check` | Are we hiring from the right companies? | At a quarterly sourcing review, or when a role keeps filling from the same few companies. Use "Target companies to source from" for the pool view on its own, "Feeder companies behind a role" for the companies that train the talent and then lose it, and "Check our exit data against Draup" for the same check on leavers. | Recruiting and sourcing |
 | `sourcing-target-levels` | How a target company levels a role | A hiring manager wants "a Senior from company X", you are unsure whether a rival's Lead equals your Staff, or a target shows few people under your role's usual title. Use "Recruit from one target company" instead for a Go, Maybe or Skip call on working a company, and "Turn our job levels into experience bands" to set your own ladder against the market first. | Recruiting and sourcing |
 | `sourcing-military-talent` | Find talent with military experience | You run or are launching a military and veteran hiring programme, a transition fellowship or a targeted campaign for technician, IT security, facilities or logistics roles. Use "Where credential holders work and live" when the target is a certification rather than a service background, and "Target companies to source from" for the employers to recruit from with no military angle. | Recruiting and sourcing |
+| `sourcing-company-talent-in-city` | Talent at one company in one city | You need to understand a named team before sourcing from it, competing with it or benchmarking against it: how large, how senior, how settled, and who it trades people with. Use "Recruit from one target company" when you also want a go or no-go verdict with pitch hooks, "Who we lose to and hire from" for the company-wide picture, and "Profile the talent pool" for everyone in the role across employers. | Recruiting and sourcing |
 | `skills-role-profile` | Define a role from market data | You are creating or refreshing a role in your job architecture, briefing a hiring manager, or checking what a title really means in a new market. Use "Draft a job description from postings" when you need a ready-to-edit job ad, "Rising and fading skills for a role" when the question is how the skill mix is changing, and "Same role, two markets" to compare two countries. | Skills and job architecture |
 | `skills-two-markets` | Same role, two markets | You are writing one global job description or competency profile with local variants, moving work between countries, or opening a second hub. Use "Compare our role with rivals' postings" to compare against named companies, "Draft a job description from postings" to write one market's ad, and "Two cities head to head" to compare whole cities for a site decision. | Skills and job architecture |
 | `skills-rising-fading` | Rising and fading skills for a role | You are refreshing a learning curriculum, a skills framework or an interview scorecard and need evidence of what is changing. Use "Define a role from market data" for a one-off snapshot of the role, "Learning priorities for a job family" to plan across several roles, and "AI skills in non-tech job postings" when the question is about AI across many functions. | Skills and job architecture |
@@ -381,6 +385,7 @@ For anything else, search the Prompt index by the job the user wants done.
 | `campus-leadership-brief` | Early-careers brief for leadership | You must defend, grow or cut a graduate programme in front of leadership and need one page, not an analysis. Use "Who is hiring entry-level talent" instead for the full demand analysis behind it, and "Board brief on a talent market" for a market brief that is not about early careers. | Campus and early careers |
 | `campus-graduate-titles` | Graduate job titles by country | Before you run campus, diversity or sourcing prompts for graduates in several countries, or when a gender or school figure looks off because juniors are titled differently there (associate, trainee, graduate, level-coded). Use "Job titles employers use for a role" (Hiring demand) instead for posting titles at every level, and "Find Draup's role for our job title" to map one internal title to a Draup role. | Campus and early careers |
 | `campus-pipeline-vs-demand` | Local training pipeline against hiring demand | Deciding where to fund school partnerships, clinical or apprenticeship placements, residency places or grow-your-own programmes, or when leaders ask why a licensed role never fills locally. Use "Technician pipeline from colleges and polytechnics" for technician roles with junior pay and rival hirers, "Top universities for a field" for a degree-level school ranking without the demand comparison, and "Hire junior and train, or experienced?" once you know the pipeline is short. | Campus and early careers |
+| `campus-company-university-links` | Universities a company hires from | You want to see a talent competitor's campus relationships, or your own as Draup sees them, before setting target schools or a campus budget. Use "Schools early-career hires come from" for the market-wide view of juniors in a title, "Schools that produce this talent" for all experience levels across employers, "Track a rival's graduate hiring" for its entry-level postings, and "Top universities for a field" for graduate volumes. | Campus and early careers |
 | `company-talent-profile` | One-page company talent profile | Before a business review, a client meeting or a talent-competitor discussion, when you need the whole picture of one employer in two minutes. Use "What a company is hiring for now" when you only need its open roles, "Who we lose to and hire from" for talent-flow detail, and "Workforce moves at two peer companies" to set two employers side by side. | Company workforce |
 | `company-peer-moves` | Workforce moves at two peer companies | A leader asks what two peers are doing with their workforces, before a people-strategy review or a briefing on a sector's moves. Use "One-page company talent profile" for one company in more depth, "Quarterly talent report on rivals" for a recurring quarter-close report that includes moves between each rival and you, and "Hiring and attrition rates vs rivals" for a rates-only benchmark. | Company workforce |
 | `company-hiring-now` | What a company is hiring for now | A company's job ads are suddenly everywhere, before targeting its people, or to understand a client's or rival's open roles. Use "Spot a hiring freeze or spike" to judge whether its hiring is speeding up or stopping, and "Decode a company's job ads" to read the ads for one role in depth. | Company workforce |
@@ -406,6 +411,7 @@ For anything else, search the Prompt index by the job the user wants done.
 | `company-deal-integration` | Is a deal's integration under way? | A peer or client closed an acquisition in the last year and you want to know whether the target's hiring and people are being folded into the acquirer, before targeting its people or pitching integration support. Use "People due diligence for a deal" before the deal closes, "Talent risk after a rival's acquisition" 6-24 months on for a full leaver analysis, and "A company's acquisitions and talent impact" to screen all of an acquirer's deals. | Company workforce |
 | `company-client-book-health` | Which of my clients are slowing? | Monthly or before a revenue forecast, renewal round or account-planning day, across the clients you already recruit for. Use "Is a client bringing recruiting in-house?" to dig into one At-risk account, "Grow an existing client account" for the top Growing one, and "Hiring pace alerts for my watch-list" for all-function hiring at rivals or prospects. | Company workforce |
 | `company-learning-investments` | How peers invest in learning | At the annual academy or L&D strategy refresh, before choosing a learning platform or delivery partner, or when leadership asks what peers are doing on reskilling. Use "What's on a company's HR agenda" for one company's full HR priorities, "A company's HR tech stack" for every HR system at one company, and "How our people rate learning vs peers" for employees' view of learning. | Company workforce |
+| `company-gcc-profile` | A company's capability centres | You are benchmarking a peer's global capability centres, briefing a client on a rival's offshore footprint, or checking who you would compete with before opening your own centre. Use "Where a company's function team sits" for one function in depth, "Map a company's sites and new locations" for all sites and announced openings across up to three companies, "What peers run from their centres" to compare several peers, and "Is a company moving work offshore?" for the shift over time. | Company workforce |
 | `industry-snapshot` | Industry talent snapshot | Starting an industry-level conversation with leadership, entering a new industry, or refreshing your view of a sector you hire from. Use "Compare two industries for talent" when you are choosing between two sectors, "Fastest-growing companies in an industry" to go deep on the growers, "Compare an industry in two countries" for one industry side by side in two countries, and "Industry talent outlook for the board" when the answer goes into a board pack. | Industry talent outlook |
 | `industry-league-table` | Which industries are hiring more | Annual planning, choosing which sectors to recruit from or build desks for (agencies), or showing leadership whether a slowdown is your industry or the whole market. Use "Which industries hire for a skill" when you start from one skill or role, "Industry talent snapshot" for a deep look at one industry, and "Industry hiring month by month" when you need one industry's monthly slope. | Industry talent outlook |
 | `industry-growers` | Fastest-growing companies in an industry | You want to know which companies will compete hardest for your people next year, or (agencies) which growing companies to approach. Use "Shrinking companies in an industry, and why" for the opposite list, and "Startups competing for talent in a city" for young companies in one place. | Industry talent outlook |
@@ -2692,6 +2698,83 @@ Compare [Role] who list [Skill] across [Countries]: people listing the skill wit
 - If the skill is common for the role, the decision usually comes down to pool size and pay; skill share adds little.
 - Base pay gaps between countries are only part of cost; employer charges and benefits can narrow them a lot.
 - Decide up front whether related products or editions count as the skill; it can change the ranking.
+
+## Talent market report for one role
+
+- **id:** `supply-talent-market-report`
+- **What you get:** One shareable report on a role in one place: talent pool and projected growth, experience mix, hiring demand and its trend, base pay with range and confidence, hiring difficulty with its drivers, and the top employers hiring.
+- **Use it when:** A leader, client or hiring manager asks for "supply, demand and median base pay" for a role and you want one document rather than three answers. Use "How big is the talent pool?" when you only need supply, "Hiring demand snapshot for one role" for demand alone, "Pay range for one role and city" for a pay benchmark to file, and "Supply against hiring demand" to compare the balance across several places.
+- **Best for:** Talent Acquisition Leader, Workforce Planner & People Analytics, HR Business Partner, Location Strategy & GCC, Staffing & RPO Firms
+- **Time:** 4–6 min
+- **Inputs:** Role (e.g. Data Engineer); Place (e.g. Toronto); Context (optional) (e.g. for our VP Engineering; we plan 25 hires here next year)
+
+### Detailed prompt
+
+```text
+Act as my talent-market analyst. Use Draup for Talent for every fact.
+
+INPUTS (edit these)
+- Role: [job title, e.g. Data Engineer]
+- Place: [one city, metro area or country, e.g. Toronto]
+- Context (optional): [reader and purpose, e.g. "for our VP Engineering; we plan 25 hires here next year"]
+
+STEPS (about 9 lookups)
+1. Resolve Role and Place to Draup's exact names. If my title is not a Draup role, show the 2–3 closest and use the best match.
+2. Supply: the talent pool for Role in Place: estimate, 95% range, projected supply growth, precision and refresh month. If Place is a city, pull its country in a separate lookup and work out the city's share of the national pool.
+3. Experience mix: % of Draup profiles (not of the pool) by years of experience, grouped 0–2, 3–5, 6–10, 11–15 and 16+, with median experience and median tenure.
+4. Pay, one lookup: Role's base pay in Place and in its country: median, 10th and 90th percentiles, confidence, salaries behind it and exchange rate.
+5. Hiring difficulty for Role in Place: score, band and driver scores.
+6. Demand: monthly job postings for Role in Place over the last 24 months, put in date order. Demand = the latest 12 months; trend = that total ÷ the 12 months before − 1: Rising above +10%, Falling below −10%, otherwise Flat (editable defaults).
+7. Who is hiring: the 15 employers with the most postings for Role in Place, last 12 months. Leave out job boards, merge duplicate names, tag each as hiring for itself, IT services or staffing.
+
+OUTPUT (a report I can forward; keep these headings)
+- Bottom line: 2 sentences: how deep, how contested and how costly this market is.
+- Recommended next step: who does what, by when, and the number behind it.
+- Executive summary: 4 bullets (supply, demand, pay, difficulty), each with its number.
+- "Market at a glance" table: Measure | Value | Unit, window or basis. Rows: talent pool (95% range); growth/yr (projected); share of national pool; postings, latest 12 months; demand trend; median base pay (local and USD); 10th–90th percentile; confidence and salaries; city vs national pay; hiring difficulty (band).
+- "Who is hiring" table: Employer | Postings (12 months) | Type. Top 8.
+- Experience and difficulty: one line each: the five bands with median experience and tenure; the top 2 difficulty drivers in plain words.
+- Gaps: no time-to-fill, offer or pay-history data; growth is a forecast; postings are not hires; check your own applicant and offer data.
+- Detail: monthly postings, driver scores, employers set aside.
+
+RULES
+- Pool range more than 25% either side of the estimate (editable default) = "low precision": lead with the range.
+- Staffing and IT-services firms above half of the top 8: say demand is partly indirect.
+- Latest month under half the monthly average: incomplete; leave it out of the trend.
+- No city-level pay or difficulty: use the country's, labelled "country"; never blend the two.
+
+STANDARD RULES (leave as is)
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
+- Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
+- Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
+- If a step comes back empty or odd, say so and try one fallback; never return a blank template.
+- Check that every role and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
+- Talent size is Draup's modelled estimate: show the 95% range and projected supply growth (yearly average over the next 3 years).
+- Pay is annual base pay in local currency: show the currency, the USD equivalent using Draup's own exchange rate, the 10th–90th percentile range and Draup's confidence level. Base pay only: not bonus, equity or total compensation.
+- Show the salaries behind each figure where Draup gives them; under 30 = indicative only, never the basis for advice. Low confidence, a 10th equal to the 90th, or one median repeated across places = placeholder: say so, list it last, never rank on it.
+- Hiring difficulty is Draup's relative 0–10 score (higher = harder; Draup returns it as 0–1, so multiply by 10 first): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+. Explain it with its drivers (supply relative to demand, competition from other employers, demand growth, talent pool growth, adjacent-skill supply). Check one location at a time. A driver score of 2.4 (0.24 as returned) is Draup's floor value: write "at floor" and never name it as a top driver or as a difference between places.
+- Job postings cover about the last 12 months. Leave out job boards, flag staffing firms, and separate IT-services employers from companies hiring for themselves.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables under Detail. Keep to about 550 words including tables; top results first, then end with one line saying exactly what I get if I reply "continue".
+```
+
+### Quick version
+
+```text
+Draup talent market report for [Role] in [Place]: talent pool with 95% range and projected growth, experience mix, job postings in the last 12 months against the 12 before, median base pay with 10th–90th percentile, confidence and salaries behind it, hiring difficulty with top drivers, and the top 8 employers hiring. Start with a four-bullet executive summary. Base pay only.
+```
+
+### Follow-ups
+
+- Run the same report for [Role] in [Second place] and put the two markets side by side.
+- Split the pay section by experience: run "Pay by years of experience" for this role and place.
+- Which skills do the top employers' postings ask for most? Add a short skills section.
+- Turn this into a one-page brief for my leadership team. Check your Draup licence before publishing Draup data externally.
+
+### Tips
+
+- Use the title your hiring managers use; the report says which Draup role it landed on, and a near-miss title is the most common reason a section comes back thin.
+- Read demand and difficulty together: falling postings with a High score often means a small pool, not a hot market.
+- For a country, expect national figures throughout; add a city when the decision is about one site.
 
 
 # Hiring difficulty
@@ -6777,6 +6860,82 @@ For [Country], explain new pay ranges for [Range changes] to [Audience]: midpoin
 - Keep market positions with managers; employees usually respond better to the range and the reason than to a market percentage.
 - Run it country by country: inflation and market position rarely tell the same story across countries.
 
+## Pay for a role at named employers
+
+- **id:** `pay-at-named-employers`
+- **What you get:** Base pay for one role at up to five named employers in one place, each with the salaries behind it, set against the market median and an experience ladder that stands in for job levels Draup does not hold.
+- **Use it when:** A candidate, hiring manager or client quotes what specific employers pay, often "at L5" or "at senior level", and you need what Draup can and cannot say about each one. Use "Who pays most for this role" for the market-wide ranking of employers, "Counter a competing offer" when one candidate holds a named offer, "Pay by years of experience" for the full experience ladder, and "Turn our job levels into experience bands" to map your own levels to years.
+- **Best for:** Total Rewards & Compensation, Recruiter & Sourcer, Talent Acquisition Leader, Staffing & RPO Firms
+- **Time:** 2–4 min
+- **Inputs:** Role (e.g. Data Scientist); Place (e.g. New York); Employers (e.g. Woodgrove Bank, Fabrikam, Contoso Retail); Experience bands (optional) (e.g. 0–3, 4–8, 9–20); Context (optional) (e.g. a candidate says Woodgrove pays 20% more at the same level)
+
+### Detailed prompt
+
+```text
+Act as my compensation intelligence analyst. Use Draup for Talent for every fact.
+
+INPUTS (edit these)
+- Role: [job role, e.g. Data Scientist]
+- Place: [one city or country, e.g. New York]
+- Employers: [up to 5 companies, e.g. Woodgrove Bank, Fabrikam, Contoso Retail]
+- Experience bands (optional): [years of experience; default: 0–3, 4–8 and 9–20]
+- Context (optional): [e.g. "a candidate says Woodgrove pays 20% more at the same level"]
+
+STEPS (about 8 lookups)
+1. Resolve Role and Place to Draup's exact names; say which were used.
+2. Market benchmark, one lookup: Role in Place and in Place's country: median, 10th and 90th percentiles, confidence, salaries behind it, refresh date and exchange rate.
+3. Pull Draup's employer pay list for Role in Place, with the salaries behind each employer. It can run to hundreds of employers: read only my Employers' rows and say if it was cut short.
+4. Match each Employer to a row; say which name matched. A separately listed unit of the same group (e.g. a cloud arm) gets its own line. Absent means not in Draup's list, not zero: retry once with the parent or main brand.
+5. Fewer than 5 employers in total, or none of mine? Try the country once, labelled "national" and compared with the national median. Empty too: write "Not in Draup" for employer pay and carry on.
+6. vs market = employer median ÷ market median − 1, city with city and national with national.
+7. Experience ladder: for each band, pull Draup's modelled market median for Role in Place (one lookup per band).
+8. Nearest band: for each employer with 30+ salaries, name the band whose median is closest to the employer's median, or "above the top band" or "below the bottom band".
+
+OUTPUT
+- Bottom line: 2 sentences: where my named employers sit against the market median, and how solid the evidence is.
+- Recommended next step: who does what, by when, and the number behind it.
+- "Named employers" table: Employer | Median base pay (local; USD) | vs market (%) | Salaries behind it | Evidence (solid 30+, indicative 3–29, anecdotal under 3; editable default). Solid rows first.
+- "Market and experience ladder" table: Row | Median (local) | USD | Note. Rows: market median; 10th percentile; 90th percentile; one row per band (modelled).
+- "Reading it by level": one line per solid employer with its nearest band, then one sentence that Draup has no internal job levels.
+- Gaps: no job levels (L5, L6, grades) and no level split by employer; reported salaries, not offers; no bonus or equity; check offer conversations and any survey you license.
+- Detail: employers not found, units listed separately, national figures, exchange rate.
+
+RULES
+- State plainly, once: Draup holds pay by role, place and years of experience, not by an employer's internal level; the nearest band is a stand-in, not that employer's level.
+- An employer median far above the market can mean higher pay or a more senior mix: say both.
+- Employer rows have no range: compare medians only. A figure exactly equal to the market median, 10th or 90th percentile is a filled-in value: mark it "not employer-specific".
+- The salary count shown with a band is the all-experience count, not the band's.
+
+STANDARD RULES (leave as is)
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
+- Resolve every role, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
+- Put the unit and Draup's refresh month on every number (e.g. "median annual base pay, USD"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
+- If a step comes back empty or odd, say so and try one fallback; never return a blank template.
+- Pay is annual base pay in local currency: show the currency, the USD equivalent using Draup's own exchange rate, the 10th–90th percentile range and Draup's confidence level. Base pay only: not bonus, equity or total compensation.
+- Employer-level pay: show the salaries behind each figure; under 3 = anecdotal, under 30 = indicative only, never the basis for advice.
+- Pay for an experience band is a modelled median with no range of its own; don't pair it with the all-experience range.
+- Keep to about 450 words including tables, with at most 2 tables up front (5 columns, 10 rows max). Show the top results first, then end with one line saying exactly what I get if I reply "continue".
+```
+
+### Quick version
+
+```text
+Draup base pay for [Role] in [Place] at [Employers]: each employer's median with the salaries behind it and % against the market median, plus the market 10th–90th percentile and modelled medians by years of experience. Say plainly that Draup has no internal job levels (L5, L6) and show the nearest experience band instead. Base pay only.
+```
+
+### Follow-ups
+
+- Run "Who pays most for this role" in [Place] to see where these employers rank in the whole market.
+- Repeat for [Second role] at the same employers and show which role has the wider gap to market.
+- Our band for this role is [Min]–[Max]: place it against the market, the ladder and each solid employer.
+- Write a three-line talking point for the recruiter on how our offer compares. Check your Draup licence before publishing Draup data externally.
+
+### Tips
+
+- Enter employers by the name candidates use; if a group reports a technology or cloud arm separately, the answer shows both lines rather than blending them.
+- A large city often returns a long employer list while a smaller one returns a handful; when the city is thin, the national figure is usually the more honest comparison.
+- Employers known for large bonus or equity awards can look close to market on base pay alone; say so before anyone reads the gap as the whole story.
+
 
 # Location and GCC strategy
 
@@ -8960,6 +9119,85 @@ Our [City] centre wants to add [New capabilities] (up to 4): share of local pool
 - A pay step-up below zero usually means the local pool is junior-heavy; check the experience mix before setting offers.
 - Industry peers already hiring the work locally is a useful argument with sponsors, but a capability can still be the first of its kind in a city.
 - Pair this with an internal check of who on your current team could be reskilled; that bench is often the cheapest supply.
+
+## Talent landscape of a city or country
+
+- **id:** `location-talent-landscape`
+- **What you get:** A talent landscape of one city or country across up to four roles: pool sizes and projected growth, base pay, hiring difficulty, the largest employers, living cost and country-level context, and what the place is strong and thin in.
+- **Use it when:** Someone asks "what is the talent landscape in this place?" before a site review, a client pitch or a first look at a new market, and you need several roles in one view. Use "One-page city talent profile" when the place matters more than the roles, "Shortlist cities for a new hub" to choose between places, and "Talent market report for one role" to go deep on a single role.
+- **Best for:** Location Strategy & GCC, Workforce Planner & People Analytics, Talent Acquisition Leader, CHRO & HR Leadership, Staffing & RPO Firms
+- **Time:** 4–6 min
+- **Inputs:** Place (e.g. Pune); Roles (e.g. Data Engineer, Financial Analyst, Customer Service Representative, cybersecurity); Hires per role (optional) (e.g. 25); Context (optional) (e.g. comparing with our existing Hyderabad centre)
+
+### Detailed prompt
+
+```text
+Act as my location-intelligence analyst. Use Draup for Talent for every fact.
+
+INPUTS (edit these)
+- Place: [one city or one country, e.g. Pune]
+- Roles: [up to 4 roles or role families, e.g. Data Engineer, Financial Analyst, Customer Service Representative, cybersecurity]
+- Hires per role (optional): [team size I have in mind for each role; default: 25]
+- Context (optional): [e.g. "comparing with our existing Hyderabad centre"]
+
+STEPS (about 10 lookups)
+1. Resolve Place and each role to Draup's exact names, one search per role. Draup sizes roles, not families: for a family or function, use its most representative Draup role and say which.
+2. Location profile for Place: cost of living, meal for two, commute, crime and pollution where given; inflation, corporate tax, rule of law, political stability, labour freedom, time zone. Note the level beside each figure: many are country figures even for a city.
+3. Place's 50 largest employers by Draup-tracked workforce. Drop universities, government bodies and defunct names, merge parent and subsidiary pairs, keep the top 10, tag each in-house, IT services or staffing.
+4. One lookup, all roles: talent pool in Place: estimate, 95% range, projected supply growth.
+5. One lookup, all roles: base pay in Place and, for a city, its country: median, 10th and 90th percentiles, confidence, salaries behind it.
+6. One lookup, all roles: hiring difficulty in Place: score, band, driver scores.
+7. Read each role, first match wins (editable defaults): "No data" = no pool returned; "Thin" = Hires per role above 2% of the pool, or range more than 25% either side of the estimate; "Contested" = difficulty 5 or higher; "Strong" = the rest.
+
+OUTPUT
+- Bottom line: 2 sentences: what this place is strong in and thin in, and the main cost or risk fact.
+- Recommended next step: who does what, by when, and the number behind it.
+- "Roles here" table: Role | Talent pool (95% range) | Growth/yr (projected) | Median base pay (local; USD) | Difficulty (band) and read.
+- "The place" table: Measure | Value | Level (city or country) | As of. Up to 8 rows.
+- "Who employs people here": top 10 employers with tracked workforce and type, one compact list.
+- Strong in / thin in: up to 2 bullets each, with the figure.
+- Gaps: no rents, incentives, visas or time-to-fill; employer counts cover all functions; check your own hiring results here.
+- Detail: pay ranges, confidence, salaries; city vs national pay; driver scores.
+
+RULES
+- Scales: governance −2.5 to +2.5 (higher = better); crime and pollution 0–100 (higher = worse); cost of living indexed to a reference city at 100.
+- Difficulty scores within 0.3 points are a tie: say so.
+- Top 10 employers mostly IT services: say in-house roles compete with them.
+- A country as Place has no city comparison: skip it.
+
+STANDARD RULES (leave as is)
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
+- Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
+- Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
+- If a step comes back empty or odd, say so and try one fallback; never return a blank template.
+- Check that every role and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
+- Talent size is Draup's modelled estimate: show the 95% range and projected supply growth (yearly average over the next 3 years).
+- Pay is annual base pay in local currency: show the currency, the USD equivalent using Draup's own exchange rate, the 10th–90th percentile range and Draup's confidence level. Base pay only: not bonus, equity or total compensation.
+- Show the salaries behind each figure where Draup gives them; under 30 = indicative only, never the basis for advice. Low confidence, a 10th equal to the 90th, or one median repeated across places = placeholder: say so, list it last, never rank on it.
+- Hiring difficulty is Draup's relative 0–10 score (higher = harder; Draup returns it as 0–1, so multiply by 10 first): Low under 3, Moderate 3–4.9, High 5–6.9, Very High 7+. Explain it with its drivers (supply relative to demand, competition from other employers, demand growth, talent pool growth, adjacent-skill supply). Check one location at a time. A driver score of 2.4 (0.24 as returned) is Draup's floor value: write "at floor" and never name it as a top driver or as a difference between places.
+- Label every location figure city or country. Governance, inflation and tax are country figures. If a city has no city-level data, use the country and say so. Location and population figures describe the place, not the talent pool.
+- Employer counts are Draup-tracked people in the city, all functions: not reported headcount, not your roles.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables under Detail. Keep to about 500 words including tables; top results first, then end with one line saying exactly what I get if I reply "continue".
+```
+
+### Quick version
+
+```text
+Draup talent landscape of [Place] for [Roles] (up to 4): for each role the talent pool with 95% range and projected growth, median base pay in local currency and USD, and hiring difficulty band; then the 10 largest employers, cost of living and country-level risk figures, and what the place is strong and thin in. Label every figure city or country. Base pay only.
+```
+
+### Follow-ups
+
+- Run "Talent market report for one role" for the role marked Thin or Contested.
+- Compare this landscape with [Second place] for the same roles, one table per measure.
+- Which of the top 10 employers are growing here? Show hires, exits and net for the top 3.
+- Turn this into a one-page market brief for my leadership team. Check your Draup licence before publishing Draup data externally.
+
+### Tips
+
+- Name roles rather than departments where you can; a family such as "cybersecurity" is sized through one representative role, so the answer tells you which role stood in.
+- Set Hires per role to the team you actually plan; the Thin flag scales with it.
+- For a country, the pay and pool figures are national; rerun with the one or two cities you would really hire in.
 
 
 # Talent competitors
@@ -14763,6 +15001,80 @@ For [Role] in [Area], show where people whose work history includes military ser
 - Defence contractors and government agencies are often the first civilian stop after service, so they can be good places to recruit from.
 - Counts here are profiles with public work histories, so treat them as a guide to where to focus, not as the size of the market.
 - Keep veteran status reporting in your own HR systems; this view is for planning outreach only.
+
+## Talent at one company in one city
+
+- **id:** `sourcing-company-talent-in-city`
+- **What you get:** An aggregate view of one company's people in a role in one place: how many Draup tracks, their experience mix and tenure, hires and exits, and the companies joiners came from and leavers went to. Counts only.
+- **Use it when:** You need to understand a named team before sourcing from it, competing with it or benchmarking against it: how large, how senior, how settled, and who it trades people with. Use "Recruit from one target company" when you also want a go or no-go verdict with pitch hooks, "Who we lose to and hire from" for the company-wide picture, and "Profile the talent pool" for everyone in the role across employers.
+- **Best for:** Recruiter & Sourcer, Talent Acquisition Leader, HR Business Partner, Staffing & RPO Firms
+- **Time:** 4–6 min
+- **Inputs:** Company (e.g. fabrikam.com); Job title (e.g. software engineer); City (e.g. Hyderabad); Context (optional) (e.g. we are opening a team of 40 nearby)
+
+### Detailed prompt
+
+```text
+Act as my talent-intelligence analyst. Use Draup for Talent for every fact.
+
+INPUTS (edit these)
+- Company: [website, e.g. fabrikam.com]
+- Job title: [the title people hold, or a function, e.g. software engineer]
+- City: [metro area or country, e.g. Hyderabad]
+- Context (optional): [e.g. "we are opening a team of 40 nearby"]
+
+STEPS (about 9 lookups)
+1. Find the company by website and check the name returned is the one I meant; if it is another organisation, a subsidiary or a loose match, retry once by name, show both and ask me. Resolve City to Draup's exact name. Say which names were used.
+2. How many and how experienced: pull the spread of total years of experience for current Draup profiles holding the Job title at the company in the City. The sum of that spread is the profile count. Group the years into 0–2, 3–5, 6–10, 11–15 and 16+ and give the median.
+3. Tenure: for the same people, years at the company: median, and shares under 3 years, 3–5 and over 10, from that one spread.
+4. Job family: pull the company's main job families in Draup and pick the one that holds this title; say which. If none fits, run steps 5–6 for all functions and label them so.
+5. Totals: hires into and exits from that job family at the company in the City over the talent-flow window, each with its rate.
+6. Where leavers went and where joiners came from, same filters: top 10 companies by exits, and top 10 by hires, each with the opposite direction and net.
+7. Clean both lists: drop the company's own parent, subsidiaries and same-name units; flag IT-services and staffing firms; flag any company with a large one-way flow.
+
+OUTPUT
+- Bottom line: 2 sentences: how big and how settled this team is, and which way people are moving.
+- Recommended next step: who does what, by when, and the number behind it.
+- "The team" table: Measure | Value | Base. Rows: profiles holding the title; median experience; experience mix (5 bands); median years at the company; under 3 years; over 10 years; hires and hire rate (flow window, job family); exits and exit rate.
+- "Moves" table: Company | Joined from | Left to | Net (moves). Top 5 sources and top 5 destinations, own group removed.
+- What it suggests: 2 bullets, e.g. a young or settled team, a feeder relationship, a rival pulling people out.
+- Gaps: profiles are people Draup tracks, not headcount; flow is by job family, wider than one title; no reasons for leaving, pay or intent to move; check your own exit and hire records.
+- Detail: experience by year, remaining sources and destinations, names dropped as own group.
+
+RULES
+- Counts only: never name, list or describe individuals, and never pair one person's title, employer and school.
+- Fewer than 10 profiles: write "fewer than 10", give no breakdown and suggest a wider title or place. Under 50: call every share directional.
+- Profile counts (by title) and flow counts (by job family) are different bases: never divide one by the other.
+- A destination or source with under 5 moves is noise: group it under "others".
+
+STANDARD RULES (leave as is)
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
+- Resolve every company, role and place to Draup's exact name and say which was used. A missing row means Draup didn't recognise the name or has no data there, not zero: retry once with the closest spelling or nearest role, else write "Not in Draup"; never silently drop an item.
+- Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
+- If a step comes back empty or odd, say so and try one fallback; never return a blank template.
+- People data is aggregate only: counts by employer, school, title, location or experience. Never output individuals' names, profiles or contact details. Gender is inferred from profiles and has an unknown share; never infer ethnicity, nationality, age or other protected traits. Keep the top 10–15 rows and merge spelling variants; never divide a count from one list by a count from another.
+- Seniority breakdowns are shares of Draup profiles, not of the estimated talent pool; never mix profile counts with talent size.
+- Talent flow counts job moves, not people, over the 12 months ending about 3 months ago: print the window. Drop the company's own subsidiaries, parent and same-name units before naming destinations; flag large one-way flows as likely transfers, divestitures or layoff waves. No percentages on fewer than 30 moves.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max). Keep to about 450 words including tables; top results first, then end with one line saying exactly what I get if I reply "continue".
+```
+
+### Quick version
+
+```text
+Aggregate Draup view of [Company]'s [Job title] people in [City]: how many profiles, experience mix and median, years at the company, hires and exits over the latest talent-flow window, the top 5 companies joiners came from and the top 5 leavers went to, own group removed. Counts only: no individuals, names or profiles.
+```
+
+### Follow-ups
+
+- Run the same view for [Second city] and compare size, tenure and net moves.
+- Run "Recruit from one target company" for this company, title and city to get a go or no-go call and pitch hooks.
+- Split the hires and exits by experience: under 5 years against 5 years and over.
+- Which other cities does this company employ this title in? Top 8 metros with profile counts.
+
+### Tips
+
+- Use the title as people write it on profiles; if the count looks low, add the most common variant (for example "software developer") and rerun.
+- Read tenure before the move lists: a team with many people under one year is usually growing, not restless.
+- Small move counts are normal at city level; lean on the totals and treat single-digit company rows as colour.
 
 
 # Skills and job architecture
@@ -24492,6 +24804,80 @@ For [Roles] in [Place]: yearly graduate completions in each matching program vs 
 - Check whether any top school is run by or affiliated with a rival employer; its graduates may be harder to attract.
 - Broad programs such as allied health train several roles at once, so treat their numbers as shared capacity, not one role's pipeline.
 
+## Universities a company hires from
+
+- **id:** `campus-company-university-links`
+- **What you get:** The schools one company's people most often studied at (counts only), its early-career share, and how its school mix compares with the market's schools for the same title and place.
+- **Use it when:** You want to see a talent competitor's campus relationships, or your own as Draup sees them, before setting target schools or a campus budget. Use "Schools early-career hires come from" for the market-wide view of juniors in a title, "Schools that produce this talent" for all experience levels across employers, "Track a rival's graduate hiring" for its entry-level postings, and "Top universities for a field" for graduate volumes.
+- **Best for:** DEI & Early Careers, Talent Acquisition Leader, Recruiter & Sourcer, HR Business Partner
+- **Time:** 2–4 min
+- **Inputs:** Company (e.g. northwindhealth.com); Job title (optional) (e.g. software engineer); Place (optional) (e.g. Charlotte); Context (optional) (e.g. we compete with them for graduates in the Carolinas)
+
+### Detailed prompt
+
+```text
+Act as my campus sourcing analyst. Use Draup for Talent for every fact.
+
+INPUTS (edit these)
+- Company: [website, e.g. northwindhealth.com]
+- Job title (optional): [the title people hold, e.g. software engineer; default: all titles]
+- Place (optional): [a metro area or country, e.g. Charlotte; default: all locations]
+- Context (optional): [e.g. "we compete with them for graduates in the Carolinas"]
+
+STEPS (about 5 lookups)
+1. Find the company by website and check the name returned is the one I meant; if it is another organisation, a subsidiary or a loose match, retry once by name, show both and ask me. Resolve Place to Draup's exact name. Say which names were used.
+2. Company schools: pull the schools of current Draup profiles at the company (holding the Job title, in the Place, where given). The list is long: keep the top 15 after cleaning.
+3. Clean the list: merge campus, faculty, business-school and renamed variants of one university; move high schools, bootcamps, training providers and online courses to an "other routes" line; show affiliating universities and exam boards (degree bodies with many colleges) with a note.
+4. Early-career share: for the same people, pull the spread of total years of experience; early-career = 0–3 years as a share of that one spread, with the median.
+5. Market schools (only if I gave a Job title): pull the schools of everyone holding the title in the Place, at any employer; clean it the same way and keep the top 30. With no Job title, skip this step and say the comparison needs one.
+6. Compare ranks, first match wins (editable defaults): "Company favourite" = top 10 for the company, outside the market top 30; "Over-indexed" = company rank at least 5 places above its market rank; "Under-tapped" = market top 10, outside the company top 15; "In line" = the rest.
+
+OUTPUT
+- Bottom line: 2 sentences: the 3 schools this company's people most often come from, and how that differs from the market.
+- Recommended next step: who does what, by when, and the number behind it.
+- "Where [Company]'s people studied" table: School | Company profiles | Share of the cleaned top 15 | Market rank | Read. Top 10.
+- "Market schools they under-use": up to 5 Under-tapped schools with market profile counts.
+- "Early careers": one line: early-career share, median years of experience and the profile base.
+- "Other routes in": one line on bootcamps, training providers and other non-degree routes.
+- Gaps: schools are self-reported on profiles Draup tracks, not hiring records; no graduation year, degree level or campus-hire flag; the early-career share is experience today, not hires from campus; check your own hires by school.
+- Detail: schools 11–15, merged variants, market top 30.
+
+RULES
+- Shares are within one cleaned list only; never divide a company count by a market count.
+- Under 100 company profiles in the cleaned top 15 (editable default): counts only, no shares or reads; suggest dropping the Job title or widening the Place.
+- Never infer nationality, ethnicity or any other trait from school names or locations.
+- Fewer than 10 profiles in any group: write "fewer than 10" and give no breakdown.
+
+STANDARD RULES (leave as is)
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
+- Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
+- Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
+- If a step comes back empty or odd, say so and try one fallback; never return a blank template.
+- Check that every title, place and company I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
+- People data is aggregate only: counts by employer, school, title, location or experience. Never output individuals' names, profiles or contact details. Gender is inferred from profiles and has an unknown share; never infer ethnicity, nationality, age or other protected traits. Keep the top 10–15 rows and merge spelling variants; never divide a count from one list by a count from another.
+- School breakdowns are shares of Draup profiles, not of the estimated talent pool; never mix profile counts with talent size.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max). Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
+```
+
+### Quick version
+
+```text
+From Draup profiles, which schools do [Company]'s people (optionally [Job title] in [Place]) most often come from? Top 10 after merging campus variants, with counts; the share with 0–3 years of experience; and how the list compares with the schools of everyone holding that title in that place. Counts only, no individuals; never infer nationality or ethnicity from schools.
+```
+
+### Follow-ups
+
+- Run the same view for [Second company] and show which schools the two share and which only one uses.
+- Narrow the company list to people with 0–3 years of experience and show how the top 10 changes.
+- For the top Under-tapped school, run "Brief me before a campus visit".
+- Which degrees and fields do this company's people in [Job title] hold most often?
+
+### Tips
+
+- Give a job title and a place where you can; a whole company's school list mostly reflects where its biggest sites are.
+- Use the title as people write it on profiles ("software engineer", not a job-family name), and add a common variant if the count looks low.
+- Community colleges and training providers can be real pipelines for some roles; read the "other routes" line before discarding it.
+
 
 # Company workforce
 
@@ -26411,6 +26797,80 @@ For [Peers], show dated learning and reskilling priorities, learning platforms D
 - Priorities announced on earnings calls usually signal funded programmes; news items can be lighter announcements.
 - Generalist vendors often deliver learning inside a wider outsourcing deal, so they rarely make a good benchmark for a specialist academy partner.
 - Ask your peer network which platform carries their technical academies: usage data shows what is used, not what it is used for.
+
+## A company's capability centres
+
+- **id:** `company-gcc-profile`
+- **What you get:** A profile of one company's capability centres: which metros host them, which functions sit where with Draup-tracked workforce, hiring and exits by site, and the kind of work each centre appears to do.
+- **Use it when:** You are benchmarking a peer's global capability centres, briefing a client on a rival's offshore footprint, or checking who you would compete with before opening your own centre. Use "Where a company's function team sits" for one function in depth, "Map a company's sites and new locations" for all sites and announced openings across up to three companies, "What peers run from their centres" to compare several peers, and "Is a company moving work offshore?" for the shift over time.
+- **Best for:** Location Strategy & GCC, CHRO & HR Leadership, Workforce Planner & People Analytics, Talent Acquisition Leader, Staffing & RPO Firms
+- **Time:** 4–6 min
+- **Inputs:** Company (e.g. woodgrovebank.com); Country (optional) (e.g. India); Functions (optional) (e.g. IT, Finance & Accounting, Customer Support & Service); Context (optional) (e.g. we are sizing our own centre in Hyderabad)
+
+### Detailed prompt
+
+```text
+Act as my location-strategy analyst. Use Draup for Talent for every fact.
+
+INPUTS (edit these)
+- Company: [website, e.g. woodgrovebank.com]
+- Country (optional): [one country to focus on, e.g. India; default: all countries]
+- Functions (optional): [up to 3 of R&D, IT, Finance & Accounting, Human Resources, Procurement, Customer Support & Service, Supply Chain, Sales & Marketing, Legal; default: IT, Finance & Accounting, Customer Support & Service]
+- Context (optional): [e.g. "we are sizing our own centre in Hyderabad"]
+
+STEPS (about 10 lookups)
+1. Find the company by website. Check the name returned is the company I meant; if it is a subsidiary, another organisation or a loose match, retry once by name, show both and ask me.
+2. Profile: reported headcount, headquarters and industry.
+3. Sites, one lookup per function: the top 25 sites for that function with Draup-tracked workforce, job postings in the last 12 months and site tag (headquarters, capability centre, new site). A function that returns nothing has no tracked sites: say so, don't show zero.
+4. Build the centre list: sites tagged capability centre (in my Country, if given). If none is tagged, use sites outside the headquarters country with tracked workforce in at least one function and label them "untagged offshore site". One row per metro.
+5. Hiring and exits by site: the company's talent flow by metro (in my Country, if given), top 10 by hires, with exits and net.
+6. What work is done: for the 2 largest centres, pull the company's job postings there by type of work, top 8, last 12 months.
+7. Read each centre, first match wins (editable defaults): "Winding down" = exits at least 3 times hires and 50+ exits; "Growing" = net gain of 20+ moves and hires at least 1.3 times exits; "New" = tagged new site, or postings but no tracked workforce; "Steady" = the rest.
+
+OUTPUT
+- Bottom line: 2 sentences: where this company's centres are, what they do, and whether they are growing.
+- Recommended next step: who does what, by when, and the number behind it.
+- "Centres" table: Metro (country) | Tag | Tracked workforce by function | Hires / exits (flow window) | Read. Largest first, up to 10.
+- "Functions by site" table: Function | Top 3 centres with tracked workforce | Postings there (12 months) | Largest non-centre site.
+- "Work done there": one line per centre: top 5 types of work with posting counts.
+- Gaps: site figures are Draup-tracked, not official headcount, and often undercount; functions I did not ask for are not shown; no cost, lease or legal-entity data; postings show hiring intent, not current work.
+- Detail: all sites per function; centres left out; flow for metros 6–10.
+
+RULES
+- Say in the first table's caption that site figures are Draup-tracked people, not official headcount.
+- Never add function figures into a site total, and never divide a site figure by reported headcount.
+- Work type comes from postings: write "appears to", and call under 50 postings at a centre "light evidence" (editable default).
+- A subsidiary such as a technology or services arm may hold a country's people: if the profile or flow hints at one, name it and offer to run it.
+
+STANDARD RULES (leave as is)
+- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
+- Resolve every company, function and place to Draup's exact name before pulling data, and say which name was used. Check each came back: a missing row means an unrecognised name or no data, not zero; retry once with Draup's closest spelling, else write "Not in Draup"; never silently drop an item.
+- Put the window and the unit on every number. If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
+- If a step comes back empty or odd, say so and try one fallback; never return a blank template.
+- Label headcount as reported or people Draup tracks. Site figures are Draup-tracked site workforce, not official headcount; never compare the two. Company job postings carry no pay; they cover about the last 12 months.
+- Talent flow counts job moves, not people, over the 12 months ending about 3 months ago: print the window. Moves within the company's own group don't count; flag large one-way flows as likely transfers, divestitures or layoff waves. No percentages on fewer than 30 moves.
+- Label every location figure city or country.
+- Phone-first: at most 2 tables up front (5 columns, 10 rows max); reference tables under Detail. Keep to about 500 words including tables; top results first, then end with one line saying exactly what I get if I reply "continue".
+```
+
+### Quick version
+
+```text
+From Draup, profile [Company]'s capability centres (optionally in [Country]): the metros tagged as centres, Draup-tracked workforce there for [Functions], job postings in the last 12 months, hires and exits by site over the latest talent-flow window, and the types of work its postings at the two largest centres point to. Say clearly that site figures are Draup-tracked, not official headcount.
+```
+
+### Follow-ups
+
+- Run the same profile for [Second company] and line the two companies' centres up by metro.
+- For the largest centre, show the 10 job titles posted most in the last 12 months.
+- Where do people leaving the [Metro] centre go? List the top 10 destination companies with counts.
+- Rerun with Functions set to R&D, Human Resources and Procurement to see the rest of the footprint.
+
+### Tips
+
+- Pick the functions that match the company: add R&D for product and engineering companies, and Customer Support & Service for banks, insurers and telecoms.
+- Treat tracked workforce as a floor and a way to rank sites, not as headcount; pair it with hires and postings before quoting it.
+- If a centre runs as a separately named subsidiary, run that subsidiary's website too; its people may sit there.
 
 
 # Industry talent outlook

@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/banner.svg" alt="Draup Talent Prompt Library: ask Draup the questions behind every hiring decision" width="100%"></p>
 
-<p align="center"><a href="https://claude.ai/directory/draup-for-talent"><img src="https://img.shields.io/badge/Claude-Draup%20for%20Talent%20connector-D97757?logo=claude" alt="Claude: Draup for Talent connector"></a> <a href="https://chatgpt.com/plugins/plugin_asdk_app_6ad0b72ec66c8191a18824950ffe0a60"><img src="https://img.shields.io/badge/ChatGPT-Draup%20for%20Talent%20plugin-10A37F?logo=openai" alt="ChatGPT: Draup for Talent plugin"></a> <a href="https://marketplace.microsoft.com/en-us/product/wa200012890"><img src="https://img.shields.io/badge/Microsoft%20365%20Copilot%20%26%20Teams-Draup%20for%20Talent%20agent-4B53BC" alt="Microsoft 365 Copilot & Teams: Draup for Talent agent"></a> <img src="https://img.shields.io/badge/prompts-422-0b7476" alt="prompts: 422"> <img src="https://img.shields.io/badge/playbooks-28-0b7476" alt="playbooks: 28"> <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY%204.0-555" alt="license: CC BY 4.0"></a></p>
+<p align="center"><a href="https://claude.ai/directory/draup-for-talent"><img src="https://img.shields.io/badge/Claude-Draup%20for%20Talent%20connector-D97757?logo=claude" alt="Claude: Draup for Talent connector"></a> <a href="https://chatgpt.com/plugins/plugin_asdk_app_6ad0b72ec66c8191a18824950ffe0a60"><img src="https://img.shields.io/badge/ChatGPT-Draup%20for%20Talent%20plugin-10A37F?logo=openai" alt="ChatGPT: Draup for Talent plugin"></a> <a href="https://marketplace.microsoft.com/en-us/product/wa200012890"><img src="https://img.shields.io/badge/Microsoft%20365%20Copilot%20%26%20Teams-Draup%20for%20Talent%20agent-4B53BC" alt="Microsoft 365 Copilot & Teams: Draup for Talent agent"></a> <img src="https://img.shields.io/badge/prompts-428-0b7476" alt="prompts: 428"> <img src="https://img.shields.io/badge/playbooks-28-0b7476" alt="playbooks: 28"> <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY%204.0-555" alt="license: CC BY 4.0"></a></p>
 
 <p align="center"><b>Ready-to-use prompts for Claude, ChatGPT and Microsoft Copilot that turn Draup's talent intelligence into pool sizes, pay benchmarks, hiring-difficulty briefs, location shortlists and workforce plans.</b></p>
 
@@ -94,19 +94,19 @@ Each role page opens with the 5 prompts we recommend for that role, in order.
 | Job | What it covers | Prompts |
 |---|---|---|
 | [**Start here**](prompts/00-start-here/README.md) | Tell your AI your hiring context once, match your roles and cities to Draup's names, and set up a Claude Project. | 14 |
-| [**Talent supply**](prompts/01-talent-supply/README.md) | How many people do a role, where they sit, how fast the pool is growing and how experienced it is. | 16 |
+| [**Talent supply**](prompts/01-talent-supply/README.md) | How many people do a role, where they sit, how fast the pool is growing and how experienced it is. | 17 |
 | [**Hiring difficulty**](prompts/02-hiring-difficulty/README.md) | How hard a role is to hire, why, and easier roles, cities or experience bars to try instead. | 19 |
-| [**Pay benchmarks**](prompts/03-pay-benchmarks/README.md) | Base-pay ranges by city and experience, geo differentials, employer pay, benefits and offer ranges. | 34 |
-| [**Location and GCC strategy**](prompts/04-location-strategy/README.md) | City shortlists and profiles, country risk, competitors' footprints and centre openings. | 29 |
+| [**Pay benchmarks**](prompts/03-pay-benchmarks/README.md) | Base-pay ranges by city and experience, geo differentials, employer pay, benefits and offer ranges. | 35 |
+| [**Location and GCC strategy**](prompts/04-location-strategy/README.md) | City shortlists and profiles, country risk, competitors' footprints and centre openings. | 30 |
 | [**Talent competitors**](prompts/05-talent-competitors/README.md) | Who you lose people to and hire from, rival hiring and attrition, and where rivals are growing. | 24 |
 | [**Hiring demand**](prompts/06-hiring-demand/README.md) | Who is hiring what, whether demand is rising, and the skills, tools and certifications postings ask for. | 27 |
-| [**Recruiting and sourcing**](prompts/07-recruiting-and-sourcing/README.md) | Target and feeder companies, schools, search strings, intake briefs and candidate pitch angles. | 27 |
+| [**Recruiting and sourcing**](prompts/07-recruiting-and-sourcing/README.md) | Target and feeder companies, schools, search strings, intake briefs and candidate pitch angles. | 28 |
 | [**Skills and job architecture**](prompts/08-skills-and-roles/README.md) | Role definitions, rising and fading skills, job architecture, reskilling paths and job descriptions. | 32 |
 | [**Workforce planning**](prompts/09-workforce-planning/README.md) | Build, buy or borrow; whether a hiring plan is feasible; scenarios, peer benchmarks and critical-role risk. | 31 |
 | [**Employer brand**](prompts/10-employer-brand/README.md) | Employer-brand scorecards, head-to-heads with rivals, and messages that play to your strengths. | 17 |
 | [**Diverse talent pipelines**](prompts/11-diverse-talent/README.md) | Gender mix of talent pools and cities, realistic slate goals and where to find diverse talent (aggregate data only). | 26 |
-| [**Campus and early careers**](prompts/12-campus-and-early-careers/README.md) | Universities, graduate output, entry-level demand and pay, and campus programme plans. | 24 |
-| [**Company workforce**](prompts/13-company-workforce/README.md) | The talent profile of any company: hiring, sites, function headcount, HR priorities and HR tech, plus acquisitions and restructuring, and client briefs for staffing and RPO firms. | 25 |
+| [**Campus and early careers**](prompts/12-campus-and-early-careers/README.md) | Universities, graduate output, entry-level demand and pay, and campus programme plans. | 25 |
+| [**Company workforce**](prompts/13-company-workforce/README.md) | The talent profile of any company: hiring, sites, function headcount, HR priorities and HR tech, plus acquisitions and restructuring, and client briefs for staffing and RPO firms. | 26 |
 | [**Industry talent outlook**](prompts/14-industry-outlook/README.md) | How an industry is hiring: league tables, monthly trends, hiring mix, growers and shrinkers, startups, hard-to-fill roles, pay in two countries and a board-ready outlook. | 16 |
 | [**Talent signals**](prompts/15-talent-signals/README.md) | Layoffs, centre openings, leadership moves and M&A, with a weekly sweep and signal-to-action plans. | 17 |
 | [**Contingent workforce and vendors**](prompts/16-contingent-and-vendors/README.md) | Staffing, RPO and IT-services vendors, outsourced work, contract mix and vendor due diligence. | 19 |
@@ -184,7 +184,7 @@ Each prompt is written to get a decision-ready answer, not a data dump:
 | **Output** | The tables and sections you get back, with columns, top N and units spelled out. |
 | **Rules** | Guardrails that keep answers honest: every number is dated, and missing data says "Not in Draup" instead of a guess. |
 
-422 of 422 prompts were tested end to end on live Draup data at least five times, by testers working as recruiters, HR business partners, workforce planners, total-rewards and location-strategy leads, CHROs and staffing firms, and refined after every round.
+428 of 428 prompts were tested end to end on live Draup data at least five times, by testers working as recruiters, HR business partners, workforce planners, total-rewards and location-strategy leads, CHROs and staffing firms, and refined after every round.
 
 ## The data behind the prompts
 
@@ -238,4 +238,4 @@ Prompts and guides: [Creative Commons Attribution 4.0](LICENSE). Code: [MIT](LIC
 
 Free to use, share and adapt, including at work, as long as you credit *"Draup Talent Prompt Library by Draup, Inc."* and link back here. Data returned by Draup for Talent stays governed by your Draup agreement. Details: [NOTICE](NOTICE).
 
-*Version 1.1.0 · updated 2026-12-01*
+*Version 1.2.0 · updated 2026-12-02*

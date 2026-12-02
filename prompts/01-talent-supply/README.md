@@ -4,7 +4,7 @@
 
 How many people do a role, where they sit, how fast the pool is growing and how experienced it is.
 
-16 prompts. Open one for its detailed prompt, quick version and follow-ups.
+17 prompts. Open one for its detailed prompt, quick version and follow-ups.
 
 | Prompt | What you get | Best for | Time |
 |---|---|---|---|
@@ -24,6 +24,7 @@ How many people do a role, where they sit, how fast the pool is growing and how 
 | [**Track our critical pools quarter on quarter**](quarterly-tracker.md) | A quarter-on-quarter read of 4–6 critical role and place pools: each pool's movement with a "real change or noise" call against last quarter's 95% range, growth-forecast revisions, Draup's refresh dates, and ready-to-paste lines for next quarter. | Workforce Planner & People Analytics, Location Strategy & GCC, HR Business Partner | 2–4 min |
 | [**Where a skill clusters in a country**](skill-hotspots.md) | For one role and one scarce skill, the metros in a country where people in that role most often list the skill: the skill-filtered pool with its range, its share of each metro's role pool against the national share, and median base pay, so you find skill clusters rather than just big cities. | Talent Acquisition Leader, Recruiter & Sourcer, Location Strategy & GCC, Workforce Planner & People Analytics | 4–6 min |
 | [**Compare a scarce skill across countries**](skill-countries.md) | For one role and one skill across 3–5 countries, how many people list the skill, its share of each country's role pool, the role's national base pay in USD, and which country is deepest and which is best value. | Workforce Planner & People Analytics, Location Strategy & GCC, Total Rewards & Compensation | 4–6 min |
+| [**Talent market report for one role**](talent-market-report.md) | One shareable report on a role in one place: talent pool and projected growth, experience mix, hiring demand and its trend, base pay with range and confidence, hiring difficulty with its drivers, and the top employers hiring. | Talent Acquisition Leader, Workforce Planner & People Analytics, HR Business Partner, Location Strategy & GCC, Staffing & RPO Firms | 4–6 min |
 
 ---
 

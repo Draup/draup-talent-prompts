@@ -1,8 +1,8 @@
 {
  "title": "Draup Talent Prompt Library",
  "tagline": "Ready-to-use prompts for Claude, ChatGPT and Microsoft Copilot that turn Draup's talent intelligence into pool sizes, pay benchmarks, hiring-difficulty briefs, location shortlists and workforce plans.",
- "version": "1.1.0",
- "updated": "2026-12-01",
+ "version": "1.2.0",
+ "updated": "2026-12-02",
  "repo": "https://github.com/Draup/draup-talent-prompts",
  "pages": "https://draup.github.io/draup-talent-prompts/",
  "categories": [
@@ -583,6 +583,30 @@
    ]
   },
   "intents": [
+   [
+    "talent market report|supply,? demand|supply and demand|market report",
+    "supply-talent-market-report"
+   ],
+   [
+    "talent landscape|landscape of",
+    "location-talent-landscape"
+   ],
+   [
+    "\\bgcc\\b|capability cent|captive",
+    "company-gcc-profile"
+   ],
+   [
+    "pay at|salary at|compensation at|\\bl[3-8]\\b|levels? at",
+    "pay-at-named-employers"
+   ],
+   [
+    "universit.* (hire|recruit)s? from|hires? from which|company.*universit",
+    "campus-company-university-links"
+   ],
+   [
+    "talent at|employees (of|at)|people at .* in",
+    "sourcing-company-talent-in-city"
+   ],
    [
     "how many|talent pool|pool size|supply of|size of the",
     "supply-pool-size"

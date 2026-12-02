@@ -4,7 +4,7 @@
 
 Base-pay ranges by city and experience, geo differentials, employer pay, benefits and offer ranges.
 
-34 prompts. Open one for its detailed prompt, quick version and follow-ups.
+35 prompts. Open one for its detailed prompt, quick version and follow-ups.
 
 | Prompt | What you get | Best for | Time |
 |---|---|---|---|
@@ -42,6 +42,7 @@ Base-pay ranges by city and experience, geo differentials, employer pay, benefit
 | [**Build the case for higher rates**](rate-increase-case.md) *(Staffing & RPO)* | For one contract role in one market, evidence for or against a rate increase at a client review: how far posted contract rates have moved past your current rate in a year, which test increase still keeps your market position, demand and hiring-difficulty pressure, and the counter-points the client will raise. | Recruiter & Sourcer, Staffing & RPO Firms, Talent Acquisition Leader | 4–6 min |
 | [**Build our annual market data file**](market-data-file.md) | A fixed-column market data file for up to 10 job codes in one country and up to 2 cities: Draup's median, 10th–90th percentiles, salaries, confidence, refresh date and a usable, thin, indicative or placeholder flag per row, as a table and a paste-ready comma-separated block you can load and keep as next cycle's baseline. | Total Rewards & Compensation, HR Business Partner, Workforce Planner & People Analytics | 2–4 min |
 | [**Explain new pay ranges to managers**](manager-range-brief.md) | A manager-ready sheet for up to 6 roles in one country: how each midpoint moved, where the new range sits against Draup's market median, how hard the role is to hire, how the change compares with the latest inflation figure, a message type and talking point per role, and short answers to three questions managers ask. | Total Rewards & Compensation, HR Business Partner | 2–4 min |
+| [**Pay for a role at named employers**](at-named-employers.md) | Base pay for one role at up to five named employers in one place, each with the salaries behind it, set against the market median and an experience ladder that stands in for job levels Draup does not hold. | Total Rewards & Compensation, Recruiter & Sourcer, Talent Acquisition Leader, Staffing & RPO Firms | 2–4 min |
 
 ---
 

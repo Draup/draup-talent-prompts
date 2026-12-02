@@ -4,7 +4,7 @@
 
 City shortlists and profiles, country risk, competitors' footprints and centre openings.
 
-29 prompts. Open one for its detailed prompt, quick version and follow-ups.
+30 prompts. Open one for its detailed prompt, quick version and follow-ups.
 
 | Prompt | What you get | Best for | Time |
 |---|---|---|---|
@@ -37,6 +37,7 @@ City shortlists and profiles, country risk, competitors' footprints and centre o
 | [**How concentrated is our workforce?**](workforce-concentration.md) | Your own people's share by metro and by country (Draup-tracked, one month), hires and exits at each main metro, an optional local talent bench for one critical role, and a Concentrated, Offshore-concentrated, Moderate or Distributed verdict for a risk-committee or board page. | CHRO & HR Leadership, Location Strategy & GCC, Workforce Planner & People Analytics, HR Business Partner | 2–4 min |
 | [**Check an adviser's city report**](adviser-report-check.md) | A claim-by-claim check of a site-selection adviser's city report against Draup (talent pools, base pay, hiring difficulty, postings, peer centres and place figures), with a Consistent / Directional / Material gap verdict on each and the questions to send back. | Location Strategy & GCC, CHRO & HR Leadership, Workforce Planner & People Analytics | 4–6 min |
 | [**Can our centre take on higher-value work?**](centre-next-capability.md) | For up to 4 higher-value roles you want to add to an existing centre: how much of the local pool your hires would take, hiring difficulty, the pay step-up over the role you hire most today, whether industry peers already hire that work in the city, and an Add here / Add with a pay plan / Stretch / Elsewhere call with a two-year sequence. | Location Strategy & GCC, CHRO & HR Leadership, Workforce Planner & People Analytics, HR Business Partner | 4–6 min |
+| [**Talent landscape of a city or country**](talent-landscape.md) | A talent landscape of one city or country across up to four roles: pool sizes and projected growth, base pay, hiring difficulty, the largest employers, living cost and country-level context, and what the place is strong and thin in. | Location Strategy & GCC, Workforce Planner & People Analytics, Talent Acquisition Leader, CHRO & HR Leadership, Staffing & RPO Firms | 4–6 min |
 
 ---
 

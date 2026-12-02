@@ -4,7 +4,7 @@
 
 Plan hiring, unblock hard-to-fill roles and beat talent competitors.
 
-278 prompts, grouped by job.
+284 prompts, grouped by job.
 
 Work at a staffing or RPO firm? See [Prompts for Staffing & RPO Firms](staffing-rpo-firms.md).
 
@@ -48,6 +48,7 @@ Work at a staffing or RPO firm? See [Prompts for Staffing & RPO Firms](staffing-
 | [Supply against hiring demand](../prompts/01-talent-supply/vs-demand.md) | For one role across up to 5 places: the talent pool next to job postings in the last 12 months, postings per 100 people, which place is tighter or looser than the group, and whether demand is rising or falling against supply growth. | 2–4 min |
 | [Supply risk at our existing sites](../prompts/01-talent-supply/site-risk.md) | A Red/Amber/Green supply-risk read for 3–4 critical roles at each site you already run: pool size, projected yearly growth against the national trend, your headcount's share of each pool, and pools Draup can't size, with the site and role to act on first. | 2–4 min |
 | [Where a skill clusters in a country](../prompts/01-talent-supply/skill-hotspots.md) | For one role and one scarce skill, the metros in a country where people in that role most often list the skill: the skill-filtered pool with its range, its share of each metro's role pool against the national share, and median base pay, so you find skill clusters rather than just big cities. | 4–6 min |
+| [Talent market report for one role](../prompts/01-talent-supply/talent-market-report.md) | One shareable report on a role in one place: talent pool and projected growth, experience mix, hiring demand and its trend, base pay with range and confidence, hiring difficulty with its drivers, and the top employers hiring. | 4–6 min |
 
 ### Hiring difficulty
 
@@ -90,6 +91,7 @@ Work at a staffing or RPO firm? See [Prompts for Staffing & RPO Firms](staffing-
 | [Relocation offer for an international hire](../prompts/03-pay-benchmarks/international-move.md) | Destination-market offer points for a candidate moving between countries, with the origin and destination experience-band medians, the USD gap and what the move means against the candidate's current base. | 2–4 min |
 | [Will this offer compress our team?](../prompts/03-pay-benchmarks/offer-compression.md) | For one new-hire offer, which current employees in the same role and place would earn less than the newcomer despite equal or more experience, where each stands against Draup's experience-band median, and what each fix would cost. | 2–4 min |
 | [Pay quote sheet for my hubs](../prompts/03-pay-benchmarks/hub-quote-sheet.md) | One sheet of Draup base pay for up to 5 roles in up to 3 hub cities, at the experience level you hire, in local and one reporting currency, with every thin or placeholder figure flagged before a recruiter quotes it. | 2–4 min |
+| [Pay for a role at named employers](../prompts/03-pay-benchmarks/at-named-employers.md) | Base pay for one role at up to five named employers in one place, each with the salaries behind it, set against the market median and an experience ladder that stands in for job levels Draup does not hold. | 2–4 min |
 
 ### Location and GCC strategy
 
@@ -104,6 +106,7 @@ Work at a staffing or RPO firm? See [Prompts for Staffing & RPO Firms](staffing-
 | [Language-skill demand across hub cities](../prompts/04-location-strategy/language-hubs.md) | A ranking of 3–5 hub cities by job postings tagged with a language such as German or French, the employers asking for it most, and whether a trend can be read yet. | 4–6 min |
 | [Where local centre staff move to](../prompts/04-location-strategy/leaver-magnets.md) | For up to 3 peer centres in one city, the employers their local leavers moved to over the latest tracked year, combined into a ranked list of local talent magnets (who draws from several peers, and who is a net taker), with transfers and one-off bulk moves set aside. | 4–6 min |
 | [Industry-experienced bench for a new centre](../prompts/04-location-strategy/domain-bench.md) | For up to 4 centre roles across up to 3 candidate cities: the all-industry pool, the pool already working in your industry, a call per role on whether to hire domain experience or train it, and the city with the deepest domain bench. | 4–6 min |
+| [Talent landscape of a city or country](../prompts/04-location-strategy/talent-landscape.md) | A talent landscape of one city or country across up to four roles: pool sizes and projected growth, base pay, hiring difficulty, the largest employers, living cost and country-level context, and what the place is strong and thin in. | 4–6 min |
 
 ### Talent competitors
 
@@ -188,6 +191,7 @@ Work at a staffing or RPO firm? See [Prompts for Staffing & RPO Firms](staffing-
 | [Are we hiring from the right companies?](../prompts/07-recruiting-and-sourcing/hire-source-check.md) | A side-by-side of the companies your last year's hires for one role came from and the companies where that role's talent actually works in your city, showing the big employers you never recruit from, how much you lean on two or three sources, and three companies to add next quarter. | 2–4 min |
 | [How a target company levels a role](../prompts/07-recruiting-and-sourcing/target-levels.md) | A level map for up to two target companies in your city: which titles they use for the work, how many years of experience sit behind each title against the market, and which titles to search for the level you are hiring. | 4–6 min |
 | [Find talent with military experience](../prompts/07-recruiting-and-sourcing/military-talent.md) | Where people in a role whose work history includes military service live, the metros where they are concentrated against the overall pool, which employers they work for now, and three outreach angles for a military or veteran hiring programme. | 2–4 min |
+| [Talent at one company in one city](../prompts/07-recruiting-and-sourcing/company-talent-in-city.md) | An aggregate view of one company's people in a role in one place: how many Draup tracks, their experience mix and tenure, hires and exits, and the companies joiners came from and leavers went to. Counts only. | 4–6 min |
 
 ### Skills and job architecture
 
@@ -301,6 +305,7 @@ Work at a staffing or RPO firm? See [Prompts for Staffing & RPO Firms](staffing-
 | [Early-careers brief for leadership](../prompts/12-campus-and-early-careers/leadership-brief.md) | A one-page brief for a budget or planning meeting: whether entry-level demand for a role is gaining or losing ground, who competes for juniors, what juniors cost and where the pipeline comes from, with keep, grow or cut options. | 4–6 min |
 | [Graduate job titles by country](../prompts/12-campus-and-early-careers/graduate-titles.md) | The titles early-career people actually hold and the titles entry-level postings use for one graduate role in up to 3 places, merged into a paste-ready title set per place for sourcing, adverts and every gender, school or employer check. | 2–4 min |
 | [Local training pipeline against hiring demand](../prompts/12-campus-and-early-careers/pipeline-vs-demand.md) | For up to 3 roles that need a qualification or licence in one US metro: yearly graduate completions in the matching program against postings and projected pool growth, a Pipeline-short / Tight / Pipeline-rich verdict per role, and the local schools worth partnering with. | 4–6 min |
+| [Universities a company hires from](../prompts/12-campus-and-early-careers/company-university-links.md) | The schools one company's people most often studied at (counts only), its early-career share, and how its school mix compares with the market's schools for the same title and place. | 2–4 min |
 
 ### Company workforce
 
@@ -316,6 +321,7 @@ Work at a staffing or RPO firm? See [Prompts for Staffing & RPO Firms](staffing-
 | [Decode a company's job ads](../prompts/13-company-workforce/job-ads.md) | How one company writes one role: posting volume, titles and levels, team names, minimum experience, tool stack and the skills it stresses more or less than its industry, with three pitch angles drawn from its real ads. | 2–4 min |
 | [What a peer's restructuring really cuts](../prompts/13-company-workforce/restructuring-decode.md) | What a company's announced job cuts actually hit: reported numbers and dates, which functions' postings fell, which job families and metros lost people, where the leavers are going, and which of your roles are exposed. | 4–6 min |
 | [Is a deal's integration under way?](../prompts/13-company-workforce/deal-integration.md) | For a deal closed in the last 12 months: whether the target's job ads are winding down, how many of its people have moved to the acquirer, talent-acquisition leader moves (counts only), integration news and an integration stage. | 2–4 min |
+| [A company's capability centres](../prompts/13-company-workforce/gcc-profile.md) | A profile of one company's capability centres: which metros host them, which functions sit where with Draup-tracked workforce, hiring and exits by site, and the kind of work each centre appears to do. | 4–6 min |
 
 ### Industry talent outlook
 

@@ -1,6 +1,6 @@
 {
   "name": "draup-talent",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Draup Talent Prompt Library: tested prompts and playbooks for talent intelligence (supply, pay, hiring difficulty, locations, talent competitors, workforce planning), plus the Draup for Talent connector.",
   "author": {
     "name": "Draup, Inc.",

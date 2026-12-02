@@ -4,7 +4,7 @@
 
 The talent profile of any company: hiring, sites, function headcount, HR priorities and HR tech, plus acquisitions and restructuring, and client briefs for staffing and RPO firms.
 
-25 prompts. Open one for its detailed prompt, quick version and follow-ups.
+26 prompts. Open one for its detailed prompt, quick version and follow-ups.
 
 | Prompt | What you get | Best for | Time |
 |---|---|---|---|
@@ -33,6 +33,7 @@ The talent profile of any company: hiring, sites, function headcount, HR priorit
 | [**Is a deal's integration under way?**](deal-integration.md) | For a deal closed in the last 12 months: whether the target's job ads are winding down, how many of its people have moved to the acquirer, talent-acquisition leader moves (counts only), integration news and an integration stage. | HR Business Partner, Talent Acquisition Leader, CHRO & HR Leadership | 2–4 min |
 | [**Which of my clients are slowing?**](client-book-health.md) *(Staffing & RPO)* | A monthly health check of up to 6 clients you already serve: their postings for the roles you place against the prior quarter, a year ago and the whole market, dated news that explains the moves, and an At risk, Slowing, Steady or Growing call for each. | Recruiter & Sourcer, Talent Acquisition Leader, Staffing & RPO Firms | 4–6 min |
 | [**How peers invest in learning**](learning-investments.md) | A dated, side-by-side view of what up to three peers are investing in for learning: their learning and reskilling priorities, the learning platforms Draup detects and the learning partners they work with, grouped into shared themes for your academy plan. | L&D & Skills, CHRO & HR Leadership, HR Business Partner | 4–6 min |
+| [**A company's capability centres**](gcc-profile.md) | A profile of one company's capability centres: which metros host them, which functions sit where with Draup-tracked workforce, hiring and exits by site, and the kind of work each centre appears to do. | Location Strategy & GCC, CHRO & HR Leadership, Workforce Planner & People Analytics, Talent Acquisition Leader, Staffing & RPO Firms | 4–6 min |
 
 ---
 

@@ -4,7 +4,7 @@
 
 Find clients with hard-to-fill demand, price placements and win RPO deals.
 
-40 prompts, grouped by job.
+45 prompts, grouped by job.
 
 **First:** [connect Draup for Talent](../guides/connect.md), then run [Set up your staffing or RPO desk](../prompts/00-start-here/agency-desk.md) once per chat so every answer is tailored to your hiring context.
 
@@ -33,6 +33,7 @@ Find clients with hard-to-fill demand, price placements and win RPO deals.
 | Prompt | What you get | Time |
 |---|---|---|
 | [How big is the talent pool?](../prompts/01-talent-supply/pool-size.md) | Draup's estimate of how many people do one role in one place, its likely range, projected yearly growth against the national trend, and how experienced and settled those people are. | 1–2 min |
+| [Talent market report for one role](../prompts/01-talent-supply/talent-market-report.md) | One shareable report on a role in one place: talent pool and projected growth, experience mix, hiring demand and its trend, base pay with range and confidence, hiring difficulty with its drivers, and the top employers hiring. | 4–6 min |
 
 ### Hiring difficulty
 
@@ -52,12 +53,14 @@ Find clients with hard-to-fill demand, price placements and win RPO deals.
 | [Quote a placement fee from market pay](../prompts/03-pay-benchmarks/placement-fee.md) | Placement-fee estimates for up to 5 roles built from Draup's market base pay and your fee rate, with a low-to-high fee range, a confidence label per role and a check of the client's salary budget against market. | 2–4 min |
 | [Contract rates across several cities](../prompts/03-pay-benchmarks/contract-rate-map.md) | For one role you place on contract, a map of up to 4 cities showing where posted hourly and weekly rates run richest or leanest against local staff base pay, so you know where to send available contractors and what to quote. | 4–6 min |
 | [Build the case for higher rates](../prompts/03-pay-benchmarks/rate-increase-case.md) | For one contract role in one market, evidence for or against a rate increase at a client review: how far posted contract rates have moved past your current rate in a year, which test increase still keeps your market position, demand and hiring-difficulty pressure, and the counter-points the client will raise. | 4–6 min |
+| [Pay for a role at named employers](../prompts/03-pay-benchmarks/at-named-employers.md) | Base pay for one role at up to five named employers in one place, each with the salaries behind it, set against the market median and an experience ladder that stands in for job levels Draup does not hold. | 2–4 min |
 
 ### Location and GCC strategy
 
 | Prompt | What you get | Time |
 |---|---|---|
 | [Where to open our next recruiting office](../prompts/04-location-strategy/agency-office.md) | A ranked shortlist of up to 5 cities for a new office or desk, scored on postings for the role you place, growth, how much of that demand already runs through agencies, hiring difficulty and pay (your fee size), with an Open, Watch or Skip call for each. | 6–10 min |
+| [Talent landscape of a city or country](../prompts/04-location-strategy/talent-landscape.md) | A talent landscape of one city or country across up to four roles: pool sizes and projected growth, base pay, hiring difficulty, the largest employers, living cost and country-level context, and what the place is strong and thin in. | 4–6 min |
 
 ### Hiring demand
 
@@ -76,6 +79,7 @@ Find clients with hard-to-fill demand, price placements and win RPO deals.
 | [Which employers to market a candidate to](../prompts/07-recruiting-and-sourcing/market-candidate.md) | For up to 5 anonymised candidate profiles, the in-house employers posting that profile now in the candidate's city, which of them are new or ramping up, and how hard the role is to hire there, so you know where to send each profile first. | 4–6 min |
 | [Market map for a leadership search](../prompts/07-recruiting-and-sourcing/leadership-market-map.md) | A counts-only market map for a senior search: how many people hold the leadership title in a country or metro, which employers and metros hold most of them, how settled they are, which employers are recruiting that layer now, and the senior pay band, with no names. | 6–10 min |
 | [Outreach volume for one req](../prompts/07-recruiting-and-sourcing/outreach-volume.md) | How many people to contact each week to reach a slate of a given size by your date, built from the measured reach of your search, the share of that pool likely to move and your own response and conversion rates, with a warning when the plan would exhaust the market. | 2–4 min |
+| [Talent at one company in one city](../prompts/07-recruiting-and-sourcing/company-talent-in-city.md) | An aggregate view of one company's people in a role in one place: how many Draup tracks, their experience mix and tenure, hires and exits, and the companies joiners came from and leavers went to. Counts only. | 4–6 min |
 
 ### Employer brand
 
@@ -100,6 +104,7 @@ Find clients with hard-to-fill demand, price placements and win RPO deals.
 | [Is a client bringing recruiting in-house?](../prompts/13-company-workforce/recruiting-insourcing.md) | A renewal-risk read for an RPO or staffing account: whether the client's own recruiting team is growing (recruiter postings, HR team movement, HR sites), what its HR priorities say about internal hiring, how many recruiting vendors it still uses, and a verdict with the evidence. | 4–6 min |
 | [When a client's hiring peaks](../prompts/13-company-workforce/hiring-peaks.md) | A 24-month posting calendar for up to 4 roles you fill at one client: repeating peak months, one-off bursts with their likely cause, quiet months and a surge factor, so you can time a pitch and plan recruiter capacity. | 2–4 min |
 | [Which of my clients are slowing?](../prompts/13-company-workforce/client-book-health.md) | A monthly health check of up to 6 clients you already serve: their postings for the roles you place against the prior quarter, a year ago and the whole market, dated news that explains the moves, and an At risk, Slowing, Steady or Growing call for each. | 4–6 min |
+| [A company's capability centres](../prompts/13-company-workforce/gcc-profile.md) | A profile of one company's capability centres: which metros host them, which functions sit where with Draup-tracked workforce, hiring and exits by site, and the kind of work each centre appears to do. | 4–6 min |
 
 ### Talent signals
 

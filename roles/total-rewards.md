@@ -4,7 +4,7 @@
 
 Benchmark base pay, set ranges and geo differentials, and build savings cases.
 
-61 prompts, grouped by job.
+62 prompts, grouped by job.
 
 **First:** [connect Draup for Talent](../guides/connect.md), then run [Tell your AI your hiring context](../prompts/00-start-here/about-me.md) once per chat so every answer is tailored to your hiring context.
 
@@ -69,6 +69,7 @@ Benchmark base pay, set ranges and geo differentials, and build savings cases.
 | [Check Draup against our salary survey](../prompts/03-pay-benchmarks/survey-check.md) | For up to 10 role-and-place rows, your survey median beside Draup's market median with the gap, an agree, explainable-gap, divergent or check-job-match verdict, whether the differences are systematic or role-specific, and which rows Draup supports and which to price on the survey alone. | 2–4 min |
 | [Build our annual market data file](../prompts/03-pay-benchmarks/market-data-file.md) | A fixed-column market data file for up to 10 job codes in one country and up to 2 cities: Draup's median, 10th–90th percentiles, salaries, confidence, refresh date and a usable, thin, indicative or placeholder flag per row, as a table and a paste-ready comma-separated block you can load and keep as next cycle's baseline. | 2–4 min |
 | [Explain new pay ranges to managers](../prompts/03-pay-benchmarks/manager-range-brief.md) | A manager-ready sheet for up to 6 roles in one country: how each midpoint moved, where the new range sits against Draup's market median, how hard the role is to hire, how the change compares with the latest inflation figure, a message type and talking point per role, and short answers to three questions managers ask. | 2–4 min |
+| [Pay for a role at named employers](../prompts/03-pay-benchmarks/at-named-employers.md) | Base pay for one role at up to five named employers in one place, each with the salaries behind it, set against the market median and an experience ladder that stands in for job levels Draup does not hold. | 2–4 min |
 
 ### Location and GCC strategy
 
