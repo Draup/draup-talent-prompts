@@ -370,32 +370,38 @@
   {
    "label": "Size a talent pool",
    "desc": "How many people do a role in a place",
-   "id": "supply-pool-size"
+   "id": "supply-pool-size",
+   "icon": "chart"
   },
   {
    "label": "Check hiring difficulty",
    "desc": "How hard a role is to fill, and why",
-   "id": "difficulty-compare-places"
+   "id": "difficulty-compare-places",
+   "icon": "gauge"
   },
   {
    "label": "Set a pay range",
    "desc": "Base pay for a role in a city",
-   "id": "pay-range-one-city"
+   "id": "pay-range-one-city",
+   "icon": "money"
   },
   {
    "label": "Choose a location",
    "desc": "Shortlist cities for a new team or centre",
-   "id": "location-hub-shortlist"
+   "id": "location-hub-shortlist",
+   "icon": "pin"
   },
   {
    "label": "See who you lose people to",
    "desc": "Where people come from and go",
-   "id": "rivals-lose-to-hire-from"
+   "id": "rivals-lose-to-hire-from",
+   "icon": "swap"
   },
   {
    "label": "Prep an intake meeting",
    "desc": "Pool, pay and difficulty for a new req",
-   "id": "sourcing-intake-brief"
+   "id": "sourcing-intake-brief",
+   "icon": "clipboard"
   }
  ],
  "ask": {
