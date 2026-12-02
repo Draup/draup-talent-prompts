@@ -67,9 +67,10 @@ button{font:inherit;color:inherit}
 .hero .wrap{max-width:900px;text-align:center}
 .hero h1{font-size:clamp(28px,4.4vw,44px);font-weight:800;letter-spacing:-.02em;line-height:1.1}
 .hero .lede{font-size:16px;opacity:.88;margin:10px auto 0;max-width:62ch}
-.bigsearch{display:flex;align-items:center;gap:10px;background:#fff;border-radius:14px;padding:0 16px;margin:22px auto 0;max-width:720px;box-shadow:0 8px 30px rgba(0,0,0,.25);text-align:left}
+.bigsearch{display:flex;align-items:center;gap:10px;background:#fff;border-radius:14px;padding:0 16px;margin:0 0 18px;border:1px solid var(--line);box-shadow:var(--shadow);text-align:left}
 .bigsearch .ico{color:#56637a;width:20px;height:20px}
-.bigsearch input{flex:1;min-width:0;border:0;background:transparent;font:500 17px var(--f);color:#0e1a2b;padding:15px 0;outline:none}
+.bigsearch input{flex:1;min-width:0;border:0;background:transparent;font:500 16px var(--f);color:#0e1a2b;padding:13px 0;outline:none}
+.bigsearch:focus-within{border-color:var(--brand)}
 .bigsearch button{border:0;background:none;color:#56637a;cursor:pointer;font-size:13px}
 .tasks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:16px}
 .task{text-align:left;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:13px 34px 13px 14px;cursor:pointer;color:var(--hero-ink);display:grid;gap:2px;position:relative;transition:background .15s,transform .15s}
@@ -90,6 +91,19 @@ button{font:inherit;color:inherit}
 .pill .ico{width:15px;height:15px}
 .pill .ico+.ico{margin-left:-3px}
 
+.strip{background:var(--surface);border-bottom:1px solid var(--line);font-size:13.5px}
+.strip .wrap{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:4px 12px;padding-block:10px}
+.strip button{background:none;border:0;padding:0;color:var(--brand);font:500 13.5px var(--f);cursor:pointer}
+.strip button:hover{text-decoration:underline}
+.strip .sep{color:var(--muted)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.gatehint{font-size:13px;color:var(--muted);margin:0}
+.pbbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;background:var(--brand-soft);border-radius:10px;padding:10px 12px;font-size:13.5px}
+.pbbar .sp{margin-left:auto;display:flex;gap:8px;align-items:center;color:var(--muted)}
+.chipmenu{position:absolute;right:0;top:calc(100% - 6px);z-index:20;background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);padding:6px;display:grid;gap:2px;min-width:200px;max-height:60vh;overflow:auto}
+.chipmenu button{text-align:left;background:none;border:0;padding:8px 10px;border-radius:8px;font:500 13.5px var(--f);color:var(--ink);cursor:pointer}
+.chipmenu button:hover{background:var(--brand-soft)}
+.chipmenu button[aria-pressed="true"]{background:var(--brand);color:var(--brand-ink)}
 /* sections */
 section.block{padding-block:36px 6px;scroll-margin-top:66px}
 .sec-head{display:flex;justify-content:space-between;align-items:end;gap:10px 16px;flex-wrap:wrap;margin-bottom:14px}
@@ -97,7 +111,7 @@ h2{font-size:22px;font-weight:800;letter-spacing:-.01em}
 .sub{color:var(--muted);margin:4px 0 0;font-size:14.5px}
 .rolepick{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--muted)}
 select{font:500 14px var(--f);color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:9px;padding:8px 10px}
-.chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:0 30px 4px 0;margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
 .chips::-webkit-scrollbar{display:none}
 .chip{flex:0 0 auto;white-space:nowrap;font:500 13px/1 var(--f);padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
 .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:var(--brand-ink)}
@@ -108,7 +122,7 @@ select{font:500 14px var(--f);color:var(--ink);background:var(--surface);border:
 .card:hover,.pbcard:hover{transform:translateY(-2px);box-shadow:0 2px 4px rgba(14,26,43,.08),0 10px 24px rgba(14,26,43,.10)}
 .card .go{font:600 13.5px var(--f);color:var(--brand);margin-top:8px;background:none;border:0;padding:0;text-align:left;cursor:pointer}
 .chipwrap{position:relative}
-.chipwrap::after{content:"";position:absolute;right:0;top:0;bottom:4px;width:36px;background:linear-gradient(90deg,transparent,var(--bg));pointer-events:none}
+
 .card h3{font-size:16px;line-height:1.3}
 .card p{margin:0;font-size:14px;color:var(--muted);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .card .meta{font-size:12.5px;color:var(--muted);margin-top:auto;padding-top:6px}
@@ -204,27 +218,26 @@ pre mark{background:var(--mark);color:var(--mark-ink);border-radius:3px;padding:
 <section class="hero">
   <div class="wrap">
     <h1>What do you need to get done?</h1>
-    <p class="lede">Pick a task or search. Each prompt pulls live Draup for Talent data into Claude, ChatGPT or Copilot and gives you a decision-ready answer.</p>
-    <label class="bigsearch"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M10 2a8 8 0 0 1 6.32 12.9l5.39 5.4-1.41 1.4-5.4-5.38A8 8 0 1 1 10 2zm0 2a6 6 0 1 0 0 12 6 6 0 0 0 0-12z"/></svg></span><input id="q" type="search" autocomplete="off" aria-label="Search prompts"><button id="qclear" hidden>Clear</button></label>
+    <p class="lede">Pick a task. Each prompt pulls live Draup for Talent data into Claude, ChatGPT or Copilot and gives you a decision-ready answer.</p>
     <div class="tasks" id="tasks"></div>
-    <p class="once" id="askLine" hidden><button id="askBtn"></button></p>
     <div class="connect"><span class="lbl">New here? Connect Draup first (2 min):</span>
       <a class="pill claude" id="cClaude" href="#"><span class="ico"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="m4.7144 15.9555 4.7174-2.6471.079-.2307-.079-.1275h-.2307l-.7893-.0486-2.6956-.0729-2.3375-.0971-2.2646-.1214-.5707-.1215-.5343-.7042.0546-.3522.4797-.3218.686.0608 1.5179.1032 2.2767.1578 1.6514.0972 2.4468.255h.3886l.0546-.1579-.1336-.0971-.1032-.0972L6.973 9.8356l-2.55-1.6879-1.3356-.9714-.7225-.4918-.3643-.4614-.1578-1.0078.6557-.7225.8803.0607.2246.0607.8925.686 1.9064 1.4754 2.4893 1.8336.3643.3035.1457-.1032.0182-.0728-.164-.2733-1.3539-2.4467-1.445-2.4893-.6435-1.032-.17-.6194c-.0607-.255-.1032-.4674-.1032-.7285L6.287.1335 6.6997 0l.9957.1336.419.3642.6192 1.4147 1.0018 2.2282 1.5543 3.0296.4553.8985.2429.8318.091.255h.1579v-.1457l.1275-1.706.2368-2.0947.2307-2.6957.0789-.7589.3764-.9107.7468-.4918.5828.2793.4797.686-.0668.4433-.2853 1.8517-.5586 2.9021-.3643 1.9429h.2125l.2429-.2429.9835-1.3053 1.6514-2.0643.7286-.8196.85-.9046.5464-.4311h1.0321l.759 1.1293-.34 1.1657-1.0625 1.3478-.8804 1.1414-1.2628 1.7-.7893 1.36.0729.1093.1882-.0183 2.8535-.607 1.5421-.2794 1.8396-.3157.8318.3886.091.3946-.3278.8075-1.967.4857-2.3072.4614-3.4364.8136-.0425.0304.0486.0607 1.5482.1457.6618.0364h1.621l3.0175.2247.7892.522.4736.6376-.079.4857-1.2142.6193-1.6393-.3886-3.825-.9107-1.3113-.3279h-.1822v.1093l1.0929 1.0686 2.0035 1.8092 2.5075 2.3314.1275.5768-.3218.4554-.34-.0486-2.2039-1.6575-.85-.7468-1.9246-1.621h-.1275v.17l.4432.6496 2.3436 3.5214.1214 1.0807-.17.3521-.6071.2125-.6679-.1214-1.3721-1.9246L14.38 17.959l-1.1414-1.9428-.1397.079-.674 7.2552-.3156.3703-.7286.2793-.6071-.4614-.3218-.7468.3218-1.4753.3886-1.9246.3157-1.53.2853-1.9004.17-.6314-.0121-.0425-.1397.0182-1.4328 1.9672-2.1796 2.9446-1.7243 1.8456-.4128.164-.7164-.3704.0667-.6618.4008-.5889 2.386-3.0357 1.4389-1.882.929-1.0868-.0062-.1579h-.0546l-6.3385 4.1164-1.1293.1457-.4857-.4554.0608-.7467.2307-.2429 1.9064-1.3114Z"/></svg></span>Claude</a>
       <a class="pill gpt" id="cGpt" href="#"><span class="ico"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.2819 9.8211a5.9847 5.9847 0 0 0-.5157-4.9108 6.0462 6.0462 0 0 0-6.5098-2.9A6.0651 6.0651 0 0 0 4.9807 4.1818a5.9847 5.9847 0 0 0-3.9977 2.9 6.0462 6.0462 0 0 0 .7427 7.0966 5.98 5.98 0 0 0 .511 4.9107 6.051 6.051 0 0 0 6.5146 2.9001A5.9847 5.9847 0 0 0 13.2599 24a6.0557 6.0557 0 0 0 5.7718-4.2058 5.9894 5.9894 0 0 0 3.9977-2.9001 6.0557 6.0557 0 0 0-.7475-7.0729zm-9.022 12.6081a4.4755 4.4755 0 0 1-2.8764-1.0408l.1419-.0804 4.7783-2.7582a.7948.7948 0 0 0 .3927-.6813v-6.7369l2.02 1.1686a.071.071 0 0 1 .038.052v5.5826a4.504 4.504 0 0 1-4.4945 4.4944zm-9.6607-4.1254a4.4708 4.4708 0 0 1-.5346-3.0137l.142.0852 4.783 2.7582a.7712.7712 0 0 0 .7806 0l5.8428-3.3685v2.3324a.0804.0804 0 0 1-.0332.0615L9.74 19.9502a4.4992 4.4992 0 0 1-6.1408-1.6464zM2.3408 7.8956a4.485 4.485 0 0 1 2.3655-1.9728V11.6a.7664.7664 0 0 0 .3879.6765l5.8144 3.3543-2.0201 1.1685a.0757.0757 0 0 1-.071 0l-4.8303-2.7865A4.504 4.504 0 0 1 2.3408 7.872zm16.5963 3.8558L13.1038 8.364 15.1192 7.2a.0757.0757 0 0 1 .071 0l4.8303 2.7913a4.4944 4.4944 0 0 1-.6765 8.1042v-5.6772a.79.79 0 0 0-.407-.667zm2.0107-3.0231l-.142-.0852-4.7735-2.7818a.7759.7759 0 0 0-.7854 0L9.409 9.2297V6.8974a.0662.0662 0 0 1 .0284-.0615l4.8303-2.7866a4.4992 4.4992 0 0 1 6.6802 4.66zM8.3065 12.863l-2.02-1.1638a.0804.0804 0 0 1-.038-.0567V6.0742a4.4992 4.4992 0 0 1 7.3757-3.4537l-.142.0805L8.704 5.459a.7948.7948 0 0 0-.3927.6813zm1.0976-2.3654l2.602-1.4998 2.6069 1.4998v2.9994l-2.5974 1.4997-2.6067-1.4997Z"/></svg></span>ChatGPT</a>
       <a class="pill teams" id="cTeams" href="#"><span class="ico"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20.625 8.127q-.55 0-1.025-.205-.475-.205-.832-.563-.358-.357-.563-.832Q18 6.053 18 5.502q0-.54.205-1.02t.563-.837q.357-.358.832-.563.474-.205 1.025-.205.54 0 1.02.205t.837.563q.358.357.563.837.205.48.205 1.02 0 .55-.205 1.025-.205.475-.563.832-.357.358-.837.563-.48.205-1.02.205zm0-3.75q-.469 0-.797.328-.328.328-.328.797 0 .469.328.797.328.328.797.328.469 0 .797-.328.328-.328.328-.797 0-.469-.328-.797-.328-.328-.797-.328zM24 10.002v5.578q0 .774-.293 1.46-.293.685-.803 1.194-.51.51-1.195.803-.686.293-1.459.293-.445 0-.908-.105-.463-.106-.85-.329-.293.95-.855 1.729-.563.78-1.319 1.336-.756.557-1.67.861-.914.305-1.898.305-1.148 0-2.162-.398-1.014-.399-1.805-1.102-.79-.703-1.312-1.664t-.674-2.086h-5.8q-.411 0-.704-.293T0 16.881V6.873q0-.41.293-.703t.703-.293h8.59q-.34-.715-.34-1.5 0-.727.275-1.365.276-.639.75-1.114.475-.474 1.114-.75.638-.275 1.365-.275t1.365.275q.639.276 1.114.75.474.475.75 1.114.275.638.275 1.365t-.275 1.365q-.276.639-.75 1.113-.475.475-1.114.75-.638.276-1.365.276-.188 0-.375-.024-.188-.023-.375-.058v1.078h10.875q.469 0 .797.328.328.328.328.797zM12.75 2.373q-.41 0-.78.158-.368.158-.638.434-.27.275-.428.639-.158.363-.158.773 0 .41.158.78.159.368.428.638.27.27.639.428.369.158.779.158.41 0 .773-.158.364-.159.64-.428.274-.27.433-.639.158-.369.158-.779 0-.41-.158-.773-.159-.364-.434-.64-.275-.275-.639-.433-.363-.158-.773-.158zM6.937 9.814h2.25V7.94H2.814v1.875h2.25v6h1.875zm10.313 7.313v-6.75H12v6.504q0 .41-.293.703t-.703.293H8.309q.152.809.556 1.5.405.691.985 1.19.58.497 1.318.779.738.281 1.582.281.926 0 1.746-.352.82-.351 1.436-.966.615-.616.966-1.43.352-.815.352-1.752zm5.25-1.547v-5.203h-3.75v6.855q.305.305.691.452.387.146.809.146.469 0 .879-.176.41-.175.715-.48.304-.305.48-.715t.176-.879Z"/></svg></span>Teams &amp; Copilot</a>
       <a class="pill ghost" id="cOther" href="#">Other apps</a>
     </div>
-    <p class="once">Use it every day? <button id="onceBtn">Set it up once and your AI picks the prompt for you</button></p>
   </div>
 </section>
+<div class="strip"><div class="wrap"><span id="askLine" hidden><button id="askBtn"></button></span><span class="sep" aria-hidden="true">·</span><button id="onceBtn">Use it every day? Set it up once and your AI picks the prompt</button></div></div>
 
 <main class="wrap">
   <section class="block" id="prompts">
+    <label class="bigsearch"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M10 2a8 8 0 0 1 6.32 12.9l5.39 5.4-1.41 1.4-5.4-5.38A8 8 0 1 1 10 2zm0 2a6 6 0 1 0 0 12 6 6 0 0 0 0-12z"/></svg></span><input id="q" type="search" autocomplete="off" aria-label="Search prompts"><button id="qclear" hidden>Clear</button></label>
     <div class="sec-head">
       <div><h2 id="ptitle">Recommended prompts</h2><p class="sub" id="psub"></p></div>
       <label class="rolepick">Show prompts for <select id="roleSel" aria-label="Role"></select></label>
     </div>
-    <div class="chipwrap"><div class="chips" id="cats" role="group" aria-label="Filter by job"></div></div>
+    <div class="chipwrap"><div class="chips" id="cats" role="group" aria-label="Filter by job"></div><div class="chipmenu" id="chipmenu" hidden></div></div>
     <div class="status" id="status" aria-live="polite"></div>
     <div id="list"></div>
     <div class="more" id="moreWrap"><button class="btn" id="browseAll">Browse all prompts</button></div>
@@ -276,7 +289,7 @@ const pdf = f=>`${raw}/raw/main/pdf/${f}`;
 const store = {get(k,d){try{return JSON.parse(localStorage.getItem(KEY+k))??d}catch(e){return d}}, set(k,v){try{localStorage.setItem(KEY+k,JSON.stringify(v))}catch(e){}}};
 
 let me = store.get("me",{});
-let role = me.role||null, cat=null, showAll=false, catAll=false;
+let role = me.role||null, cat=null, showAll=false, catAll=false, allMatches=false, pbCtx=null;
 const APPS = [["claude","Claude","https://claude.ai/new"],["gpt","ChatGPT","https://chatgpt.com/"],["teams","Copilot","https://m365.cloud.microsoft/chat"]];
 
 /* links */
@@ -320,7 +333,7 @@ Object.assign(SYN, UI.syn||{});
 const INTENTS = (UI.intents||[]).map(([re,id])=>({re:new RegExp(re,"i"),id}));
 function termRes(t){ const alts = SYN[t]||[t]; return alts.map(a=>new RegExp("\\b"+reEsc(a)+(a.length<=3?"\\b":""), "i")); }
 function score(p, terms){
-  const fields = [[p.title,10],[p.outcome,5],[CAT[p.category].name+" "+p.when+" "+p.quick,3],[p.inputs.map(x=>x.name).join(" "),2],[p.prompt+" "+p.tips.join(" "),1]];
+  const fields = [[p.title,10],[p.outcome,5],[CAT[p.category].name+" "+p.when,3],[p.inputs.map(x=>x.name).join(" "),2]];
   let total=0, hits=0;
   for(const t of terms){ const res=termRes(t); let best=0;
     for(const [txt,w] of fields){ if(res.some(re=>re.test(txt))) best=Math.max(best,w); }
@@ -329,9 +342,11 @@ function score(p, terms){
   if(!intent && (!hits || hits < Math.ceil(terms.length/2))) return 0;
   if(p.category==="setup") total/=3;
   total += hits*3;
-  for(const it of INTENTS){ if(it.id===p.id && it.re.test(terms.raw||"")) total += 60; }
+  if(intent) total += 60;
   return total;
 }
+const VOCAB = P.map(p=>p.title+" "+p.outcome+" "+p.when+" "+CAT[p.category].name+" "+p.inputs.map(x=>x.name).join(" ")).join(" ").toLowerCase();
+const known = t => SYN[t] || VOCAB.includes(t);
 
 /* rendering */
 const roleOK = p=>!role||(p.primary||p.roles).includes(role);
@@ -344,24 +359,34 @@ function recommended(){
   const ids = [...((M.role_start||{})[role]||[]), ...(M.featured||[])];
   const seen=new Set(); return ids.filter(i=>BY[i]&&!seen.has(i)&&seen.add(i)).map(i=>BY[i]).filter(roleOK).slice(0,9);
 }
+let menuOpen=false;
 function chips(){
   const used = M.categories.filter(c=>P.some(p=>p.category===c.id&&roleOK(p)));
-  $("#cats").innerHTML = `<button class="chip" data-cat="" aria-pressed="${!cat}">${showAll||cat?"All jobs":"Recommended"}</button>` + used.map(c=>`<button class="chip" data-cat="${c.id}" aria-pressed="${cat===c.id}">${esc(c.short||c.name)}</button>`).join("");
+  const n = innerWidth>=1000?7:innerWidth>=640?4:2;
+  let vis = used.slice(0,n), rest = used.slice(n);
+  const act = rest.find(c=>c.id===cat); if(act){ rest = rest.filter(c=>c!==act); rest.unshift(vis.pop()); vis.push(act); }
+  const chip = c=>`<button class="chip" data-cat="${c.id}" aria-pressed="${cat===c.id}">${esc(c.short||c.name)}</button>`;
+  $("#cats").innerHTML = `<button class="chip" data-cat="" aria-pressed="${!cat}">${showAll||cat?"All jobs":"Recommended"}</button>` + vis.map(chip).join("") + (rest.length?`<button class="chip" id="chipMore" aria-haspopup="menu" aria-expanded="${menuOpen}">More (${rest.length}) ▾</button>`:"");
+  $("#chipmenu").innerHTML = rest.map(c=>`<button data-cat="${c.id}" role="menuitem">${esc(c.name)}</button>`).join("");
+  $("#chipmenu").hidden = !menuOpen || !rest.length;
 }
 function render(){
   chips();
   const q = $("#q").value.trim().toLowerCase();
   $("#qclear").hidden = !q;
-  const terms = q.split(/[\s,]+/).filter(t=>t.length>1&&!STOP.has(t)&&!/\.[a-z]{2,}$/.test(t));
+  const terms = q.split(/[\s,?!.]+/).filter(t=>t.length>1&&!STOP.has(t)&&!/\.[a-z]{2,}$/.test(t)&&known(t));
   terms.raw = q;
   const rname = role?M.roles[role].name:"everyone";
   let html="", status="", title="Recommended prompts", sub="";
-  if(terms.length){
-    const ranked = P.filter(p=>!cat||p.category===cat).map(p=>[p,score(p,terms)]).filter(x=>x[1]>0).sort((a,b)=>b[1]-a[1]).map(x=>x[0]);
+  if(q.length>1){
+    const scored = P.filter(p=>!cat||p.category===cat).map(p=>[p,score(p,terms)]).filter(x=>x[1]>0).sort((a,b)=>b[1]-a[1]);
+    const top = scored.length?scored[0][1]:0;
+    const strong = scored.filter((x,i)=>x[1]>=top*0.6 || (i<3 && x[1]>=top*0.2)).slice(0,6).map(x=>x[0]);
+    const ranked = allMatches?scored.slice(0,30).map(x=>x[0]):strong;
     title = "Search results";
-    status = ranked.length?`${ranked.length} match${ranked.length===1?"":"es"} for “${esc(q)}”, best first.`:`No prompts match “${esc(q)}”. Try fewer words, or <button class="linkbtn" data-reset>browse all prompts</button>.`;
+    status = ranked.length?(allMatches?`${ranked.length} matches for “${esc(q)}”, best first.`:`Top ${ranked.length} match${ranked.length===1?"":"es"} for “${esc(q)}”.`+(scored.length>strong.length?` <button class="linkbtn" data-allmatches>Show all ${scored.length}</button>`:"")):`No prompt matches “${esc(q)}” closely.`;
     const askCard = (M.ask&&BY[M.ask.id])?`<div class="askbox"><b>Not quite what you need?</b> Ask it your own way and get a sourced answer from Draup. <button class="btn main" data-ask>Ask “${esc(q.length>60?q.slice(0,57)+"…":q)}”</button></div>`:"";
-    html = (ranked.length?`<div class="grid">${ranked.slice(0,12).map(card).join("")}</div>`+(ranked.length>12?`<p class="status">Showing the best 12 of ${ranked.length}. Add a word to narrow it down.</p>`:""):"") + askCard;
+    html = (ranked.length?`<div class="grid">${ranked.map(card).join("")}</div>`:"") + askCard;
     $("#moreWrap").hidden = true;
   } else if(cat){
     const items = P.filter(p=>p.category===cat&&roleOK(p));
@@ -433,11 +458,15 @@ function promptPanel(p){
   const fields = isSetup(p)?setupNote: reqF + (optN?`<details class="opt"><summary>More options (${optN})</summary><div class="inner">${p.inputs.map((x,j)=>isOpt(x.name)?field(x,j):"").join("")}</div></details>`:"");
   const nexts = (p.related||[]).map(r=>BY[r]).filter(Boolean).slice(0,2);
   const rel = (p.related||[]).map(r=>BY[r]).filter(Boolean);
-  const html = `<p class="lead">${esc(p.outcome)}</p>
+  let bar="";
+  if(pbCtx){ const pb=PB.find(x=>x.id===pbCtx.id); const st=pb?pb.steps.filter(s=>BY[s.prompt_id]):[]; const i=pbCtx.i; const nx=st[i+1];
+    if(pb) bar=`<div class="pbbar"><button class="linkbtn" data-pb="${pb.id}">← Back to playbook: ${esc(pb.title)}</button><span class="sp">Step ${i+1} of ${st.length}${nx?` <button class="btn quiet" data-open="${nx.prompt_id}" data-pbstep="${pb.id}|${i+1}">Next step →</button>`:""}</span></div>`; }
+  const html = `${bar}<p class="lead">${esc(p.outcome)}</p>
     <p class="when"><b>Use it when:</b> ${esc(p.when)}</p>
     <div class="form" id="fillForm" data-id="${p.id}">
       <h3>${isSetup(p)?"Your setup message":(p.inputs.length?"1. Fill in":"Ready to copy")}</h3>${fields}
       <div class="actions"><button class="btn main" data-fill="prompt">${p.inputs.length?"2. Copy prompt":"Copy prompt"}</button><button class="btn" data-fill="quick">Copy short version</button>${p.inputs.length?`<button class="btn quiet" data-copyraw="prompt">Copy with blanks</button>`:""}</div>
+      <p class="gatehint" id="gateHint" hidden>Fill in the boxes above to copy, or use "Copy with blanks" to edit the prompt yourself.</p>
       ${Object.values(me).some(Boolean)?"":`<p class="when">Tip: <button class="linkbtn" data-me>save your details</button> once and they fill in automatically.</p>`}
     </div>
     <div class="next" id="nextStep" hidden><b>Copied.</b> Paste it into a new chat with ${esc(PRODUCT)} switched on. If the answer doesn't mention Draup data, switch ${esc(PRODUCT)} on in the chat's tools menu and send it again.<div class="actions">${appButtons()}</div>${nexts.length?`<p style="margin:10px 0 0"><b>Next, try:</b> ${nexts.map(r=>`<button class="linkbtn" data-open="${r.id}">${esc(r.title)}</button>`).join(" · ")}</p>`:""}</div>
@@ -447,13 +476,21 @@ function promptPanel(p){
     ${p.tips.length?`<details><summary>Tips for better results</summary><ul class="list">${p.tips.map(t=>`<li>${esc(t)}</li>`).join("")}</ul></details>`:""}
     ${rel.length?`<details><summary>Related prompts</summary><ul class="list">${rel.map(r=>`<li><button class="linkbtn" data-open="${r.id}">${esc(r.title)}</button></li>`).join("")}</ul></details>`:""}
     <p class="when">${esc(CAT[p.category].name)} · ${esc(p.time)} · <button class="linkbtn" data-link="${p.id}">Copy a link to this prompt</button>${LK.support?` · <a href="mailto:${LK.support}?subject=${encodeURIComponent("Prompt feedback: "+p.title)}">Did this work? Tell us</a>`:""}</p>`;
-  openPanel(p.title, html);
+  openPanel(p.title, html); gate();
   try{ history.replaceState(null,"","#p-"+p.id) }catch(e){}
 }
+function gate(){
+  const f=$("#fillForm"); if(!f) return; const p=BY[f.dataset.id];
+  const req=[...f.querySelectorAll(":scope > label input[data-j]")];
+  const ok = isSetup(p) || req.every(i=>i.value.trim());
+  f.querySelectorAll("[data-fill]").forEach(b=>b.disabled=!ok);
+  const h=$("#gateHint"); if(h) h.hidden = ok;
+}
+document.addEventListener("input", e=>{ if(e.target.closest("#fillForm")) gate(); });
 function pbPanel(pb){
   const steps = pb.steps.map(s=>({s,p:BY[s.prompt_id]})).filter(x=>x.p);
   openPanel(pb.title, `<p class="lead">${esc(pb.goal)}</p>${pb.when?`<p class="when"><b>Use it when:</b> ${esc(pb.when)}</p>`:""}<p class="when">${steps.length} steps · ${esc(pb.time||"")}. Run the steps in one chat so each answer builds on the last.</p>
-    <ol class="steps">${steps.map(({s,p})=>`<li><b>${esc(p.title)}</b><p>${esc(s.why||"")}</p><button class="btn" data-open="${p.id}" data-mode="use">Use this step</button></li>`).join("")}</ol>
+    <ol class="steps">${steps.map(({s,p},n)=>`<li><b>${esc(p.title)}</b><p>${esc(s.why||"")}</p><button class="btn" data-open="${p.id}" data-pbstep="${pb.id}|${n}">Use this step</button></li>`).join("")}</ol>
     ${(pb.finish||pb.outcome)?`<p class="when"><b>You finish with:</b> ${esc(pb.finish||pb.outcome)}</p>`:""}`);
   try{ history.replaceState(null,"","#pb-"+pb.id) }catch(e){}
 }
@@ -514,7 +551,10 @@ const showNext=()=>{ const n=$("#nextStep"); if(n){ n.hidden=false; n.scrollInto
 
 document.addEventListener("click", e=>{
   const t=e.target;
-  const o=t.closest("[data-open]"); if(o){ const p=BY[o.dataset.open]; if(p) promptPanel(p); return; }
+  if(t.closest("#chipMore")){ menuOpen=!menuOpen; chips(); return; }
+  if(menuOpen && !t.closest("#chipmenu")){ menuOpen=false; $("#chipmenu").hidden=true; const m=$("#chipMore"); if(m) m.setAttribute("aria-expanded","false"); }
+  if(t.closest("[data-allmatches]")){ allMatches=true; render(); return; }
+  const o=t.closest("[data-open]"); if(o){ const p=BY[o.dataset.open]; const st=o.dataset.pbstep; pbCtx = st?{id:st.split("|")[0], i:+st.split("|")[1]}:null; if(p) promptPanel(p); return; }
   const f=t.closest("[data-fill]"); if(f){ const p=BY[$("#fillForm").dataset.id]; rememberFromForm(p); copyText(filled(p,f.dataset.fill), f, showNext); return; }
   const cr=t.closest("[data-copyraw]"); if(cr){ const p=BY[$("#fillForm").dataset.id]; copyText(p.prompt, cr, showNext); return; }
   const fu=t.closest("[data-fu]"); if(fu){ copyText(BY[fu.dataset.id].followups[+fu.dataset.fu], fu); return; }
@@ -529,7 +569,7 @@ document.addEventListener("click", e=>{
   if(t.closest("#meSetup")){ document.querySelectorAll("#meForm [data-me-k]").forEach(i=>me[i.dataset.meK]=i.value.trim()); store.set("me",me); const sp=BY["setup-about-me"]; const txt=sp?setupText(sp):""; copyText(txt, t.closest("#meSetup"), ()=>toast("Setup copied. Paste it into a new chat.")); return; }
   if(t.closest("#meClear")){ me={}; store.set("me",me); mePanel(); meMark(); toast("Details cleared"); return; }
   if(t.closest("[data-catall]")){ catAll=true; render(); return; }
-  const c=t.closest("[data-cat]"); if(c){ catAll=false; cat=c.dataset.cat||null; if(!cat) showAll=false; render(); return; }
+  const c=t.closest("[data-cat]"); if(c){ menuOpen=false; catAll=false; cat=c.dataset.cat||null; if(!cat) showAll=false; render(); return; }
   if(t.closest("[data-reset]")){ $("#q").value=""; cat=null; showAll=!t.closest("[data-reset]").textContent.includes("recommended"); render(); document.getElementById("prompts").scrollIntoView({block:"start"}); return; }
   if(t.closest("#browseAll")){ showAll=true; render(); return; }
   if(t.closest("#pbAll")){ pbAll=!pbAll; renderPB(); return; }
@@ -538,7 +578,8 @@ document.addEventListener("click", e=>{
   if(t.closest("#mclose")||t.id==="modal"){ $("#modal").hidden=true; return; }
 });
 let qTimer;
-$("#q").addEventListener("input", ()=>{ clearTimeout(qTimer); qTimer=setTimeout(()=>{ render(); },120); });
+$("#q").addEventListener("input", ()=>{ allMatches=false; clearTimeout(qTimer); qTimer=setTimeout(()=>{ render(); },120); });
+let rsz; window.addEventListener("resize", ()=>{ clearTimeout(rsz); rsz=setTimeout(chips,150); });
 $("#q").addEventListener("keydown", e=>{ if(e.key==="Enter"){ render(); document.getElementById("prompts").scrollIntoView({block:"start"}); } });
 $("#roleSel").addEventListener("change", e=>{ role=e.target.value||null; me.role=role||""; store.set("me",me); render(); renderPB(); });
 document.addEventListener("keydown", e=>{ if(e.key==="Escape"){ if(!$("#modal").hidden) $("#modal").hidden=true; else if(!$("#panel").hidden) closePanel(); } });
