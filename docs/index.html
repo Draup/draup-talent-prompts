@@ -14,12 +14,12 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230F1115'/%3E%3Cg transform='translate%287.6 5%29 scale%28.33%29'%3E%3Cpath fill='%23fff' fill-rule='evenodd' d='M17.6307 11.3309C18.0809 11.1778 18.5313 11.0248 19.0315 10.8209L50.4804 0L48.277 34.9125C47.8764 41.0375 45.2723 46.5501 41.0658 50.6337C38.2614 53.2875 34.8562 55.3293 31.0502 56.35L0.00195312 66.7625L1.8048 32.6667V32.2584C2.40559 22.8666 8.21468 15.1084 16.2271 11.8418C16.7284 11.6374 17.1795 11.4841 17.6307 11.3309ZM19.2318 19.8041C14.0238 22.0501 10.2178 26.9499 9.81724 33.0749V33.2793L8.61547 55.3293L28.6466 48.5918C31.0502 47.9792 33.2536 46.5501 35.0564 44.9167C37.6606 42.2624 39.4632 38.7917 39.6637 34.7083L41.2661 12.25L21.0347 19.1917L19.2318 19.8041ZM22.0362 37.7708C20.0331 35.9333 20.0331 32.8708 21.8359 31.0335C22.6373 30.0127 24.0393 29.4001 25.2414 29.4001C26.4432 29.4001 27.4448 30.0127 28.4463 30.8291C30.4494 32.6667 30.4494 35.7292 28.6466 37.5667C26.8437 39.6084 23.839 39.6084 22.0362 37.7708Z'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans+Code:wght@400..600&family=Google+Sans+Flex:opsz,wght@6..144,400..600&family=Sora:wght@300..600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans+Code:wght@400..600&family=Google+Sans+Flex:opsz,wght@6..144,400..600&display=swap">
 <style>
 /* Layout: one-screen start (search + task tiles + slim connect line); prompts (recommended first, browse all on demand); playbooks band; "more ways to use it"; footer. Details and fill-in forms open in one side panel.
-   Visual language follows draup.com: Sora display type, Google Sans Flex text, Google Sans Code eyebrows, warm-to-blue gradient accents, cream hero. */
+   Visual language follows draup.com: Google Sans Flex display and text type, Google Sans Code eyebrows, warm-to-blue gradient accents, cream hero. */
 
-/* Fonts: Sora (display), Google Sans Flex (text), Google Sans Code (eyebrows), loaded from Google Fonts in <head> (SIL OFL). */
+/* Fonts: Google Sans Flex (display and text), Google Sans Code (eyebrows), loaded from Google Fonts in <head> (SIL OFL). */
 
 :root{
   --page:#ffffff; --surface:#ffffff; --cream:#F6F5F3; --sunk:#FAFAF9;
@@ -38,23 +38,12 @@
   --glow-warm:rgba(240,190,151,.30); --glow-cool:rgba(169,196,240,.30);
   --claude:#D97757; --gpt:#0F1115; --teams:#5B5FC7;
   --ease:cubic-bezier(.22,1,.36,1); --ease-btn:cubic-bezier(.86,0,.07,1);
-  --display:Sora,ui-sans-serif,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --display:"Google Sans Flex","Google Sans",ui-sans-serif,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
   --f:"Google Sans Flex","Google Sans",ui-sans-serif,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
   --mono:"Google Sans Code",ui-monospace,"SF Mono",Menlo,Consolas,monospace;
   --ss:normal;
   color-scheme:light;
 }
-:root[data-theme="dark"]{
-  --page:#0F1115; --surface:#171A20; --cream:#14171C; --sunk:#1C2027;
-  --ink:#F2F3F5; --text-2:#C3C9D0; --muted:#9AA2AB; --faint:#7A828B;
-  --line:#2A2F37; --line-2:#232830; --hover-line:#5A6372;
-  --solid:#F2F3F5; --solid-ink:#0F1115; --solid-hover:#FFFFFF; --warn:#F09A84;
-  --card-border:rgba(255,255,255,.09); --card-border-hover:rgba(255,255,255,.2);
-  --card-shadow:0 1px 2px 0 rgba(0,0,0,.3); --card-shadow-hover:0 18px 36px -18px rgba(0,0,0,.6);
-  --shadow-nav:0 12px 32px rgba(0,0,0,.35),0 2px 8px rgba(0,0,0,.3);
-  --nav-glass:rgba(23,26,32,.9); --mark:#3A2A1C; --mark-ink:#F8D8BD;
-  --glow-warm:rgba(233,160,140,.16); --glow-cool:rgba(113,179,250,.16); --gpt:#F2F3F5;
-  color-scheme:dark}
 
 *{box-sizing:border-box}
 [hidden]{display:none!important}
@@ -99,7 +88,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 .hero .glow.b{width:760px;height:760px;right:-240px;top:-200px;background:radial-gradient(closest-side,var(--glow-cool),transparent 70%);animation:drift 28s ease-in-out 2 alternate-reverse}
 @keyframes drift{to{transform:translate(80px,60px) scale(1.08)}}
 .hero .wrap{max-width:1232px;display:flex;flex-direction:column;align-items:center;text-align:center}
-.hero h1{font:400 4.25rem/4.625rem var(--display);letter-spacing:-.035em;font-feature-settings:var(--ss);color:var(--ink);padding-bottom:4px;animation:rise .9s var(--ease) backwards}
+.hero h1{font:400 4.25rem/4.625rem var(--display);letter-spacing:-.025em;font-feature-settings:var(--ss);color:var(--ink);padding-bottom:4px;animation:rise .9s var(--ease) backwards}
 .shimmer{background-image:linear-gradient(100deg,var(--ink) 36%,var(--orange) 46%,var(--blue) 54%,var(--ink) 64%);background-size:320% 100%;background-position:100% 0;background-repeat:no-repeat;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:shimmer 4s cubic-bezier(.45,0,.55,1) 2,rise .9s var(--ease) backwards}
 @keyframes shimmer{0%{background-position:100% 0}85%,100%{background-position:0% 0}}
 
@@ -145,7 +134,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 /* ---------- sections ---------- */
 section.block{padding:96px 0;scroll-margin-top:66px}
 .sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px 24px;flex-wrap:wrap;margin-bottom:40px}
-h2{font:400 3.5rem/4rem var(--display);letter-spacing:-.03em;font-feature-settings:var(--ss);color:var(--ink)}
+h2{font:400 3.5rem/4rem var(--display);letter-spacing:-.022em;font-feature-settings:var(--ss);color:var(--ink)}
 .sub{color:var(--text-2);margin:16px 0 0;font-size:18px;line-height:26px;max-width:68ch}
 .linkbtn{background:none;border:0;padding:0;cursor:pointer;color:var(--ink);font:500 14px/22px var(--f);border-bottom:1px solid rgba(127,127,127,.45);transition:border-color .25s}
 .linkbtn:hover{border-color:var(--ink)}
@@ -203,7 +192,6 @@ h2{font:400 3.5rem/4rem var(--display);letter-spacing:-.03em;font-feature-settin
 .badge{background:var(--solid);color:var(--solid-ink)}
 .badge.pg{gap:6px;background:var(--surface);color:var(--text-2);box-shadow:inset 0 0 0 1px var(--line)}
 .badge.pg::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--claude);flex:none}
-:root[data-theme="dark"] .t0{background:rgba(113,179,250,.14);color:#A9CDF7}:root[data-theme="dark"] .t1{background:rgba(232,118,94,.15);color:#F4B3A3}:root[data-theme="dark"] .t2{background:rgba(241,194,168,.13);color:#F1C9A8}:root[data-theme="dark"] .t3{background:rgba(170,150,200,.15);color:#C9B9E2}:root[data-theme="dark"] .t4{background:rgba(220,120,145,.14);color:#EDB0C0}:root[data-theme="dark"] .t5{background:rgba(100,200,170,.13);color:#9ED9C7}:root[data-theme="dark"] .t6{background:rgba(140,135,220,.15);color:#BDB9EE}:root[data-theme="dark"] .t7{background:rgba(255,255,255,.08);color:#C3C9D0}
 
 .group{margin-top:56px}
 .group:first-child{margin-top:8px}
@@ -281,7 +269,7 @@ footer p{margin:18px 0 0;max-width:86ch}
 .panel header{position:relative;flex:none;display:flex;gap:24px;justify-content:space-between;align-items:center;padding:28px 40px;background:var(--cream);border-bottom:1px solid var(--card-border);overflow:hidden;isolation:isolate;transition:padding .4s var(--ease)}
 .panel header::before{content:"";position:absolute;z-index:-1;width:520px;height:520px;right:-140px;top:-320px;border-radius:50%;background:radial-gradient(closest-side,var(--glow-cool),transparent 70%);filter:blur(30px)}
 .panel header::after{content:"";position:absolute;z-index:-1;width:420px;height:420px;right:200px;top:-280px;border-radius:50%;background:radial-gradient(closest-side,var(--glow-warm),transparent 70%);filter:blur(30px)}
-.panel header h2{flex:1;font:400 2.25rem/2.75rem var(--display);letter-spacing:-.03em;font-feature-settings:var(--ss);color:var(--ink);transition:font-size .4s var(--ease),line-height .4s var(--ease)}
+.panel header h2{flex:1;font:400 2.25rem/2.75rem var(--display);letter-spacing:-.02em;font-feature-settings:var(--ss);color:var(--ink);transition:font-size .4s var(--ease),line-height .4s var(--ease)}
 .panel.compact header{padding-top:16px;padding-bottom:16px}
 .panel.compact header h2{font-size:1.5rem;line-height:2rem}
 .panel .x{flex:none;height:40px;padding:0 16px;border:1px solid var(--line);border-radius:5px;background:var(--surface);font:500 14px var(--f);color:var(--ink);cursor:pointer;transition:border-color .25s}
