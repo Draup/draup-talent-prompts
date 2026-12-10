@@ -12,16 +12,14 @@
 <meta property="og:url" content="https://draup.github.io/draup-talent-prompts/">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230F1115'/%3E%3Cg transform='translate%287.6 5%29 scale%28.33%29'%3E%3Cpath fill='%23fff' fill-rule='evenodd' d='M17.6307 11.3309C18.0809 11.1778 18.5313 11.0248 19.0315 10.8209L50.4804 0L48.277 34.9125C47.8764 41.0375 45.2723 46.5501 41.0658 50.6337C38.2614 53.2875 34.8562 55.3293 31.0502 56.35L0.00195312 66.7625L1.8048 32.6667V32.2584C2.40559 22.8666 8.21468 15.1084 16.2271 11.8418C16.7284 11.6374 17.1795 11.4841 17.6307 11.3309ZM19.2318 19.8041C14.0238 22.0501 10.2178 26.9499 9.81724 33.0749V33.2793L8.61547 55.3293L28.6466 48.5918C31.0502 47.9792 33.2536 46.5501 35.0564 44.9167C37.6606 42.2624 39.4632 38.7917 39.6637 34.7083L41.2661 12.25L21.0347 19.1917L19.2318 19.8041ZM22.0362 37.7708C20.0331 35.9333 20.0331 32.8708 21.8359 31.0335C22.6373 30.0127 24.0393 29.4001 25.2414 29.4001C26.4432 29.4001 27.4448 30.0127 28.4463 30.8291C30.4494 32.6667 30.4494 35.7292 28.6466 37.5667C26.8437 39.6084 23.839 39.6084 22.0362 37.7708Z'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans+Code:wght@400..600&family=Google+Sans+Flex:opsz,wght@6..144,400..600&family=Sora:wght@300..600&display=swap">
 <style>
 /* Layout: one-screen start (search + task tiles + slim connect line); prompts (recommended first, browse all on demand); playbooks band; "more ways to use it"; footer. Details and fill-in forms open in one side panel.
-   Visual language follows draup.com: Sagace display type, Google Sans text, Google Sans Code eyebrows, warm-to-blue gradient accents, cream hero. */
+   Visual language follows draup.com: Sora display type, Google Sans Flex text, Google Sans Code eyebrows, warm-to-blue gradient accents, cream hero. */
 
-/* ---------- Draup fonts (same files draup.com serves) ---------- */
-@font-face{font-family:Sagace;font-weight:400;font-display:swap;src:url(https://cdn.prod.website-files.com/682f4a95a7b1269a067f38df/6a4779fd67a7032f85428a0b_Sagace-Light.woff2) format("woff2")}
-@font-face{font-family:Sagace;font-weight:500;font-display:swap;src:url(https://cdn.prod.website-files.com/682f4a95a7b1269a067f38df/6a4779fd6ebe286a203df5b6_Sagace-Regular.woff2) format("woff2")}
-@font-face{font-family:Googlesans;font-weight:400;font-display:swap;src:url(https://cdn.prod.website-files.com/682f4a95a7b1269a067f38df/6a478908ba27c267a6795d39_GoogleSans-Regular.woff2) format("woff2")}
-@font-face{font-family:Googlesans;font-weight:500;font-display:swap;src:url(https://cdn.prod.website-files.com/682f4a95a7b1269a067f38df/6a478909bf502424e4da0e62_GoogleSans-Medium.woff2) format("woff2")}
-@font-face{font-family:Googlesanscode;font-weight:500;font-display:swap;src:url(https://cdn.prod.website-files.com/682f4a95a7b1269a067f38df/6a4df696d468a18aa977b645_GoogleSansCode-Medium.woff2) format("woff2")}
+/* Fonts: Sora (display), Google Sans Flex (text), Google Sans Code (eyebrows), loaded from Google Fonts in <head> (SIL OFL). */
 
 :root{
   --page:#ffffff; --surface:#ffffff; --cream:#F6F5F3; --sunk:#FAFAF9;
@@ -40,10 +38,10 @@
   --glow-warm:rgba(240,190,151,.30); --glow-cool:rgba(169,196,240,.30);
   --claude:#D97757; --gpt:#0F1115; --teams:#5B5FC7;
   --ease:cubic-bezier(.22,1,.36,1); --ease-btn:cubic-bezier(.86,0,.07,1);
-  --display:Sagace,Georgia,"Times New Roman",serif;
-  --f:Googlesans,"Google Sans",ui-sans-serif,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
-  --mono:Googlesanscode,"Google Sans Code",ui-monospace,"SF Mono",Menlo,Consolas,monospace;
-  --ss:"ss01","ss02","ss03";
+  --display:Sora,ui-sans-serif,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --f:"Google Sans Flex","Google Sans",ui-sans-serif,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --mono:"Google Sans Code",ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+  --ss:normal;
   color-scheme:light;
 }
 :root[data-theme="dark"]{
@@ -73,6 +71,7 @@ a{color:inherit}
 .ico svg{width:100%;height:100%;display:block;fill:currentColor}
 button,input,select,textarea{font:inherit;color:inherit}
 .eyebrow-sm{font:500 11px/16px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.eyebrow-sm.time{font-size:12px;letter-spacing:.04em}
 @keyframes rise{from{opacity:0;transform:translateY(14px)}}
 @keyframes pIn{from{opacity:0;transform:translateY(12px)}}
 @keyframes gradientFlow{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
@@ -96,12 +95,12 @@ button,input,select,textarea{font:inherit;color:inherit}
 /* ---------- hero ---------- */
 .hero{position:relative;overflow:hidden;isolation:isolate;background:var(--cream);color:var(--ink);padding:56px 0 72px}
 .hero .glow{position:absolute;z-index:-1;border-radius:50%;pointer-events:none;filter:blur(40px)}
-.hero .glow.a{width:720px;height:720px;left:-200px;top:-260px;background:radial-gradient(closest-side,var(--glow-warm),transparent 70%);animation:drift 24s ease-in-out infinite alternate}
-.hero .glow.b{width:760px;height:760px;right:-240px;top:-200px;background:radial-gradient(closest-side,var(--glow-cool),transparent 70%);animation:drift 28s ease-in-out infinite alternate-reverse}
+.hero .glow.a{width:720px;height:720px;left:-200px;top:-260px;background:radial-gradient(closest-side,var(--glow-warm),transparent 70%);animation:drift 24s ease-in-out 2 alternate}
+.hero .glow.b{width:760px;height:760px;right:-240px;top:-200px;background:radial-gradient(closest-side,var(--glow-cool),transparent 70%);animation:drift 28s ease-in-out 2 alternate-reverse}
 @keyframes drift{to{transform:translate(80px,60px) scale(1.08)}}
 .hero .wrap{max-width:1232px;display:flex;flex-direction:column;align-items:center;text-align:center}
-.hero h1{font:400 4.25rem/4.625rem var(--display);letter-spacing:-.042em;font-feature-settings:var(--ss);color:var(--ink);padding-bottom:4px;animation:rise .9s var(--ease) backwards}
-.shimmer{background-image:linear-gradient(100deg,var(--ink) 36%,var(--orange) 46%,var(--blue) 54%,var(--ink) 64%);background-size:320% 100%;background-position:100% 0;background-repeat:no-repeat;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:shimmer 4s cubic-bezier(.45,0,.55,1) infinite,rise .9s var(--ease) backwards}
+.hero h1{font:400 4.25rem/4.625rem var(--display);letter-spacing:-.035em;font-feature-settings:var(--ss);color:var(--ink);padding-bottom:4px;animation:rise .9s var(--ease) backwards}
+.shimmer{background-image:linear-gradient(100deg,var(--ink) 36%,var(--orange) 46%,var(--blue) 54%,var(--ink) 64%);background-size:320% 100%;background-position:100% 0;background-repeat:no-repeat;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:shimmer 4s cubic-bezier(.45,0,.55,1) 2,rise .9s var(--ease) backwards}
 @keyframes shimmer{0%{background-position:100% 0}85%,100%{background-position:0% 0}}
 
 /* search = draup form */
@@ -219,22 +218,22 @@ h2{font:400 3.5rem/4rem var(--display);letter-spacing:-.03em;font-feature-settin
 /* ---------- buttons (draup button-v2) ---------- */
 .btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:1ch;min-height:40px;padding:0 16px;border:1px solid var(--line);border-radius:5px;background:var(--surface);font:500 14px/22px var(--f);color:var(--ink);cursor:pointer;text-decoration:none;white-space:nowrap;transition:border-color .25s,background .25s,color .25s,transform .3s var(--ease)}
 .btn:hover{border-color:var(--hover-line)}
-.btn.main{border:0;border-radius:2px;min-height:46px;padding:0 20px;color:#0F1115;background-image:var(--grad-btn);background-size:200% 200%;animation:gradientFlow 8s ease infinite}
+.btn.main{border:0;border-radius:2px;min-height:46px;padding:0 20px;color:#0F1115;background-image:var(--grad-btn);background-size:200% 200%;animation:gradientFlow 8s ease 1}
 .btn.main:hover{filter:saturate(1.15)}
 .btn.quiet{color:var(--text-2)}
 .btn.off{filter:saturate(.3);opacity:.55;cursor:not-allowed;animation:none}
 .btn.done,.btn.main.done{background:var(--solid)!important;background-image:none!important;color:var(--solid-ink)!important;border-color:var(--solid)!important;filter:none;opacity:1}
 #browseAll{min-height:46px;padding:0 22px;border:0;border-radius:2px;background:var(--solid);color:var(--solid-ink)}
 #browseAll:hover{background:var(--solid-hover)}
-#browseAll::before{content:"";position:absolute;top:-20%;bottom:-20%;left:0;width:55%;transform:translateX(-160%) skewX(-18deg);background:linear-gradient(100deg,rgba(255,203,192,.32) 30%,var(--orange) 46%,var(--blue) 54%,rgba(235,244,255,.36) 70%);opacity:.35;animation:sweep 4s ease-in-out infinite;pointer-events:none}
+#browseAll::before{content:"";position:absolute;top:-20%;bottom:-20%;left:0;width:55%;transform:translateX(-160%) skewX(-18deg);background:linear-gradient(100deg,rgba(255,203,192,.32) 30%,var(--orange) 46%,var(--blue) 54%,rgba(235,244,255,.36) 70%);opacity:.35;animation:sweep 4s ease-in-out 2;pointer-events:none}
 @keyframes sweep{0%,55%{transform:translateX(-160%) skewX(-18deg)}75%,100%{transform:translateX(340%) skewX(-18deg)}}
 #browseAll::after,.arr::after{content:"→";display:inline-block;transition:transform .3s var(--ease)}
 #browseAll:hover::after{transform:translateX(3px)}
 
 /* ---------- playbooks band (dark) ---------- */
 .band{position:relative;overflow:hidden;isolation:isolate;background:#000;color:#fff}
-.band::before{content:"";position:absolute;z-index:-1;width:860px;height:860px;right:-280px;top:-440px;border-radius:50%;background:radial-gradient(closest-side,rgba(113,179,250,.22),transparent 70%);animation:dk 20s ease-in-out infinite alternate}
-.band::after{content:"";position:absolute;z-index:-1;width:760px;height:760px;left:-300px;bottom:-480px;border-radius:50%;background:radial-gradient(closest-side,rgba(233,160,140,.2),transparent 70%);animation:dk 24s ease-in-out infinite alternate-reverse}
+.band::before{content:"";position:absolute;z-index:-1;width:860px;height:860px;right:-280px;top:-440px;border-radius:50%;background:radial-gradient(closest-side,rgba(113,179,250,.22),transparent 70%);animation:dk 20s ease-in-out 2 alternate}
+.band::after{content:"";position:absolute;z-index:-1;width:760px;height:760px;left:-300px;bottom:-480px;border-radius:50%;background:radial-gradient(closest-side,rgba(233,160,140,.2),transparent 70%);animation:dk 24s ease-in-out 2 alternate-reverse}
 @keyframes dk{to{transform:translate(-80px,60px)}}
 .band h2{color:#fff}
 .band .sub{color:rgba(255,255,255,.64)}
@@ -282,7 +281,7 @@ footer p{margin:18px 0 0;max-width:86ch}
 .panel header{position:relative;flex:none;display:flex;gap:24px;justify-content:space-between;align-items:center;padding:28px 40px;background:var(--cream);border-bottom:1px solid var(--card-border);overflow:hidden;isolation:isolate;transition:padding .4s var(--ease)}
 .panel header::before{content:"";position:absolute;z-index:-1;width:520px;height:520px;right:-140px;top:-320px;border-radius:50%;background:radial-gradient(closest-side,var(--glow-cool),transparent 70%);filter:blur(30px)}
 .panel header::after{content:"";position:absolute;z-index:-1;width:420px;height:420px;right:200px;top:-280px;border-radius:50%;background:radial-gradient(closest-side,var(--glow-warm),transparent 70%);filter:blur(30px)}
-.panel header h2{flex:1;font:400 2.25rem/2.75rem var(--display);letter-spacing:-.04em;font-feature-settings:var(--ss);color:var(--ink);transition:font-size .4s var(--ease),line-height .4s var(--ease)}
+.panel header h2{flex:1;font:400 2.25rem/2.75rem var(--display);letter-spacing:-.03em;font-feature-settings:var(--ss);color:var(--ink);transition:font-size .4s var(--ease),line-height .4s var(--ease)}
 .panel.compact header{padding-top:16px;padding-bottom:16px}
 .panel.compact header h2{font-size:1.5rem;line-height:2rem}
 .panel .x{flex:none;height:40px;padding:0 16px;border:1px solid var(--line);border-radius:5px;background:var(--surface);font:500 14px var(--f);color:var(--ink);cursor:pointer;transition:border-color .25s}
@@ -319,7 +318,8 @@ footer p{margin:18px 0 0;max-width:86ch}
 .form .saved{font-size:12px;font-weight:400;color:var(--muted)}
 .form .saved::before{content:"✓ ";color:#E9A08C}
 .actions{display:flex;flex-wrap:wrap;gap:8px}
-.gatehint{margin:0;font-size:14px;line-height:22px;color:var(--warn);animation:pIn .4s var(--ease)}
+.gatehint{margin:0;font-size:14px;line-height:22px;color:var(--muted);animation:pIn .4s var(--ease);transition:color .25s}
+.gatehint.warn{color:var(--warn)}
 .next{position:relative;overflow:hidden;padding:20px 24px;border-radius:12px;background:var(--surface);border:1px solid var(--card-border);box-shadow:var(--card-shadow-hover);font-size:14px;line-height:22px;color:var(--text-2);animation:pIn .5s var(--ease)}
 .next::before{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:var(--grad-1)}
 .next b{color:var(--ink);font-weight:500}
@@ -582,7 +582,7 @@ const ARROW = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 
 function card(p, plain){
   const tagTxt = CAT[p.category].short||CAT[p.category].name;
   return `<article class="card" id="p-${p.id}" data-open="${p.id}"><div class="ctop"><span class="tag ${tint(tagTxt)}">${esc(tagTxt)}</span>${p.core&&!plain?'<span class="badge">Most used</span>':""}</div><h3>${esc(p.title)}</h3><p>${esc(p.outcome)}</p>
-    <div class="meta"><span class="eyebrow-sm">${esc(p.time)}</span><button class="go" data-open="${p.id}" aria-label="Use this prompt: ${esc(p.title)}">Open ${ARROW}</button></div></article>`;
+    <div class="meta"><span class="eyebrow-sm time">${esc(p.time)}</span><button class="go" data-open="${p.id}" aria-label="Use this prompt: ${esc(p.title)}">Open ${ARROW}</button></div></article>`;
 }
 function recommended(){
   const ids = [...((M.role_start||{})[role]||[]), ...(M.featured||[])];
@@ -719,7 +719,7 @@ function gate(){
   const h=$("#gateHint"); if(h) h.hidden = ok;
   return ok;
 }
-function nudge(){ const f=$("#fillForm"); const empty=[...f.querySelectorAll(":scope > label input[data-j]")].filter(i=>!i.value.trim()); empty.forEach(i=>i.classList.add("miss")); if(empty[0]) empty[0].focus(); }
+function nudge(){ const h=$("#gateHint"); if(h) h.classList.add("warn"); const f=$("#fillForm"); const empty=[...f.querySelectorAll(":scope > label input[data-j]")].filter(i=>!i.value.trim()); empty.forEach(i=>i.classList.add("miss")); if(empty[0]) empty[0].focus(); }
 document.addEventListener("input", e=>{ if(e.target.closest("#fillForm")) gate(); });
 function pbPanel(pb){
   $("#panel").classList.remove("wide");
