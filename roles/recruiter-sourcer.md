@@ -4,7 +4,7 @@
 
 Know where the people are, who to target, what to pay and how to pitch.
 
-140 prompts, grouped by job.
+139 prompts, grouped by job.
 
 Work at a staffing or RPO firm? See [Prompts for Staffing & RPO Firms](staffing-rpo-firms.md).
 
@@ -166,7 +166,6 @@ Work at a staffing or RPO firm? See [Prompts for Staffing & RPO Firms](staffing-
 | [Employer brand in one city](../prompts/10-employer-brand/city.md) | How employees in one city or country rate you against up to two local rivals, next to your company-wide scores, with a clear flag when the local review base is too thin to trust. | 2–4 min |
 | [Position our brand in a new city](../prompts/10-employer-brand/new-city.md) | For a city where you have few or no employee reviews, how the local employers hiring your role score on employer brand, and the open position your company can credibly claim when you start recruiting there. | 4–6 min |
 | [Turn brand strengths into recruiting messages](../prompts/10-employer-brand/messaging.md) | Three recruitment message pillars built from what your employees rate highly, each with its evidence, a headline and draft copy for your channel, plus the claims to avoid and the benefits candidates in that market already see everywhere. | 2–4 min |
-| [Which benefits should we lead with?](../prompts/10-employer-brand/benefits.md) | A lead, match or don't-lead call on each benefit area for one role, from what your rivals advertise in their postings (standard block vs targeted offers) and how employees rate your benefits, flexibility, pay and learning against theirs. | 4–6 min |
 | [Recruiter pitch card against a rival](../prompts/10-employer-brand/pitch-card.md) | A one-screen card a recruiter can use with candidates at (or holding an offer from) one named rival: up to three honest reasons to choose you, topics to handle with care, answers to likely objections, and how many people move between the two. | 2–4 min |
 | [News that could hurt our employer brand](../prompts/10-employer-brand/news.md) | A 90-day read of layoffs, restructuring, centre openings, hiring plans and HR leadership news about you and up to two talent rivals, with the stories candidates are most likely to raise and an honest recruiter answer for each. | 2–4 min |
 

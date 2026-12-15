@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.1 (2026-12-15)
+
+- Two overlapping prompts merged into their closest match: "Which benefits should we lead with?" into "Benefits rivals advertise for a role", and "Where rivals are building sites" into "Map a company's sites and new locations".
+
 ## 1.2.0 (2026-12-02)
 
 - Six prompts added for the research requests customers raise most often: a talent market report for one role, the talent landscape of a city or country, a company's capability centres, pay for a role at named employers, the universities a company hires from, and talent at one company in one city.

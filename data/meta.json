@@ -1,8 +1,8 @@
 {
  "title": "Draup Talent Prompt Library",
  "tagline": "Ready-to-use prompts for Claude, ChatGPT and Microsoft Copilot that turn Draup's talent intelligence into pool sizes, pay benchmarks, hiring-difficulty briefs, location shortlists and workforce plans.",
- "version": "1.2.0",
- "updated": "2026-12-02",
+ "version": "1.2.1",
+ "updated": "2026-12-15",
  "repo": "https://github.com/Draup/draup-talent-prompts",
  "pages": "https://draup.github.io/draup-talent-prompts/",
  "categories": [
@@ -318,7 +318,7 @@
    "location-hub-shortlist",
    "location-city-profile",
    "location-country-risk",
-   "location-rival-footprints",
+   "company-site-map",
    "location-head-to-head"
   ],
   "LND": [

@@ -44,16 +44,16 @@ Quick version:
 For [Role] in [Metro area], is losing people to [Rival] a pay problem or a brand problem? Put Draup employer base pay and the market range next to the brand themes where [Rival] leads [Our company]; give one verdict.
 ```
 
-## Step 4. Which benefits should we lead with?
+## Step 4. Benefits rivals advertise for a role
 
 Gives a lead, match or don't-lead call on each benefit area from what rivals advertise and how employees rate yours. Carry forward the benefits marked lead.
 
-Open the full prompt: [Which benefits should we lead with?](../prompts/10-employer-brand/benefits.md)
+Open the full prompt: [Benefits rivals advertise for a role](../prompts/03-pay-benchmarks/benefits-advertised.md)
 
 Quick version:
 
 ```text
-For [Role], which benefits should [Our company] lead with? Compare what [Rivals] advertise in their postings (standard vs targeted) with how employees rate our benefits, flexibility, pay and learning in Draup.
+Top 10 benefits in [Role] postings in [Place], [Competitors]' benefits banded standard, frequent or targeted, and a gap, match or lead call per benefit against [Our benefits]; add [Our company] to check employee brand scores. Ranks, not percentages.
 ```
 
 ## Step 5. Where to focus brand campaigns

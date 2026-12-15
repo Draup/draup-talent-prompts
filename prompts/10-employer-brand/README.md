@@ -4,7 +4,7 @@
 
 Employer-brand scorecards, head-to-heads with rivals, and messages that play to your strengths.
 
-17 prompts. Open one for its detailed prompt, quick version and follow-ups.
+16 prompts. Open one for its detailed prompt, quick version and follow-ups.
 
 | Prompt | What you get | Best for | Time |
 |---|---|---|---|
@@ -19,7 +19,6 @@ Employer-brand scorecards, head-to-heads with rivals, and messages that play to 
 | [**Turn brand strengths into recruiting messages**](messaging.md) | Three recruitment message pillars built from what your employees rate highly, each with its evidence, a headline and draft copy for your channel, plus the claims to avoid and the benefits candidates in that market already see everywhere. | Talent Acquisition Leader, Recruiter & Sourcer, CHRO & HR Leadership | 2–4 min |
 | [**Does brand explain losing people to rivals?**](attrition-rival.md) | Whether employer brand plausibly explains the people you lose to your top destination employers: the moves in and out, the themes where each destination outscores you, and the retention fix those themes point to. | CHRO & HR Leadership, HR Business Partner, Talent Acquisition Leader | 4–6 min |
 | [**Brand problem or pay problem?**](pay-or-brand.md) | For one role and the rival you lose people to in one metro, a clear call on whether the gap looks like pay (Draup base pay by employer against the market) or brand (themes where the rival's employees rate it higher), so you know whether to fund a pay review or a brand campaign. | Talent Acquisition Leader, Total Rewards & Compensation, CHRO & HR Leadership, HR Business Partner | 4–6 min |
-| [**Which benefits should we lead with?**](benefits.md) | A lead, match or don't-lead call on each benefit area for one role, from what your rivals advertise in their postings (standard block vs targeted offers) and how employees rate your benefits, flexibility, pay and learning against theirs. | Total Rewards & Compensation, Talent Acquisition Leader, Recruiter & Sourcer | 4–6 min |
 | [**Recruiter pitch card against a rival**](pitch-card.md) | A one-screen card a recruiter can use with candidates at (or holding an offer from) one named rival: up to three honest reasons to choose you, topics to handle with care, answers to likely objections, and how many people move between the two. | Recruiter & Sourcer, Talent Acquisition Leader | 2–4 min |
 | [**News that could hurt our employer brand**](news.md) | A 90-day read of layoffs, restructuring, centre openings, hiring plans and HR leadership news about you and up to two talent rivals, with the stories candidates are most likely to raise and an honest recruiter answer for each. | Recruiter & Sourcer, Talent Acquisition Leader, CHRO & HR Leadership | 2–4 min |
 | [**Client employer-brand diagnostic for a pitch**](client-diagnostic.md) *(Staffing & RPO)* | For a client or prospect you recruit for, where its employer brand trails the companies it competes with for talent, whose people it can still win, and the sourcing approach that case supports, ready for a pitch or client review. | Talent Acquisition Leader, Recruiter & Sourcer, Staffing & RPO Firms | 4–6 min |

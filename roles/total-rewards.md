@@ -4,7 +4,7 @@
 
 Benchmark base pay, set ranges and geo differentials, and build savings cases.
 
-62 prompts, grouped by job.
+61 prompts, grouped by job.
 
 **First:** [connect Draup for Talent](../guides/connect.md), then run [Tell your AI your hiring context](../prompts/00-start-here/about-me.md) once per chat so every answer is tailored to your hiring context.
 
@@ -116,7 +116,6 @@ Benchmark base pay, set ranges and geo differentials, and build savings cases.
 | Prompt | What you get | Time |
 |---|---|---|
 | [Brand problem or pay problem?](../prompts/10-employer-brand/pay-or-brand.md) | For one role and the rival you lose people to in one metro, a clear call on whether the gap looks like pay (Draup base pay by employer against the market) or brand (themes where the rival's employees rate it higher), so you know whether to fund a pay review or a brand campaign. | 4–6 min |
-| [Which benefits should we lead with?](../prompts/10-employer-brand/benefits.md) | A lead, match or don't-lead call on each benefit area for one role, from what your rivals advertise in their postings (standard block vs targeted offers) and how employees rate your benefits, flexibility, pay and learning against theirs. | 4–6 min |
 
 ### Diverse talent pipelines
 

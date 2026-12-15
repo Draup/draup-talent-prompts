@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| Quarterly, or before a site-strategy or GCC review; monthly for a country or city where you hire or plan to. Give an industry, a place or both. Use "Where rivals are building sites" instead to follow 2–3 named competitors in depth, "Industry peers with centres in a city" for who already runs a centre there, "Monthly watch on our candidate cities" to track 2–4 shortlisted cities each month, and "Newly funded companies near my hubs" for smaller local employers. | Location Strategy & GCC, Talent Acquisition Leader, CHRO & HR Leadership | Everyone | 4–6 min | News signals, Company workforce, Hiring demand |
+| Quarterly, or before a site-strategy or GCC review; monthly for a country or city where you hire or plan to. Give an industry, a place or both. Use "Map a company's sites and new locations" instead to follow 2–3 named competitors in depth, "Industry peers with centres in a city" for who already runs a centre there, "Monthly watch on our candidate cities" to track 2–4 shortlisted cities each month, and "Newly funded companies near my hubs" for smaller local employers. | Location Strategy & GCC, Talent Acquisition Leader, CHRO & HR Leadership | Everyone | 4–6 min | News signals, Company workforce, Hiring demand |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -115,7 +115,7 @@ Turn the centre table into a one-slide market update for our site leadership. Ch
 
 - [Newly funded companies near my hubs](../../prompts/15-talent-signals/funded-near-hubs.md): Companies that raised money or opened or expanded offices in your hub cities in the last 90 days, whether they have started posting jobs in your function there, and which of your teams they are most likely to recruit from.
 - [This week's talent moves in my city](../../prompts/15-talent-signals/city-week.md): A weekly read of one metro: which companies are releasing people and which are opening or growing teams there, each tagged release, demand or capacity, with recent postings for the biggest movers and the one event that matters most for you.
-- [Where rivals are building sites](../../prompts/04-location-strategy/rival-footprints.md): For 2–3 named competitors: where their sites and capability centres are, which cities they're gaining people in, what they've announced in the last 12 months, and a Building / Scaling / Stable / Shrinking status per city set against your own cities.
+- [Map a company's sites and new locations](../../prompts/13-company-workforce/site-map.md): The site footprint of one to three companies, inferred from people's moves, postings, site tags and news: each metro rated core hub, growing, new or emerging, shrinking or stable, the openings and expansions announced in the last 12 months, and an optional overlap with your own cities.
 - [Industry peers with centres in a city](../../prompts/04-location-strategy/industry-centres.md): How many companies in your industry run a capability centre in a city, the 10 largest, how many people Draup tracks for each locally, which are growing or flagged for expansion or layoffs, and the big local employers without a tagged centre.
 
 *Tested live with Draup for Talent.*

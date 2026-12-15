@@ -2,7 +2,7 @@
 
 
 
-428 prompts and 28 playbooks for Claude, ChatGPT or any AI assistant connected to Draup for Talent. Source: https://github.com/Draup/draup-talent-prompts · Licence: CC BY 4.0, credit "Draup Talent Prompt Library by Draup, Inc."
+426 prompts and 28 playbooks for Claude, ChatGPT or any AI assistant connected to Draup for Talent. Source: https://github.com/Draup/draup-talent-prompts · Licence: CC BY 4.0, credit "Draup Talent Prompt Library by Draup, Inc."
 
 
 
@@ -153,8 +153,7 @@ For anything else, search the Prompt index by the job the user wants done.
 | `location-team-split` | Split one team across two cities | You're down to two finalist cities and neither can carry the whole team alone, or you want two sites for resilience. Use "Two cities head to head" to pick a single winner, "Can this city staff our new centre?" to test one city's full role mix, and "Which cities can absorb our hiring?" when the cities in a country are still open. | Location and GCC strategy |
 | `location-site-leader` | Find a leader for the new centre | You've picked or shortlisted a city and need a site head or engineering, operations or delivery leaders before the team arrives. Use "Market map for a leadership search" for a general leadership search not tied to a site launch, "Compare the senior bench across cities" to compare one role's senior bench across up to 5 places, and "Can this city staff our new centre?" for the whole role mix. | Location and GCC strategy |
 | `location-country-risk` | Country risk screen | Before a country goes on a location shortlist, or when leadership asks "is it safe to grow there?". Use "Nearshore options for a high-cost home team" to compare countries on talent and pay, and "One-page city talent profile" for a single city. | Location and GCC strategy |
-| `location-local-competition` | Who I'd compete with in a city | Before hiring at scale in a city where you operate or are about to open. Use "Industry peers with centres in a city" to list which companies in your industry already run a capability centre there, "Where rivals are building sites" to track named competitors across cities, and "Where local centre staff move to" to see where people at local centres go when they leave. | Location and GCC strategy |
-| `location-rival-footprints` | Where rivals are building sites | Quarterly, or when a competitor's expansion makes the news. Use "Who I'd compete with in a city" when you start from a city rather than companies, "Map a company's sites and new locations" for one company's full site map without my candidate cities, and "Centre openings by industry or place" to see every company opening in an industry or country. | Location and GCC strategy |
+| `location-local-competition` | Who I'd compete with in a city | Before hiring at scale in a city where you operate or are about to open. Use "Industry peers with centres in a city" to list which companies in your industry already run a capability centre there, "Map a company's sites and new locations" to track named competitors across cities, and "Where local centre staff move to" to see where people at local centres go when they leave. | Location and GCC strategy |
 | `location-build-partners` | Who could build our centre for us? | You're weighing a build-operate-transfer arrangement, a managed centre or a partner-run start in a city instead of building it yourself. For engineering, R&D or embedded centres it also checks engineering-services firms. Use "Vet a staffing, RPO or IT vendor" for a full due-diligence scorecard on one firm, and "Can a vendor staff this role?" to test named vendors' bench for one role. | Location and GCC strategy |
 | `location-head-to-head` | Two cities head to head | You're down to two cities for a team. Use "Shortlist cities for a new hub" for three or more candidates, "Split one team across two cities" if neither city can carry the whole team, and "Is our current site getting harder?" when one of the two is where you already are and you want a health check first. | Location and GCC strategy |
 | `location-industry-centres` | Industry peers with centres in a city | Validating a city for a capability centre ("who like us is already there?") or benchmarking peers before a business case. Use "Who I'd compete with in a city" to see all big employers and who is hiring your roles, "Centre openings by industry or place" for recent announcements, and "What peers run from their centres" to see which functions and roles those peers staff there. | Location and GCC strategy |
@@ -168,7 +167,7 @@ For anything else, search the Prompt index by the job the user wants done.
 | `location-leaver-magnets` | Where local centre staff move to | Before opening or growing a centre in a city where peer centres already operate, to see which local employers will pull your people once you hire them. Use "Where a rival's leavers go" for one company's leavers in depth (any place), "Which rivals are growing in our city" to rank companies by local net gain, and "Who I'd compete with in a city" for who is posting jobs there now. | Location and GCC strategy |
 | `location-customer-hours` | Customer-hours coverage across hub cities | You are choosing a contact-centre, support or operations hub that must serve customers in another time zone, and time-zone fit is the first filter. Use "Language-skill demand across hub cities" when language coverage is the main question, "Shortlist cities for a new hub" when pay, pool and difficulty decide, and "Location decision memo" to put the final choice to leadership. | Location and GCC strategy |
 | `location-centre-business-case` | One-city centre business case | The city is chosen (or nearly) and finance or the CFO wants cost, staffing risk, peers and country risk on one page. Use "Location decision memo" to choose between 2–3 cities, "Can this city staff our new centre?" for the full staffing check with a hiring-wave plan, "Which roles to move offshore first" to agree which roles go in the first wave, and "Team cost across three locations" to cost the same team in three places. | Location and GCC strategy |
-| `location-peer-centre-scope` | What peers run from their centres | Before you set the charter for a new centre, or when the board asks "what do companies like us already run from this city?". Use "Industry peers with centres in a city" first to find which peers are there, "Where rivals are building sites" to follow named competitors across cities, and "Who I'd compete with in a city" for every employer hiring your roles. | Location and GCC strategy |
+| `location-peer-centre-scope` | What peers run from their centres | Before you set the charter for a new centre, or when the board asks "what do companies like us already run from this city?". Use "Industry peers with centres in a city" first to find which peers are there, "Map a company's sites and new locations" to follow named competitors across cities, and "Who I'd compete with in a city" for every employer hiring your roles. | Location and GCC strategy |
 | `location-domain-bench` | Industry-experienced bench for a new centre | While shortlisting cities for a centre whose work needs industry knowledge (insurance claims, banking operations, clinical data), or when the business insists every hire has domain experience. Use "Talent with our industry experience" for one role across up to 5 places with adjacent industries, "Can this city staff our new centre?" for the full staffing check and ramp plan, and "Shortlist cities for a new hub" to score cities on pay, difficulty and cost too. | Location and GCC strategy |
 | `location-peer-ramp-attrition` | Peer centre ramp and attrition benchmarks | Finance asks "how fast can we really get to full size, and what attrition do we budget for?" for a new or growing centre. Use "Which rivals are growing in our city" to rank who is building up and losing people in one city, "Industry peers with centres in a city" to find which peers are there first, and "One-city centre business case" to cost the centre once the ramp and attrition assumptions are set. | Location and GCC strategy |
 | `location-transition-waves` | Which roles to move offshore first | Once the centre's city is chosen (or nearly) and you must decide which onshore roles move first. Use "What peers run from their centres" to see what named peers run from that city, "Offshoring savings on base pay" for a fuller savings case across up to 3 destinations, and "Can this city staff our new centre?" for a month-by-month hiring-wave plan once the roles are agreed. | Location and GCC strategy |
@@ -326,10 +325,9 @@ For anything else, search the Prompt index by the job the user wants done.
 | `brand-new-city` | Position our brand in a new city | You are opening a site, entering a new city or starting to recruit somewhere your own local reviews are too thin to read. Use "Employer brand in one city" instead when you already have 300+ local reviews and want to see how your brand lands there. | Employer brand |
 | `brand-sites` | Compare our brand across our sites | You run several hubs or a capability-centre network and want to know where the brand is weakest before planning site-level fixes or local campaigns. Use "Employer brand in one city" instead when you care about one place and how you compare with local rivals there. Use "Where to focus brand campaigns" when you want to pick cities by where you lose people to local rivals. | Employer brand |
 | `brand-campaign-cities` | Where to focus brand campaigns | You have one brand or retention budget and several locations, and need to pick where to spend it. Use "Compare our brand across our sites" instead to rank your own sites by score with no rival angle, and "Employer brand in one city" once you have picked the city. | Employer brand |
-| `brand-messaging` | Turn brand strengths into recruiting messages | You are writing a campaign, careers-page section, job-ad template or recruiter outreach for one role and place. Use "Which benefits should we lead with?" instead when the decision is only about which benefits to feature against specific rivals. | Employer brand |
+| `brand-messaging` | Turn brand strengths into recruiting messages | You are writing a campaign, careers-page section, job-ad template or recruiter outreach for one role and place. Use "Benefits rivals advertise for a role" instead when the decision is only about which benefits to feature against specific rivals. | Employer brand |
 | `brand-attrition-rival` | Does brand explain losing people to rivals? | Exits to one rival are climbing, or leadership asks why so many people go to a particular employer. Use "Employer brand vs three rivals" instead for a general brand comparison not tied to who you are losing people to. Use "Brand problem or pay problem?" when you already know the rival and role and must choose between a pay review and a brand campaign. | Employer brand |
-| `brand-pay-or-brand` | Brand problem or pay problem? | Exits to one rival keep coming up for one role and leadership is debating a pay review against a brand or retention campaign. Use "Does brand explain losing people to rivals?" instead to find which employers you lose people to and test brand across several of them, and "Which benefits should we lead with?" when the question is the benefits line-up. | Employer brand |
-| `brand-benefits` | Which benefits should we lead with? | You are refreshing job-ad templates, a benefits page or a recruiter script for a role where rivals compete on perks. Use "Turn brand strengths into recruiting messages" instead when you want the full message and copy, not just the benefits line-up. | Employer brand |
+| `brand-pay-or-brand` | Brand problem or pay problem? | Exits to one rival keep coming up for one role and leadership is debating a pay review against a brand or retention campaign. Use "Does brand explain losing people to rivals?" instead to find which employers you lose people to and test brand across several of them, and "Benefits rivals advertise for a role" when the question is the benefits line-up. | Employer brand |
 | `brand-pitch-card` | Recruiter pitch card against a rival | A recruiter is approaching candidates at a specific competitor, or a finalist is weighing your offer against theirs. Use "Employer brand vs three rivals" instead for a strategic comparison across several competitors. | Employer brand |
 | `brand-news` | News that could hurt our employer brand | Before a hiring push or campus season, or when recruiters say candidates keep asking about something in the news. Use "Recruiter pitch card against a rival" instead when you need a full talk track against one competitor, and "Our employer-brand scorecard" for how employees rate you overall. | Employer brand |
 | `brand-client-diagnostic` | Client employer-brand diagnostic for a pitch | You are a staffing, RPO or search firm pitching an engagement or preparing a client review, and want a data-backed case for how to source. Use "Employer brand vs three rivals" instead for an in-house comparison of your own company, and "Rivals whose people we can win" for a sourcing target list without the pitch framing. | Employer brand |
@@ -432,7 +430,7 @@ For anything else, search the Prompt index by the job the user wants done.
 | `signals-hiring-pace-alerts` | Hiring pace alerts for my watch-list | Monthly, in the first week of the month, for your talent competitors or key clients. Use "What's behind a rival's hiring surge" for a deep dive on one company, and "Weekly talent sweep of my competitors" for weekly news (its phone-screen mode adds a quick pace read for up to 4 rivals). | Talent signals |
 | `signals-new-rival-roles` | New roles my rivals started posting | Monthly, or when you sense a rival is building something new, because new job titles often show up before any news story. Use "Hiring pace alerts for my watch-list" for overall posting volume against each rival's normal, and "Weekly talent sweep of my competitors" for announced events such as cuts, sites and deals. | Talent signals |
 | `signals-layoff-tracker` | Layoff tracker for an industry or region | Monthly, or when layoff headlines in your sector pile up and leadership asks what is going on. Use "Talent affected by recent layoffs" instead when you are filling a specific role and want sourcing targets or the timing of each release, and "Industry shifts that change our plan" for a full planning view. | Talent signals |
-| `signals-industry-centres` | Centre openings by industry or place | Quarterly, or before a site-strategy or GCC review; monthly for a country or city where you hire or plan to. Give an industry, a place or both. Use "Where rivals are building sites" instead to follow 2–3 named competitors in depth, "Industry peers with centres in a city" for who already runs a centre there, "Monthly watch on our candidate cities" to track 2–4 shortlisted cities each month, and "Newly funded companies near my hubs" for smaller local employers. | Talent signals |
+| `signals-industry-centres` | Centre openings by industry or place | Quarterly, or before a site-strategy or GCC review; monthly for a country or city where you hire or plan to. Give an industry, a place or both. Use "Map a company's sites and new locations" instead to follow 2–3 named competitors in depth, "Industry peers with centres in a city" for who already runs a centre there, "Monthly watch on our candidate cities" to track 2–4 shortlisted cities each month, and "Newly funded companies near my hubs" for smaller local employers. | Talent signals |
 | `signals-company-news` | Talent news on one company | Before you pitch candidates from or to a company (or your own employer before a hiring push, to see what candidates are reading), brief a hiring manager about a rival, or prepare for an executive interview. Use "Weekly talent sweep of my competitors" to scan several companies at once, and "Recruit from one target company" for a full sourcing plan. | Talent signals |
 | `signals-signal-to-action` | Turn a news item into actions | The day a headline lands that could help or hurt your hiring. Use "Is this layoff rumour real?" first when the item is a forum or social post, "Talent affected by recent layoffs" when you start from a role and want every recent cut, and "Talent news on one company" for the full picture before deciding what to act on. | Talent signals |
 | `signals-deals-that-move-talent` | Deals that move talent in my market | Monthly, or when a big deal hits your sector. Use "Talent risk after a rival's acquisition" instead for a deep, before-and-after look at one deal that closed at least 6 months ago. | Talent signals |
@@ -7482,7 +7480,7 @@ Red/amber/green country risk for [Countries] against [Benchmark country]: rule o
 
 - **id:** `location-local-competition`
 - **What you get:** The employers you'd compete with for talent in one city: the biggest local employers (optionally in your industry), the companies posting most for your roles, and the overlap that marks your direct rivals, with whether their local sites are hiring hard.
-- **Use it when:** Before hiring at scale in a city where you operate or are about to open. Use "Industry peers with centres in a city" to list which companies in your industry already run a capability centre there, "Where rivals are building sites" to track named competitors across cities, and "Where local centre staff move to" to see where people at local centres go when they leave.
+- **Use it when:** Before hiring at scale in a city where you operate or are about to open. Use "Industry peers with centres in a city" to list which companies in your industry already run a capability centre there, "Map a company's sites and new locations" to track named competitors across cities, and "Where local centre staff move to" to see where people at local centres go when they leave.
 - **Best for:** Location Strategy & GCC, Talent Acquisition Leader, Recruiter & Sourcer, HR Business Partner
 - **Time:** 2–4 min
 - **Inputs:** City (e.g. Hyderabad); Roles (e.g. Data Scientist, Data Engineer); Industry (optional) (e.g. life sciences); My company (optional) (e.g. Northwind Health); Context (optional) (e.g. we're opening a 150-person analytics centre next year)
@@ -7540,7 +7538,7 @@ In [City], who will I compete with for [Roles]? Biggest local employers in [Indu
 ### Follow-ups
 
 - Show the skills the top 3 direct rivals ask for most in their [Role] postings.
-- Run "Where rivals are building sites" for the top 3 direct rivals.
+- Run "Map a company's sites and new locations" for the top 3 direct rivals.
 - Compare employer-brand scores for the top 3 direct rivals.
 - Turn this into a one-page competitor map for the hiring managers.
 
@@ -7550,80 +7548,6 @@ In [City], who will I compete with for [Roles]? Biggest local employers in [Indu
 - Staffing and RPO firms: run it for the roles you place to see which employers hire them most in a city.
 - IT-services firms post a lot on behalf of clients; the answer separates them so you can see who hires for themselves.
 - Latent competition matters: a large local employer that isn't posting today can start a hiring wave quickly.
-
-## Where rivals are building sites
-
-- **id:** `location-rival-footprints`
-- **What you get:** For 2–3 named competitors: where their sites and capability centres are, which cities they're gaining people in, what they've announced in the last 12 months, and a Building / Scaling / Stable / Shrinking status per city set against your own cities.
-- **Use it when:** Quarterly, or when a competitor's expansion makes the news. Use "Who I'd compete with in a city" when you start from a city rather than companies, "Map a company's sites and new locations" for one company's full site map without my candidate cities, and "Centre openings by industry or place" to see every company opening in an industry or country.
-- **Best for:** Location Strategy & GCC, CHRO & HR Leadership, Workforce Planner & People Analytics, Talent Acquisition Leader
-- **Time:** 4–6 min
-- **Inputs:** Competitors (e.g. relecloudbank.com, southridgebank.com); Function (optional) (e.g. IT); My cities (optional) (e.g. Dallas, Bengaluru, Warsaw); My company (optional) (e.g. Woodgrove Bank); News window (optional) (e.g. last 12 months (up to 365 days))
-
-### Detailed prompt
-
-```text
-Act as my competitive location analyst. Use Draup for Talent for every fact.
-
-INPUTS (edit these)
-- Competitors: [2–3 websites, e.g. relecloudbank.com, southridgebank.com]
-- Function (optional): [IT, ER&D (engineering and R&D), Finance & Accounting, Customer Support & Service, Human Resources, Sales & Marketing or Supply Chain; default all]
-- My cities (optional): [e.g. Dallas, Bengaluru, Warsaw]
-- My company (optional): [e.g. Woodgrove Bank]
-- News window (optional): [default 12 months, as announcements are rare; up to 365 days]
-
-STEPS
-1. Find each competitor by website; check the name is the parent company I meant. If it is another organisation, a subsidiary or a loose name match, retry once by name, show both and ask me.
-2. Sites: per competitor, its top 25 sites for the Function (so My cities appear): metro, tracked site workforce, postings (12 months), tags (HQ, capability centre, new site) and hiring intensity (postings per site employee) vs its own normal range. All sites at 0 postings: say so; skip intensity.
-3. Movement: per competitor, the 8 metros with the most hires and exits (with net).
-4. Announcements: one news search for all competitors over the News window (centre setups and expansions). Keep new or expanded offices, tech hubs and engineering, delivery, operations and capability centres; drop analyst forecasts, client or charity facilities and education programmes. Date items by capture date.
-5. Rate each competitor–city pair (rules below) and compare with My cities.
-
-OUTPUT
-- Bottom line: 2 sentences: where these competitors are putting people and what it means for us.
-- Recommended next step: one concrete action (e.g. pre-empt hiring in a city) and the data point behind it.
-- "Moves that matter": Competitor | City | Status | Evidence (figure or headline, date). Up to 10, Building and Scaling first.
-- "Overlap with my cities" (if given): My city | Competitors present | Their site workforce | Net moves (12 mo) | Status.
-- Gaps: what Draup doesn't show (lease sizes, incentives, unannounced headcount).
-- Detail: sites, movement, dropped announcements.
-
-RULES
-- Status, checked in order, first match wins: Building (new-site tag, or a dated new or expanded office or centre in the city within the window); Shrinking (net loss); Scaling (net gain in its top 3 metros, or hiring intensity above its normal range); else Stable. No movement data: rate from sites and news, and say so (editable defaults).
-- Hundreds of hires with almost no exits in a metro (or the reverse) usually signal an acquisition, transfer or layoff wave: flag it, don't rate it.
-- Announced jobs and investment are "as reported"; keep an item only if the headline or highlights name the competitor and a place.
-- Never name people quoted in news. Leave My company out.
-
-STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
-- Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
-- Put the window and the unit on every number (e.g. "postings, last 12 months"; "median annual base pay, INR"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
-- If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
-- Check that every company and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling, and if it is still missing write "Not in Draup".
-- Company headcount comes in two forms (reported headcount vs people Draup tracks): say which one you show and never compare across them. Site figures are Draup-tracked site workforce, not official headcount.
-- Talent flow counts job moves, not people, over the 12 months ending about 3 months ago: print the window. Moves within the company's own group are not gains or losses. No percentages on fewer than 30 moves.
-- News: state the window (12 months by default here, up to 365). The company must be the actor; drop duplicates, re-dated stories and mis-tagged items. Job-cut numbers are "as reported"; if sources conflict, say so.
-```
-
-### Quick version
-
-```text
-For [Competitors]: top sites for [Function], cities with the most hires and exits, centre announcements in the last 12 months; a Building, Scaling, Stable or Shrinking status per city and the overlap with [My cities].
-```
-
-### Follow-ups
-
-- Add [Competitor] and refresh the table.
-- For [City], run "Who I'd compete with in a city" for [Roles].
-- Which skills is [Competitor] hiring for in [City]? Use its postings from the last 12 months.
-- What changed since [Date]? Re-run and show only new Building or Scaling rows.
-
-### Tips
-
-- Use websites, not names; it's the most reliable way to land on the parent company.
-- Pick a function: all-function site lists mix branches and sales offices with tech hubs.
-- Talent movement lags about 3 months; announcements fill the gap.
-- Banks and big employers announce many "centres" that are client or education facilities; the prompt drops them, and Detail shows what was dropped.
 
 ## Who could build our centre for us?
 
@@ -7840,7 +7764,7 @@ In [City], how many [Industry] companies run a capability centre? The 10 largest
 ### Follow-ups
 
 - Which of these peers posted most for [Role] here in the last 12 months?
-- Run "Where rivals are building sites" for the top 3 peers.
+- Run "Map a company's sites and new locations" for the top 3 peers.
 - Repeat for [City B] and compare the two cities.
 - Turn this into a peer-benchmark slide for the steering committee. Check your Draup licence before publishing Draup data externally.
 
@@ -8608,7 +8532,7 @@ Build a one-page business case for a centre in [City] with [Role mix]: annual ba
 
 - **id:** `location-peer-centre-scope`
 - **What you get:** For up to 3 peers with a centre in one city: the people Draup tracks there, what functions and work types they hire for there, a scope label per peer and which of your planned functions are already proven locally.
-- **Use it when:** Before you set the charter for a new centre, or when the board asks "what do companies like us already run from this city?". Use "Industry peers with centres in a city" first to find which peers are there, "Where rivals are building sites" to follow named competitors across cities, and "Who I'd compete with in a city" for every employer hiring your roles.
+- **Use it when:** Before you set the charter for a new centre, or when the board asks "what do companies like us already run from this city?". Use "Industry peers with centres in a city" first to find which peers are there, "Map a company's sites and new locations" to follow named competitors across cities, and "Who I'd compete with in a city" for every employer hiring your roles.
 - **Best for:** Location Strategy & GCC, CHRO & HR Leadership, Workforce Planner & People Analytics, HR Business Partner
 - **Time:** 4–6 min
 - **Inputs:** City (e.g. Hyderabad); Peers (e.g. woodgroveinsurance.com, contosoinsurance.com, litwareinsurance.com); Our planned scope (optional) (e.g. IT, data, claims operations, actuarial support); My company (optional) (e.g. Woodgrove Insurance); Context (optional) (e.g. board wants peer evidence before approving a 500-person charter)
@@ -20417,7 +20341,7 @@ Where should [Our company] spend its brand budget? For our top 3 metros by peopl
 
 - **id:** `brand-messaging`
 - **What you get:** Three recruitment message pillars built from what your employees rate highly, each with its evidence, a headline and draft copy for your channel, plus the claims to avoid and the benefits candidates in that market already see everywhere.
-- **Use it when:** You are writing a campaign, careers-page section, job-ad template or recruiter outreach for one role and place. Use "Which benefits should we lead with?" instead when the decision is only about which benefits to feature against specific rivals.
+- **Use it when:** You are writing a campaign, careers-page section, job-ad template or recruiter outreach for one role and place. Use "Benefits rivals advertise for a role" instead when the decision is only about which benefits to feature against specific rivals.
 - **Best for:** Talent Acquisition Leader, Recruiter & Sourcer, CHRO & HR Leadership
 - **Time:** 2–4 min
 - **Inputs:** Our company (e.g. fabrikam.com · agency: your client's website); Target role (e.g. Data Engineer); Place (e.g. Dallas-Fort Worth); Channel (e.g. LinkedIn ad and careers-page section); Tone (optional) (e.g. plain, confident, no buzzwords)
@@ -20568,7 +20492,7 @@ Who do we lose most people to, and does employer brand explain it? Show [Our com
 
 - **id:** `brand-pay-or-brand`
 - **What you get:** For one role and the rival you lose people to in one metro, a clear call on whether the gap looks like pay (Draup base pay by employer against the market) or brand (themes where the rival's employees rate it higher), so you know whether to fund a pay review or a brand campaign.
-- **Use it when:** Exits to one rival keep coming up for one role and leadership is debating a pay review against a brand or retention campaign. Use "Does brand explain losing people to rivals?" instead to find which employers you lose people to and test brand across several of them, and "Which benefits should we lead with?" when the question is the benefits line-up.
+- **Use it when:** Exits to one rival keep coming up for one role and leadership is debating a pay review against a brand or retention campaign. Use "Does brand explain losing people to rivals?" instead to find which employers you lose people to and test brand across several of them, and "Benefits rivals advertise for a role" when the question is the benefits line-up.
 - **Best for:** Talent Acquisition Leader, Total Rewards & Compensation, CHRO & HR Leadership, HR Business Partner
 - **Time:** 4–6 min
 - **Inputs:** Our company (e.g. northwindhealth.com · agency: your client's website); Rival (optional) (e.g. fourthcoffeehealth.org (blank = the employer we lose most people to in the metro)); Role (e.g. Registered Nurse); Metro area (e.g. Charlotte); Context (optional) (e.g. nurse exits to the rival doubled this year)
@@ -20637,82 +20561,6 @@ For [Role] in [Metro area], is losing people to [Rival] a pay problem or a brand
 - Run it for the metro where the exits happen; pay by employer across a whole country mixes very different local markets.
 - A "Neither" verdict is useful too: exits that neither pay nor brand explain often trace to schedules, commute or role design, which exit interviews can confirm.
 - Before asking for budget on a "Pay problem" verdict, check your own offer and pay data; Draup shows base pay only.
-
-## Which benefits should we lead with?
-
-- **id:** `brand-benefits`
-- **What you get:** A lead, match or don't-lead call on each benefit area for one role, from what your rivals advertise in their postings (standard block vs targeted offers) and how employees rate your benefits, flexibility, pay and learning against theirs.
-- **Use it when:** You are refreshing job-ad templates, a benefits page or a recruiter script for a role where rivals compete on perks. Use "Turn brand strengths into recruiting messages" instead when you want the full message and copy, not just the benefits line-up.
-- **Best for:** Total Rewards & Compensation, Talent Acquisition Leader, Recruiter & Sourcer
-- **Time:** 4–6 min
-- **Inputs:** Our company (e.g. contosoretail.com · agency: your client's website); Role (e.g. Store Manager); Rivals (e.g. fabrikamgoods.com, tailwindtraders.com); Place (optional) (e.g. United States of America); Context (optional) (e.g. we added paid parental leave)
-
-### Detailed prompt
-
-```text
-Act as my total-rewards advisor. Use Draup for Talent for every fact.
-
-INPUTS (edit these)
-- Our company: [website, e.g. contosoretail.com; agency: the client employer — skip if you ran the start-here prompt]
-- Role: [e.g. Store Manager]
-- Rivals: [2 websites, e.g. fabrikamgoods.com, tailwindtraders.com — skip if you ran the start-here prompt]
-- Place (optional): [country or metro area, e.g. United States of America]
-- Context (optional): [e.g. "we added paid parental leave"]
-
-STEPS
-1. Resolve the companies (check each is the one I meant; if not, retry by name, show both, ask me), role and place to Draup's exact names; say which were used.
-2. Count all rivals' postings for the role in one request (last 12 months, Place if given); under 30 is anecdotal.
-3. For each rival, pull the benefits in those postings as shares of its role postings, banded against its most-named benefit (many ads list none): 80%+ of that = standard block, 20–79% = frequent, under 20% = targeted (editable defaults).
-4. Pull the market-wide list for the role (Place if given).
-5. Pull company-level brand scores for us and each rival (one per request); keep five themes' scores and weights: Core Benefits, Well-being & Leave, Work Design & Flexibility, Compensation, Learning & Skill Development.
-6. Map benefits to themes where obvious: health and retirement → Core Benefits; leave → Well-being & Leave; flexible or remote work → Work Design & Flexibility; training and tuition → Learning & Skill Development; bonuses → Compensation.
-7. Call each area, first match wins: Don't lead = we trail a rival by 0.3+, or our theme is thin (still list rivals' standard ones); Match = a rival advertises it as a standard block; Lead with = we beat every rival by 0.3+ (Solid both sides: weight 30+, 0.5%+ of theme weight); else Optional.
-
-OUTPUT
-- Bottom line: 2 sentences: the area to lead with (or none), the one we must match, and what it means for our ads.
-- Recommended next step: one action (who updates what, by when) and the data behind it.
-- "Benefit line-up": Benefit area | Rival A | Rival B | Market rank | Call. Rival columns: share of postings, last 12 months; up to 8 rows.
-- "How employees rate it": Theme | Us | Rival A | Rival B. 5 rows, scores 0–10, review counts in the header.
-- Targeted offers: each rival's targeted benefits and the gaps they hint at.
-- Gaps: what Draup lacks (benefit values, eligibility, uptake); check internally our terms, cost and legal review.
-- Detail: each rival's cleaned benefits (counts, shares); market top 10.
-
-RULES
-- Benefits are advertised, not proven; use names, not descriptions.
-- Country-specific benefits count only in that country.
-- Compensation ratings are not pay levels.
-
-STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
-- Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
-- Put the window and the unit on every number (e.g. "index 0–10, current, N reviews"; "postings naming it, last 12 months"); brand scores carry no date, so call them "current". If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
-- If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Check that every company, role and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling or nearest role, and if it is still missing write "Not in Draup".
-- Employer-brand scores are Draup's 0–10 index from employee reviews: always show the review count; under about 300 reviews or 3+ missing themes, call it directional. Use scores only; never quote or paraphrase individual reviews.
-- Job postings cover about the last 12 months unless I give dates; count a rival's own postings only.
-- Benefit lists are raw text: merge spelling variants and drop junk before ranking the top 10.
-- Phone-first: at most 2 tables up front (5 columns, 10 rows max), the rest under Detail. Keep to about 550 words including tables; top results first, then end with one line saying exactly what I get if I reply "continue".
-```
-
-### Quick version
-
-```text
-For [Role], which benefits should [Our company] lead with? Compare what [Rivals] advertise in their postings (standard vs targeted) with how employees rate our benefits, flexibility, pay and learning in Draup.
-```
-
-### Follow-ups
-
-- Rewrite our job-ad benefits section for [Role] using this line-up, under 70 words. Check your Draup licence before publishing Draup data externally.
-- Repeat the rival benefit pull for [Metro] only to see whether offers change locally.
-- Run the same line-up for [second role].
-- What base pay does the market show for [Role] in [Place]?
-
-### Tips
-
-- Look hardest at targeted benefits: a perk a rival adds to only some of its ads often shows where it struggles to hire.
-- A benefit everyone advertises still belongs in your ad; candidates notice when it is missing.
-- Benefit patterns differ a lot between frontline and corporate roles, so run one role at a time.
-- A rival whose ads rarely list benefits isn't targeting the few it names; check its careers site before reading too much into small shares.
 
 ## Recruiter pitch card against a rival
 
@@ -28319,7 +28167,7 @@ Draup layoff tracker for [Industry] in [Place], last [90] days: deduplicated led
 
 - **id:** `signals-industry-centres`
 - **What you get:** New and expanded capability, technology, shared-services, delivery and contact centres announced over the last 6 months by companies in your industry, in a country or city you name, or both: seats or jobs as reported, a check of whether each company's hiring in that city has started, which cities are heating up, and what was filtered out as noise.
-- **Use it when:** Quarterly, or before a site-strategy or GCC review; monthly for a country or city where you hire or plan to. Give an industry, a place or both. Use "Where rivals are building sites" instead to follow 2–3 named competitors in depth, "Industry peers with centres in a city" for who already runs a centre there, "Monthly watch on our candidate cities" to track 2–4 shortlisted cities each month, and "Newly funded companies near my hubs" for smaller local employers.
+- **Use it when:** Quarterly, or before a site-strategy or GCC review; monthly for a country or city where you hire or plan to. Give an industry, a place or both. Use "Map a company's sites and new locations" instead to follow 2–3 named competitors in depth, "Industry peers with centres in a city" for who already runs a centre there, "Monthly watch on our candidate cities" to track 2–4 shortlisted cities each month, and "Newly funded companies near my hubs" for smaller local employers.
 - **Best for:** Location Strategy & GCC, Talent Acquisition Leader, CHRO & HR Leadership
 - **Time:** 4–6 min
 - **Inputs:** Industry (optional if you give a place) (e.g. Banking & Financial Services); Place (optional if you give an industry) (e.g. India, or a city such as Hyderabad); Window (optional) (e.g. last 6 months); Centre types (optional) (e.g. technology, engineering, delivery, shared services); Our cities (optional) (e.g. Hyderabad, Manila); Our company (optional) (e.g. Contoso Retail); Context (optional) (e.g. we plan a second centre in 2027)
@@ -32850,7 +32698,7 @@ Multi-step workflows. Run the steps in order in one conversation; each step name
 1. **Our employer-brand scorecard** (`brand-scorecard`): Sets the baseline: your 0–10 brand index, the reviews behind it, the five pillars and your strongest and weakest themes. If the review count is low the scores are directional; say so in anything you publish internally. 
 2. **Employer brand vs three rivals** (`brand-head-to-head`): Compares your scores with up to three talent competitors and shows where you clearly win or lose; differences of 0.3 points or less are a tie. Carry forward the themes you clearly win and the rival to position against. 
 3. **Brand problem or pay problem?** (`brand-pay-or-brand`): For the role where you lose most people to that rival (if you don't know it, run "Head-to-head with one rival" first), calls whether the gap is pay or brand. If it is pay, a message refresh alone won't fix it: take the evidence to reward before step 6. 
-4. **Which benefits should we lead with?** (`brand-benefits`): Gives a lead, match or don't-lead call on each benefit area from what rivals advertise and how employees rate yours. Carry forward the benefits marked lead. 
+4. **Benefits rivals advertise for a role** (`pay-benefits-advertised`): Gives a lead, match or don't-lead call on each benefit area from what rivals advertise and how employees rate yours. Carry forward the benefits marked lead. 
 5. **Where to focus brand campaigns** (`brand-campaign-cities`): Picks the two cities where a local brand or retention campaign is most likely to pay back. Carry forward the first city for the messages in step 6, and track the scorecard each quarter with "Quarterly brand tracker snapshot". 
 6. **Turn brand strengths into recruiting messages** (`brand-messaging`): Writes three message pillars with evidence, headlines and draft copy for your channel, plus the claims to avoid. Feed it the winning themes from step 2 and the lead benefits from step 4, and write it for the first city from step 5. Check your Draup licence before publishing Draup data externally. 
 

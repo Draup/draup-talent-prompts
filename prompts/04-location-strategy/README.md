@@ -4,7 +4,7 @@
 
 City shortlists and profiles, country risk, competitors' footprints and centre openings.
 
-30 prompts. Open one for its detailed prompt, quick version and follow-ups.
+29 prompts. Open one for its detailed prompt, quick version and follow-ups.
 
 | Prompt | What you get | Best for | Time |
 |---|---|---|---|
@@ -16,7 +16,6 @@ City shortlists and profiles, country risk, competitors' footprints and centre o
 | [**Find a leader for the new centre**](site-leader.md) | The leadership bench in one candidate city: how deep the local pool is for 2–3 leadership roles and its senior band, how experienced and settled those people are, which employers hold the most senior leaders locally (counts only) and who else is recruiting leaders there. | Location Strategy & GCC, Talent Acquisition Leader, CHRO & HR Leadership, Recruiter & Sourcer | 4–6 min |
 | [**Country risk screen**](country-risk.md) | A red/amber/green risk table for 2–4 countries across governance, political stability, labour-market flexibility, civil liberties, fragility and inflation, plus a recent-news check on centre openings and layoffs and an overall rating per country. | Location Strategy & GCC, CHRO & HR Leadership, Workforce Planner & People Analytics | 4–6 min |
 | [**Who I'd compete with in a city**](local-competition.md) | The employers you'd compete with for talent in one city: the biggest local employers (optionally in your industry), the companies posting most for your roles, and the overlap that marks your direct rivals, with whether their local sites are hiring hard. | Location Strategy & GCC, Talent Acquisition Leader, Recruiter & Sourcer, HR Business Partner | 2–4 min |
-| [**Where rivals are building sites**](rival-footprints.md) | For 2–3 named competitors: where their sites and capability centres are, which cities they're gaining people in, what they've announced in the last 12 months, and a Building / Scaling / Stable / Shrinking status per city set against your own cities. | Location Strategy & GCC, CHRO & HR Leadership, Workforce Planner & People Analytics, Talent Acquisition Leader | 4–6 min |
 | [**Who could build our centre for us?**](build-partners.md) | A shortlist of IT-services, engineering-services and outsourcing firms that could build or run a centre for you in one city: each firm's local workforce, its footprint serving your industry, whether it is hiring your main role there now, and its delivery cities, customer industries and workloads. | Location Strategy & GCC, CHRO & HR Leadership, Workforce Planner & People Analytics | 4–6 min |
 | [**Two cities head to head**](head-to-head.md) | A side-by-side verdict on two finalist cities for one team: talent pool and growth, base pay, hiring difficulty, postings per month and crowding, and living costs, with the winner per factor and overall. | Location Strategy & GCC, Workforce Planner & People Analytics, Total Rewards & Compensation, CHRO & HR Leadership | 4–6 min |
 | [**Industry peers with centres in a city**](industry-centres.md) | How many companies in your industry run a capability centre in a city, the 10 largest, how many people Draup tracks for each locally, which are growing or flagged for expansion or layoffs, and the big local employers without a tagged centre. | Location Strategy & GCC, CHRO & HR Leadership, Workforce Planner & People Analytics | 2–4 min |

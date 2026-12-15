@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| Before hiring at scale in a city where you operate or are about to open. Use "Industry peers with centres in a city" to list which companies in your industry already run a capability centre there, "Where rivals are building sites" to track named competitors across cities, and "Where local centre staff move to" to see where people at local centres go when they leave. | Location Strategy & GCC, Talent Acquisition Leader, Recruiter & Sourcer, HR Business Partner | Everyone | 2–4 min | Hiring demand, Company workforce, Location ecosystem |
+| Before hiring at scale in a city where you operate or are about to open. Use "Industry peers with centres in a city" to list which companies in your industry already run a capability centre there, "Map a company's sites and new locations" to track named competitors across cities, and "Where local centre staff move to" to see where people at local centres go when they leave. | Location Strategy & GCC, Talent Acquisition Leader, Recruiter & Sourcer, HR Business Partner | Everyone | 2–4 min | Hiring demand, Company workforce, Location ecosystem |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -84,7 +84,7 @@ Show the skills the top 3 direct rivals ask for most in their [Role] postings.
 ```
 
 ```text
-Run "Where rivals are building sites" for the top 3 direct rivals.
+Run "Map a company's sites and new locations" for the top 3 direct rivals.
 ```
 
 ```text
@@ -105,7 +105,7 @@ Turn this into a one-page competitor map for the hiring managers.
 ## Related prompts
 
 - [Industry peers with centres in a city](../../prompts/04-location-strategy/industry-centres.md): How many companies in your industry run a capability centre in a city, the 10 largest, how many people Draup tracks for each locally, which are growing or flagged for expansion or layoffs, and the big local employers without a tagged centre.
-- [Where rivals are building sites](../../prompts/04-location-strategy/rival-footprints.md): For 2–3 named competitors: where their sites and capability centres are, which cities they're gaining people in, what they've announced in the last 12 months, and a Building / Scaling / Stable / Shrinking status per city set against your own cities.
+- [Map a company's sites and new locations](../../prompts/13-company-workforce/site-map.md): The site footprint of one to three companies, inferred from people's moves, postings, site tags and news: each metro rated core hub, growing, new or emerging, shrinking or stable, the openings and expansions announced in the last 12 months, and an optional overlap with your own cities.
 - [Where an industry hires, city by city](../../prompts/14-industry-outlook/cities.md): An industry's job postings in up to 4 cities, this year against last and against each city's whole market, with its share of each city's hiring and the biggest in-house employers in the two leading cities, so you can see where the industry's talent clusters and where it is moving.
 - [Centre openings by industry or place](../../prompts/15-talent-signals/industry-centres.md): New and expanded capability, technology, shared-services, delivery and contact centres announced over the last 6 months by companies in your industry, in a country or city you name, or both: seats or jobs as reported, a check of whether each company's hiring in that city has started, which cities are heating up, and what was filtered out as noise.
 

@@ -24,7 +24,7 @@ Used by 91 prompts, for example: [Compare hiring difficulty across cities](../pr
 
 Job postings over the last 12 months: who is hiring, titles, skills, tools, certifications, industries, work type and monthly trend; real job descriptions.
 
-Used by 227 prompts, for example: [Who is hiring this role most](../prompts/06-hiring-demand/top-hirers.md), [Intake meeting brief for a new req](../prompts/07-recruiting-and-sourcing/intake-brief.md), [Define a role from market data](../prompts/08-skills-and-roles/role-profile.md), [Board brief on a talent market](../prompts/17-executive-briefings/board-market-brief.md).
+Used by 226 prompts, for example: [Who is hiring this role most](../prompts/06-hiring-demand/top-hirers.md), [Intake meeting brief for a new req](../prompts/07-recruiting-and-sourcing/intake-brief.md), [Define a role from market data](../prompts/08-skills-and-roles/role-profile.md), [Board brief on a talent market](../prompts/17-executive-briefings/board-market-brief.md).
 
 ## Roles & skills
 
@@ -36,19 +36,19 @@ Used by 61 prompts, for example: [Intake meeting brief for a new req](../prompts
 
 Moves into and out of a company: hires, exits and net change by company, metro and job family, over the 12 months ending about 3 months ago.
 
-Used by 74 prompts, for example: [Who we lose to and hire from](../prompts/05-talent-competitors/lose-to-hire-from.md), [Employer brand vs three rivals](../prompts/10-employer-brand/head-to-head.md), [Where rivals are building sites](../prompts/04-location-strategy/rival-footprints.md), [Grow or shrink each of our sites](../prompts/04-location-strategy/grow-or-shrink.md).
+Used by 73 prompts, for example: [Who we lose to and hire from](../prompts/05-talent-competitors/lose-to-hire-from.md), [Employer brand vs three rivals](../prompts/10-employer-brand/head-to-head.md), [Grow or shrink each of our sites](../prompts/04-location-strategy/grow-or-shrink.md), [Where local centre staff move to](../prompts/04-location-strategy/leaver-magnets.md).
 
 ## Company workforce
 
 Company profile, hiring volume and trend, hiring mix, sites and function headcount, executive changes (counts).
 
-Used by 101 prompts, for example: [Shortlist cities for a new hub](../prompts/04-location-strategy/hub-shortlist.md), [Who we lose to and hire from](../prompts/05-talent-competitors/lose-to-hire-from.md), [A client's hardest roles to fill](../prompts/02-hiring-difficulty/client-hard-roles.md), [Hardest roles across a company's sites](../prompts/02-hiring-difficulty/multi-site.md).
+Used by 100 prompts, for example: [Shortlist cities for a new hub](../prompts/04-location-strategy/hub-shortlist.md), [Who we lose to and hire from](../prompts/05-talent-competitors/lose-to-hire-from.md), [A client's hardest roles to fill](../prompts/02-hiring-difficulty/client-hard-roles.md), [Hardest roles across a company's sites](../prompts/02-hiring-difficulty/multi-site.md).
 
 ## Employer brand
 
 Draup's 0–10 employer-brand index from employee reviews, with pillar and theme scores, by company, country or city.
 
-Used by 33 prompts, for example: [Employer brand vs three rivals](../prompts/10-employer-brand/head-to-head.md), [Benefits rivals advertise for a role](../prompts/03-pay-benchmarks/benefits-advertised.md), [Retention brief for a team's manager](../prompts/05-talent-competitors/team-retention-brief.md), [Keep an employee leaving for a rival](../prompts/05-talent-competitors/keep-a-leaver.md).
+Used by 32 prompts, for example: [Employer brand vs three rivals](../prompts/10-employer-brand/head-to-head.md), [Benefits rivals advertise for a role](../prompts/03-pay-benchmarks/benefits-advertised.md), [Retention brief for a team's manager](../prompts/05-talent-competitors/team-retention-brief.md), [Keep an employee leaving for a rival](../prompts/05-talent-competitors/keep-a-leaver.md).
 
 ## Talent pool profiles
 
@@ -72,7 +72,7 @@ Used by 15 prompts, for example: [Big STEM campuses with gender balance](../prom
 
 Layoffs, centre setups and expansions, leadership changes, M&A and funding, up to the last 365 days.
 
-Used by 57 prompts, for example: [Site-visit briefing for one city](../prompts/04-location-strategy/site-visit.md), [Country risk screen](../prompts/04-location-strategy/country-risk.md), [Where rivals are building sites](../prompts/04-location-strategy/rival-footprints.md), [Monthly watch on our candidate cities](../prompts/04-location-strategy/city-watch.md).
+Used by 56 prompts, for example: [Site-visit briefing for one city](../prompts/04-location-strategy/site-visit.md), [Country risk screen](../prompts/04-location-strategy/country-risk.md), [Monthly watch on our candidate cities](../prompts/04-location-strategy/city-watch.md), [Is our current site getting harder?](../prompts/04-location-strategy/site-health.md).
 
 ## Industry ecosystem
 

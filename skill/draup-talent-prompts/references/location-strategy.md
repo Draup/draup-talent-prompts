@@ -543,7 +543,7 @@ Red/amber/green country risk for [Countries] against [Benchmark country]: rule o
 
 - **id:** `location-local-competition`
 - **What you get:** The employers you'd compete with for talent in one city: the biggest local employers (optionally in your industry), the companies posting most for your roles, and the overlap that marks your direct rivals, with whether their local sites are hiring hard.
-- **Use it when:** Before hiring at scale in a city where you operate or are about to open. Use "Industry peers with centres in a city" to list which companies in your industry already run a capability centre there, "Where rivals are building sites" to track named competitors across cities, and "Where local centre staff move to" to see where people at local centres go when they leave.
+- **Use it when:** Before hiring at scale in a city where you operate or are about to open. Use "Industry peers with centres in a city" to list which companies in your industry already run a capability centre there, "Map a company's sites and new locations" to track named competitors across cities, and "Where local centre staff move to" to see where people at local centres go when they leave.
 - **Best for:** Location Strategy & GCC, Talent Acquisition Leader, Recruiter & Sourcer, HR Business Partner
 - **Time:** 2–4 min
 - **Inputs:** City (e.g. Hyderabad); Roles (e.g. Data Scientist, Data Engineer); Industry (optional) (e.g. life sciences); My company (optional) (e.g. Northwind Health); Context (optional) (e.g. we're opening a 150-person analytics centre next year)
@@ -601,7 +601,7 @@ In [City], who will I compete with for [Roles]? Biggest local employers in [Indu
 ### Follow-ups
 
 - Show the skills the top 3 direct rivals ask for most in their [Role] postings.
-- Run "Where rivals are building sites" for the top 3 direct rivals.
+- Run "Map a company's sites and new locations" for the top 3 direct rivals.
 - Compare employer-brand scores for the top 3 direct rivals.
 - Turn this into a one-page competitor map for the hiring managers.
 
@@ -611,80 +611,6 @@ In [City], who will I compete with for [Roles]? Biggest local employers in [Indu
 - Staffing and RPO firms: run it for the roles you place to see which employers hire them most in a city.
 - IT-services firms post a lot on behalf of clients; the answer separates them so you can see who hires for themselves.
 - Latent competition matters: a large local employer that isn't posting today can start a hiring wave quickly.
-
-## Where rivals are building sites
-
-- **id:** `location-rival-footprints`
-- **What you get:** For 2–3 named competitors: where their sites and capability centres are, which cities they're gaining people in, what they've announced in the last 12 months, and a Building / Scaling / Stable / Shrinking status per city set against your own cities.
-- **Use it when:** Quarterly, or when a competitor's expansion makes the news. Use "Who I'd compete with in a city" when you start from a city rather than companies, "Map a company's sites and new locations" for one company's full site map without my candidate cities, and "Centre openings by industry or place" to see every company opening in an industry or country.
-- **Best for:** Location Strategy & GCC, CHRO & HR Leadership, Workforce Planner & People Analytics, Talent Acquisition Leader
-- **Time:** 4–6 min
-- **Inputs:** Competitors (e.g. relecloudbank.com, southridgebank.com); Function (optional) (e.g. IT); My cities (optional) (e.g. Dallas, Bengaluru, Warsaw); My company (optional) (e.g. Woodgrove Bank); News window (optional) (e.g. last 12 months (up to 365 days))
-
-### Detailed prompt
-
-```text
-Act as my competitive location analyst. Use Draup for Talent for every fact.
-
-INPUTS (edit these)
-- Competitors: [2–3 websites, e.g. relecloudbank.com, southridgebank.com]
-- Function (optional): [IT, ER&D (engineering and R&D), Finance & Accounting, Customer Support & Service, Human Resources, Sales & Marketing or Supply Chain; default all]
-- My cities (optional): [e.g. Dallas, Bengaluru, Warsaw]
-- My company (optional): [e.g. Woodgrove Bank]
-- News window (optional): [default 12 months, as announcements are rare; up to 365 days]
-
-STEPS
-1. Find each competitor by website; check the name is the parent company I meant. If it is another organisation, a subsidiary or a loose name match, retry once by name, show both and ask me.
-2. Sites: per competitor, its top 25 sites for the Function (so My cities appear): metro, tracked site workforce, postings (12 months), tags (HQ, capability centre, new site) and hiring intensity (postings per site employee) vs its own normal range. All sites at 0 postings: say so; skip intensity.
-3. Movement: per competitor, the 8 metros with the most hires and exits (with net).
-4. Announcements: one news search for all competitors over the News window (centre setups and expansions). Keep new or expanded offices, tech hubs and engineering, delivery, operations and capability centres; drop analyst forecasts, client or charity facilities and education programmes. Date items by capture date.
-5. Rate each competitor–city pair (rules below) and compare with My cities.
-
-OUTPUT
-- Bottom line: 2 sentences: where these competitors are putting people and what it means for us.
-- Recommended next step: one concrete action (e.g. pre-empt hiring in a city) and the data point behind it.
-- "Moves that matter": Competitor | City | Status | Evidence (figure or headline, date). Up to 10, Building and Scaling first.
-- "Overlap with my cities" (if given): My city | Competitors present | Their site workforce | Net moves (12 mo) | Status.
-- Gaps: what Draup doesn't show (lease sizes, incentives, unannounced headcount).
-- Detail: sites, movement, dropped announcements.
-
-RULES
-- Status, checked in order, first match wins: Building (new-site tag, or a dated new or expanded office or centre in the city within the window); Shrinking (net loss); Scaling (net gain in its top 3 metros, or hiring intensity above its normal range); else Stable. No movement data: rate from sites and news, and say so (editable defaults).
-- Hundreds of hires with almost no exits in a metro (or the reverse) usually signal an acquisition, transfer or layoff wave: flag it, don't rate it.
-- Announced jobs and investment are "as reported"; keep an item only if the headline or highlights name the competitor and a place.
-- Never name people quoted in news. Leave My company out.
-
-STANDARD RULES (leave as is)
-- If an input still shows its bracketed example, use my saved context or ask me first. If an optional input says "(not specified; use the default)", I left it blank on purpose: skip it and carry on without asking.
-- Resolve every role, skill, city and company to Draup's exact name before pulling data, and say which name was used. If nothing matches, retry once with Draup's closest spelling and say which worked; never silently drop an item.
-- Put the window and the unit on every number (e.g. "postings, last 12 months"; "median annual base pay, INR"). If Draup has no data, write "Not in Draup"; never fill gaps from memory or outside sources.
-- If a step comes back empty or odd, say so and try one fallback; never return a blank template.
-- Keep to about 450 words including tables. Show the top results first, then end with one line saying exactly what I get if I reply "continue".
-- Check that every company and place I asked about came back in each answer. A missing row means Draup didn't recognise the name or has no data there, not zero: say which ones, retry once with Draup's closest spelling, and if it is still missing write "Not in Draup".
-- Company headcount comes in two forms (reported headcount vs people Draup tracks): say which one you show and never compare across them. Site figures are Draup-tracked site workforce, not official headcount.
-- Talent flow counts job moves, not people, over the 12 months ending about 3 months ago: print the window. Moves within the company's own group are not gains or losses. No percentages on fewer than 30 moves.
-- News: state the window (12 months by default here, up to 365). The company must be the actor; drop duplicates, re-dated stories and mis-tagged items. Job-cut numbers are "as reported"; if sources conflict, say so.
-```
-
-### Quick version
-
-```text
-For [Competitors]: top sites for [Function], cities with the most hires and exits, centre announcements in the last 12 months; a Building, Scaling, Stable or Shrinking status per city and the overlap with [My cities].
-```
-
-### Follow-ups
-
-- Add [Competitor] and refresh the table.
-- For [City], run "Who I'd compete with in a city" for [Roles].
-- Which skills is [Competitor] hiring for in [City]? Use its postings from the last 12 months.
-- What changed since [Date]? Re-run and show only new Building or Scaling rows.
-
-### Tips
-
-- Use websites, not names; it's the most reliable way to land on the parent company.
-- Pick a function: all-function site lists mix branches and sales offices with tech hubs.
-- Talent movement lags about 3 months; announcements fill the gap.
-- Banks and big employers announce many "centres" that are client or education facilities; the prompt drops them, and Detail shows what was dropped.
 
 ## Who could build our centre for us?
 
@@ -901,7 +827,7 @@ In [City], how many [Industry] companies run a capability centre? The 10 largest
 ### Follow-ups
 
 - Which of these peers posted most for [Role] here in the last 12 months?
-- Run "Where rivals are building sites" for the top 3 peers.
+- Run "Map a company's sites and new locations" for the top 3 peers.
 - Repeat for [City B] and compare the two cities.
 - Turn this into a peer-benchmark slide for the steering committee. Check your Draup licence before publishing Draup data externally.
 
@@ -1669,7 +1595,7 @@ Build a one-page business case for a centre in [City] with [Role mix]: annual ba
 
 - **id:** `location-peer-centre-scope`
 - **What you get:** For up to 3 peers with a centre in one city: the people Draup tracks there, what functions and work types they hire for there, a scope label per peer and which of your planned functions are already proven locally.
-- **Use it when:** Before you set the charter for a new centre, or when the board asks "what do companies like us already run from this city?". Use "Industry peers with centres in a city" first to find which peers are there, "Where rivals are building sites" to follow named competitors across cities, and "Who I'd compete with in a city" for every employer hiring your roles.
+- **Use it when:** Before you set the charter for a new centre, or when the board asks "what do companies like us already run from this city?". Use "Industry peers with centres in a city" first to find which peers are there, "Map a company's sites and new locations" to follow named competitors across cities, and "Who I'd compete with in a city" for every employer hiring your roles.
 - **Best for:** Location Strategy & GCC, CHRO & HR Leadership, Workforce Planner & People Analytics, HR Business Partner
 - **Time:** 4–6 min
 - **Inputs:** City (e.g. Hyderabad); Peers (e.g. woodgroveinsurance.com, contosoinsurance.com, litwareinsurance.com); Our planned scope (optional) (e.g. IT, data, claims operations, actuarial support); My company (optional) (e.g. Woodgrove Insurance); Context (optional) (e.g. board wants peer evidence before approving a 500-person charter)

@@ -6,7 +6,7 @@
 
 | Use it when | Best for | Team | Time | Draup data |
 |---|---|---|---|---|
-| Exits to one rival keep coming up for one role and leadership is debating a pay review against a brand or retention campaign. Use "Does brand explain losing people to rivals?" instead to find which employers you lose people to and test brand across several of them, and "Which benefits should we lead with?" when the question is the benefits line-up. | Talent Acquisition Leader, Total Rewards & Compensation, CHRO & HR Leadership, HR Business Partner | Everyone | 4–6 min | Employer brand, Pay & rewards, Talent flow |
+| Exits to one rival keep coming up for one role and leadership is debating a pay review against a brand or retention campaign. Use "Does brand explain losing people to rivals?" instead to find which employers you lose people to and test brand across several of them, and "Benefits rivals advertise for a role" when the question is the benefits line-up. | Talent Acquisition Leader, Total Rewards & Compensation, CHRO & HR Leadership, HR Business Partner | Everyone | 4–6 min | Employer brand, Pay & rewards, Talent flow |
 
 **Before you start:** [connect Draup for Talent](../../guides/connect.md) in Claude, ChatGPT or Copilot, and run [Tell your AI your hiring context](../../prompts/00-start-here/about-me.md) once in the chat so your roles, locations, talent competitors and pay policy fill in automatically.
 
@@ -106,7 +106,7 @@ Draft a 200-word note for our CHRO recommending a pay review, a brand campaign o
 ## Related prompts
 
 - [Does brand explain losing people to rivals?](../../prompts/10-employer-brand/attrition-rival.md): Whether employer brand plausibly explains the people you lose to your top destination employers: the moves in and out, the themes where each destination outscores you, and the retention fix those themes point to.
-- [Which benefits should we lead with?](../../prompts/10-employer-brand/benefits.md): A lead, match or don't-lead call on each benefit area for one role, from what your rivals advertise in their postings (standard block vs targeted offers) and how employees rate your benefits, flexibility, pay and learning against theirs.
+- [Benefits rivals advertise for a role](../../prompts/03-pay-benchmarks/benefits-advertised.md): The top benefits employers advertise in job postings for a role and place, up to 3 competitors' benefits banded as standard, frequent or targeted, and a gap, match or lead call on each benefit, checked against how employees rate your benefits, flexibility, pay and learning when you add your company.
 - [Head-to-head with one rival](../../prompts/05-talent-competitors/head-to-head.md): Every job move between you and one rival over the latest tracked year (hires from them, exits to them, net), split by experience band, metro and up to 3 job families, with a verdict on where you win or lose the exchange.
 - [Who we lose to and hire from](../../prompts/05-talent-competitors/lose-to-hire-from.md): Your top 10 talent destinations and top 10 talent sources by job moves over the latest tracked year, with your own subsidiaries and acquisitions taken out, the net balance against each company and a coverage check.
 

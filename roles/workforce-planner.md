@@ -4,7 +4,7 @@
 
 Size supply and demand, test hiring plans and make build-buy-borrow calls.
 
-208 prompts, grouped by job.
+207 prompts, grouped by job.
 
 **First:** [connect Draup for Talent](../guides/connect.md), then run [Tell your AI your hiring context](../prompts/00-start-here/about-me.md) once per chat so every answer is tailored to your hiring context.
 
@@ -86,7 +86,6 @@ Size supply and demand, test hiring plans and make build-buy-borrow calls.
 | [Can this city staff our new centre?](../prompts/04-location-strategy/centre-staffing.md) | A role-by-role staffing check for a planned centre in one city: planned hires against the local talent pool and competing postings, hiring difficulty, a Staffable / Stretch / Place elsewhere verdict per role, the bottleneck role, a hiring-wave plan and fallback metros. | 4–6 min |
 | [Split one team across two cities](../prompts/04-location-strategy/team-split.md) | A role-by-role plan for splitting one team between two finalist cities: how many of each role to hire in each city, kept within a safe share of each local talent pool, with base pay, hiring difficulty, the cost of the split and the hires neither city can absorb. | 4–6 min |
 | [Country risk screen](../prompts/04-location-strategy/country-risk.md) | A red/amber/green risk table for 2–4 countries across governance, political stability, labour-market flexibility, civil liberties, fragility and inflation, plus a recent-news check on centre openings and layoffs and an overall rating per country. | 4–6 min |
-| [Where rivals are building sites](../prompts/04-location-strategy/rival-footprints.md) | For 2–3 named competitors: where their sites and capability centres are, which cities they're gaining people in, what they've announced in the last 12 months, and a Building / Scaling / Stable / Shrinking status per city set against your own cities. | 4–6 min |
 | [Who could build our centre for us?](../prompts/04-location-strategy/build-partners.md) | A shortlist of IT-services, engineering-services and outsourcing firms that could build or run a centre for you in one city: each firm's local workforce, its footprint serving your industry, whether it is hiring your main role there now, and its delivery cities, customer industries and workloads. | 4–6 min |
 | [Two cities head to head](../prompts/04-location-strategy/head-to-head.md) | A side-by-side verdict on two finalist cities for one team: talent pool and growth, base pay, hiring difficulty, postings per month and crowding, and living costs, with the winner per factor and overall. | 4–6 min |
 | [Industry peers with centres in a city](../prompts/04-location-strategy/industry-centres.md) | How many companies in your industry run a capability centre in a city, the 10 largest, how many people Draup tracks for each locally, which are growing or flagged for expansion or layoffs, and the big local employers without a tagged centre. | 2–4 min |
